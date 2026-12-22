@@ -913,8 +913,7 @@ function check(){
 }
 function testNext(ok){DB.days[day()]||log(false);Z.r.push(ok?1:0);next()}
 function qPaint(s){
-  X.cur=0;const uniq=[...new Set(s.roles)],extra=['S','V','O','C','A','M'].filter(r=>!uniq.includes(r));X.pal=[...'SVIOCANDM'].filter(r=>uniq.includes(r)||r===shuf(extra)[0]).slice(0,6);
-  if(X.pal.length===uniq.length&&extra.length)X.pal.push(extra[0]);
+  X.cur=0;const uniq=[...new Set(s.roles)],extra=['S','V','O','C','A','M'].filter(r=>!uniq.includes(r));const x1=shuf(extra)[0];X.pal=[...'SVIOCANDM'].filter(r=>uniq.includes(r)||r===x1);   // 干擾色只抽一次
   frame('呢粒做緊乜？',`<p class="zh">${esc(s.zh)}</p>${sentRow(s,{neu:1,zh:1,id:'prow'})}<div class="pal">${X.pal.map(r=>blk({en:D.roles[r].n,zh:D.roles[r].q,r},{tag:'button',zh:1,cls:'shape',at:`data-a="paint" data-k="${r}"`})).join('')}</div><div style="height:16px"></div>`);
   $('#prow').children[0].classList.add('cur');
 }
