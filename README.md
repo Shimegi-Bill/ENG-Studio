@@ -22,7 +22,7 @@
 ## 上載之前
 1. 改版本號：`index.html` 入面 `window.__ENG_VER` 同最尾 `data.js?v=` 要一樣
 2. 行 `node tools/check.js`
-3. `data.js` 加新句放喺最尾，唔好改次序（進度用「關-課-句」編號儲存）
+3. `data.js` 每課固定 5 句：可以改字，唔好掉轉次序或者加減句數（進度用「關-課-句」編號儲存）
 
 ## 放上網
 GitHub：Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save
