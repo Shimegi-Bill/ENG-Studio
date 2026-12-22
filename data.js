@@ -469,6 +469,174 @@ window.ENG_DATA = {
           ['The problem~問題|is~係|[we:S have:V no_time:O]~我哋冇時間', 'SVN', '問題係我哋冇時間。', '2:we not have time,have no time', 'The problem is have no time.', 'is 後面塞成句，要有主角 we。', 'clock cross']
         ] }
       ]
+    },
+    {
+      name: '點樣做', shape: 'SVOM', idea: '說明書同食譜成日見：by 講用乜方法，before、after 講先後，without 講唔好做乜。後面嘅動詞全部加 ing。',
+      ex: 0, plus: 1,
+      cmp: [['Turn it off by push this.', 'Turn it off by pushing this.', 'by 後面嘅動詞要加 ing。'], ['She went out without lock the door.', 'She went out without locking the door.', 'without ＋ ing ＝冇做到嗰樣嘢。']],
+      lessons: [
+        { name: '先後次序', s: [
+          ['Wash~洗|your hands~你對手|before cooking~煮嘢食之前', 'VOM', '煮嘢食之前洗手。', '2:before cook,before to cook', 'Wash your hands before cook.', 'before 後面嘅動詞要加 ing。', 'drop bowl', 'before cooking|Wash|your hands'],
+          ['Cut~切|the meat~啲肉|into small pieces~做細件', 'VOM', '將啲肉切做細件。', '2:to small pieces,in small piece', 'Cut the meat to small pieces.', '切「成」細件：into。', 'steak plate'],
+          ['After adding the milk,~加咗奶之後|cook~煮|it~佢|for two minutes~兩分鐘', 'MVOM', '加咗奶之後，煮兩分鐘。', '0:After add the milk;,After adds the milk;', 'After add the milk, cook it for two minutes.', 'after 後面嘅動詞要加 ing。', 'bowl clock'],
+          ['Keep~繼續|stirring~攪|until the soup is hot~直到啲湯熱', 'VOM', '一直攪到啲湯熱。', '1:stir,to stir', 'Keep stir until the soup is hot.', 'keep ＋ ing ＝唔好停。', 'bowl fire', 'until the soup is hot|Keep|stirring'],
+          ['Leave~留|the cake~個蛋糕|in the oven~喺焗爐|for an hour~一個鐘', 'VOAM', '個蛋糕留喺焗爐一個鐘。', '3:since an hour,during an hour', 'Leave the cake in the oven during an hour.', '幾耐：for ＋時間。', 'plate clock', 'Leave|the cake|for an hour|in the oven']
+        ] },
+        { name: '用乜方法', s: [
+          ['You~你|can turn it on~可以開機|by pushing this button~撳呢個掣', 'SVM', '撳呢個掣就可以開機。', '2:by push this button,with push this button', 'You can turn it on by push this button.', 'by ＋ ing ＝用呢個方法。', 'man light', 'by pushing this button|You|can turn it on'],
+          ['She~佢|learned~學識|English~英文|by watching films~靠睇戲', 'SVOM', '佢靠睇戲學識英文。', '3:by watch films,with watch films', 'She learned English by watch films.', '用乜方法學：by ＋ ing。', 'woman photo', 'by watching films|She|learned|English'],
+          ['Open~打開|the box~個盒|without using a knife~唔好用刀', 'VOM', '打開個盒，唔好用刀。', "2:without use a knife,don't using a knife", 'Open the box without use a knife.', 'without ＋ ing ＝唔做嗰樣嘢。', 'box cross', 'without using a knife|Open|the box'],
+          ['He~佢|left~走咗|without saying goodbye~冇講再見', 'SVM', '佢冇講再見就走咗。', '2:without say goodbye,not say goodbye', 'He left without say goodbye.', 'without 後面嘅動詞要加 ing。', 'man door', 'without saying goodbye|He|left'],
+          ['Clean~清潔|the screen~個芒|with a dry cloth~用乾布', 'VOM', '用乾布清潔個芒。', '2:by a dry cloth,with dry a cloth', 'Clean the screen by a dry cloth.', '用一件工具：with ＋嗰樣嘢。', 'phone drop', 'with a dry cloth|Clean|the screen']
+        ] },
+        { name: '小心提醒', s: [
+          ['Make sure~確保|[the_power:S is:V off:C]~熄咗電掣', 'VN', '確保熄咗電掣。', '1:the power off,the power be off', 'Make sure the power off.', 'make sure 後面要成句：the power is off。', 'check light'],
+          ['Be~要|careful~小心|not to touch the plate~唔好掂到隻碟', 'VCM', '小心唔好掂到隻碟。', "2:don't touch the plate,to not touching the plate", "Be careful don't touch the plate.", '小心唔好做：be careful not to ＋動詞。', 'plate fire'],
+          ["Don't forget~唔好唔記得|to lock~鎖|the door~道門", 'VVO', '唔好唔記得鎖門。', '1:lock,for lock', "Don't forget lock the door.", '要記住去做：forget to ＋動詞。', 'door key'],
+          ['This table~呢張枱|needs~要|two people~兩個人|to lift it~搬佢', 'SVOM', '呢張枱要兩個人先搬得起。', '3:lift it,to lifting it', 'This table needs two people lift it.', 'to ＋動詞 ＝為咗做乜。', 'table people'],
+          ['When the water boils,~水滾嗰陣|turn down~較細|the heat~個火', 'MVO', '水滾嗰陣，較細火。', '0:When the water boil;,When will the water boil;', 'When the water boil, turn down the heat.', 'the water 當一樣嘢：boils。', 'fire drop']
+        ] }
+      ]
+    },
+    {
+      name: '名詞當動作', shape: 'SDVC', idea: '銀行同公司嘅信鍾意將動作變做名詞：pay 變 payment，fail 變 failure。心入面變返做動作就明。',
+      ex: 0, plus: 1,
+      cmp: [['Your pay is late.', 'Your payment is late.', '講「俾錢」呢件事，名詞用 payment；pay 做名詞係「人工」。'], ['We need your sign here.', 'We need your signature here.', 'sign 係「簽」呢個動作；簽名係 signature。']],
+      lessons: [
+        { name: '動作做主角', s: [
+          ['Payment~付款|is due~到期|on 5 June~六月五號', 'SVM', '六月五號到期俾錢。', '0:Pay,To pay', 'Pay is due on 5 June.', 'pay（俾錢）變名詞：payment。', 'money calendar'],
+          ['Delivery~送貨|takes~需時|three days~三日', 'SVO', '送貨要三日。', '0:Deliver,Delivers', 'Deliver takes three days.', 'deliver（送）變名詞：delivery。', 'box clock'],
+          ['The use~使用|of phones~電話|is not allowed~係唔准嘅', 'SDV', '唔准使用電話。', '2:are not allowed,not allow', 'The use of phones are not allowed.', '主角係 the use，得一個，用 is。', 'phone cross'],
+          ['Your application~你嘅申請|has been approved~已經批咗', 'SV', '你嘅申請已經批咗。', '0:Your apply,You apply', 'Your apply has been approved.', 'apply（申請）變名詞：application。', 'list check'],
+          ['The opening~開張|of the new branch~新分行嘅|was~係|a success~好成功', 'SDVC', '新分行開張好成功。', '3:a successful,success', 'The opening of the new branch was a successful.', 'a 後面要名詞：a success。', 'building smile']
+        ] },
+        { name: '之後會點', s: [
+          ['Failure~冇做到|to pay on time~準時俾錢|will lead to~會引致|a fee~收費', 'SDVO', '冇準時俾錢，會收費。', '2:will lead,will leads to', 'Failure to pay on time will lead a fee.', 'lead to ＝引致，to 唔可以漏。', 'clock money'],
+          ['Late payment~遲俾錢|may affect~可能影響|your credit score~你嘅信貸評分', 'SVO', '遲俾錢可能影響你嘅信貸評分。', '1:may affects,maybe affect', 'Late payment may affects your credit score.', 'may 後面用原本個字：affect。', 'card cross'],
+          ['The increase~加幅|in fees~收費嘅|will start~會開始|in April~喺四月', 'SDVM', '四月開始加收費。', '1:at fees,to fee', 'The increase at fees will start in April.', '邊樣嘢加：increase in ＋嗰樣嘢。', 'money arrow', 'in April|The increase|in fees|will start'],
+          ['We~我哋|need~需要|your agreement~你嘅同意|before making changes~改嘢之前', 'SVOM', '改嘢之前，我哋要你同意。', '2:your agree,you agree', 'We need your agree before making changes.', 'agree（同意）變名詞：agreement。', 'people pen', 'before making changes|We|need|your agreement'],
+          ['Your support~你嘅支持|means~意味住|a lot~好多|to us~對我哋', 'SVOM', '你嘅支持對我哋好重要。', '0:You support,Your supporting', 'You support means a lot to us.', '你「嘅」支持：your support。', 'heart people']
+        ] },
+        { name: '數目同日期', s: [
+          ['The total~總數|is~係|$420~四百二十蚊', 'SVC', '總數係四百二十蚊。', '1:are,has', 'The total are $420.', 'the total 係一個數：is。', 'money list'],
+          ['Your balance~你嘅結餘|has fallen~跌咗|below $1,000~低過一千蚊', 'SVM', '你嘅結餘跌到低過一千蚊。', '1:has fell,have fallen', 'Your balance has fell below $1,000.', 'fall → fell → fallen。has 後面用 fallen。', 'card money'],
+          ['You~你|spent~用咗|15% more~多咗 15%|than last month~比上個月', 'SVOM', '你比上個月用多咗 15%。', '3:then last month,than month last', 'You spent 15% more then last month.', '比較用 than；then 係「跟住」。', 'money plus'],
+          ['The minimum payment~最低還款額|is due~到期|by Friday~星期五之前', 'SVM', '最低還款額，星期五之前要俾。', '2:until Friday,at Friday', 'The minimum payment is due until Friday.', 'by ＝最遲嗰日；until ＝一路到嗰日。', 'card calendar'],
+          ['Any money~任何錢|paid after 6 p.m.~六點之後入嘅|will show~會顯示|the next day~第二日', 'SDVM', '六點之後入嘅錢，第二日先見到。', '1:pay after 6 p.m.,is paid after 6 p.m.', 'Any money is paid after 6 p.m. will show the next day.', 'paid after 6 p.m. 係標籤，will show 先係動詞。', 'clock arrow']
+        ] }
+      ]
+    },
+    {
+      name: '講條件', shape: 'SVOM', idea: '租約同規則全部係條件：if 如果，unless 除非，as long as 只要，otherwise 唔係就。先搵條件，再睇結果。',
+      ex: 0, plus: 2,
+      cmp: [["Unless you don't pay, we will cut the line.", 'Unless you pay, we will cut the line.', "unless 已經有「唔」，唔使再加 don't。"], ['If you will move out, tell us first.', 'If you move out, tell us first.', 'if 後面講將來，都唔使 will。']],
+      lessons: [
+        { name: '如果、除非', s: [
+          ['You~你|cannot keep~唔可以養|a dog~狗|unless the owner agrees~除非業主同意', 'SVOM', '除非業主同意，唔可以養狗。', '3:unless the owner agree,if not the owner agrees', 'You cannot keep a dog unless the owner agree.', 'the owner 係一個人：agrees。', 'dog cross', 'unless the owner agrees|You|cannot keep|a dog'],
+          ['If the tap leaks,~如果水龍頭漏水|call~打俾|us~我哋|at once~即刻', 'MVOM', '如果水龍頭漏水，即刻打俾我哋。', '0:If the tap leak;,If the tap will leak;', 'If the tap leak, call us at once.', 'the tap 係一樣嘢：leaks。', 'drop phone'],
+          ['You~你|will lose~會冇咗|the deposit~筆按金|if you leave early~如果你早走', 'SVOM', '如果你早走，會冇咗筆按金。', '3:if you will leave early,if you leaving early', 'You will lose the deposit if you will leave early.', 'if 後面唔使 will。', 'money cross', 'if you leave early|You|will lose|the deposit'],
+          ["We~我哋|won't raise~唔會加|the rent~租|unless costs go up~除非成本升", 'SVOM', '除非成本升，我哋唔會加租。', '3:unless costs goes up,unless costs going up', "We won't raise the rent unless costs goes up.", 'costs 有 s，係好多項：go up。', 'home money', "unless costs go up|We|won't raise|the rent"],
+          ['If nobody is home,~如果冇人喺屋企|leave~留低|the parcel~個包裹|with the guard~俾看更', 'MVOM', '如果冇人喺屋企，將個包裹留俾看更。', "0:If nobody isn't home;,If nobody are home;", "If nobody isn't home, leave the parcel with the guard.", 'nobody 已經係「冇人」，唔使再加 not。', 'box man']
+        ] },
+        { name: '只要、唔係就', s: [
+          ['You~你|can stay~可以住|as long as you pay the rent~只要你俾租', 'SVM', '只要你俾租，就可以住。', '2:as long you pay the rent,long as you pay the rent', 'You can stay as long you pay the rent.', '只要：as long as，兩個 as 都要。', 'home check', 'as long as you pay the rent|You|can stay'],
+          ['Pay~俾錢|by Monday,~星期一之前|otherwise~唔係就|you~你|will be charged~會被收費', 'VMMSV', '星期一之前俾錢，唔係就會收你費。', '4:will charge,will be charge', 'Pay by Monday, otherwise you will charge.', '你係「俾人收錢」：be charged。', 'calendar money'],
+          ['You~你|may paint~可以油|the walls~啲牆|only if we agree~要我哋同意先得', 'SVOM', '要我哋同意，你先可以油牆。', '3:only we agree,only if we agrees', 'You may paint the walls only we agree.', 'only if ＝淨係呢個條件先得。', 'paint check'],
+          ['Even if you move out early,~就算你早搬走|you~你|still~都仲|have to pay~要俾錢', 'MSMV', '就算你早搬走，都要俾錢。', '0:Even you move out early;,Even if you moving out early;', 'Even you move out early, you still have to pay.', '就算：even if，兩個字都要。', 'home money'],
+          ['The deposit~筆按金|will be returned~會退返|once the room is clean~間房一執乾淨', 'SVM', '間房執乾淨之後，就會退返按金。', '2:once the room clean,once is the room clean', 'The deposit will be returned once the room clean.', 'once ＋成句：the room is clean。', 'money bed', 'once the room is clean|The deposit|will be returned']
+        ] },
+        { name: '合約語氣', s: [
+          ['The tenant~租客|shall pay~須支付|the bills~啲賬單', 'SVO', '租客要俾晒啲賬單。', '1:shall pays,shall to pay', 'The tenant shall to pay the bills.', '合約用 shall，意思同 must 一樣。', 'man list'],
+          ["Either side~任何一方|may end~可以終止|the contract~份合約|with two months' notice~兩個月前通知", 'SVOM', '任何一方兩個月前通知，就可以終止合約。', '0:Either sides,Both side', "Either sides may end the contract with two months' notice.", 'either 後面得一個：either side。', 'people pen', "with two months' notice|Either side|may end|the contract"],
+          ['The owner~業主|is responsible for~負責|the roof~屋頂', 'SVO', '業主負責屋頂。', '1:is responsible,responsible for', 'The owner responsible for the roof.', '負責：be responsible for，一個字都唔可以漏。', 'man home'],
+          ['Nobody~冇人|may use~可以用|the flat~層樓|as an office~做寫字樓', 'SVOM', '唔准將層樓用嚟做寫字樓。', '1:may not use,may uses', 'Nobody may not use the flat as an office.', 'nobody 已經有「唔」，唔使再加 not。', 'home cross'],
+          ['The rent~租金|does not include~唔包|water or electricity~水同電', 'SVO', '租金唔包水電。', '1:not includes,does not includes', 'The rent does not includes water or electricity.', 'does not 後面用原本個字：include。', 'money drop']
+        ] }
+      ]
+    },
+    {
+      name: 'It 開頭', shape: 'SVCM', idea: 'It is easy to …、It takes …：呢個 it 冇指住邊樣嘢，只係頂住個主角位。真正講緊嘅嘢喺後面。',
+      ex: 0, plus: 1,
+      cmp: [['Is easy to use this app.', 'It is easy to use this app.', '英文唔可以冇主角，用 it 頂住。'], ['No need to call us tomorrow is.', 'There is no need to call us tomorrow.', '唔使做：there is no need to …']],
+      lessons: [
+        { name: '容唔容易', s: [
+          ['It~（呢件事）|is~係|easy~容易|to change your password~改密碼', 'SVCM', '改密碼好容易。', '3:change your password,to changing your password', 'It is easy change your password.', 'it 頂位，真正講緊嘅嘢用 to 帶出嚟。', 'key check'],
+          ['It~（呢件事）|is~係|not safe~唔安全|to use the same password~用同一個密碼', 'SVCM', '成日用同一個密碼唔安全。', '0:There,They', 'There is not safe to use the same password.', '講一件事點樣，用 it 頂位。', 'key cross'],
+          ['It~（呢件事）|is~係|better~好啲|to ask first~先問', 'SVCM', '問咗先好啲。', '2:more better,gooder', 'It is more better to ask first.', 'better 已經係「好啲」，唔使 more。', 'question smile'],
+          ['Is~係咪|it~（呢件事）|possible~有可能|to get my photos back~攞返啲相', 'VSCM', '有冇可能攞返啲相？', '0:Does,Can', 'Does it possible to get my photos back?', 'possible 係狀態，用 is 問。', 'photo question'],
+          ['It~（呢件事）|is~係|hard~難|for old people~對老人家|to read small letters~睇細字', 'SVCMM', '老人家好難睇到細字。', '3:to old people,old people', 'It is hard to old people to read small letters.', '對邊個難：for ＋嗰個人。', 'lens people']
+        ] },
+        { name: '要幾耐、幾錢', s: [
+          ['It~（呢件事）|takes~要用|ten minutes~十分鐘|to update the app~更新個 app', 'SVOM', '更新個 app 要十分鐘。', '1:take,is take', 'It take ten minutes to update the app.', 'it 後面嘅動詞加 s：takes。', 'phone clock'],
+          ['It~（呢件事）|costs~要俾|nothing~零蚊|to try~試', 'SVOM', '試用唔使錢。', '1:cost,is cost', 'It cost nothing to try.', 'it 後面嘅動詞加 s：costs。', 'money smile'],
+          ['It~（呢件事）|took~用咗|me~我|an hour~一個鐘|to find the button~搵個掣', 'SVIOM', '我用咗一個鐘先搵到個掣。', '2:I,to me', 'It took I an hour to find the button.', 'took 後面用 me，唔係 I。', 'lens clock'],
+          ['There~有|is~係|no need~冇需要|to call us~打俾我哋', 'SVOM', '唔使打俾我哋。', '3:call us,calling us', 'There is no need call us.', 'need 做名詞，後面用 to 帶住個動詞。', 'phone cross'],
+          ["It~（呢件事）|doesn't matter~冇所謂|[which_phone:O you:S use:V]~你用邊部電話", 'SVN', '用邊部電話都冇所謂。', '2:which phone do you use,which you use phone', "It doesn't matter which phone do you use.", '塞入去嘅問句，用返平時次序。', 'phone smile']
+        ] },
+        { name: '似乎、原來', s: [
+          ['It~（件事）|looks like~似乎|[the_site:S is:V down:C]~個網站壞咗', 'SVN', '個網站似乎壞咗。', '1:look like,is look like', 'It look like the site is down.', 'it 後面嘅動詞加 s：looks。', 'wifi cross'],
+          ['It~（件事）|turns out~原來|[the_email:S was:V fake:C]~封 email 係假嘅', 'SVN', '原來封 email 係假嘅。', '1:turn out,is turn out', 'It turn out the email was fake.', 'turn out ＝原來。it 後面加 s。', 'mail cross'],
+          ['It~（件事）|is said~據講|[the_app:S reads:V your_messages:O]~個 app 會睇你啲短訊', 'SVN', '據講個 app 會睇你啲短訊。', '1:is say,said is', 'It is say the app reads your messages.', '據講 ＝俾人講：is said。', 'phone speech'],
+          ['It~（件事）|is~係|not your fault~唔係你錯|[that:M the_file:S was_lost:V]~個檔案唔見咗', 'SVCN', '個檔案唔見咗，唔係你錯。', '3:that the file lost it,that was the file lost', 'It is not your fault that was the file lost.', 'that 後面用平時次序：the file was lost。', 'list heart'],
+          ['It~（而家）|is~係|time~時候|to buy a new phone~買部新電話', 'SVCM', '係時候買部新電話。', '3:buy a new phone,buying a new phone', 'It is time buy a new phone.', '係時候做：it is time to ＋動詞。', 'clock phone']
+        ] }
+      ]
+    },
+    {
+      name: '假如', shape: 'MSVO', idea: '講冇發生、唔係真嘅事，動詞要退一步：if I had、I would。睇到 would、could have，就知係「假如」。',
+      ex: 0, plus: 2,
+      cmp: [['If I am you, I will go home.', 'If I were you, I would go home.', '假如我係你：if I were you，後面用 would。'], ['I should called him.', 'I should have called him.', '早應該做但冇做：should have ＋過去分詞。']],
+      lessons: [
+        { name: '假如而家', s: [
+          ['If I were you,~如果我係你|I~我|would tell~會話俾|him~佢|the truth~真相', 'MSVIO', '如果我係你，我會同佢講真相。', '2:would told,would telling', 'If I were you, I would told him the truth.', 'would 後面用原本個字：tell。', 'speech heart'],
+          ['If I had more time,~如果我有多啲時間|I~我|would learn~會學|to cook~煮嘢食', 'MSVO', '如果我有多啲時間，我會學煮嘢食。', '2:would learned,would to learn', 'If I had more time, I would learned to cook.', '其實冇時間，先用 had 同 would。', 'clock bowl'],
+          ['I~我|would call~會打俾|her~佢|if I knew her number~如果我知佢電話', 'SVOM', '如果我知佢電話，我會打俾佢。', '3:if I would know her number,if I known her number', 'I would call her if I would know her number.', 'if 嗰半句用 knew，唔使 would。', 'phone question', 'if I knew her number|I|would call|her'],
+          ['We~我哋|could go~可以去|together~一齊|if you were free~如果你得閒', 'SVMM', '如果你得閒，我哋可以一齊去。', '3:if were you free,if you being free', 'We could go together if were you free.', 'if 後面用平時次序：you were。', 'people calendar', 'if you were free|We|could go|together'],
+          ['What~乜嘢|would~會|you~你|do~做|if you lost your job~如果你冇咗份工', 'OVSVM', '如果你冇咗份工，你會點做？', '4:if you will lose your job,if you losing your job', 'What would you do if you will lose your job?', '假如嘅事，if 後面退一步：lost。', 'question bag']
+        ] },
+        { name: '但願同建議', s: [
+          ['I~我|wish~但願|[I:S had:V a_brother:O]~我有個兄弟', 'SVN', '我好想有個兄弟。', '2:I having a brother,have a brother', 'I wish have a brother.', 'wish 後面係冇嘅嘢，用 had。', 'man heart'],
+          ['I~我|wish~但願|[you:S were:V here:A]~你喺度', 'SVN', '如果你喺度就好喇。', '2:you be here,you being here', 'I wish you be here.', '你其實唔喺度，所以用 were。', 'heart plane'],
+          ['I~我|hope~希望|[you:S feel:V better:C soon:M]~你快啲好返', 'SVN', '希望你快啲好返。', '2:you feeling better soon,to you feel better soon', 'I hope you feeling better soon.', 'hope 後面塞成句：you feel …', 'heart bed'],
+          ['I~我|would rather~寧願|stay~留|at home~喺屋企', 'SVVA', '我寧願留喺屋企。', '2:to stay,staying', 'I would rather to stay at home.', 'would rather 後面直接跟動詞。', 'home smile'],
+          ["Why don't~不如|you~你|talk to~同…傾|her~佢", 'VSVO', '你不如同佢傾吓？', '2:talking to,to talk to', "Why don't you talking to her?", "Why don't you …? 係建議，唔係問原因。", 'speech woman']
+        ] },
+        { name: '早知', s: [
+          ['I~我|should have called~早應該打俾|you~你', 'SVO', '我早應該打俾你。', '1:should called,should have call', 'I should have call you.', 'should have ＋過去分詞：called。', 'phone sad'],
+          ['You~你|could have told~大可以話俾|me~我', 'SVO', '你大可以早啲話我知。', '1:could have tell,could told', 'You could have tell me.', 'tell → told。have 後面用 told。', 'speech angry'],
+          ['If I had known,~早知|I~我|would have helped~就會幫手', 'MSV', '早知我就會幫手。', '2:would have help,would had helped', 'If I had known, I would have help.', 'would have ＋過去分詞：helped。', 'man heart'],
+          ['She~佢|must have felt~一定覺得|very lonely~好寂寞', 'SVC', '佢嗰陣一定覺得好寂寞。', '1:must have feel,must had felt', 'She must have feel very lonely.', 'feel → felt。估以前嘅事用 must have。', 'woman sad'],
+          ["I~我|shouldn't have said~唔應該講|that~嗰樣嘢", 'SVO', '我唔應該講嗰樣嘢。', "1:shouldn't have say,shouldn't said", "I shouldn't have say that.", '講咗先後悔：shouldn\'t have said。', 'speech cross']
+        ] }
+      ]
+    },
+    {
+      name: '兩邊講', shape: 'MSVC', idea: '講意見嘅文章會先讓一步，再講真正睇法。見到 although、while、despite，重點通常喺另一半。',
+      ex: 0, plus: 1,
+      cmp: [['Although it is small, but it is strong.', 'Although it is small, it is strong.', '有 although 就唔好再加 but。'], ['Despite it was cold, we went out.', 'Despite the cold, we went out.', 'despite 後面跟名詞，唔係成句。']],
+      lessons: [
+        { name: '讓一步', s: [
+          ['Although the phone is cheap,~雖然部電話平|it~佢|works~用得|well~好好', 'MSVM', '雖然部電話平，但係好好用。', '1:but it,but', 'Although the phone is cheap, but it works well.', '有 although 就唔使 but。', 'phone smile'],
+          ['Despite the rain,~雖然落雨|hundreds of people~幾百人|came~嚟咗', 'MSV', '雖然落雨，都嚟咗幾百人。', '0:Despite it rained;,Despite of the rain;', 'Despite it rained, hundreds of people came.', 'despite 後面跟名詞：the rain。', 'rain people'],
+          ['The food~啲嘢食|tastes great,~好好味|but~但係|it~佢|is not~唔係|cheap~平', 'SVMSVC', '啲嘢食好好味，但係唔平。', '1:taste great;,tastes greatly;', 'The food taste great, but it is not cheap.', '重點通常喺 but 後面：唔平。', 'bowl money'],
+          ['Even though he is rich,~雖然佢有錢|he~佢|takes~搭|the bus~巴士', 'MSVO', '雖然佢有錢，佢都係搭巴士。', '0:Even he is rich;,Even though is he rich;', 'Even he is rich, he takes the bus.', '雖然：even though，兩個字都要。', 'man bus'],
+          ['I~我|still~仍然|love~愛|my old car,~我架舊車|even if it is slow~就算佢慢', 'SMVOM', '就算慢，我都係愛我架舊車。', '4:even it is slow,even if is it slow', 'I still love my old car, even it is slow.', '就算：even if。', 'car heart']
+        ] },
+        { name: '一方面、另一方面', s: [
+          ['Some people~有啲人|like~鍾意|city life,~城市生活|while others prefer the country~而其他人鍾意鄉下', 'SVOM', '有啲人鍾意城市，有啲人鍾意鄉下。', '3:while other prefer the country,while others prefers the country', 'Some people like city life, while other prefer the country.', '其他人：others，有 s。', 'people building'],
+          ['On the one hand,~一方面|it~佢|saves~慳|time~時間', 'MSVO', '一方面，佢慳時間。', '0:In the one hand;,On one the hand;', 'In the one hand, it saves time.', '一方面：on the one hand。', 'clock check'],
+          ['On the other hand,~另一方面|it~佢|costs~要俾|more~多啲錢', 'MSVO', '另一方面，佢貴啲。', '0:In other hand;,On other the hand;', 'In other hand, it costs more.', '另一方面：on the other hand。', 'money plus'],
+          ['Unlike buses,~唔似巴士|trams~電車|make~產生|no smoke~冇煙', 'MSVO', '電車唔似巴士，唔會出煙。', '0:Unlikes buses;,Not likes buses;', 'Unlikes buses, trams make no smoke.', 'unlike ＝唔似，唔使加 s。', 'train smoke'],
+          ['Rather than drive,~與其揸車|we~我哋|should walk~應該行路', 'MSV', '與其揸車，我哋應該行路。', '0:Rather drive;,Rather to drive;', 'Rather drive, we should walk.', '與其：rather than。真正想做嘅喺後面。', 'shoe car']
+        ] },
+        { name: '下結論', s: [
+          ['There~有|are~係|two sides~兩面|to every story~每件事', 'SVOD', '每件事都有兩面。', '1:is,have', 'There is two sides to every story.', '兩面用 are。', 'people question'],
+          ['The facts~啲事實|do not support~唔支持|this claim~呢個講法', 'SVO', '事實唔支持呢個講法。', '1:does not support,not support', 'The facts does not support this claim.', 'facts 有 s：do not。', 'list cross'],
+          ['Experts~專家|are~係|divided~意見唔同|on this question~喺呢個問題', 'SVCM', '專家對呢個問題意見唔同。', '2:divide,divides', 'Experts are divide on this question.', 'divide（分開）→ divided：分咗兩邊。', 'people speech'],
+          ['As a result,~結果|more people~多咗人|ride~踩|bikes~單車', 'MSVO', '結果多咗人踩單車。', '0:As result;,As the result of;', 'As result, more people ride bikes.', '結果：as a result，a 唔可以漏。', 'people arrow'],
+          ['In my view,~我認為|the plan~呢個計劃|goes~去得|too far~太過', 'MSVM', '我認為呢個計劃太過火。', '2:go,going', 'In my view, the plan go too far.', 'the plan 係一個：goes。', 'list angry']
+        ] }
+      ]
     }
   ],
 

@@ -1,5 +1,5 @@
 // 自動玩晒成條路線、測試、溫習（要 Playwright）：node tools/play.js
-// 分開並行：node tools/play.js 1/3、2/3、3/3 三個一齊行
+// 分開並行：node tools/play.js 1/4、2/4、3/4、4/4 四個一齊行
 const {chromium}=require('playwright'),path=require('path'),fs=require('fs'),http=require('http'),root=path.join(__dirname,'..');
 const MIME={'.html':'text/html','.js':'text/javascript','.webp':'image/webp','.woff2':'font/woff2','.png':'image/png','.webmanifest':'application/json'};
 const srv=http.createServer((q,r)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]).replace(/\/$/,'/index.html'));fs.readFile(f,(e,b)=>{r.writeHead(e?404:200,{'Content-Type':MIME[path.extname(f)]||'text/plain'});r.end(e?'':b)})});
@@ -38,11 +38,11 @@ const run=async(p,plan,tag)=>{for(let i=0;i<70;i++){if(!(await answer(p,plan(i))
   if(!(await p.$('.done')))err(tag+' 去唔到完成畫面')};
 const DB=p=>p.evaluate(()=>window.__ENG.DB),SZ=[[360,640],[390,844],[1024,768]],jobs=[];
 // 每站一個視窗，三種畫面
-for(const[w,h]of SZ)for(let s=1;s<=12;s++)jobs.push(async()=>{const p=await mkp(w,h,{v:1,skip:1,tests:[],les:{},sent:{},days:{},start:0,set:{},z:null}),T=w+' 第 '+s+' 站';
-  const go=async()=>{await p.click(`.lgs [data-i="${s>6?1:0}"]`);await p.click(`[data-a=place][data-k=s${s}]`)};await go();await over(p,T);const ks=await p.$$eval('.sp',e=>e.map(x=>x.dataset.k));if(ks.length!==(s<5?17:14))err(T+' 步數 '+ks.length);
+for(const[w,h]of SZ)for(let s=1;s<=18;s++)jobs.push(async()=>{const p=await mkp(w,h,{v:1,skip:1,tests:[],les:{},sent:{},days:{},start:0,set:{},z:null}),T=w+' 第 '+s+' 站';
+  const go=async()=>{await p.click(`.lgs [data-i="${(s-1)/6|0}"]`);await p.click(`[data-a=place][data-k=s${s}]`)};await go();await over(p,T);const ks=await p.$$eval('.sp',e=>e.map(x=>x.dataset.k));if(ks.length!==(s<5?17:14))err(T+' 步數 '+ks.length);
   for(const[k,key]of ks.entries()){await p.click(`.sp[data-k="${key}"]`);await run(p,i=>w===390&&i%5===1&&!key.endsWith('-5'),T+' '+key);await over(p,T+' 完成 '+key);
     if(k===ks.length-1&&!(await p.$('.pm')))err(T+' 冇過關印');await p.click('.foot [data-k=home]');if(k<ks.length-1)await go()}
-  await p.click(`.lgs [data-i="${s>6?1:0}"]`);await over(p,T+' 路線');if(!(await p.$(`[data-k=s${s}] .pass`)))err(T+' 主頁冇過關章');const d=await DB(p);if(Object.keys(d.les).length!==ks.length)err(T+' 記錄唔齊');if(await p.evaluate(()=>[...Object.keys(window.__ENG.WD),...Object.keys(window.__ENG.DB.sent)].some(k=>k.startsWith('x:'))))err(T+' 淨係嗰篇先啱嘅字入咗字簿');await p.context().close()});
+  await p.click(`.lgs [data-i="${(s-1)/6|0}"]`);await over(p,T+' 路線');if(!(await p.$(`[data-k=s${s}] .pass`)))err(T+' 主頁冇過關章');const d=await DB(p);if(Object.keys(d.les).length!==ks.length)err(T+' 記錄唔齊');if(await p.evaluate(()=>[...Object.keys(window.__ENG.WD),...Object.keys(window.__ENG.DB.sent)].some(k=>k.startsWith('x:'))))err(T+' 淨係嗰篇先啱嘅字入咗字簿');await p.context().close()});
 // 測試、溫習、成績、砌句機、句型頁
 for(const[w,h]of SZ)jobs.push(async()=>{const p=await mkp(w,h);await over(p,w+' 主頁');
   await p.click('[data-a=test]');await run(p,i=>i===1||i===8||i>12,w+' 測試 A');let d=await DB(p);if(d.tests[0].sc!==6||d.tests[0].rd!==5||d.start!==2||d.from!==1)err('測試 A '+JSON.stringify(d.tests[0])+' start '+d.start+' from '+d.from);await over(p,w+' 測試結果');await p.click('.foot [data-k=home]');
@@ -51,8 +51,8 @@ for(const[w,h]of SZ)jobs.push(async()=>{const p=await mkp(w,h);await over(p,w+' 
   if(await p.evaluate(()=>Object.values(window.__ENG.DB.sent).some(x=>x.d==='2020-01-01')))err(w+' 溫習未溫晒');
   await p.click('.foot [data-k=home]');await p.click('[data-k=stat]');await p.click('[data-a=test]');await run(p,()=>false,w+' 測試 B');await p.click('.foot [data-k=home]');await p.click('[data-k=stat]');await over(p,w+' 成績');
   d=await DB(p);if(d.tests[1].f!=='B'||d.tests[1].sc!==10||d.tests[1].rd!==6)err('測試 B '+JSON.stringify(d.tests[1]));
-  await p.click('[data-k=mach]');for(let i=0;i<7;i++){await p.click(`[data-a=mpat][data-i="${i}"]`);await over(p,w+' 砌句機 '+i)}for(let i=1;i<=16;i++){await p.click(`[data-a=stage][data-k="${i}"]`);await over(p,w+' 句型 '+i);await p.click('.back [data-a=tab]')}await p.context().close()});
-// 書架：12 本讀晒，每隻字撳一次；讀到一半再開；自己加嘅字入到溫習
+  await p.click('[data-k=mach]');for(let i=0;i<7;i++){await p.click(`[data-a=mpat][data-i="${i}"]`);await over(p,w+' 砌句機 '+i)}for(let i=1;i<=22;i++){await p.click(`[data-a=stage][data-k="${i}"]`);await over(p,w+' 句型 '+i);await p.click('.back [data-a=tab]')}await p.context().close()});
+// 書架：成個書架讀晒，每隻字撳一次；讀到一半再開；自己加嘅字入到溫習
 const tapPage=()=>{const E=window.__ENG,o=window.__over(),pg=document.querySelector('.bpg');if(o.length)return'闊過畫面 '+o;if(pg.scrollWidth>pg.clientWidth+1)return'頁闊過書';
   const ws=[...pg.querySelectorAll('.w')],out=q=>q.left<0||q.right>innerWidth+1||q.top<0||q.bottom>innerHeight+1;if(ws.length<8)return'字太少';
   for(const e of ws){const n=e.textContent;e.scrollIntoView({block:'nearest'});e.click();const c=document.querySelector('.pp');if(!c)return'冇小卡 '+n;const q=c.getBoundingClientRect(),r=e.getClientRects()[0];if(out(q))return'小卡出界 '+n;
@@ -69,7 +69,7 @@ for(const[w,h]of SZ)jobs.push(async()=>{const p=await mkp(w,h);await p.click('na
       await p.click('.foot .btn:last-child')}
     for(let q=0;q<3;q++){const e=await p.evaluate(tapOpt,q);if(e)err(T+' '+e);await over(p,T+' 問題');await p.click('#bnx')}
     if(!(await p.$('.stmp')))err(T+' 冇蓋印');await over(p,T+' 讀完');const r=(await DB(p)).bk[b.id];if(r.n!==1||r.ok!==2||r.p!==0)err(T+' 記錄錯 '+JSON.stringify(r));await p.click('.foot [data-a=bquit]')}
-  if((await p.$$('.bc .seal')).length!==12)err(w+' 書架冇讀完印');const tot=bs.reduce((n,b)=>n+b.wc,0),tx=await p.textContent('.streak');if(!tx.includes(tot.toLocaleString()))err(w+' 字數錯 '+tx+' '+tot);await over(p,w+' 書架讀晒');
+  if((await p.$$('.bc .seal')).length!==bs.length)err(w+' 書架冇讀完印');const tot=bs.reduce((n,b)=>n+b.wc,0),tx=await p.textContent('.streak');if(!tx.includes(tot.toLocaleString()))err(w+' 字數錯 '+tx+' '+tot);await over(p,w+' 書架讀晒');
   await p.reload();if((await p.evaluate(()=>Object.keys(window.__ENG.DB.sent).length))<20)err(w+' 加嘅字唔夠');
   for(let b=1;b<=4;b++){await p.evaluate(old,b);await p.click('nav [data-k=rev]');await over(p,w+' 字簿');await p.click('.btns [data-a=review]');await run(p,()=>false,w+' 溫自己加嘅字');await p.click('.foot [data-k=home]')}
   // 重新開始之後再加同一隻字，下次開返要仲喺度
@@ -90,4 +90,4 @@ jobs.push(async()=>{const p=await mkp(390,844,{v:1,sent:{'1-1-1':{b:3,d:'2020-01
 const[pi,pn]=(process.argv[2]||'1/1').split('/').map(Number),mine=jobs.filter((_,i)=>i%pn===pi-1);jobs.length=0;jobs.push(...mine);
 const t0=Date.now();await Promise.all(Array.from({length:pn>1?4:8},async()=>{while(jobs.length)await jobs.shift()().catch(e=>err(e.message.split('\n')[0]))}));
 console.log('做咗嘅題：'+Object.entries(cnt).map(([k,n])=>k+' '+n).join('、')+`（${Math.round((Date.now()-t0)/1000)} 秒）`);
-console.log(bad?bad+' 個問題':'全部行到：180 步 × 3 種畫面、12 本書逐隻字撳、測試 A／B、溫習晒所有字、續做、匯出匯入、過關規則、舊存檔');await b.close();srv.close();process.exit(bad?1:0)})();
+console.log(bad?bad+' 個問題':'全部行到：264 步 × 3 種畫面、24 本書逐隻字撳、測試 A／B、溫習晒所有字、續做、匯出匯入、過關規則、舊存檔');await b.close();srv.close();process.exit(bad?1:0)})();
