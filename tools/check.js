@@ -4,6 +4,7 @@ global.window={};require(path.join(root,'data.js'));const D=window.ENG_DATA,html
 let bad=0;const err=m=>{bad++;console.log('❌ '+m)};
 const v=/__ENG_VER='([^']+)'/.exec(html)[1],FILES=['data','pos','route','route2','route3','route4','route5','route6','books','dict'];
 for(const f of FILES){const x=(new RegExp(`src="${f}\\.js\\?v=([^"]+)"`).exec(html)||[])[1];if(x!==v)err(`${f}.js 版本號唔一樣：${v} / ${x}`)}
+if(!html.includes(`src="voice.js?v=${v}"`))err('voice.js 版本號唔一樣');
 const glyphs=new Set([...html.slice(html.indexOf('const G={'),html.indexOf('const GC=')).matchAll(/(?:^|,|\(G,\{|\{|\n)([a-z]+):'/g)].map(m=>m[1]));
 const flat=t=>t.split('~')[0].replace(/^\[|\]$/g,'').replace(/:[A-Z](?= |$)/g,'').replace(/_/g,' ');
 let n=0;const seen=new Set();
@@ -75,6 +76,12 @@ B.forEach(b=>{if(ids.has(b.id))err('書重複 '+b.id);ids.add(b.id);if(!(b.lv>=1
   b.p.forEach(p=>p.trim().split('\n').forEach(l=>{const e=l.lastIndexOf('=');if(e<0||!l.slice(e+1))err(b.id+' 冇中文：'+l);const en=l.slice(0,e);nb+=en.split(' ').length;known(en,b.id)}))});
 [...R.texts.flat(),R.rt.A,R.rt.B,...DUO.map(x=>x[0])].forEach(t=>t.b.split('\n').forEach(l=>{const e=l.lastIndexOf('=');if(e>0)known(l.trim().replace(/^[A-D]>/,'').split('=')[0].replace(/^# /,'- ').split('|').map((x,i)=>plain(l.trim().startsWith('# ')&&i?x:x.slice(2))).join(' '),t.t)}));
 segs.forEach(([x,id])=>known(plain(x),id));
+/* ── 錄音 voice.js、audio/ ── */
+{require(path.join(root,'voice.js'));const V=window.ENG_VOICE,code=new Set(),dir=new Set(fs.readdirSync(path.join(root,'audio')));let k=0,mb=0,ms=0;if(!V.v)err('錄音冇版本');
+  for(const n in V.p){const f=n+'.mp3',c=V.p[n];if(!dir.delete(f)){err('冇錄音檔 '+f);continue}const u=fs.readFileSync(path.join(root,'audio',f)),z=u[6]<<21|u[7]<<14|u[8]<<7|u[9];mb+=u.length/1e6;
+    if(u.toString('latin1',0,3)!=='ID3')err('錄音檔頭唔啱 '+f);const H=JSON.parse(u.toString('latin1',25,10+z));let o=10+z;if(H.length*5!==c.length)err('錄音數目唔夾 '+f);
+    H.forEach(([h,l,t],i)=>{const q=c.slice(i*5,i*5+5);if(code.has(q))err('錄音撞碼 '+f+' '+q);code.add(q);if(u[o]!==255||(u[o+1]&0xe0)!==0xe0)err('錄音段開頭唔係 mp3 '+f+' '+i);const s=l/4e3;ms+=s;if(s<.25||s>25)err('錄音長度怪 '+f+' '+i+' '+s);if(t&&(t[0]!==0||t.some((x,j)=>j&&x<=t[j-1])||t.at(-1)>s*1e3-60))err('磁石時間唔啱 '+f+' '+i+' '+t);o+=l;k++});if(o!==u.length)err('錄音檔長度唔啱 '+f)}
+  dir.forEach(f=>err('多咗錄音檔 '+f));if(mb>110)err('錄音太大 '+mb);console.log(`錄音：${Object.keys(V.p).length} 包、${k} 段、${Math.round(ms/60)} 分鐘、${mb.toFixed(1)}MB`)}
 console.log(`書架：${B.length} 本、${nb} 個字`);
 console.log(`路線：${nw} 個字、${ng} 題估字、${nt} 篇文件、${nm} 段骨架、${nl} 篇長文、${nd} 套對住睇、${np} 句拆長句、${nr} 篇限時讀`);
 console.log(`${n} 句、${glyphs.size} 幅圖、版本 ${v}：${bad?bad+' 個問題':'冇問題'}`);process.exit(bad?1:0);

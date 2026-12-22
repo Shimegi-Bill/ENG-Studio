@@ -1,0 +1,96 @@
+"""將 App 嘅字變做「點樣讀」：數字、時間、銀碼、日期寫返做字，人名同同形字改正，再轉音標（misaki）。"""
+import re
+O='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
+T='x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
+MON='January February March April May June July August September October November December'.split()
+ORD={'one':'first','two':'second','three':'third','five':'fifth','eight':'eighth','nine':'ninth','twelve':'twelfth'}
+def num(n):
+    if n<20:return O[n]
+    if n<100:return T[n//10]+('-'+O[n%10] if n%10 else '')
+    if n<1000:return O[n//100]+' hundred'+(' '+num(n%100) if n%100 else '')
+    if n<10**6:return num(n//1000)+' thousand'+(' '+num(n%1000) if n%1000 else '')
+    return num(n//10**6)+' million'+(' '+num(n%10**6) if n%10**6 else '')
+def ordn(n):
+    a=num(n);h,s,t=a.rpartition('-')
+    return h+s+(ORD[t] if t in ORD else t[:-1]+'ieth' if t.endswith('y') else t+'th')
+def dec(s):
+    a,_,b=s.replace(',','').partition('.');return num(int(a))+(' point '+' '.join(O[int(c)] for c in b) if b else '')
+def year(n):
+    a,b=divmod(n,100)
+    if 2000<=n<2010:return num(n)
+    return num(a)+(' hundred' if not b else ' oh '+O[b] if b<10 else ' '+num(b))
+def money(m):
+    s=m.group(1).replace(',','');a,_,b=s.partition('.');n=int(a);one=m.group(2)      # a $50 fine ＝fifty dollar fine
+    r=num(n)+(' dollar' if n==1 or one else ' dollars')
+    return r+(' and '+num(int(b))+' cents' if b and int(b) else '')+(one or '')
+ADJ=r'(?= (?:fine|late fee|note|ticket|gift|coupon|deposit|discount|voucher|loan|bill|job|bag|lunch|tip|coin|charge|credit|phone)\b)'
+def clock(m):
+    h,b,ap=int(m[1]),m[2],m[3]
+    return num(h)+(('' if ap else " o'clock") if b=='00' else ' oh '+O[int(b)] if b[0]=='0' else ' '+num(int(b)))+(ap or '')
+RULES=[
+ (r'\b(\d{1,2}):(\d\d)( [ap]\.m\.)?',clock),
+ (r'\$([\d,]*\d(?:\.\d\d)?)()'+ADJ,lambda m:money(type('M',(),{'group':lambda s,i:[0,m[1],' '][i]})()).rstrip()),
+ (r'\$([\d,]*\d(?:\.\d\d)?)()',money),
+ (r'\b(\d{1,2}) or (?=\d{1,2} (?:'+'|'.join(MON)+r')\b)',lambda m:'the '+ordn(int(m[1]))+' or '),
+ (r'\b((?:Flight|Room|Bus|bus|Flat|room|flight) \d)0(\d)\b',lambda m:m[1][:-1]+O[int(m[1][-1])]+' oh '+O[int(m[2])]),
+ (r'\b(\d+) GB(?= plan)',lambda m:num(int(m[1]))+' gigabyte'),
+ (r'\b(\d{1,2}) ('+'|'.join(MON)+r')\b',lambda m:'the '+ordn(int(m[1]))+' of '+m[2]),
+ (r'\b(1[5-9]|20)(\d)0s\b',lambda m:(num(int(m[1]))+' hundreds' if m[2]=='0' else num(int(m[1]))+' '+(num(int(m[2])*10)[:-1]+'ies' if m[2]!='1' else 'tens'))),
+ (r'(?<![\d,.$])(\d{4})(?!\d|,\d|%)',lambda m:year(int(m[1]))),
+ (r'\b([\d,]*\d(?:\.\d+)?)%',lambda m:dec(m[1])+' percent'),
+ (r'\b(\d+) GB\b',lambda m:num(int(m[1]))+' gigabytes'),
+ (r'\b\d[\d,]*\.\d+\b',lambda m:dec(m[0])),
+ (r'\b\d{1,3}(?:,\d{3})+\b|\b\d+\b',lambda m:' '.join(O[int(c)] for c in m[0]) if len(m[0])>4 and ',' not in m[0] else num(int(m[0].replace(',','')))),
+ (r'\bkm\b',lambda m:'kilometers'),(r'\bincl\.',lambda m:'including'),(r'\bexc\.',lambda m:'except'),(r'\bMon\.',lambda m:'Monday.'),
+ (r'\b([Aa])pprox\.?',lambda m:m[1]+'pproximately'),(r'…',lambda m:','),
+]
+def norm(t,at=()):
+    """回 (新字, 新位置)：每條規則換完，磁石位置跟住郁"""
+    at=list(at)
+    for rx,fn in RULES:
+        o='';p=0;mv=[]
+        for m in re.finditer(rx,t):
+            o+=t[p:m.start()];n=fn(m)
+            if m.start()==0 or re.search(r'[.!?]["”]? $',t[:m.start()]):n=n[:1].upper()+n[1:]
+            mv.append((m.start(),m.end(),len(o),len(n)));o+=n;p=m.end()
+        if mv:
+            o+=t[p:];w=[]
+            for a in at:
+                d=0
+                for s,e,ns,nl in mv:
+                    if a>=e:d=ns+nl-e
+                    elif a>=s:d=ns-a
+                w.append(a+d)
+            at=w;t=o
+    return t,at
+# 人名、地名、外來字：音標自己定
+FIX={'Ms':'mˈɪz','Ng':'ˈɪŋ','Wong':'wˈɔŋ','Hong':'hˈɔŋ','Kong':'kˈɔŋ','Fong':'fˈɔŋ',"Fong's":'fˈɔŋz','Cheung':'ʧˈʌŋ','Au':'ˈW','Siu':'sjˈu','Lok':'lˈɑk','Mak':'mˈɑk','Pak':'pˈɑk',"Pak's":'pˈɑks',
+ 'Behrman':'bˈɛɹmən','Chekhov':'ʧˈɛkɔf','Ebbinghaus':'ˈɛbɪŋhˌWs','Haldane':'hˈɔldAn','Itaru':'ɪtˈɑɹu','Karin':'kˈɑɹɪn','Kamikatsu':'kˌɑmikˈɑtsu','Mathilde':'mətˈɪld','Maupassant':'mˌOpəsˈɑnt','Momofuku':'mˌOmOfˈuku',
+ 'Otsuchi':'ˈOtsuʧˌi','Sasaki':'səsˈɑki','Velmara':'vɛlmˈɑɹə','Frisch':'fɹˈɪʃ','WiFi':'wˈIfˌI','wifi':'wˈIfˌI','ke-tsiap':'kˈA ʧˈɑp','kintsugi':'kɪntsˈuɡi','komorebi':'kˌOmOɹˈAbi','yuenyeung':'jˌuɛnjˈʌŋ','gursha':'ɡˈʊɹʃə','Payeng':'pˈIɛŋ','Gomera':'ɡOmˈɛɹə','detail':'dˈitˌAl','details':'dˈitˌAlz'}
+# 同形字：(邊啲句, 邊個字, 音標)
+HOM=[
+ (r'^(The more you read|Others follow what you read|who argue that|Those who argue|I read (one|at|my)|When you read)','read','ɹˈid'),
+ (r'\b(used to (be|wash)$|^used to$)','used','jˈust'),
+ (r'\bgot used to|get used to','used','jˈust'),(r'10,000 used to|ten thousand used to','used','jˈust'),
+ (r'^present$','present','pɹˈɛzᵊnt'),(r'^excuse$','excuse','ɪkskjˈus'),(r'^refund$','refund','ɹˈifˌʌnd'),
+ (r'seen it all their lives','lives','lˈIvz'),
+]
+def make(brit=False):
+    import warnings;warnings.filterwarnings('ignore')
+    from misaki import en,espeak
+    return en.G2P(trf=False,british=brit,fallback=espeak.EspeakFallback(british=brit))
+def phon(g,t,at=None):
+    """回 (音標, 每粒磁石由第幾個音標開始)"""
+    x,a=norm(t,at or ());_,tk=g(x);ps='';c=0;pos=[]
+    for k in tk:
+        p=k.phonemes or '';w=k.text
+        if w in FIX:p=FIX[w]
+        for rx,h,v in HOM:
+            if w.lower()==h and re.search(rx,t):p=v
+        pos.append((c,len(ps)));ps+=p+k.whitespace;c+=len(w)+len(k.whitespace)
+    ps=ps.strip()
+    if ps[-1:] not in '.?!':ps=ps.rstrip(',;:—')+'.'      # 有句號先收得自然
+    return ps,([next((p for o,p in pos if o>=s),len(ps)) for s in a] if at else None)
+if __name__=='__main__':
+    import sys
+    for l in sys.stdin:print(norm(l.strip())[0])

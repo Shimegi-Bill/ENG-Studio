@@ -14,7 +14,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <!-- ⚠ 每次上載之前：改下面版本號，同埋最尾 9 個 .js 嘅 ?v= 要一樣，否則手機唔會自動更新 -->
-<script>window.__ENG_VER='20261222-8';
+<script>window.__ENG_VER='20261222-9';
 try{document.documentElement.dataset.board=(JSON.parse(localStorage.getItem('engstudio.v1')||'{}').set||{}).board||'dark'}catch(e){document.documentElement.dataset.board='dark'}</script>
 <link rel="preload" href="fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/kai.woff2" as="font" type="font/woff2" crossorigin>
@@ -693,9 +693,9 @@ h1,h2,h3,h4,p,figure{margin:0}
   <nav class="nav" id="nav"></nav>
   <div class="toast" id="toast" role="status"></div>
 </div>
-<script src="data.js?v=20261222-8"></script><script src="pos.js?v=20261222-8"></script>
-<script src="route.js?v=20261222-8"></script><script src="route2.js?v=20261222-8"></script>
-<script src="route3.js?v=20261222-8"></script><script src="route4.js?v=20261222-8"></script><script src="route5.js?v=20261222-8"></script><script src="route6.js?v=20261222-8"></script><script src="books.js?v=20261222-8"></script><script src="dict.js?v=20261222-8"></script>
+<script src="data.js?v=20261222-9"></script><script src="pos.js?v=20261222-9"></script><script src="voice.js?v=20261222-9"></script>
+<script src="route.js?v=20261222-9"></script><script src="route2.js?v=20261222-9"></script>
+<script src="route3.js?v=20261222-9"></script><script src="route4.js?v=20261222-9"></script><script src="route5.js?v=20261222-9"></script><script src="route6.js?v=20261222-9"></script><script src="books.js?v=20261222-9"></script><script src="dict.js?v=20261222-9"></script>
 <script>
 {
 'use strict';
@@ -872,16 +872,22 @@ let AC=null,acT=0,voice=null,sayNo=0,keepU=null,unlocked=false;
 const TTS='speechSynthesis'in window;
 function tone(list){
   if(!DB.set.sfx)return;
-  try{const A=window.AudioContext||window.webkitAudioContext;if(!A)return;
-    if(AC&&AC.state!=='running'){AC.close().catch(()=>{});AC=null}
-    AC=AC||new A();if(AC.state==='suspended')AC.resume();
+  try{if(!acOn())return;
     const t0=AC.currentTime+.01;
     for(const[f,at,len,type,vol]of list){const o=AC.createOscillator(),g=AC.createGain();o.type=type||'triangle';o.frequency.setValueAtTime(f,t0+at);
       g.gain.setValueAtTime(0,t0+at);g.gain.linearRampToValueAtTime(vol||.13,t0+at+.008);g.gain.exponentialRampToValueAtTime(.0008,t0+at+len);o.connect(g).connect(AC.destination);o.start(t0+at);o.stop(t0+at+len+.02)}
-    clearTimeout(acT);acT=setTimeout(closeAC,3000);
   }catch(e){}
 }
-function closeAC(){if(AC){AC.close().catch(()=>{});AC=null}}
+/* 開聲：iPhone 返嚟之後舊嗰個會冇聲，要重整；靜咗 3 秒就閂，唔好長住音樂播放器 */
+let acAt=0,acEnd=0;
+function acOn(ms=0){
+  const A=window.AudioContext||window.webkitAudioContext,now=performance.now();if(!A)return null;
+  if(AC&&AC.state!=='running'&&now-acAt>700)closeAC();
+  if(!AC){AC=new A();acAt=now;acEnd=0}if(AC.state==='suspended')AC.resume().catch(()=>{});
+  acEnd=Math.max(acEnd,now+ms+3000);clearTimeout(acT);acT=setTimeout(closeAC,acEnd-now);return AC;
+}
+function closeAC(){clearTimeout(acT);if(AC){VS=null;AC.close().catch(()=>{});AC=null;aSes('auto')}}
+const aSes=t=>{try{if(navigator.audioSession&&navigator.audioSession.type!==t)navigator.audioSession.type=t}catch(e){}};
 const sClick=()=>tone([[210,0,.05,'square',.05],[900,0,.03,'triangle',.08]]), sOk=()=>tone([[523,0,.14],[659,.09,.14],[784,.18,.26]]), sNo=()=>tone([[196,0,.16],[165,.12,.24]]), sWin=()=>tone([[523,0,.14],[659,.1,.14],[784,.2,.14],[1047,.32,.5]]);
 /* 揀聲：靚聲（premium、enhanced）先；怪聲（eloquence、novelty）最後。voiceURI 先見到係邊隻版本 */
 const NICE={us:/samantha|\bava\b|allison|\bzoe\b|\bevan\b|nathan|joelle|\btom\b|\baria\b|jenny|\bguy\b/i,uk:/serena|\bkate\b|daniel|jamie|stephanie|oliver|martha|arthur|sonia|libby|ryan/i};
@@ -897,26 +903,73 @@ const RED=/\b(he|she|have|has|had|probably|Fong|Dora|woman|council|island|parent
 const spo=t=>t.replace(/-\$/g,'minus $').replace(/\b(\d{3,4}) (\d{4})\b/g,(m,a,b)=>sp1(a)+', '+sp1(b)).replace(/\b(code: |Enter |Call )(\d{3,4})\b(?! \d)/g,(m,a,b)=>a+sp1(b)).replace(/\b([A-Z]{2})(\d{3,4})\b/g,(m,a,b)=>sp1(a+b)).replace(/\b(\d+)([A-D])\b/g,'$1 $2')
   .replace(/(^|[^$\d])(\d{1,2})\.(\d\d)(?= sharp| a\.m|\. )/g,(m,a,h,n)=>a+h+(n[0]==='0'?' oh '+n[1]:' '+n)).replace(/(\d) ?– ?(\d|now)/g,(m,a,b)=>a+(/ /.test(m)?' to ':', ')+b).replace(/ · /g,', ').replace(/ \/ 0?/g,', ').replace(/(\d) km\b/g,'$1 kilometres').replace(/\b(ASAP|TBC)\b/g,sp1)
   .replace(/\b[A-Z]{2,}\b/g,w=>ACR.test(w)?w:w[0]+w.slice(1).toLowerCase()).replace(RED,m=>m.slice(0,-4)+'red');
-/* on(-1) ＝開始讀，on(n) ＝讀到第 n 個字母 */
-function say(text,rate,cb,on){
-  const no=sayNo,r=rate||(DB.set.rate==='slow'?.68:.9),tx=on?text:spo(text);let fin=false,t;
+/* 有錄音就播錄音，冇就用手機把聲。row ＝{key 錄音嗰句, slow 慢讀} */
+function say(text,rate,cb,on,row){
+  const no=sayNo,r=rate||(DB.set.rate==='slow'?.68:.9),tx=on?text:spo(text),f=Date.now()-vBad>15e3&&vFind(row?row.key:tx),tts=()=>{if(no===sayNo)ttsSay(tx,r,cb,on)};
+  f?vSay(f,r,cb,on,row&&row.slow,tts):tts();
+}
+/* ── 預先錄好嘅聲（voice.js 係目錄，audio/ 係檔案，兩樣都由 tools/voice/ 產生）──
+   一個檔 ＝ID3 頭（JSON：每段嘅核對碼、長度、每粒磁石第幾毫秒開始）＋逐段 mp3。開到嗰課先載 */
+const VO=window.ENG_VOICE||null,VP=new Map(),VD=new Map();let VS=null,VI=null,vBad=0;
+const vNorm=t=>t.toLowerCase().replace(/’/g,"'").replace(/[“”"]/g,'').replace(/[\s\u2009]+/g,' ').replace(/[.,;:]+$/,'').trim();
+const vHash=(t,h)=>{for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0};
+const V64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_',vCode=t=>{const h=vHash(t,2166136261);return V64[h&63]+V64[h>>>6&63]+V64[h>>>12&63]+V64[h>>>18&63]+V64[h>>>24&63]};
+function vFind(t){
+  if(!VO||DB.set.acc==='uk')return null;
+  if(!VI){VI=new Map();for(const n in VO.p)for(let i=0,c=VO.p[n];i<c.length;i+=5)VI.set(c.slice(i,i+5),n)}
+  const k=vNorm(t),n=VI.get(vCode(k));return n?{n,h:vHash(k,40389)}:null;
+}
+function vLoad(n){
+  let p=VP.get(n);if(p){VP.delete(n);VP.set(n,p);return p}
+  p=fetch(`audio/${n}.mp3?v=${VO.v}`).then(r=>{if(!r.ok)throw Error(r.status);return r.arrayBuffer()}).then(b=>{
+    const u=new Uint8Array(b),z=u[6]<<21|u[7]<<14|u[8]<<7|u[9],m=new Map();let o=10+z,s='';for(let i=25;i<o;i++)s+=String.fromCharCode(u[i]);
+    for(const[h,l,t]of JSON.parse(s)){m.set(h,{b,o,l,t});o+=l}p.ok=m;return m});
+  p.catch(()=>{VP.delete(n);vBad=Date.now()});VP.set(n,p);if(VP.size>12)VP.delete(VP.keys().next().value);return p;
+}
+const vWarm=a=>{const n=new Set();for(const t of a){const f=t&&vFind(t);if(f)n.add(f.n)}[...n].slice(0,4).forEach(x=>vLoad(x).catch(()=>{}))};
+function vSay(f,r,cb,on,slow,tts){
+  const no=sayNo,k=r>=.8?1:r>=.75?.85:.75;let done=0;const back=()=>{if(!done){done=1;tts()}},t=setTimeout(back,VP.get(f.n)&&VP.get(f.n).ok?700:1500);
+  if(!acOn(4000)){clearTimeout(t);return back()}
+  (VD.has(f.h)?Promise.resolve(VD.get(f.h)):vLoad(f.n).then(m=>{const c=m.get(f.h);if(!c)throw Error('冇呢段');return AC.decodeAudioData(c.b.slice(c.o,c.o+c.l)).then(d=>{const x={d,t:c.t||[0]};VD.set(f.h,x);if(VD.size>24)VD.delete(VD.keys().next().value);return x})})).then(async({d,t:at})=>{
+    if(AC&&AC.state!=='running')await Promise.race([AC.resume(),new Promise(r=>setTimeout(r,250))]);
+    if(done||no!==sayNo)return clearTimeout(t);if(!AC||AC.state!=='running')throw Error('未開到聲');
+    clearTimeout(t);done=1;aSes('playback');
+    if(k<1||slow&&at.length>1)[d,at]=vSlow(d,at,k,slow);
+    const n=AC.createBufferSource(),ms=d.duration*1e3,tm=on?at.map((x,i)=>setTimeout(()=>{if(no===sayNo)on(i,true)},x)):[];n.buffer=d;n.connect(AC.destination);acEnd=0;acOn(ms);VS=n;
+    n.onended=()=>{tm.forEach(clearTimeout);if(VS===n)VS=null;if(no===sayNo&&cb)cb()};n.start();
+  }).catch(()=>{clearTimeout(t);back()});
+}
+/* 讀慢啲但係唔變聲（WSOLA：一格格搵最夾嘅位疊落去）；slow ＝每粒磁石之間停一停 */
+function vSlow(d,at,k,slow){
+  const sr=d.sampleRate,x=d.getChannelData(0),H=Math.round(sr*.02),S=Math.round(sr*.009),W=H*2,win=new Float32Array(W);for(let i=0;i<W;i++)win[i]=.5-.5*Math.cos(2*Math.PI*i/W);
+  const one=(a,b)=>{const L=b-a,n=Math.max(1,Math.ceil(L/k/H)),y=new Float32Array((n+2)*H);let q=a;
+    for(let j=0;j<=n;j++){let p=Math.round(a+(j-1)*H*k);if(j){let best=-1e9,bp=p;const c=q+H;for(let o=-S;o<=S;o+=3){let s=0;for(let i=0;i<W;i+=6)s+=(x[c+i]||0)*(x[p+o+i]||0);if(s>best){best=s;bp=p+o}}p=bp}
+      for(let i=0;i<W;i++){const z=j*H+i,v=p+i;if(z>=0&&z<y.length&&v>=a&&v<b)y[z]+=(x[v]||0)*win[i]}q=p}
+    return y.subarray(H,Math.min(y.length,H+Math.round(L/k)))};
+  const N=x.length,cut=slow&&at.length>1?at.map((t,i)=>i?Math.min(N,Math.round(t*sr/1e3)):0):[0],P=cut.map((c,i)=>one(c,cut[i+1]??N)),gap=cut.length>1?Math.round(sr*.2):0,len=P.reduce((n,p)=>n+p.length+gap,0),o=AC.createBuffer(1,Math.max(1,len),sr),y=o.getChannelData(0),T=[];let w=0;
+  const F=Math.round(sr*.006);P.forEach(p=>{T.push(w/sr*1e3);for(let i=0;i<p.length;i++)y[w+i]=p[i]*Math.min(1,i/F,(p.length-i)/F);w+=p.length+gap});
+  return[o,cut.length>1?T:at.map(t=>t/k)];
+}
+/* 手機把聲。on(-1) ＝開始讀，on(n) ＝讀到第 n 個字母 */
+function ttsSay(tx,r,cb,on){
+  const no=sayNo;let fin=false,t;
   const end=()=>{if(fin)return;fin=true;clearTimeout(t);if(no===sayNo&&cb)cb()};
   if(!TTS||!speechSynthesis.getVoices().length){t=setTimeout(end,260+tx.length*24);if(on)on(-1);return}
   const u=keepU=new SpeechSynthesisUtterance(tx);u.lang=DB.set.acc==='uk'?'en-GB':'en-US';if(voice)u.voice=voice;u.rate=r;u.onend=u.onerror=end;
   if(on){u.onstart=()=>no===sayNo&&on(-1);u.onboundary=e=>{if(no===sayNo&&(!e.name||e.name==='word'))on(e.charIndex)}}
   t=setTimeout(end,1600+tx.length*150/r);speechSynthesis.speak(u);
 }
-function hush(){sayNo++;if(TTS&&(speechSynthesis.speaking||speechSynthesis.pending)){speechSynthesis.cancel();return true}return false}
+function hush(){sayNo++;if(VS){const n=VS;VS=null;n.onended=null;try{n.stop()}catch(e){}}if(TTS&&(speechSynthesis.speaking||speechSynthesis.pending)){speechSynthesis.cancel();return true}return false}
 function speak(text,rate,cb){const w=hush(),n=sayNo;w?setTimeout(()=>{if(n===sayNo)say(text,rate,cb)},90):say(text,rate,cb)}
 /* 成句一口氣讀，讀到邊粒磁石邊粒浮起。唔好逐粒分開讀：每粒都會變咗句尾嘅語氣，好怪。
    drop ＝第一次出場，逐粒跌落嚟；slow ＝慢讀，每粒之間停一停 */
+const rowTx=(s,slow)=>{const sep=slow?', ':' ',at=[],q=/\?$/.test(s.full)?'?':'.',ps=spo(cap(s.ch.map(c=>slow?c.en.replace(/,$/,''):c.en).join('\u2009'))).split('\u2009');let tx='';ps.forEach((p,i)=>{at.push(tx.length);tx+=p+(i<ps.length-1?sep:q)});return{tx,at}};
 function speakRow(row,s,cb,drop,slow){
-  const els=[...row.querySelectorAll('.b')],w=hush(),n=sayNo,sep=slow?', ':' ',at=[],r=slow?.72:drop?.76:0,tm=[];let tx='',cur=-1,real=0;
-  const q=/\?$/.test(s.full)?'?':'.',ps=spo(cap(s.ch.map(c=>slow?c.en.replace(/,$/,''):c.en).join('\u2009'))).split('\u2009');ps.forEach((p,i)=>{at.push(tx.length);tx+=p+(i<ps.length-1?sep:q)});
+  const els=[...row.querySelectorAll('.b')],w=hush(),n=sayNo,{tx,at}=rowTx(s,slow),r=slow?.72:drop?.76:0,tm=[];let cur=-1,real=0;
   const lit=k=>{if(n!==sayNo)return;while(cur<k&&cur<els.length-1){const e=els[++cur];if(drop){e.style.visibility='visible';sClick();if(!calm)e.animate([{transform:'translateY(-46px) rotate(-5deg)',opacity:0},{transform:'none',opacity:1}],{duration:260,easing:'cubic-bezier(.3,1.4,.5,1)'})}}els.forEach((e,i)=>e.classList.toggle('lit',i===cur))};
   /* 有啲手機唔會講讀到邊：先跟字數估，一有真嘅就跟真 */
-  const on=i=>{if(i<0){const ms=72/(r||(DB.set.rate==='slow'?.68:.9));at.forEach((a,k)=>tm.push(setTimeout(()=>{if(!real)lit(k)},a*ms+(slow?k*180:0))))}else{real=1;let k=at.length-1;while(k&&at[k]>i)k--;lit(k)}};
-  const go=()=>{if(n===sayNo)say(tx,r,()=>{tm.forEach(clearTimeout);lit(els.length-1);els.forEach(e=>e.classList.remove('lit'));if(cb)cb()},on)};
+  const on=(i,rec)=>{if(rec){real=1;lit(i)}else if(i<0){const ms=72/(r||(DB.set.rate==='slow'?.68:.9));at.forEach((a,k)=>tm.push(setTimeout(()=>{if(!real)lit(k)},a*ms+(slow?k*180:0))))}else{real=1;let k=at.length-1;while(k&&at[k]>i)k--;lit(k)}};
+  const go=()=>{if(n===sayNo)say(tx,r,()=>{tm.forEach(clearTimeout);lit(els.length-1);els.forEach(e=>e.classList.remove('lit'));if(cb)cb()},on,{key:slow?rowTx(s).tx:tx,slow})};
   els.forEach(e=>e.classList.remove('lit'));w?setTimeout(go,90):go();
 }
 function unlock(){if(unlocked)return;unlocked=true;if(TTS){try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}}}
@@ -1165,7 +1218,7 @@ function bkRun(html,foot,pc){NAV.classList.add('hide');V.innerHTML=`<section cla
 function openBook(id){
   const b=BB[id],r=bkOf(id);hush();closeP();Z=null;X=null;tab='book';BK={b,i:-1,ok:0,qi:0,add:[]};last=Date.now();
   bkRun(`<div class="bop">${cover(b,'big')}<h2>${esc(b.zh)}</h2><p>${b.ch?`第 ${b.ch} 回・`:''}${b.wc} 字${r.w?`・最快每分鐘 ${r.w} 字`:''}</p></div>`,`${r.n&&!r.p?`<button class="btn o" data-a="btime"><svg viewBox="0 0 24 24" class="swi"><circle cx="12" cy="14" r="8"/><path d="M12 14l3-4M12 6V2.500M9 2.500h6M18.500 7.500l1.500-1.500"/></svg>計時</button>`:''}<button class="btn g" data-a="bopen">${r.p?'讀落去':r.n?'再讀':'開始讀'}</button>`,0);
-  if(!calm)V.querySelector('.bok').animate([{transform:'translateY(30px) rotate(-3deg)',opacity:0},{transform:'none',opacity:1}],{duration:320,easing:'cubic-bezier(.2,.9,.3,1)'});sayIn2(b.en);
+  if(!calm)V.querySelector('.bok').animate([{transform:'translateY(30px) rotate(-3deg)',opacity:0},{transform:'none',opacity:1}],{duration:320,easing:'cubic-bezier(.2,.9,.3,1)'});sayIn2(b.en);vWarm([spo(b.P[0][0].en)]);
 }
 const sayIn2=t=>{const x=BK,i=BK.i;setTimeout(()=>{if(BK===x&&BK.i===i)speak(t)},350)};
 const pageHTML=(b,i)=>`<div class="bpg" id="bpg">${i?'':`<header><svg viewBox="0 0 100 100" aria-hidden="true" class="ink">${emb(b.em)}</svg><h4>${esc(b.en)}</h4></header>`}<p>${b.P[i].map((l,k)=>`<span class="ln" data-i="${k}">${wrapW(l.en)}</span>`).join(' ')}</p><footer>${i+1}</footer></div>`;
@@ -1280,6 +1333,7 @@ function step(d=1){
   const[t,id,k]=Z.q[VW??Z.i],s=SENT[id]||WD[id]||TR[id]||TX[id]||MP[id]||LG[id]||DU[id]||PE[id]||RU[id]||CL[id];X={t,id,k,s,done:false,miss:0,say:SENT[id]?SENT[id].full:''};
   ({intro:qIntro,learn:qLearn,order:qOrder,final:qOrder,test:qOrder,paint:qPaint,listen:qListen,pick:qPick,gap:qGap,card:qCard,wzh:qWzh,wlis:qWlis,wgap:qWgap,wen:qWen,guess:qGuess,mintro:qMIntro,mfill:qMFill,msig:qMSig,fintro:qFIntro,ffull:qFFull,dfull:qDFull,dgap:qDGap,pintro:qPIntro,vgo:qVGo,vfull:qVFull})[t]?.(s);
   if(t==='cq')qCq(s,k);else if(t==='crole'||t==='cpos'||t==='ccmp')qCol(s,k);else if(t==='tint')qTint(id);else if(t==='rgist')qAsk(id,0);else if(t==='rq'||t==='tq')qAsk(id,k);else if(t==='rword'||t==='tword')qWord(id,k);else if(t==='rsplit')qSplit(id);else if(t==='rfull')qFull(id);else if(t==='fq')qLong(s,k);else if(t==='dq')qDuo(s,k);else if(t==='peel')qPeel(s,k);else if(t==='vq')qVQ(s,k);
+  const T=[];for(const[,i]of Z.q.slice(Z.i,Z.i+9)){const s=SENT[i],w=WD[i],l=(TX[i]||LG[i]||RU[i]||{}).L;if(s)T.push(rowTx(s).tx);else if(w)T.push(w.en,w.ex);else if(l&&l[0])T.push(l[0].en);else if(TR[i])T.push(TR[i].en)}vWarm(T.map(spo));
 }
 const next=()=>{if(VW!=null){const k=look(VW,1);VW=k<0||k>=Z.i?null:k}else{Z.i++;save()}step()};
 /* 返上一張：答完先撳返去，嗰題當過咗，唔使再答 */
@@ -1863,7 +1917,7 @@ document.addEventListener('pointermove',e=>{
   SW.d=d;const can=SW.g?!$(d>0?'.dl .nvp':'.dl .nvn').disabled:d<0||back1();SW.can=can;SW.el.style.transform=`translateX(${(d*(can?.85:.2)).toFixed(1)}px)`;
 });
 const swEnd=e=>{
-  const s=SW;SW=null;if(!s||!s.on)return;SWT=Date.now();s.el.style.transform='';
+  const s=SW;SW=null;if(!s||!s.on)return;SWT=Date.now();if(VO)acOn();s.el.style.transform='';
   if(e.type==='pointerup'&&s.can&&Math.abs(s.d)>56){if(s.g)guideG(s.d>0?-1:1);else s.d>0?prev():next()}else if(!calm)s.el.animate([{transform:`translateX(${s.d*.5}px)`},{transform:'none'}],{duration:200,easing:'cubic-bezier(.3,1.4,.5,1)'});
 };
 document.addEventListener('pointerup',swEnd);document.addEventListener('pointercancel',swEnd);
@@ -1887,7 +1941,7 @@ const ACT={
 };
 ACT['next']=()=>{if(Z)next();else{const l=nextStep();if(l)doStep(l.key)}};
 document.addEventListener('click',ev=>{
-  unlock();if(PP&&!ev.target.closest('.pp'))closeP(ev.target);const b=ev.target.closest('[data-a]');
+  unlock();if(VO)acOn();if(PP&&!ev.target.closest('.pp'))closeP(ev.target);const b=ev.target.closest('[data-a]');
   if(!b){if(ev.target.classList.contains('ov'))closeM();return}
   /* 手快撳兩下，第二下唔好當撳咗新一版；啱啱掃完都唔當撳 */
   if(b.disabled||ev.isTrusted&&(Date.now()-SWT<160||Z&&b.dataset.a!=='quit'&&!$('.ov')&&Date.now()-SH<260))return;const f=ACT[b.dataset.a];if(f)f(b.dataset,b);
@@ -1911,7 +1965,7 @@ async function update(){
   }catch(e){}
 }
 go('home');update();
-window.__ENG={CL,PO,PW,spo,get VW(){return VW},BOOKS,look:DIC.look,get BK(){return BK},SENT,LES,STEPS,MP,MK,cuts,WD,TR,TX,LG,DU,RT,PE,RU,phrase:DIC.phrase,get X(){return X},rings:c=>rings(V.querySelector('.doc'),c,V.querySelector('.wd.on')),build,mc,M,G,get DB(){return DB}};   // 俾 tools/ 測試用
+window.__ENG={CL,PO,PW,spo,rowTx,vFind,vNorm,vHash,vCode,vSlow,say,speak,speakRow,VP,rowOf,get VW(){return VW},BOOKS,look:DIC.look,get BK(){return BK},SENT,LES,STEPS,MP,MK,cuts,WD,TR,TX,LG,DU,RT,PE,RU,phrase:DIC.phrase,get X(){return X},rings:c=>rings(V.querySelector('.doc'),c,V.querySelector('.wd.on')),build,mc,M,G,get DB(){return DB}};   // 俾 tools/ 測試用
 }
 </script>
 </body>
