@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path'),root=path.join(__dirname,'..');
 global.window={};require(path.join(root,'data.js'));const D=window.ENG_DATA,html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 let bad=0;const err=m=>{bad++;console.log('❌ '+m)};
-const v=/__ENG_VER='([^']+)'/.exec(html)[1],FILES=['data','route','route2','route3','route4','route5','route6','books','dict'];
+const v=/__ENG_VER='([^']+)'/.exec(html)[1],FILES=['data','pos','route','route2','route3','route4','route5','route6','books','dict'];
 for(const f of FILES){const x=(new RegExp(`src="${f}\\.js\\?v=([^"]+)"`).exec(html)||[])[1];if(x!==v)err(`${f}.js 版本號唔一樣：${v} / ${x}`)}
 const glyphs=new Set([...html.slice(html.indexOf('const G={'),html.indexOf('const GC=')).matchAll(/(?:^|,|\(G,\{|\{|\n)([a-z]+):'/g)].map(m=>m[1]));
 const flat=t=>t.split('~')[0].replace(/^\[|\]$/g,'').replace(/:[A-Z](?= |$)/g,'').replace(/_/g,' ');
@@ -53,6 +53,21 @@ for(let n=31;n<=NS;n++){const m=(R.peel||{})[n],id='g'+n,u=(R.runs||{})[n],iv='v
     m.s.forEach((x,k)=>{np++;const w=`${id}-${k+1}`,c=x[0].split('|').map(y=>{const g=/^([A-Z-])(!?) ([^~]+)~(.+)$/.exec(y);if(!g||(g[1]!=='-'&&!D.roles[g[1]])){err(`${w} 格式錯：${y}`);return{r:'-',b:'',en:''}}return{r:g[1],b:g[2],en:g[3]}}),en=c.map(y=>y.en).join(' ');segs.push([en,w]);
       if(c.filter(y=>y.b&&y.r==='S').length!==1||!c.some(y=>y.b&&y.r==='V'))err(w+' 骨架要一個主角同動詞');if(!/[.?!]$/.test(en))err(w+' 冇句號');if(wc(en)<20)err(`${w} 得 ${wc(en)} 個字，唔夠長`);if(c.filter(y=>!y.b).length<2)err(w+' 補充太少');if(!x[2]||!c[x[3]]||c[x[3]].b)err(w+' 補充題答案要係補充嗰截');three(x[4],w+' 重點')})}
   if(!u)err('站 '+n+' 冇限時讀');else{nr++;const L=u.b.trim().split('\n').map(x=>x.trim()).filter(Boolean),en=L.map(x=>{const e=x.lastIndexOf('=');if(e<0||!x.slice(e+1))err(iv+' 冇中文：'+x);segs.push([x.slice(0,e),iv]);return x.slice(0,e)}).join(' ');if(wc(en)<170||wc(en)>230)err(`${iv} 有 ${wc(en)} 個字，要 170–230`);if(!u.t||!u.head||u.q.length!==4)err(iv+' 資料唔齊');u.pic.split(' ').forEach(g=>glyphs.has(g)||err(iv+' 冇圖 '+g));u.q.forEach((q,k)=>three(q.slice(1),`${iv} 題 ${k+1}`))}}
+/* ── 顏色同詞性 pos.js ── */
+{require(path.join(root,'pos.js'));const P=window.ENG_POS,PK=/^[npvadictmx]$/,used=new Set();let nq=0;
+  for(const r in D.roles){const x=P.role[r];if(!x||!x.en||!x.say||!x.how.length||!x.not)err('顏色 '+r+' 資料唔齊');else{const c=x.ex[0].split('|');if(c.length!==x.ex[1].length||!x.ex[1].includes(r))err('顏色 '+r+' 例句唔啱')}}
+  for(const k of'npvadict'){const x=P.pos[k];if(!x||!x.ch||!x.zh||!x.en||!x.ab||!x.say||x.eg.length!==4||!x.how.length)err('詞性 '+k+' 資料唔齊')}
+  for(const k in P.cmp){const c=P.cmp[k];if(c.length!==3||c[1].length!==2)err('對比 '+k+' 資料唔齊');c[1].forEach(x=>{const w=x[0].split('|');if(w.length!==x[1].length||!w[x[2]]||(x[3]&&(!w[x[2]].split('~')[0].split(' ').includes(x[3])||!P.pos[x[4]])))err('對比 '+k+' 圈錯')})}
+  const tag=(t,w)=>t.split(' ').map(x=>{const m=/^(\*?)([^*/]+)(\*?)\/(.)$/.exec(x);if(!m||!PK.test(m[4])||m[1]!==m[3]){err(w+' 詞性標錯 '+x);return{}}return{t:m[2],on:!!m[1],p:m[4]}});
+  if(P.les.length!==6)err('顏色同詞性要 6 課');P.les.forEach((l,i)=>l.q.forEach((q,k)=>{const w=`c${i+1}-1 第 ${k+1} 題`;if(typeof q==='string'){used.add(q);if(!P.role[q]&&!P.pos[q]&&!P.cmp[q])err(w+' 冇呢張卡 '+q);return}nq++;const[f]=q;if(!q[q.length-1])err(w+' 冇解釋');
+    if(f==='r'){const c=q[1].split('|');if(c.length!==q[2].length||!q[2][q[3]]||q[4].includes(q[2][q[3]])||[...q[2]+q[4]].some(r=>!D.roles[r]))err(w+' 唔啱')}
+    else if(f==='w'){if(!q[1].includes('___')||q[2]===q[3])err(w+' 唔啱')}
+    else{const a=tag(q[1],w);if(f==='k'){const o=a.filter(x=>x.on);if(o.length!==1||q[2].includes(o[0].p))err(w+' 唔啱')}else if(f==='f'){if(!a.some(x=>x.p===q[2])||!P.pos[q[2]])err(w+' 冇嘢搵')}else if(f==='h'){if(!a[q[2]]||!a[q[3]]||q[2]===q[3]||!'ad'.includes(a[q[2]].p))err(w+' 唔啱')}else err(w+' 唔識呢種題 '+f)}}));
+  for(const k of[...Object.keys(D.roles),...'npvadict',...Object.keys(P.cmp)])if(!used.has(k))err('冇一課教 '+k);
+  const ck=(raw,g,id)=>{const t=(P.tok[g]||'').split(' ')[ck[g]=(ck[g]??-1)+1],c=raw[0].split('|').map(x=>flat(x).split(' ').filter(y=>y!=='—').length);if(!t||t.split('|').map(x=>x.length).join()!==c.join()||[...t.replace(/\|/g,'')].some(x=>!PK.test(x)))err(id+' 每個字嘅詞性唔夾（改咗句子要改埋 pos.js 嘅 tok）')};
+  D.stages.forEach((s,i)=>s.lessons.forEach((l,j)=>l.s.forEach((x,k)=>ck(x,i+1,`${i+1}-${j+1}-${k+1}`))));for(const f of['A','B'])D.tests[f].forEach((x,i)=>ck(x,f,f+i));
+  const W={};for(const k in P.w){if(!P.pos[k])err('冇呢種詞性 '+k);P.w[k].split(',').forEach(e=>{if(W[e])err('字卡詞性重複 '+e);W[e]=k})}R.words.flat().forEach(g=>g.w.forEach(x=>{const e=x.split('|')[0];if(!W[e])err('字卡冇詞性：'+e)}));
+  console.log(`顏色同詞性：${Object.keys(P.role).length} 隻色、8 種詞性、${Object.keys(P.cmp).length} 張對比、${nq} 題、${Object.keys(W).length} 個字有詞性`)}
 /* ── 書架 books.js、字典 dict.js ── */
 const EMS='\n'+html.slice(html.indexOf('const EM={'),html.indexOf('const emb=')),B=window.ENG_BOOKS,X=window.ENG_DICT,ids=new Set(),nameOk=new Set('Amy Ben Kelly Ken Sam Tom Mei Chan Wong Lee Ho Lam Smith Grace Jack John Joyce Lily Marco Peter Anna Fong Cheung Tam Osaka Kyoto QuickBox Joyce Mei Marco Lion SkyTalk Spain Thailand London Tenancy Hong Kong Ebbinghaus SK QB M B Harbour Rovers Nora Kwan Grey Ivy Lok BrightTech SunnySoft MegaMart Yip Karl von Frisch Nobel Colombia Rose Billy Arthur China Europe American Taiwan Ada Fok Elisha Otis New York XK Consumer Victor Lau Bay Au Mimi Leo Fai Bob Silva Gary Dahl California Mexico Pacific Australia Caledonia Yu Windy Australian Moy Rita Helen Park Northfield Cityview Station Hill Lake Kim Chu Ng Penicillin D CHAN SIU MING Siu Ming Inky Kamikatsu Dusty ShopNest Jules Verne Fogg Sue Johnsy Behrman K L Dora Pak O Henry Della Jim Guy de Maupassant Mathilde Otsuchi Itaru Sasaki Alan Ando Momofuku Anton Chekhov Arlen Cole Daniel Gomera La Harwick Holt H Jadav Payeng Joe Karin Lind Lundo Mak Nations Ostrey Percy Spencer Reed Rosa Sorvia Velmara'.split(' '));let nb=0;
 const known=(s,id)=>(s.match(X.WORD)||[]).forEach(w=>X.look(w)||nameOk.has(w.replace(/['’]s$/,''))||err(`${id} 字典冇「${w}」`));
