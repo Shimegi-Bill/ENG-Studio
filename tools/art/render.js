@@ -1,0 +1,4 @@
+const {chromium}=require('playwright'),S=require('./lines.js'),fs=require('fs');const only=process.argv.slice(2);
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1200,height:900}});const f=fs.readFileSync(require('path').join(__dirname,'../../fonts/lexend.woff2')).toString('base64');
+for(const k of(only.length?only:Object.keys(S))){const s=S[k]();for(const l of['fill','line']){await p.setContent(`<style>@font-face{font-family:Lexend;font-weight:100 900;src:url(data:font/woff2;base64,${f})}body{margin:0;background:#000}svg{display:block}</style><svg width="1200" height="900" viewBox="0 0 1200 900">${l==='line'?`<g fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">${s.line}</g>`:s.fill}</svg>`);await p.evaluate(()=>document.fonts.load('700 40px Lexend'));await p.waitForTimeout(60);await p.screenshot({path:`${k}-${l}.png`})}}
+await b.close()})()
