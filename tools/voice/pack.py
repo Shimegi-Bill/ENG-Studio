@@ -13,25 +13,31 @@ def h(t,s):
     return s
 def code(t):
     x=h(t,2166136261);return A[x&63]+A[x>>6&63]+A[x>>12&63]+A[x>>18&63]+A[x>>24&63]
+def grp(n):
+    """太細嘅包合埋（預覽頁一個版本最多 512 個檔）：每站五課估字 → 兩個檔；第七程每站「重音」跟「聽熟」；「平時讀」每站一個；測試 A、B 一個"""
+    m=re.match(r'r(\d+)-(\d)$',n)
+    if m:return f"r{m[1]}{'a' if int(m[2])<3 else 'b'}"
+    return re.sub(r'^rt[AB]$','rt',re.sub(r'^(x\d+)-\d$',r'\1',re.sub(r'^e(\d+)$',r'm\1',n)))
 def main():
     L=json.load(open(sys.argv[1]));C=sys.argv[2];ver=sys.argv[3];os.makedirs(R+'/audio',exist_ok=True)
     g=say.make();gb=say.make(True)
     def find(x,p):                                      # 用返錄嗰陣同一條路徑，唔會攞錯舊錄法
         v,t=gen.who(x['t']);ps,at=say.phon(gb if v=='b' else g,t,x.get('at'),v=='b');f=f"{C}/{gen.path(ps,at,gen.tempo(p['n'],x),v)}"
         return (f+'.mp3',json.load(open(f+'.json'))) if os.path.exists(f+'.json') else None
-    P={};seen={};miss=n=0;tot=sec=0
+    P={};seen={};miss=n=0;tot=sec=0;Q={}
     for p in L:
-        H=[];B=[];c=''
+        H,B,C5=Q.setdefault(grp(p['n']),([],[],[]))
         for x in p['t']:
             r=find(x,p)
             if not r:miss+=1;print('未錄：',x['t']) if miss<20 else 0;continue
             f,d=r;k=norm(x['t']);q=code(k);v=h(k,40389)
             assert q not in seen,('撞碼',seen.get(q),k);seen[q]=k
-            b=open(f,'rb').read();H.append([v,len(b)]+([d['at']] if 'at' in d else []));B.append(b);c+=q;n+=1;sec+=d['s']
+            b=open(f,'rb').read();H.append([v,len(b)]+([d['at']] if 'at' in d else []));B.append(b);C5.append(q);n+=1;sec+=d['s']
+    for nm,(H,B,C5) in Q.items():
         if not B:continue
         j=b'\x00eng\x00'+json.dumps(H,separators=(',',':')).encode();s=len(j);z=s+10;ss=lambda v:bytes([v>>21&127,v>>14&127,v>>7&127,v&127])
         o=b'ID3\x04\x00\x00'+ss(z)+b'TXXX'+ss(s)+b'\x00\x00'+j+b''.join(B)
-        open(f'{R}/audio/{p["n"]}.mp3','wb').write(o);P[p['n']]=c;tot+=len(o)
+        open(f'{R}/audio/{nm}.mp3','wb').write(o);P[nm]=''.join(C5);tot+=len(o)
     for f in glob.glob(R+'/audio/*.mp3'):
         if os.path.basename(f)[:-4] not in P:print('多咗舊檔，自己睇過先刪：',f)
     open(R+'/voice.js','w').write('/* 自動產生（tools/voice/pack.py）：每包有邊幾段錄音，每段 5 個字母 */\nwindow.ENG_VOICE='+json.dumps({'v':ver,'p':P},separators=(',',':'))+';\n')
