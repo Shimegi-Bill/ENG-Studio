@@ -81,3 +81,4 @@ ${LV.map(([a,l])=>`<path ${F} transform="translate(1010 470) rotate(${a})" d="M0
 <g transform="translate(1000 760)"><path ${F} d="${apple}"/><path d="M0-30c-2-20 4-36 18-46M14-52c20-22 48-20 60-8-16 20-40 24-60 8z"/></g><path d="M56 612c-20 94 24 180 118 200s178-32 188-62M72 608c-18 84 20 160 104 178s158-26 170-52"/><circle ${F} cx="368" cy="812" r="36"/><circle cx="368" cy="812" r="20"/>`}};
 module.exports=S;Object.assign(S,require('./scenes3.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));
 Object.assign(S,require('./scenes4.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));
+Object.assign(S,require('./scenes5.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));
