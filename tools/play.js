@@ -36,7 +36,19 @@ const answer=(p,wrong)=>p.evaluate(async wrong=>{const E=window.__ENG,z=E.DB.z;i
     if(V.querySelectorAll('.dpg .ln').length!==T.L.length)throw Error('兩份文件唔齊 '+tag);if(wide!==(innerWidth>=900))throw Error('並排唔啱 '+tag);tab(1);{const x=window.__over();if(x.length)throw Error('第二份闊過畫面 '+x+' '+tag)}tab(0);
     if(t==='dq')opt(q[1],q.slice(1,4));else{const L=i=>V.querySelector(`.ln[data-i="${i}"]`);if(wrong){L(ev[0]?0:1).click();if(X().miss!==1)throw Error('錯句冇記 '+tag)}L(ev[0]).click();if(X().done||V.querySelectorAll('.gpc .y').length!==1)throw Error('第一句冇記低 '+tag);L(ev[0]).click();tab(1);L(ev[1]).click()}
     await res();const g=[...V.querySelectorAll('.ln.ev')].map(e=>+e.dataset.i);if(g.join()!==ev.join())throw Error('證據錯 '+g+' '+tag);if(!wide&&V.querySelectorAll('.dtab .hv').length!==2)throw Error('分頁冇綠燈 '+tag);tab(1);tab(0);return t}
-  if(t==='ffull'||t==='dfull'){const g=V.querySelectorAll('.dpg').length;for(let i=0;i<(g||1);i++){if(g&&innerWidth<900)cl(`.dtab [data-i="${i}"]`);const B=g?V.querySelector(`.dpg[data-i="${i}"]`):V;if([...B.querySelectorAll('.lz')].filter(e=>e.offsetHeight).length<5)throw Error('冇中文 '+tag);for(const e of B.querySelectorAll('.full .w')){e.scrollIntoView({block:'nearest'});e.click();const c=document.querySelector('.pp');if(!c)throw Error('冇小卡 '+id+' '+e.textContent);const q=c.getBoundingClientRect();if(q.left<0||q.right>innerWidth+1||q.top<0||q.bottom>innerHeight+1)throw Error('小卡出界 '+id+' '+e.textContent);if(!E.look(e.textContent)&&!/^[A-Z]/.test(e.textContent))throw Error('冇解釋 '+e.textContent)}B.querySelector('.ln').click()}if(document.querySelector('.pp,.sel'))throw Error('小卡閂唔到 '+tag);cl('[data-a=playall]');await w(20);cl('.dock [data-a=next]');return t}
+  if(t==='ffull'||t==='dfull'||t==='vfull'){const g=V.querySelectorAll('.dpg').length;for(let i=0;i<(g||1);i++){if(g&&innerWidth<900)cl(`.dtab [data-i="${i}"]`);const B=g?V.querySelector(`.dpg[data-i="${i}"]`):V;if([...B.querySelectorAll('.lz')].filter(e=>e.offsetHeight).length<5)throw Error('冇中文 '+tag);for(const e of B.querySelectorAll('.full .w')){e.scrollIntoView({block:'nearest'});e.click();const c=document.querySelector('.pp');if(!c)throw Error('冇小卡 '+id+' '+e.textContent);const q=c.getBoundingClientRect();if(q.left<0||q.right>innerWidth+1||q.top<0||q.bottom>innerHeight+1)throw Error('小卡出界 '+id+' '+e.textContent);if(!E.look(e.textContent)&&!/^[A-Z]/.test(e.textContent))throw Error('冇解釋 '+e.textContent)}B.querySelector('.ln').click()}if(document.querySelector('.pp,.sel'))throw Error('小卡閂唔到 '+tag);cl('[data-a=playall]');await w(20);cl('.dock [data-a=next]');return t}
+  // 拆長句
+  if(t==='pintro'){const c=E.PE[id].S[0].c,b=c.filter(x=>x.b).length;await w(30);if(V.querySelectorAll('.plc.on').length!==b||V.querySelectorAll('.plc.fo').length!==c.length-b||!V.querySelector('.pld.in2'))throw Error('拆長句示範唔齊 '+tag);cl('.foot [data-a=next]');return t}
+  if(t==='peel'){room();const S=E.PE[id].S[k],P=i=>V.querySelectorAll('.plc')[i],b=S.c.map((c,i)=>i).filter(i=>S.c[i].b),si=b.find(i=>S.c[i].r==='S'),vi=b.find(i=>S.c[i].r==='V'),n0=E.DB.z.n;if(V.querySelectorAll('.plc').length!==S.c.length)throw Error('紙條唔齊 '+tag);
+    if(wrong){P(vi).click();if(E.X.miss!==1||P(vi).classList.contains('on'))throw Error('錯截冇記 '+tag);cl('[data-a=plh]');if(!P(si).classList.contains('hot'))throw Error('線索冇用 '+tag)}
+    P(si).click();if(!P(si).classList.contains('on'))throw Error('主角冇上色 '+tag);room();P(vi).click();for(let i=0;i<200&&E.X.ph!=='Q';i++)await w(4);await w(10);
+    S.c.forEach((c,i)=>{if(P(i).classList.contains('on')!==c.b||P(i).classList.contains('fo')===c.b)throw Error('骨架／摺埋錯 '+tag+' 第 '+i)});room();const x1=window.__over();if(x1.length)throw Error('摺埋闊過畫面 '+x1+' '+tag);
+    P(S.a).click();for(let i=0;i<200&&!V.querySelector('[data-a=opt]');i++)await w(4);room();if(E.DB.z.n!==n0+1)throw Error('拆句冇計分 '+tag);opt(S.o[0],S.o);await res();if(V.querySelector('.plc.fo')||[...V.querySelectorAll('.plc small')].some(e=>!e.offsetHeight))throw Error('答完冇打開 '+tag);return t}
+  // 限時讀
+  if(t==='vgo'){const T=E.RU[id];if(!V.querySelector('.spw'))throw Error('冇跑錶 '+tag);cl('[data-a=vstart]');if(V.querySelectorAll('.w,.lz').length)throw Error('計時嗰陣撳到字 '+tag);const tx=V.querySelector('.rnp').textContent;if(T.L.some(l=>!tx.includes(l.en)))throw Error('限時讀唔齊 '+tag);const x2=window.__over();if(x2.length)throw Error('限時讀闊過畫面 '+x2+' '+tag);
+    if(k===undefined&&id.endsWith('1')){cl('[data-a=vstop]');if(!V.querySelector('[data-a=vagain]')||E.DB.z.w)throw Error('太快都計 '+tag);cl('[data-a=vagain]');cl('[data-a=vstart]')}
+    E.X.t0-=T.wc/120*60000;cl('[data-a=vstop]');const z2=E.DB.z.w;if(!(z2>112&&z2<=120)||!V.querySelector('.num').textContent.includes(z2))throw Error('讀速計錯 '+z2+' '+tag);cl('.foot [data-a=next]');return t}
+  if(t==='vq'){room();if(!V.querySelector('.rnp.shut')||V.querySelector('.rnp').textContent.includes(E.RU[id].L[0].en))throw Error('答題睇到原文 '+tag);opt(E.RU[id].q[k][1],E.RU[id].q[k].slice(1));await res();return t}
   const rd=V.querySelector('.rd');
   if(rd){const q=rd.querySelector('.q').getBoundingClientRect(),d=rd.querySelector('.dock');if(q.height<150)throw Error(`份文件得返 ${Math.round(q.height)}px 高 ${tag}`);if(d.scrollHeight>d.clientHeight+2)throw Error('答題板要捲先睇晒 '+tag);
     const m=rd.querySelector('.wd.on');if(t==='rword'||t==='guess'||t==='tword'){if(!m)throw Error('冇標住個字 '+tag);const r=m.getBoundingClientRect();if(r.top<q.top-2||r.bottom>q.bottom+2)throw Error('睇唔到個字 '+tag)}
@@ -62,9 +74,9 @@ const run=async(p,plan,tag)=>{for(let i=0;i<70;i++){if(!(await answer(p,plan(i))
   if(!(await p.$('.done')))err(tag+' 去唔到完成畫面')};
 const DB=p=>p.evaluate(()=>window.__ENG.DB),SZ=[[360,640],[390,844],[1024,768]],jobs=[];
 // 每站一個視窗，三種畫面
-for(const[w,h]of SZ)for(let s=1;s<=30;s++)jobs.push(async()=>{const p=await mkp(w,h,{v:1,skip:1,tests:[],les:{},sent:{},days:{},start:0,set:{},z:null}),T=w+' 第 '+s+' 站';
-  const go=async()=>{await p.click(`.lgs [data-i="${(s-1)/6|0}"]`);await p.click(`[data-a=place][data-k=s${s}]`)};await go();await over(p,T);const ks=await p.$$eval('.sp',e=>e.map(x=>x.dataset.k));if(ks.length!==(s<5?17:s<19?14:16))err(T+' 步數 '+ks.length);
-  for(const[k,key]of ks.entries()){await p.click(`.sp[data-k="${key}"]`);await run(p,i=>w===390&&i%5===1&&!key.endsWith('-5'),T+' '+key);await over(p,T+' 完成 '+key);
+for(const[w,h]of SZ)for(let s=1;s<=36;s++)jobs.push(async()=>{const p=await mkp(w,h,{v:1,skip:1,tests:[],les:{},sent:{},days:{},start:0,set:{},z:null}),T=w+' 第 '+s+' 站';
+  const go=async()=>{await p.click(`.lgs [data-i="${(s-1)/6|0}"]`);await p.click(`[data-a=place][data-k=s${s}]`)};await go();await over(p,T);const ks=await p.$$eval('.sp',e=>e.map(x=>x.dataset.k));if(ks.length!==(s<5?17:s<19?14:s<31?16:17))err(T+' 步數 '+ks.length);
+  for(const[k,key]of ks.entries()){await p.click(`.sp[data-k="${key}"]`);await run(p,i=>w===390&&i%5===1&&!key.endsWith('-5'),T+' '+key);await over(p,T+' 完成 '+key);if(key[0]==='v'){const a=(await DB(p)).rd;if(a.length!==1||a[0].k!==key.split('-')[0])err(T+' 讀速冇入紀錄 '+JSON.stringify(a))}
     if(k===ks.length-1&&!(await p.$('.pm')))err(T+' 冇過關印');await p.click('.foot [data-k=home]');if(k<ks.length-1)await go()}
   await p.click(`.lgs [data-i="${(s-1)/6|0}"]`);await over(p,T+' 路線');if(!(await p.$(`[data-k=s${s}] .pass`)))err(T+' 主頁冇過關章');const d=await DB(p);if(Object.keys(d.les).length!==ks.length)err(T+' 記錄唔齊');if(await p.evaluate(()=>[...Object.keys(window.__ENG.WD),...Object.keys(window.__ENG.DB.sent)].some(k=>k.startsWith('x:'))))err(T+' 淨係嗰篇先啱嘅字入咗字簿');await p.context().close()});
 // 測試、溫習、成績、砌句機、句型頁
@@ -75,7 +87,7 @@ for(const[w,h]of SZ)jobs.push(async()=>{const p=await mkp(w,h);await over(p,w+' 
   if(await p.evaluate(()=>Object.values(window.__ENG.DB.sent).some(x=>x.d==='2020-01-01')))err(w+' 溫習未溫晒');
   await p.click('.foot [data-k=home]');await p.click('[data-k=stat]');await p.click('[data-a=test]');await run(p,()=>false,w+' 測試 B');await p.click('.foot [data-k=home]');await p.click('[data-k=stat]');await over(p,w+' 成績');
   d=await DB(p);if(d.tests[1].f!=='B'||d.tests[1].sc!==10||d.tests[1].rd!==6)err('測試 B '+JSON.stringify(d.tests[1]));
-  await p.click('[data-k=mach]');for(let i=0;i<7;i++){await p.click(`[data-a=mpat][data-i="${i}"]`);await over(p,w+' 砌句機 '+i)}for(let i=1;i<=34;i++){await p.click(`[data-a=stage][data-k="${i}"]`);await over(p,w+' 句型 '+i);await p.click('.back [data-a=tab]')}await p.context().close()});
+  await p.click('[data-k=mach]');for(let i=0;i<7;i++){await p.click(`[data-a=mpat][data-i="${i}"]`);await over(p,w+' 砌句機 '+i)}for(let i=1;i<=40;i++){await p.click(`[data-a=stage][data-k="${i}"]`);await over(p,w+' 句型 '+i);await p.click('.back [data-a=tab]')}await p.context().close()});
 // 書架：成個書架讀晒，每隻字撳一次；讀到一半再開；自己加嘅字入到溫習
 const tapPage=()=>{const E=window.__ENG,o=window.__over(),pg=document.querySelector('.bpg');if(o.length)return'闊過畫面 '+o;if(pg.scrollWidth>pg.clientWidth+1)return'頁闊過書';
   const ws=[...pg.querySelectorAll('.w')],out=q=>q.left<0||q.right>innerWidth+1||q.top<0||q.bottom>innerHeight+1;if(ws.length<8)return'字太少';
@@ -94,6 +106,10 @@ for(const[w,h]of SZ)jobs.push(async()=>{const p=await mkp(w,h);await p.click('na
     for(let q=0;q<3;q++){const e=await p.evaluate(tapOpt,q);if(e)err(T+' '+e);await over(p,T+' 問題');await p.click('#bnx')}
     if(!(await p.$('.stmp')))err(T+' 冇蓋印');await over(p,T+' 讀完');const r=(await DB(p)).bk[b.id];if(r.n!==1||r.ok!==2||r.p!==0)err(T+' 記錄錯 '+JSON.stringify(r));await p.click('.foot [data-a=bquit]')}
   if((await p.$$('.bc .seal')).length!==bs.length)err(w+' 書架冇讀完印');const tot=bs.reduce((n,b)=>n+b.wc,0),tx=await p.textContent('.streak');if(!tx.includes(tot.toLocaleString()))err(w+' 字數錯 '+tx+' '+tot);await over(p,w+' 書架讀晒');
+  // 計時再讀：第一次入紀錄，太快就唔計；成績頁有條線
+  for(const[k,sp]of[['b17',90],['k1',130],['b17',9e9]]){const n0=(await DB(p)).bk[k].n;await p.click(`.bc[data-k=${k}]`);await p.click('[data-a=btime]');const n=bs.find(b=>b.id===k);for(let i=0;i<n.n;i++){if(i===n.n-1)await p.evaluate(ms=>{window.__ENG.BK.t0-=ms},n.wc/sp*60000);await p.click('.foot .btn:last-child')}
+    if(!(await p.$('.slip .stmp')))err(w+' 計時冇借書卡 '+k);await over(p,w+' 計時讀完');const r=(await DB(p)).bk[k];if(sp<1e3?!(r.w>sp*.9&&r.w<=sp&&r.n===n0+1):!(r.w<=90&&r.n===n0))err(w+' 計時紀錄錯 '+sp+' '+JSON.stringify(r));await p.click('.foot [data-a=bquit]')}
+  await p.click('nav [data-k=stat]');await over(p,w+' 讀速圖');if((await p.$$('.rdc button')).length!==2||!(await p.$('.rdc path')))err(w+' 讀速圖唔齊');await p.click('.rdc button:first-of-type');if(!(await p.textContent('.rdt')).includes('風箏'))err(w+' 讀速圖撳唔到');await p.click('nav [data-k=book]');
   await p.reload();if((await p.evaluate(()=>Object.keys(window.__ENG.DB.sent).length))<20)err(w+' 加嘅字唔夠');
   for(let b=1;b<=4;b++){await p.evaluate(old,b);await p.click('nav [data-k=rev]');await over(p,w+' 字簿');await p.click('.btns [data-a=review]');await run(p,()=>false,w+' 溫自己加嘅字');await p.click('.foot [data-k=home]')}
   // 重新開始之後再加同一隻字，下次開返要仲喺度
@@ -118,4 +134,4 @@ jobs.push(async()=>{const p=await mkp(390,844,{v:1,sent:{'1-1-1':{b:3,d:'2020-01
 const[pi,pn]=(process.argv[2]||'1/1').split('/').map(Number),mine=jobs.filter((_,i)=>i%pn===pi-1);jobs.length=0;jobs.push(...mine);
 const t0=Date.now();await Promise.all(Array.from({length:pn>1?4:8},async()=>{while(jobs.length)await jobs.shift()().catch(e=>err(e.message.replace(/\x1b\[\d+m/g,'').split('\n').slice(0,9).map(x=>x.trim().slice(0,160)).join('｜')+' '+((e.stack||'').match(/play\.js:\d+:\d+/)||'')))}));
 console.log('做咗嘅題：'+Object.entries(cnt).map(([k,n])=>k+' '+n).join('、')+`（${Math.round((Date.now()-t0)/1000)} 秒）`);
-console.log(bad?bad+' 個問題':'全部行到：456 步 × 3 種畫面、48 本書逐隻字撳、測試 A／B、溫習晒所有字、續做、匯出匯入、過關規則、舊存檔');await b.close();srv.close();process.exit(bad?1:0)})();
+console.log(bad?bad+' 個問題':'全部行到：558 步 × 3 種畫面、60 本書逐隻字撳、測試 A／B、溫習晒所有字、續做、匯出匯入、過關規則、舊存檔');await b.close();srv.close();process.exit(bad?1:0)})();

@@ -965,5 +965,217 @@ Nobody answers, of course. That is not what the phone is for.=梗係冇人會答
 Since then, people in other countries have built wind phones of their own.=自此之後，其他國家都有人起咗自己嘅「風之電話」。
 We cannot always say goodbye in time.=我哋未必趕得切講再見。
 But it seems that saying it late still helps.=但遲咗講，好似都仲有用。`],
-    q: [['部電話有乜特別？', '冇駁線，用嚟同唔喺度嘅人講嘢', '打去外國免費', '係全日本最舊'], ['佐佐木最初點解裝佢？', '想繼續同病重嘅表兄傾偈', '想賺錢', '政府叫佢裝'], ['最後兩句想講乜？', '遲咗講再見，都仲有用', '要早啲打電話', '電話比信好']] }
+    q: [['部電話有乜特別？', '冇駁線，用嚟同唔喺度嘅人講嘢', '打去外國免費', '係全日本最舊'], ['佐佐木最初點解裝佢？', '想繼續同病重嘅表兄傾偈', '想賺錢', '政府叫佢裝'], ['最後兩句想講乜？', '遲咗講再見，都仲有用', '要早啲打電話', '電話比信好']] },
+
+  /* ═════ 第七版：淺 b17–b20、小島報紙 k1–k4、深 d17–d20 ═════ */
+  { id: 'b17', lv: 1, en: 'The Red Kite', zh: '紅色風箏', c: 'blue', em: 'kite', p: [`
+Lily made a red kite with her father.=Lily 同爸爸整咗隻紅色風箏。
+It was not very good. One side was bigger than the other.=整得唔係幾好，一邊大過另一邊。
+"It will never fly," said her brother.=「佢實飛唔起㗎，」哥哥話。`, `
+On Sunday, they took it to the hill.=星期日，佢哋帶佢去山坡。
+Lily ran. The kite fell. She ran again. It fell again.=Lily 跑，風箏跌；佢再跑，又跌。
+All the other kites were high in the sky.=其他風箏個個都飛到好高。`, `
+Then the wind got stronger.=跟住風大咗。
+The beautiful blue kite broke. The big yellow one fell into a tree.=隻靚藍色風箏爛咗，隻大黃色嘅跌落樹。
+One by one, they all came down.=一隻接一隻，全部跌晒落嚟。`, `
+"Try now," said her father.=「而家試吓，」爸爸話。
+Lily held the kite up and ran as fast as she could.=Lily 舉高隻風箏，盡力咁跑。
+This time, it did not fall. It went up and up.=今次冇跌，愈飛愈高。`, `
+"How?" asked her brother.=「點解嘅？」哥哥問。
+Her father smiled. "Some kites need a bad day," he said.=爸爸笑咗：「有啲風箏，就係要等個壞天氣，」佢話。`],
+    q: [['隻紅色風箏有咩問題？', '一邊大一邊細', '太重', '冇線'], ['點解最後飛得起？', '風大咗', '換咗隻新嘅', '哥哥幫手跑'], ['爸爸最後想講乜？', '有啲人遇到難關先見到好處', '壞天氣唔好出街', '買嘅風箏好啲']] },
+
+  { id: 'b18', lv: 1, en: 'The Long Queue', zh: '好長嘅隊', c: 'ochre', em: 'queue', p: [`
+There was a long queue on my street this morning.=今朝我條街有條好長嘅隊。
+I did not know what it was for, but I joined it.=我唔知排乜，但都排埋。
+When many people wait, it must be something good.=咁多人等，實係好嘢。`, `
+"What are we waiting for?" I asked the man in front of me.=「我哋等緊乜？」我問前面個男人。
+"I do not know," he said. "Maybe free bread."=「唔知喎，」佢話：「可能係免費麵包。」
+"I heard it was cheap shoes," said a woman.=「我聽講係平鞋，」一個女人話。`, `
+We waited for an hour. We talked about our children, our jobs and our bad knees.=我哋等咗一個鐘，傾仔女、傾返工、傾對膝頭痛。
+Someone shared an orange. Someone told a joke.=有人分橙俾大家食，有人講笑話。
+It was the best morning I had had for weeks.=係我幾個星期以嚟最開心嘅朝早。`, `
+At last, I got to the front.=終於，我排到最前。
+There was no shop. There was only an old man on a chair.=冇舖頭，得一個老人家坐喺張櫈度。
+"Why are you all standing here?" he asked. "I only sat down to tie my shoe."=「你哋做咩企晒喺度？」佢問：「我坐低綁鞋帶咋。」`, `
+Nobody was angry. We laughed until we could not stand.=冇人嬲，我哋笑到企唔穩。
+"Same time tomorrow?" said the man in front of me.=「聽日同一時間？」前面個男人話。
+And do you know what? We all came.=你估點？我哋個個都嚟咗。`],
+    q: [['作者點解去排隊？', '見咁多人，估係好嘢', '想買麵包', '要買鞋'], ['最前面有乜？', '一個綁鞋帶嘅老人家', '一間麵包舖', '一架巴士'], ['點解聽日又嚟？', '傾得好開心', '嗰日先有免費麵包', '老人家叫佢哋嚟']] },
+
+  { id: 'b19', lv: 1, en: 'Two Tickets', zh: '兩張飛', c: 'wine', em: 'ticket', p: [`
+Mr Ho buys two cinema tickets every Friday.=何生逢星期五都買兩張戲飛。
+He always sits in the last row, and he puts his coat on the seat next to him.=佢次次坐最尾行，將件褸放喺隔籬位。
+Nobody ever comes.=從來都冇人嚟。`, `
+Amy sells the tickets. She is nineteen, and she wants to ask, but she is too shy.=Amy 負責賣飛，十九歲。佢想問，但好怕醜。
+"He is waiting for his wife," says the boy who sells the popcorn.=「佢等緊太太，」賣爆谷嘅男仔話。
+"She died three years ago."=「佢三年前過咗身。」`, `
+One Friday, it rained hard, and only one person came to the cinema.=有個星期五落大雨，得一個人嚟睇戲。
+"Two tickets, please," said Mr Ho.=「唔該兩張飛，」何生話。
+Amy looked at the empty room behind him.=Amy 望住佢後面空晒嘅戲院。`, `
+The film started. After ten minutes, the door opened.=套戲開始咗。十分鐘之後，道門打開。
+Amy came in with two cups of tea.=Amy 拎住兩杯茶入嚟。
+"Is anyone sitting here?" she asked.=「呢度有冇人坐？」佢問。`, `
+Mr Ho looked at her for a long time. Then he picked up his coat.=何生望咗佢好耐，然後拎起件褸。
+"She always talked during the film," he said.=「佢成日睇戲嗰陣講嘢，」佢話。
+"So do I," said Amy.=「我都係，」Amy 話。`],
+    q: [['何生點解買兩張飛？', '一張係為過咗身嘅太太', '佢想坐闊啲', '買一送一'], ['落雨嗰晚 Amy 做咗乜？', '拎茶入去陪佢睇戲', '叫佢返屋企', '唔賣飛俾佢'], ['何生拎起件褸即係點？', '請佢坐低', '準備走', '覺得凍']] },
+
+  { id: 'b20', lv: 1, en: 'The Lost Glove', zh: '唔見咗隻手套', c: 'green', em: 'glove', p: [`
+Joe found a small green glove on the bus.=阿 Joe 喺巴士執到隻細細嘅綠色手套。
+It was a child's glove, and it had the letter M on it.=係細路嘅手套，上面有個 M 字。
+The weather was very cold that week.=嗰個星期天氣好凍。`, `
+He put it on top of the bus stop, so that everyone could see it.=佢將佢放喺巴士站上面，等人人都見到。
+The next day, the glove was still there.=第二日，手套仲喺度。
+But now there was a blue one next to it.=但隔籬多咗隻藍色嘅。`, `
+On Wednesday, there were five gloves and a hat.=星期三，有五隻手套同一頂帽。
+On Thursday, somebody left a warm coat with a note.=星期四，有人留低件暖笠笠嘅褸同張字條。
+"If you are cold, take one," it said.=「如果你凍，就攞一件，」上面寫。`, `
+On Friday evening, Joe saw an old man there. He had no home.=星期五夜晚，阿 Joe 見到一個冇屋企嘅老人家喺度。
+The man put on the coat and closed his eyes for a moment.=佢著上件褸，合埋眼一陣。
+Then he took off his own hat and left it for someone else.=然後佢除低自己頂帽，留俾其他人。`, `
+Did the child ever find the green glove?=個細路有冇搵返隻綠色手套？
+On Saturday, it was gone. In its place, there was a drawing of a bus and one word: Thanks.=星期六，手套唔見咗。原本嗰個位有幅巴士圖畫，同一個字：Thanks。
+The letter under it was M.=下面簽咗個 M 字。`],
+    q: [['阿 Joe 將隻手套放喺邊？', '巴士站上面', '屋企', '警局'], ['後來啲人留低咩？', '手套、帽同褸', '錢', '食物'], ['最後隻綠色手套點？', '個細路攞返咗', '俾老人家攞走', '仲喺度']] },
+
+  { id: 'k1', lv: 2, sr: 'paper', ch: 1, en: 'The Last Page', zh: '小島報紙 一：最尾一頁', c: 'navy', em: 'paper', p: [`
+The island had one shop, one school and one newspaper.=個島得一間舖、一間學校同一份報紙。
+The paper came out every Friday, and it had only four pages.=份報紙逢星期五出，得四頁。
+When Mr Yip, the old editor, hurt his back, Rita Ng came home to take over.=老編輯葉生整親條腰，Rita Ng 就返嚟接手。`, `
+Rita had worked for a big paper in the city.=Rita 之前喺城市一份大報紙做。
+"Nothing happens here," she told her mother on the phone.=「呢度乜事都冇，」佢喺電話同媽媽講。
+The first story she wrote was about a cow on the road.=佢寫嘅第一篇新聞，係講條路有隻牛。`, `
+On Thursday night, she was checking the last page when she noticed a tiny advert.=星期四夜晚，佢對最尾一頁嗰陣，留意到一段好細嘅廣告。
+"Lost: one blue boat. Please bring her home."=「尋找：藍色小船一隻。請帶佢返屋企。」
+There was no name and no phone number.=冇名，亦冇電話。`, `
+She pulled out the paper from the week before. The same advert was there.=佢攞返上星期份報紙出嚟，一樣嘅廣告喺度。
+She opened the big book from last year, and then the one from ten years ago.=佢揭開上年嗰本大簿，再揭十年前嗰本。
+It was on every last page. It had never missed a week.=每份最尾一頁都有，從來冇漏過一個星期。`, `
+"Who pays for this?" she asked the boy who carried the papers.=「呢段係邊個俾錢？」佢問送報紙嘅男仔。
+"Nobody knows," he said. "There is always an envelope under the door."=「冇人知，」佢話：「次次都係門底有個信封。」
+Rita looked at the date on the first one. It was forty-one years old.=Rita 望吓第一段廣告嘅日期：四十一年前。`],
+    q: [['Rita 點解返小島？', '老編輯整親，佢接手報紙', '佢想養牛', '佢俾人炒咗'], ['最尾一頁有乜特別？', '每星期都有同一段搵船廣告', '印錯晒', '一片空白'], ['廣告嘅錢點樣嚟？', '門底有個信封', '網上過數', '送報男仔俾']] },
+
+  { id: 'k2', lv: 2, sr: 'paper', ch: 2, en: 'One Blue Boat', zh: '小島報紙 二：藍色小船', c: 'navy', em: 'boat', p: [`
+Rita asked everyone about the blue boat.=Rita 問匀個個藍色小船嘅事。
+The teacher changed the subject. The shopkeeper suddenly had a lot of boxes to move.=老師轉咗話題，舖頭老闆突然好多箱要搬。
+They were not angry. They just looked sad.=佢哋唔係嬲，只係好唔開心咁。`, `
+At last, an old woman called Helen Au put down her cup.=最後，一位叫 Helen Au 嘅婆婆放低隻杯。
+"There was a storm," she said. "Forty-one years ago, two brothers went out to help a ship."=「嗰年打大風，」佢話：「四十一年前，兩兄弟出海去救一隻船。」
+"They saved nine people. Only one brother came back."=「佢哋救咗九個人，但得一個兄弟返到嚟。」`, `
+"And the boat?" asked Rita.=「隻船呢？」Rita 問。
+"They never found it. She was called Silver Star, and she was as blue as the sky."=「一直搵唔返。佢叫『銀星號』，藍到好似個天咁。」
+"Who was the brother who lived?"=「生還嗰個兄弟係邊個？」`, `
+Helen looked out of the window for a while.=Helen 望咗窗外一陣。
+"He could not sit still after that," she said. "He needed something to do every single week."=「嗰次之後佢坐唔定，」佢話：「佢每個星期都要有嘢做。」
+"So he started a newspaper."=「於是佢辦咗份報紙。」`, `
+Rita walked back to the office in the rain.=Rita 淋住雨行返辦公室。
+Mr Yip's old coat was still behind the door.=葉生件舊褸仲掛喺門後面。
+In the pocket, there was a pile of small envelopes.=個袋入面，有一疊細信封。`],
+    q: [['啲人聽到藍色小船有咩反應？', '唔想講，好唔開心', '好嬲', '大笑'], ['嗰年兩兄弟做咗乜？', '出海救咗九個人', '賣咗隻船', '去咗第二個國家'], ['廣告係邊個落嘅？', '葉生自己', 'Helen', '老師']] },
+
+  { id: 'k3', lv: 2, sr: 'paper', ch: 3, en: 'The Headline', zh: '小島報紙 三：頭條', c: 'navy', em: 'paper', p: [`
+Rita did not sleep that night. She wrote.=Rita 嗰晚冇瞓，佢寫嘢。
+On Friday, the island read a story about a storm, two brothers and nine strangers.=星期五，全島讀到一個故事：一場風暴、兩兄弟同九個陌生人。
+At the top, in big letters, it said: PLEASE BRING HER HOME.=最頂用大字寫住：請帶佢返屋企。`, `
+Mr Yip did not call. Rita was afraid that she had made a terrible mistake.=葉生冇打嚟。Rita 好驚自己做錯咗大事。
+But somebody took a photo of the page and shared it.=但有人影低嗰頁，放咗上網。
+By Sunday, people had read it in six countries.=去到星期日，六個國家都有人讀過。`, `
+On Monday, the phone would not stop ringing.=星期一，電話響個不停。
+One man said, "I was one of the nine. I was four years old."=有個男人話：「我係嗰九個人之一。嗰年我四歲。」
+He could hardly speak. "I never knew their names," he said.=佢幾乎講唔到嘢：「我一直唔知佢哋個名，」佢話。`, `
+Then, on Wednesday, an email came from a small port two hundred kilometres to the north.=星期三，北面二百公里外一個細港口傳嚟封電郵。
+"There is an old boat in our school garden," it said. "The children grow flowers in it."=「我哋學校花園有隻舊船，」上面寫：「啲細路喺入面種花。」
+"We painted it green, but the paint is coming off."=「我哋油咗做綠色，但啲油開始甩。」`, `
+There was a photo.=仲有張相。
+Under the green, there was a little blue.=綠色下面，露出少少藍色。
+And under the blue, you could just read four letters: STAR.=藍色下面，啱啱睇到四個字母：STAR。`],
+    q: [['Rita 嗰晚做咗乜？', '將成件事寫成頭條', '執嘢返城市', '去搵葉生'], ['打電話嚟嗰個男人係邊個？', '當年獲救嘅細路', '葉生個仔', '另一份報紙嘅記者'], ['隻船原來喺邊？', '一間學校嘅花園', '海底', '博物館']] },
+
+  { id: 'k4', lv: 2, sr: 'paper', ch: 4, en: 'Found', zh: '小島報紙 四：搵到喇', c: 'navy', em: 'boat', p: [`
+The boat came back on a Saturday, on the back of an old truck.=隻船喺一個星期六返嚟，放喺一架舊貨車後面。
+The whole island was at the pier. Nobody had told Mr Yip why.=成個島嘅人都喺碼頭，冇人同葉生講做乜。
+He came slowly, with a stick, and he was a little annoyed.=佢拎住枴杖慢慢行嚟，仲有少少唔耐煩。`, `
+Then he saw it. The children had washed off the green.=跟住佢見到隻船，啲細路已經洗走晒綠色。
+He put his hand on the wood and did not say a word.=佢將手放喺木板上面，一句嘢都冇講。
+A tall man stepped out of the crowd. "You pulled me out of the water," he said.=一個高大男人喺人群行出嚟：「係你將我由水入面拉上嚟，」佢話。`, `
+Mr Yip looked at his face for a long time.=葉生望住佢塊面，望咗好耐。
+"You were very small," he said at last, "and you would not let go of your teddy bear."=「你嗰陣好細個，」佢終於開口：「點都唔肯放開隻熊仔。」
+The man began to laugh, and then he was crying, and so was everyone else.=個男人笑咗出嚟，跟住就喊，個個都喊埋一份。`, `
+On Thursday night, Rita sat down to finish the last page.=星期四夜晚，Rita 坐低整最尾一頁。
+There was an envelope under the door, as usual.=門底有個信封，同平時一樣。
+But this time, the advert was different, and it had only one word.=但今次個廣告唔同咗，得一個字。`, `
+"Found."=「搵到喇。」
+Rita put it in the middle of the page, with a lot of white space around it.=Rita 將佢放喺頁中間，四周留咗好多空白。
+Then she called her mother. "I am going to stay for a while," she said. "Things happen here."=然後佢打俾媽媽：「我會留耐啲，」佢話：「呢度有好多事發生。」`],
+    q: [['葉生點解有少少唔耐煩？', '冇人話佢知做乜叫佢嚟', '隻船整爛咗', '落緊雨'], ['葉生記得嗰個男仔啲乜？', '唔肯放手隻熊仔', '識游水', '戴頂藍帽'], ['Rita 最後點決定？', '留喺小島', '返城市', '執咗份報紙']] },
+
+  { id: 'd17', lv: 3, en: 'The Golden Crack', zh: '金色裂痕', c: 'ochre', em: 'crack', p: [`
+What do you do when your favourite cup breaks? Most of us throw it away and buy another.=你最鍾意嘅杯爛咗會點做？大部分人會掉咗，買過隻新嘅。
+In Japan, there is an old craft that does the opposite. It is called kintsugi, which means "joining with gold".=日本有一門老手藝，做法啱啱相反，叫 kintsugi（金繼），意思係「用金駁返」。`, `
+The broken pieces are put back together with a kind of natural glue that comes from a tree.=碎片會用一種樹上面嚟嘅天然膠水黐返埋。
+It cannot be rushed. The glue needs days, sometimes weeks, to become hard, and the best results come when the air is a little wet.=呢樣嘢急唔嚟。啲膠要幾日、有時幾個星期先乾硬，空氣有少少濕，效果最好。
+Only at the end does the maker cover the line with real gold.=去到最後，師傅先喺條線上面鋪真金。`, `
+There is a famous story about how it began, although nobody can prove it.=有個好出名嘅故事講佢點樣開始，雖然冇人證實到。
+Around five hundred years ago, a Japanese ruler sent a cracked tea bowl to China to be repaired.=大約五百幾年前，一位日本統治者將一隻裂咗嘅茶碗送去中國修理。
+It came back held together by ugly pieces of metal, so he asked his own craftsmen to find a more beautiful way.=送返嚟嗰陣，係用啲難睇嘅金屬片夾住，於是佢叫自己啲工匠諗個靚啲嘅方法。`, `
+What makes kintsugi unusual is that it does not hide the damage. It shows it.=金繼唔同嘅地方，係佢唔收埋啲裂痕，反而俾你睇。
+No two cups break in the same way, so every repaired bowl is unique.=冇兩隻杯會爛得一樣，所以每隻修好嘅碗都獨一無二。
+Some people even say that it is more beautiful than it was before.=有人甚至話，修完仲靚過之前。`, `
+It is easy to see why this idea has travelled far beyond the kitchen.=唔難明白點解呢個諗法走到廚房以外咁遠。
+We all have cracks: a job that we lost, a friend who left, a year that we would rather forget.=我哋個個都有裂痕：冇咗份工、走咗嘅朋友、一年想忘記嘅日子。
+The bowl does not tell us that breaking is good. It only says that broken is not the same as finished.=隻碗唔係話爛係好事，佢只係話：爛咗，唔等於完咗。`],
+    q: [['金繼點樣對待裂痕？', '用金畫出嚟俾人睇', '遮到完全睇唔到', '換過第二塊'], ['作者點講個起源故事？', '好出名，但冇人證實到', '百分百真', '係作者自己作'], ['最後隻碗想講乜？', '爛咗唔等於完咗', '爛嘢最值錢', '要買多幾隻碗']] },
+
+  { id: 'd18', lv: 3, en: 'The Bet', zh: '賭局', c: 'green', em: 'coins', p: [`
+This story is told again in simple English. Anton Chekhov, a Russian writer, first told it in 1889.=呢個故事用淺英文重新講一次。原著係俄國作家契訶夫，1889 年寫。
+One night, at a party, a rich banker and his guests were arguing. Which is worse: to die, or to spend your whole life in prison?=有晚喺派對，一個有錢銀行家同啲客人爭論：死，同坐一世監，邊樣慘啲？`, `
+"Any life is better than none," said a young lawyer. "I would choose the prison."=「有命好過冇命，」一個後生律師話：「我會揀坐監。」
+The banker hit the table. "Two million says you could not stay in one room for five years!"=銀行家拍枱：「我賭二百萬，你喺一間房留唔到五年！」
+"I will stay for fifteen," said the lawyer. It was a stupid bet, and they both knew it.=「我留十五年，」律師話。呢場賭好蠢，兩個人都知。`, `
+So he moved into a small house in the banker's garden. He could have books, wine and music, but he could not see a human face.=於是佢搬入銀行家花園一間細屋。書、酒、音樂都有，但唔可以見到人。
+In the first year, he was lonely and played the piano day and night.=第一年，佢好孤獨，日日夜夜彈琴。
+Then the music stopped, and he began to read: languages, history, religion, science, hundreds and hundreds of books.=後來琴聲停咗，佢開始睇書：語言、歷史、宗教、科學，成幾百本。`, `
+Fifteen years went by. The banker had lost most of his fortune, and he could no longer afford to pay.=十五年過去，銀行家輸咗大半身家，已經俾唔起。
+On the last night, he took a key and went into the little house with a terrible plan.=最後一晚，佢攞住條鎖匙，帶住一個可怕嘅計劃入去細屋。
+A thin old man was asleep at the table. He was only forty. In front of him, there was a letter.=一個又瘦又老嘅人伏喺枱瞓著咗，其實佢先四十歲。佢面前有封信。`, `
+"Your books have shown me the whole world," it said, "and now I know what your money is worth. I do not want it."=「你啲書令我見到成個世界，」信入面寫：「而家我知道你啲錢值幾多。我唔要。」
+"To prove it, I shall leave five hours early and lose."=「為咗證明，我會早五個鐘走，輸咗佢。」
+The banker kissed the sleeping man on the head and went home, crying. In the morning, the room was empty.=銀行家錫咗一下瞓緊嗰個人個頭，喊住返屋企。第二朝，間房空晒。`],
+    q: [['佢哋賭乜？', '律師可唔可以喺一間房留十五年', '邊個有錢啲', '邊個識彈琴'], ['銀行家最後一晚點解入去？', '佢俾唔起錢，諗住害佢', '想同佢傾偈', '想借本書'], ['律師點解唔要錢？', '讀完書，覺得錢唔算得係乜', '佢已經好有錢', '佢驚銀行家']] },
+
+  { id: 'd19', lv: 3, en: 'Words That Do Not Travel', zh: '翻譯唔到嘅字', c: 'teal', em: 'words', p: [`
+Every language has words that refuse to travel.=每種語言都有啲唔肯出門嘅字。
+You can explain them, but you need a whole sentence, and even then something is lost on the way.=你解釋到，但要成句先講得完，而且中途總會漏咗啲嘢。
+They are my favourite souvenirs, because nobody can take them off you at the airport.=佢哋係我最鍾意嘅手信，因為喺機場冇人收得走。`, `
+Take the Japanese word "komorebi": the light that comes down through the leaves of a tree.=例如日文「木漏れ日」：由樹葉中間漏落嚟嘅光。
+English speakers have seen it all their lives, but they never gave it a name.=講英文嘅人成世人都見到，但從來冇幫佢起過名。
+Once you know the word, you start to notice it everywhere.=你一識咗呢個字，就會周圍都留意到。`, `
+Danish has "hygge", which is not a thing but a feeling: candles, thick socks, old friends and nowhere to go.=丹麥文有「hygge」，唔係一樣嘢，係一種感覺：蠟燭、厚襪、老朋友，冇地方要去。
+In a country where winter days are short and dark, it is less a luxury than a way to survive.=喺一個冬天又短又黑嘅國家，呢樣嘢與其話係奢侈，不如話係生存方法。`, `
+Portuguese speakers talk about "saudade", a deep, sweet sadness for someone or something that is gone.=講葡萄牙文嘅人會講「saudade」：對已經冇咗嘅人或者事，一種又深又甜嘅掛念。
+It is not simply missing a person. It is being glad that there was somebody to miss.=唔單止係掛住一個人，而係慶幸有過一個值得掛住嘅人。`, `
+Does this mean that we can never understand one another? I would argue the opposite.=咁係咪代表我哋永遠明白唔到對方？我會話啱啱相反。
+I had felt every one of these things before I learned the words.=未識呢啲字之前，呢啲感覺我全部都有過。
+The words were new, but the feelings were already mine; they had merely been waiting for a name.=啲字係新嘅，但啲感覺早就係我嘅，佢哋只不過等緊一個名。`],
+    q: [['komorebi 係指乜？', '由樹葉漏落嚟嘅光', '一種樹', '夏天嘅風'], ['hygge 係點樣嘅感覺？', '同老朋友暖暖哋咁坐低', '一個人好悶', '趕時間'], ['作者最後想講乜？', '字唔同，但感覺人人都有', '外語好難學', '唔好翻譯']] },
+
+  { id: 'd20', lv: 3, en: 'Happy Accidents', zh: '好彩整錯咗', c: 'red', em: 'spark', p: [`
+In 1968, an American scientist called Spencer Silver was trying to make a very strong glue.=1968 年，美國科學家 Spencer Silver 想整一種好強力嘅膠水。
+What he got was the opposite: a glue so weak that you could pull it off with one finger.=點知整咗相反嘅嘢：弱到一隻手指就撕得開。
+Nobody at his company could think of a use for it, but he did not throw it away.=公司冇人諗到有乜用，但佢冇掉。`, `
+Six years later, a colleague, Art Fry, was having trouble in church.=六年後，同事 Art Fry 喺教會遇到個煩惱。
+The small pieces of paper in his song book kept falling out.=佢夾喺歌書入面嘅紙仔成日跌出嚟。
+Then he remembered the weak glue. In 1980, the little yellow notes went on sale all over America.=佢記起嗰種弱膠水。1980 年，黃色便利貼喺全美國開售。`, `
+Another happy accident had happened in 1945.=1945 年仲有另一次好彩嘅意外。
+An engineer called Percy Spencer was standing next to a machine that was made for radar when he noticed that the chocolate in his pocket had melted.=工程師 Percy Spencer 企喺一部雷達用嘅機器隔籬，發現袋入面嘅朱古力溶咗。
+Others might have been annoyed about their trousers. He sent someone out for popcorn.=換轉第二個人，可能只會嬲條褲污糟咗，佢就叫人去買爆谷。`, `
+The popcorn jumped all over the room. The next day, he tried an egg, which blew up in somebody's face.=啲爆谷彈到周圍都係。第二日佢試隻蛋，爆到人一面都係。
+That was the beginning of the microwave oven.=微波爐就係咁樣開始。
+The first ones were as tall as a man, and they weighed more than three hundred kilos.=最早嗰啲同人一樣高，重過三百公斤。`, `
+Were these men simply lucky? Not entirely.=佢哋純粹好彩？又唔係完全係。
+Plenty of people had stood next to that machine, and plenty of glue had failed.=企過喺嗰部機隔籬嘅人好多，整失敗嘅膠水亦好多。
+The difference is that when something went wrong, they did not only ask "How do I fix this?" They also asked "What is this good for?"=分別在於，出咗錯嗰陣，佢哋唔止問「點樣整返好？」，仲會問「咁呢樣嘢有乜用？」`],
+    q: [['Silver 本來想整乜？', '好強力嘅膠水', '黃色紙仔', '歌書'], ['Percy Spencer 點樣發現微波嘅用途？', '袋入面嘅朱古力溶咗', '隻蛋爆咗', '人哋話佢知'], ['作者覺得佢哋同人哋有乜唔同？', '出錯會問「有乜用」', '特別好彩', '讀書多']] }
 ];

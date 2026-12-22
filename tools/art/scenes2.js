@@ -83,3 +83,4 @@ module.exports=S;Object.assign(S,require('./scenes3.js')({cone,g,r,R,rr,many,F,s
 Object.assign(S,require('./scenes4.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));
 Object.assign(S,require('./scenes5.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));
 Object.assign(S,require('./scenes6.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));
+Object.assign(S,require('./scenes7.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));

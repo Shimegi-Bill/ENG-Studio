@@ -4,7 +4,7 @@ import glob,re,subprocess,os,sys
 from fontTools.ttLib import TTFont
 from fontTools.merge import Merger
 from fontTools import subset
-R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../');txt=''.join(open(R+f,encoding='utf8').read() for f in('index.html','data.js','route.js','route2.js','route3.js','route4.js','route5.js','books.js','dict.js'))
+R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../');txt=''.join(open(R+f,encoding='utf8').read() for f in('index.html','data.js','route.js','route2.js','route3.js','route4.js','route5.js','route6.js','books.js','dict.js'))
 need={c for c in txt if '\u2e80'<=c<='\uffef' or ord(c)>0x20000}|set('・，。？！：；「」（）、…—')
 base='npm/node_modules/@fontsource/lxgw-wenkai-tc/files/';got=set();parts=[];os.makedirs('kai',exist_ok=True)
 for f in sorted(glob.glob(base+'*-700-normal.woff2')):
