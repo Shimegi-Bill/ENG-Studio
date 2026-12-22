@@ -805,6 +805,174 @@ window.ENG_DATA = {
           ['It~（件事）|has been decided~已經決定咗|that the park will stay open~個公園會繼續開', 'SVN', '已經決定公園繼續開放。', '1:has decided,has been decide', 'It has decided that the park will stay open.', '官方口吻：it has been decided that。', 'tree check']
         ] }
       ]
+    },
+    {
+      name: '短答', shape: 'SV', plus: 1, idea: '傾偈成日慳字：so do I（我都係）、me neither（我都唔）、I hope not（希望唔係）。睇到短短一句，就望返上一句，補返慳咗嗰嚿。',
+      ex: 0,
+      cmp: [['I like tea, and so she does.', 'I like tea, and so does she.', '「佢都係」：so 之後要倒轉，does 行先。'], ['You are coming, are not you?', "You are coming, aren't you?", '句尾反問要縮寫：aren\'t you。']],
+      lessons: [
+        { name: '我都係', s: [
+          ['Ken~阿 Ken|likes~鍾意|tea,~茶|and so do I~我都係', 'SVOM', '阿 Ken 鍾意茶，我都係。', '3:and so I do,and so am I', 'Ken likes tea, and so I do.', 'so 之後要倒轉：do I。', 'man cup'],
+          ['I~我|do not eat~唔食|meat,~肉|and neither does she~佢都唔食', 'SVOM', '我唔食肉，佢都唔食。', '3:and neither she does,and so does she', 'I do not eat meat, and neither she does.', '「都唔」用 neither，之後倒轉：does she。', 'steak cross'],
+          ['We~我哋|are~係|tired,~攰|and so are the kids~班細路都係', 'SVCM', '我哋好攰，班細路都係。', '3:and so do the kids,and so the kids are', 'We are tired, and so do the kids.', '前面用 are，後面都用 are。', 'people zzz'],
+          ['I~我|think so~覺得係|too~都', 'SVM', '我都覺得係。', '1:think yes,am think so', 'I think yes too.', '「我覺得係」：I think so。', 'man speech'],
+          ['I~我|hope~希望|not~唔係', 'SVM', '希望唔係啦。', "2:no,don't", "I don't hope so.", '「希望唔係」：I hope not，not 放最尾。', 'man cross']
+        ] },
+        { name: '係咪呀？', s: [
+          ["You~你|are coming,~會嚟|aren't you~係咪", 'SVM', '你會嚟㗎，係咪？', "2:isn't it,don't you", "You are coming, isn't it?", "前面係 are，反問就用 aren't you。", 'woman question'],
+          ["It~今日|is~係|cold,~凍|isn't it~係咪", 'SVCM', '今日好凍，係咪？', "3:doesn't it,is not", "It is cold, doesn't it?", "前面係 is，反問就用 isn't it。", 'snow question'],
+          ["She~佢|knows~識|the way,~條路|doesn't she~係咪", 'SVOM', '佢識路㗎，係咪？', "3:isn't she,don't she", "She knows the way, isn't she?", "前面係普通動詞，反問用 doesn't。", 'woman map'],
+          ["You~你|don't eat~唔食|nuts,~果仁|do you~係咪", 'SVOM', '你唔食果仁㗎，係咪？', "3:don't you,are you", "You don't eat nuts, don't you?", "前面有 not，後面就冇 not。", 'bowl question'],
+          ["Let's~我哋不如|meet~見|at six,~六點|shall we~好唔好", 'SVMM', '我哋六點見，好唔好？', "3:do we,will us", "Let's meet at six, do we?", "Let's 後面嘅反問：shall we。", 'clock people']
+        ] },
+        { name: '慳返一截', s: [
+          ['I~我|will come~會嚟|if I can~如果得嘅話', 'SVM', '得嘅話我就嚟。', '2:if I can to,if can I', 'I will come if I can to.', 'can 後面慳咗 come，唔使加 to。', 'man door'],
+          ['You~你|can leave now~而家可以走|if you want to~如果你想', 'SVM', '你想走，而家走得。', '2:if you want go,if want you to', 'You can leave now if you want go.', '慳咗 leave，但 want 後面嘅 to 要留低。', 'door arrow'],
+          ["Ken~阿 Ken|said~話|he would call,~佢會打嚟|but he didn't~但係冇", 'SVNM', '阿 Ken 話會打嚟，但係冇。', "3:but he not,but he didn't called", 'Ken said he would call, but he not.', "慳咗 call，但 didn't 要留低。", 'man phone'],
+          ["Some people~有啲人|agree,~同意|and others don't~有啲唔同意", 'SVM', '有人同意，有人唔同意。', "2:and others not,and other don't", 'Some people agree, and others not.', "慳咗 agree，留返 don't。", 'people question'],
+          ['Sounds good~聽落唔錯|to me~對我嚟講|too~都', 'VMM', '我都覺得唔錯。', '0:Sound good,Sounds well', 'Sound good to me too.', '慳咗 It，但 sounds 嘅 s 要留低。', 'smile speech']
+        ] }
+      ]
+    },
+    {
+      name: '問得轉彎', shape: 'VSVN', plus: 1, idea: '客氣問嘢會包多一層：Do you know …、Could you tell me …、I wonder …。入面嗰嚿唔使倒轉，用返平時次序。',
+      ex: 0,
+      cmp: [['Do you know where is the toilet?', 'Do you know where the toilet is?', '入面嗰嚿唔使倒轉：the toilet is。'], ['I wonder what does she do.', 'I wonder what she does.', '入面唔使 does，she does 就得。']],
+      lessons: [
+        { name: '請問', s: [
+          ['Do~（問）|you~你|know~知唔知|where the toilet is~廁所喺邊', 'VSVN', '你知唔知廁所喺邊？', '3:where is the toilet,the toilet is where', 'Do you know where is the toilet?', '入面唔使倒轉：the toilet is。', 'toilet question'],
+          ['Could~可唔可以|you~你|tell~話|me~俾我知|what time it opens~佢幾點開', 'VSVIN', '可唔可以話我知幾點開門？', '4:what time does it open,what time opens it', 'Could you tell me what time does it open?', '入面唔使 does：it opens。', 'clock door'],
+          ['Can~可唔可以|you~你|show~教|me~我|how this works~呢樣嘢點用', 'VSVIN', '可唔可以教我呢樣嘢點用？', '4:how does this work,how works this', 'Can you show me how does this work?', '入面唔使 does：this works。', 'phone question'],
+          ['Do~（問）|you~你|mind~介唔介意|if I sit here~我坐呢度', 'VSVN', '介唔介意我坐呢度？', '3:if sit I here,if do I sit here', 'Do you mind if do I sit here?', 'if 後面照平時次序：I sit。', 'chair question'],
+          ['May~可唔可以|I~我|ask~問|how old you are~你幾多歲', 'VSVN', '可唔可以問你幾多歲？', '3:how old are you,how are you old', 'May I ask how old are you?', '入面唔使倒轉：you are。', 'calendar question']
+        ] },
+        { name: '我想知', s: [
+          ['I~我|wonder~好想知|why she left~佢點解走', 'SVN', '唔知佢點解走咗呢。', '2:why did she leave,why left she', 'I wonder why did she leave.', '入面唔使 did：she left。', 'woman door'],
+          ['I~我|would like to know~想知道|how much it costs~幾多錢', 'SVN', '我想知要幾多錢。', '2:how much does it cost,how much costs it', 'I would like to know how much does it cost.', '入面唔使 does：it costs。', 'money question'],
+          ['I~我|am~係|not sure~唔肯定|whether he is coming~佢會唔會嚟', 'SVCN', '我唔肯定佢會唔會嚟。', '3:whether is he coming,whether does he come', 'I am not sure whether is he coming.', 'whether 後面照平時次序：he is。', 'man question'],
+          ['Let~等|me~我|check~睇吓|if we have your size~有冇你嘅尺碼', 'VOVN', '等我睇吓有冇你嘅尺碼。', '3:do we have your size,if have we your size', 'Let me check do we have your size.', '用 if 帶住：if we have。', 'shoe check'],
+          ['Nobody~冇人|knows~知|who sent the letter~邊個寄封信', 'SVN', '冇人知封信係邊個寄。', '2:who did send the letter,who the letter sent', 'Nobody knows who did send the letter.', 'who 自己做主角，唔使 did。', 'letter question']
+        ] },
+        { name: '佢問我', s: [
+          ['She~佢|asked~問|me~我|where I worked~我喺邊返工', 'SVIN', '佢問我喺邊返工。', '3:where did I work,where worked I', 'She asked me where did I work.', '轉述問題，唔使 did：I worked。', 'woman building'],
+          ['They~佢哋|asked~問|me~我|if I could start on Monday~星期一返唔返到工', 'SVIN', '佢哋問我星期一可唔可以開始返工。', '3:could I start on Monday,if could I start on Monday', 'They asked me could I start on Monday.', '「係咪、得唔得」用 if 帶住。', 'people calendar'],
+          ['He~佢|wanted to know~想知|how I got there~我點樣去到', 'SVN', '佢想知我點樣去到。', '2:how did I get there,how got I there', 'He wanted to know how did I get there.', '入面唔使 did：I got。', 'man map'],
+          ['The boss~老細|asked~問|us~我哋|what had happened~發生咗咩事', 'SVIN', '老細問我哋發生咗咩事。', '3:what had happen,what did happened', 'The boss asked us what had happen.', 'had 後面用過去分詞：happened。', 'boss question'],
+          ['I~我|asked~問|the driver~司機|which bus to take~搭邊架巴士', 'SVIN', '我問司機應該搭邊架巴士。', '3:which bus take,to take which bus', 'I asked the driver which bus take.', '「搭邊架」：which bus to take，to 唔好漏。', 'bus question']
+        ] }
+      ]
+    },
+    {
+      name: '一對一對', shape: 'SVO', plus: 1, idea: 'both … and、either … or、neither … nor、so … that 係孖公仔。見到頭一個，就等第二個出現，中間兩嚿係一對。',
+      ex: 0,
+      cmp: [['Both the bus or the train go there.', 'Both the bus and the train go there.', 'both 嘅孖公仔係 and。'], ['Neither the phone or the charger works.', 'Neither the phone nor the charger works.', 'neither 嘅孖公仔係 nor。']],
+      lessons: [
+        { name: '兩樣定一樣', s: [
+          ['The form~張表|needs~要|both your name and your signature~你個名同簽名', 'SVO', '張表要你個名同埋簽名。', '2:both your name or your signature,both of your name and signature', 'The form needs both your name or your signature.', '兩樣都要：both … and。', 'list pen'],
+          ['You~你|can pay~可以俾|either by card or in cash~碌卡或者現金', 'SVM', '你可以碌卡或者俾現金。', '2:either by card and in cash,either by card nor in cash', 'You can pay either by card and in cash.', '兩樣揀一：either … or。', 'card money'],
+          ['Neither the phone nor the charger~電話同充電器都唔|works~用得|any more~再', 'SVM', '部電話同充電器都用唔到喇。', '0:Neither the phone or the charger,Either the phone nor the charger', 'Neither the phone or the charger works any more.', '兩樣都唔：neither … nor。', 'phone cross'],
+          ['Either you or your partner~你或者你另一半|must sign~一定要簽|here~喺度', 'SVA', '你或者你另一半，一定要有一個喺度簽名。', '0:Either you and your partner,Both you or your partner', 'Either you and your partner must sign here.', 'either 嘅孖公仔係 or。', 'people pen'],
+          ['She~佢|speaks~講|neither French nor German~法文德文都唔', 'SVO', '佢法文同德文都唔識講。', '2:neither French or German,not French nor German', 'She speaks neither French or German.', 'neither 嘅孖公仔係 nor。', 'woman speech']
+        ] },
+        { name: '無論點都', s: [
+          ['We~我哋|will go,~會去|whether it rains or not~無論落唔落雨', 'SVM', '無論落唔落雨，我哋都會去。', '2:whether rains or not,whether it rains or no', 'We will go, whether it rains or no.', '「落唔落雨」：whether it rains or not。', 'rain bus'],
+          ['I~我|do not know~唔知|whether to laugh or cry~笑好定喊好', 'SVN', '我唔知笑好定喊好。', '2:whether laugh or cry,whether to laugh and cry', 'I do not know whether laugh or cry.', '「好定」：whether to … or …。', 'smile sad'],
+          ['No matter what you choose,~無論你揀乜|the price~個價|is~係|the same~一樣', 'MSVC', '無論你揀邊樣，價錢都一樣。', '0:No matter what do you choose;,No matter you choose what;', 'No matter what do you choose, the price is the same.', 'what 後面照平時次序：you choose。', 'money check'],
+          ['However hard I try,~無論我幾努力|I~我|cannot open~打唔開|the file~個檔案', 'MSVO', '無論我點試，都打唔開個檔案。', '0:However I try hard;,However hard try I;', 'However I try hard, I cannot open the file.', '「幾咁努力都」：however hard 黐埋先。', 'list cross'],
+          ['Whoever finds it~邊個搵到|can keep~可以留低|the money~啲錢', 'SVO', '邊個搵到，啲錢就係佢嘅。', '0:Who finds it ever,Whoever find it', 'Whoever find it can keep the money.', 'whoever 當一個人：finds 有 s。', 'lens money']
+        ] },
+        { name: '咁…搞到', s: [
+          ['The bag~個袋|was~係|so heavy~咁重|that I dropped it~搞到我跌咗佢', 'SVCM', '個袋重到我跌咗佢。', '3:so I dropped it that,that I drop it was', 'The bag was so heavy so I dropped it.', '「咁…搞到」：so … that。', 'bag man'],
+          ['It~今日|was~係|such a hot day~咁熱嘅一日|that the shop closed early~搞到舖頭早閂', 'SVCM', '嗰日熱到舖頭都早咗閂門。', '2:so a hot day,such hot a day', 'It was so a hot day that the shop closed early.', '後面有件嘢（a hot day）就用 such。', 'sun shop'],
+          ['The more~愈多|you~你|read,~睇|the easier it gets~就愈易', 'MSVM', '你睇得愈多，就愈容易。', '3:the more easy it gets,the easier gets it', 'The more you read, the more easy it gets.', '愈…愈：the more …, the easier …。', 'book check'],
+          ['It~件事|is~係|not as hard as it looks~冇睇落咁難', 'SVC', '冇睇落咁難。', '2:not as harder as it looks,not hard as it looks', 'It is not as harder as it looks.', 'as … as 中間用原本嗰個字：hard。', 'pen smile'],
+          ['This room~呢間房|is~係|big enough~夠大|for four people~俾四個人', 'SVCM', '呢間房夠四個人住。', '2:enough big,enough bigger', 'This room is enough big for four people.', 'enough 跟喺 big 後面。', 'bed people']
+        ] }
+      ]
+    },
+    {
+      name: '補返一句', shape: 'SDVC', plus: 1, idea: '兩個逗號中間嘅 which、who、where 係幫前面補資料。趕時間可以先跳過，睇完主句再返轉頭。',
+      ex: 0,
+      cmp: [['The park, that is 100 years old, is free.', 'The park, which is 100 years old, is free.', '逗號後面補充用 which，唔用 that。'], ['We helped a man who his car had stopped.', 'We helped a man whose car had stopped.', '「佢嘅」：whose。']],
+      lessons: [
+        { name: '補喺中間', s: [
+          ['The forest,~個森林|which is 500 years old,~有五百年歷史|is~係|in danger~有危險', 'SDVC', '個有五百年歷史嘅森林，而家有危險。', '1:that is 500 years old;,which it is 500 years old;', 'The forest, that is 500 years old, is in danger.', '逗號後面用 which，唔用 that。', 'tree fire'],
+          ['My neighbour,~我鄰居|who is 80,~佢八十歲|swims~游水|every day~日日', 'SDVM', '我個八十歲嘅鄰居日日游水。', '1:which is 80;,who he is 80;', 'My neighbour, which is 80, swims every day.', '人用 who，嘢用 which。', 'man wave'],
+          ['Two birds,~兩隻雀|both of which were hurt,~兩隻都受咗傷|were taken~俾人送|to the centre~去中心', 'SDVA', '兩隻受咗傷嘅雀俾人送咗去中心。', '1:both of them were hurt;,both which were hurt;', 'Two birds, both which were hurt, were taken to the centre.', '「兩隻都」：both of which。', 'heart box'],
+          ['It~（天）|rained~落雨|all week,~成個星期|which was good for the farm~對農場好好', 'SVMD', '落足成個星期雨，對農場好好。', '3:that was good for the farm,which it was good for the farm', 'It rained all week, that was good for the farm.', 'which 可以指返前面成件事。', 'rain leaf'],
+          ['We~我哋|visited~去咗|Iceland,~冰島|where the sun hardly sets in June~嗰度六月幾乎冇日落', 'SVOD', '我哋去咗冰島，嗰度六月幾乎冇日落。', '3:which the sun hardly sets in June,where hardly sets the sun in June', 'We visited Iceland, which the sun hardly sets in June.', '補充一個地方，用 where。', 'sun map']
+        ] },
+        { name: '邊度、幾時、邊個嘅', s: [
+          ['This~呢度|is~係|the beach~個沙灘|where turtles lay eggs~海龜生蛋嗰個', 'SVCD', '呢度係海龜生蛋嘅沙灘。', '3:which turtles lay eggs,where do turtles lay eggs', 'This is the beach which turtles lay eggs.', '喺嗰度做嘢，用 where。', 'wave fish'],
+          ['I~我|remember~記得|the day~嗰日|when it snowed~落雪嗰日', 'SVOD', '我記得落雪嗰日。', '3:when did it snow,which it snowed', 'I remember the day which it snowed.', '講時間用 when。', 'snow calendar'],
+          ['We~我哋|helped~幫咗|a man~一個人|whose car had stopped~佢架車死咗火', 'SVOD', '我哋幫咗個架車死咗火嘅人。', '3:who his car had stopped,who car had stopped', 'We helped a man who his car had stopped.', '「佢嘅」：whose，後面直接跟 car。', 'man car'],
+          ['That~呢個|is~係|the reason~原因|why bees are important~點解蜜蜂重要', 'SVCD', '呢個就係蜜蜂咁重要嘅原因。', '3:why are bees important,because bees are important', 'That is the reason why are bees important.', 'why 後面照平時次序：bees are。', 'leaf heart'],
+          ['The bird~隻雀|that built this nest~起呢個巢嗰隻|has flown~飛走咗|away~離開', 'SDVA', '起呢個巢嗰隻雀飛走咗喇。', '1:that it built this nest,what built this nest', 'The bird that it built this nest has flown away.', 'that 已經係隻雀，唔使加 it。', 'tree home']
+        ] },
+        { name: '縮短咗嘅補充', s: [
+          ['The animals~啲動物|living in this lake~住喺呢個湖嘅|need~需要|clean water~乾淨嘅水', 'SDVO', '住喺呢個湖嘅動物需要乾淨嘅水。', '1:live in this lake,are living in this lake', 'The animals live in this lake need clean water.', '縮短咗 that live，用 living。', 'fish drop'],
+          ['The plastic~啲膠|found on the beach~喺沙灘搵到嘅|came~嚟自|from ships~啲船', 'SDVA', '喺沙灘搵到嘅膠，係由船嚟嘅。', '1:finding on the beach,was found on the beach', 'The plastic finding on the beach came from ships.', '膠係「俾人搵到」：found。', 'bag wave'],
+          ['People~啲人|worried about the storm~擔心場風暴嘅|stayed~留|at home~喺屋企', 'SDVA', '擔心場風暴嘅人留咗喺屋企。', '1:are worried about the storm,worry about the storm', 'People are worried about the storm stayed at home.', '一句得一個主要動詞：stayed。', 'rain home'],
+          ['Anyone~任何人|with old clothes~有舊衫嘅|can bring~可以帶|them~佢哋|here~嚟呢度', 'SDVOA', '有舊衫嘅人都可以帶嚟呢度。', '1:has old clothes,who with old clothes', 'Anyone has old clothes can bring them here.', '「有…嘅」：with。', 'shirt box'],
+          ['The first person~第一個人|to reach the top~去到山頂嘅|was~係|a woman~一個女人', 'SDVC', '第一個去到山頂嘅係個女人。', '1:reached the top,for reach the top', 'The first person reached the top was a woman.', '「第一個…嘅」：the first … to。', 'woman flag']
+        ] }
+      ]
+    },
+    {
+      name: '做唔做到', shape: 'SVO', plus: 1, idea: 'tend to（通常會）、be about to（就嚟）、manage to（搞得掂）、fail to（做唔到）企喺動詞前面。睇清楚佢，先知件事到底有冇發生。',
+      ex: 0,
+      cmp: [['The robot failed find the door.', 'The robot failed to find the door.', 'fail 後面要有 to。'], ['I am about leave.', 'I am about to leave.', '就嚟：be about to。']],
+      lessons: [
+        { name: '通常、就嚟', s: [
+          ['Old phones~舊電話|tend to get~通常會變|hot~熱', 'SVC', '舊電話通常會變熱。', '1:tend get,are tend to get', 'Old phones are tend to get hot.', 'tend 自己係動詞，唔使加 are。', 'phone fire'],
+          ['The meeting~個會|is about to start~就嚟開始|in room two~喺二號房', 'SVA', '個會就嚟喺二號房開始。', '1:is about start,is about to starting', 'The meeting is about start in room two.', '就嚟：is about to ＋動詞。', 'clock door'],
+          ['Prices~價錢|are bound to fall~一定會跌|soon~好快', 'SVM', '價錢好快一定會跌。', '1:are bound fall,bound to falling', 'Prices are bound fall soon.', '一定會：be bound to。', 'money arrow'],
+          ['This app~呢個 app|is meant to save~係為咗慳|time~時間', 'SVO', '呢個 app 係為咗慳時間。', '1:is mean to save,means to saving', 'This app is mean to save time.', '原意係：is meant to。', 'phone clock'],
+          ['You~你|should avoid charging~應該避免差電|it~佢|all night~成晚', 'SVOM', '你應該避免成晚差住電。', '1:should avoid to charge,should avoid charge', 'You should avoid to charge it all night.', 'avoid 後面跟 ing：charging。', 'moon phone']
+        ] },
+        { name: '搞掂定失敗', s: [
+          ['We~我哋|managed to fix~搞掂整好|the robot~個機械人', 'SVO', '我哋搞掂咗，整好個機械人。', '1:managed fix,managed to fixed', 'We managed fix the robot.', '搞掂：manage to，後面用原形。', 'people check'],
+          ['The update~個更新|failed to load~載入唔到|twice~兩次', 'SVM', '個更新兩次都載入唔到。', '1:failed load,failed to loading', 'The update failed load twice.', '做唔到：fail to。', 'phone cross'],
+          ['He~佢|pretended to understand~扮明|the question~條問題', 'SVO', '佢扮明條問題。', '1:pretended understand,pretended to understanding', 'He pretended understand the question.', '扮：pretend to。', 'man question'],
+          ['I~我|cannot afford to buy~買唔起|a new car~一架新車', 'SVO', '我買唔起新車。', '1:cannot afford buy,am not afford to buy', 'I cannot afford buy a new car.', '負擔唔起：cannot afford to。', 'car money'],
+          ['She~佢|happened to see~啱啱好見到|the message~個訊息', 'SVO', '佢啱啱好見到個訊息。', '1:happened see,was happened to see', 'She was happened to see the message.', '啱啱好：happen to，唔使加 was。', 'woman mail']
+        ] },
+        { name: '最後點', s: [
+          ['It~原來|turned out to be~結果係|a mistake~一個錯誤', 'SVC', '原來係一場誤會。', '1:turned out be,was turned out to be', 'It turned out be a mistake.', '結果係：turn out to be。', 'question cross'],
+          ['We~我哋|ended up walking~最後要行路|home~返屋企', 'SVA', '我哋最後要行路返屋企。', '1:ended up to walk,ended up walk', 'We ended up to walk home.', '最後變成：end up ＋ ing。', 'shoe home'],
+          ['The company~間公司|went on to sell~之後仲賣咗|a million cars~一百萬架車', 'SVO', '間公司之後仲賣咗一百萬架車。', '1:went on sell,goes on to sold', 'The company went on sell a million cars.', '之後仲：go on to。', 'car graph'],
+          ['I~我|could not help laughing~忍唔住笑|at the joke~嗰個笑話', 'SVM', '聽到個笑話，我忍唔住笑。', '1:could not help laugh,could not help to laughing', 'I could not help laugh at the joke.', '忍唔住：cannot help ＋ ing。', 'smile speech'],
+          ['We~我哋|have got used to working~已經慣咗做嘢|with robots~同機械人', 'SVM', '我哋已經慣咗同機械人做嘢。', '1:have got used to work,have got use to working', 'We have got used to work with robots.', '慣咗：get used to ＋ ing。', 'people plus']
+        ] }
+      ]
+    },
+    {
+      name: '倒轉講', shape: 'MVSV', plus: 1, idea: '演講同故事想講得有力，會將 never、only then、not until 搬去最前，跟住好似問嘢咁倒轉。唔係問你嘢，係加重語氣。',
+      ex: 0,
+      cmp: [['Never I have seen such a sky.', 'Never have I seen such a sky.', 'never 行先，後面就倒轉：have I。'], ['Only then he opened the door.', 'Only then did he open the door.', '冇 have、is 嘅時候，借 did 嚟倒轉。']],
+      lessons: [
+        { name: '從來未、好少', s: [
+          ['Never~從未|have~（有）|I~我|seen~見過|such a kind face~咁慈祥嘅面', 'MVSVO', '我從未見過咁慈祥嘅面。', '1:did,am', 'Never I have seen such a kind face.', 'never 行先，就要倒轉：have I。', 'smile heart'],
+          ['Rarely~好少|does~（會）|he~佢|smile~笑', 'MVSV', '佢好少笑。', '3:smiles,smiled', 'Rarely does he smiles.', '有 does 幫手，smile 唔使加 s。', 'man sad'],
+          ['Little~一啲都冇|did~（有）|she~佢|know~知道|what was coming~將會發生咩事', 'MVSVN', '佢完全唔知將會發生咩事。', '3:knew,knows', 'Little did she knew what was coming.', '有 did 幫手，後面用原形：know。', 'woman question'],
+          ['Never again~以後都唔會|will~會|we~我哋|forget~唔記得|this night~呢晚', 'MVSVO', '我哋以後都唔會忘記呢晚。', '1:do,are', 'Never again we will forget this night.', 'never again 行先，要倒轉：will we。', 'moon heart'],
+          ['Nowhere~冇一個地方|is~係|the sea~個海|so blue~咁藍', 'MVSC', '冇一個地方嘅海有咁藍。', '1:are,does', 'Nowhere the sea is so blue.', 'nowhere 行先，要倒轉：is the sea。', 'wave star']
+        ] },
+        { name: '嗰陣先、唔止', s: [
+          ['Only then~嗰陣先|did~（有）|he~佢|open~打開|the letter~封信', 'MVSVO', '嗰陣佢先打開封信。', '3:opened,opens', 'Only then he opened the letter.', 'only then 行先，要倒轉：did he open。', 'man letter'],
+          ['Not until midnight~直到半夜先|did~（有）|the music~啲音樂|stop~停', 'MVSV', '直到半夜，啲音樂先停。', '3:stopped,stops', 'Not until midnight did the music stopped.', '有 did 幫手，後面用原形：stop。', 'moon sound'],
+          ['Not only~唔止|did~（有）|they~佢哋|sing,~唱歌|but they danced~佢哋仲跳舞', 'MVSVN', '佢哋唔止唱歌，仲跳舞。', '1:do,were', 'Not only they sang, but they danced.', 'not only 行先，要倒轉：did they。', 'people mic'],
+          ['No sooner~啱啱一|had~（已經）|I~我|sat down~坐低|than the phone rang~電話就響', 'MVSVN', '我一坐低，電話就響。', '4:when the phone rang,then the phone rang', 'No sooner had I sat down when the phone rang.', 'no sooner 嘅孖公仔係 than。', 'chair phone'],
+          ['On no account~無論如何都唔好|should~應該|you~你|open~打開|this box~呢個盒', 'MVSVO', '你無論如何都唔好打開呢個盒。', '1:are,have', 'On no account you should open this box.', 'on no account 行先，要倒轉：should you。', 'box cross']
+        ] },
+        { name: '講故事嘅次序', s: [
+          ['On the hill~山上|stood~企住|a small white house~一間細白屋', 'AVS', '山上有一間細細嘅白屋。', '1:standing,was stand', 'On the hill was stand a small white house.', '地方行先，動詞直接跟：stood。', 'home tree'],
+          ['Down~落|came~嚟|the rain~場雨', 'MVS', '場雨嘩一聲落嚟。', '1:come,did come', 'Down did come the rain.', '講故事將 down 放最前，直接跟 came。', 'rain drop'],
+          ['Had I known,~如果我當初知道|I~我|would have stayed~就會留低', 'MSV', '如果我當初知道，就會留低。', '0:Have I known;,If had I known;', 'If had I known, I would have stayed.', 'Had I known ＝ If I had known，慳咗 if。', 'man door'],
+          ['So loud~咁大聲|was~係|the cheer~啲歡呼聲|that the windows shook~搞到啲窗都震', 'CVSM', '啲歡呼聲大到啲窗都震。', '3:so the windows shook,that the windows shaked', 'So loud was the cheer so the windows shook.', 'so … that 一對，搬咗 so loud 去最前。', 'people window'],
+          ['Here~呢度|lies~瞓住|a man~一個人|who never gave up~從來冇放棄', 'AVSD', '呢度長眠嘅，係一個從來冇放棄過嘅人。', '3:who never give up,who gave never up', 'Here lies a man who never give up.', '講以前嘅事：gave up。', 'flag heart']
+        ] }
+      ]
     }
   ],
 

@@ -1,4 +1,4 @@
-/* ENG Studio 書架：36 本讀物（全部原創）。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：48 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -731,5 +731,239 @@ In spring, the light on Station Road was changed from seven seconds to twelve.=�
 Later, forty other crossings were changed as well.=後來，另外四十個過路處都改埋。
 There is no sign with her name on it.=嗰度冇牌寫住佢個名。
 But if you go there at eight in the morning, you may see an old lady with a loaf of bread, walking slowly on purpose.=但如果你朝早八點去，可能會見到個婆婆拎住個麵包，特登慢慢行。`],
-    q: [['余太點樣說服議會？', '用數字，再叫佢哋自己試', '喺議會大嗌', '搵記者幫手'], ['「啲規定唔識我」係乜意思？', '規定冇諗過行得慢嘅人', '佢唔識睇規定', '個職員唔識佢'], ['最後佢點解特登慢慢行？', '享受自己爭取返嚟嘅時間', '佢隻腳痛', '等緊朋友']] }
+    q: [['余太點樣說服議會？', '用數字，再叫佢哋自己試', '喺議會大嗌', '搵記者幫手'], ['「啲規定唔識我」係乜意思？', '規定冇諗過行得慢嘅人', '佢唔識睇規定', '個職員唔識佢'], ['最後佢點解特登慢慢行？', '享受自己爭取返嚟嘅時間', '佢隻腳痛', '等緊朋友']] },
+
+  /* ───── 第五程加嘅書：淺 ───── */
+  { id: 'b13', lv: 1, en: 'The Last Dumpling', zh: '最後一隻餃子', c: 'red', em: 'dumpling', p: [`
+There are five people at the table.=枱邊坐住五個人。
+There is one dumpling on the plate.=碟上面得返一隻餃子。
+Everybody looks at it. Nobody takes it.=個個都望住佢，冇人夾。`, `
+"You have it," says my father.=「你食啦，」阿爸話。
+"No, no, you have it," says my uncle.=「唔好唔好，你食啦，」阿叔話。
+"I am full," says my mother.=「我飽喇，」阿媽話。
+She is not full. I can see her eyes.=佢冇飽，我睇到佢對眼。`, `
+We wait. The dumpling gets cold.=我哋等，隻餃子凍咗。
+My grandmother puts down her cup.=婆婆放低隻杯。
+"Close your eyes," she says. "Then the hungry one can take it."=「閂埋眼，」佢話：「肚餓嗰個就可以攞。」`, `
+We all close our eyes.=我哋個個閂埋眼。
+I hear a small noise. Then I hear another one, and another.=我聽到細細一聲，跟住又一聲，又一聲。
+We open our eyes.=我哋擘開眼。`, `
+The dumpling is still there.=隻餃子仲喺度。
+But now there are four more on the plate!=但而家碟上面多咗四隻！
+Everyone had one in their bowl, and everyone gave it back.=原來個個碗入面都仲有一隻，個個都放返出嚟。`],
+    q: [['點解冇人夾最後一隻？', '個個都想讓俾人', '隻餃子壞咗', '個個都飽晒'], ['婆婆諗咗乜辦法？', '叫大家閂埋眼', '自己食咗佢', '再煮多碟'], ['擘開眼之後，碟上面有幾多隻？', '五隻', '一隻', '四隻']] },
+
+  { id: 'b14', lv: 1, en: 'Grandpa Learns to Text', zh: '爺爺學傳訊息', c: 'teal', em: 'textbub', p: [`
+Grandpa is seventy-nine. He got his first phone last week.=爺爺七十九歲，上星期先有第一部電話。
+I showed him how to send a message.=我教佢點樣傳訊息。
+"Easy," he said.=「好易啫，」佢話。`, `
+His first message was one letter: K.=佢第一個訊息得一個字母：K。
+"Does that mean OK?" I asked.=「係咪即係 OK？」我問。
+"No," he wrote ten minutes later. "I was looking for the letter L."=「唔係，」佢十分鐘後先寫返：「我搵緊 L 呢個字母。」`, `
+On Tuesday, he sent me a photo of his finger.=星期二，佢傳咗張自己手指嘅相俾我。
+On Wednesday, he sent me a photo of his ear.=星期三，佢傳咗張自己耳仔嘅相。
+"Turn the phone around, Grandpa!" I wrote.=「反轉部電話呀，爺爺！」我寫。`, `
+On Thursday, he sent nothing.=星期四，佢乜都冇傳。
+On Friday, he sent nothing. I was worried.=星期五都冇，我好擔心。
+I took the train to his flat.=我搭火車去佢屋企。`, `
+He opened the door with a big smile. There was hot soup on the table.=佢開門，笑到見牙唔見眼，枱面有熱湯。
+"You see?" he said. "I learned the best message of all."=「你睇？」佢話：「我學識咗最好嗰個訊息。」
+"What is it?" I asked.=「係乜呀？」我問。
+"No message," said Grandpa.=「就係冇訊息，」爺爺話。`],
+    q: [['第一個訊息點解得個 K？', '佢搵緊 L 呢個字母', '佢想講 OK', '部電話壞咗'], ['佢點解影到自己隻耳仔？', '部電話攞反咗', '佢隻耳仔痛', '佢想講笑'], ['點解「冇訊息」係最好嘅訊息？', '孫會擔心，跟住嚟探佢', '慳返啲錢', '佢唔鍾意個孫']] },
+
+  { id: 'b15', lv: 1, en: 'Stone Soup', zh: '石頭湯', c: 'ochre', em: 'pot', p: [`
+This is an old story, and people tell it in many countries.=呢個係個老故事，好多國家都有人講。
+A tired woman came to a small village. She was hungry.=有個攰透嘅女人嚟到一條細村，佢好肚餓。
+"We have no food," said the people, and they closed their doors.=「我哋冇嘢食，」啲村民話，跟住閂埋門。`, `
+The woman sat down in the middle of the village.=個女人喺條村中間坐低。
+She made a fire. She put water and one big stone in a pot.=佢生火，放水同一嚿大石頭入煲。
+"What are you doing?" asked a boy.=「你做緊乜？」有個男仔問。
+"I am making stone soup," she said.=「我煲緊石頭湯，」佢話。`, `
+Soon, five people were looking at the pot.=好快就有五個人圍住個煲。
+"It smells good," said the woman. "But it would be better with an onion."=「好香，」個女人話：「但係有個洋蔥就更加好。」
+"I have an onion," said an old man.=「我有洋蔥，」有個伯伯話。`, `
+"A carrot would be nice, too," she said.=「有紅蘿蔔都唔錯，」佢話。
+A girl ran home and came back with three.=有個女仔跑返屋企，拎咗三條嚟。
+Then came some salt, a little meat and some beans.=跟住有鹽、少少肉同啲豆。`, `
+That night, the whole village ate together.=嗰晚，成條村一齊食。
+"Such good soup," they said, "and from only one stone!"=「咁好飲嘅湯，」佢哋話：「淨係用一嚿石頭！」
+In the morning, the woman was gone.=到咗朝早，個女人走咗。
+She left the stone.=佢留低咗嚿石頭。`],
+    q: [['一開始啲村民點對個女人？', '話冇嘢食，閂埋門', '請佢食飯', '俾咗嚿石頭佢'], ['啲湯點解咁好飲？', '個個都加咗啲嘢', '石頭有味', '佢落咗好多鹽'], ['個故事想講乜？', '每人出少少，就夠個個食', '石頭可以食', '唔好信陌生人']] },
+
+  { id: 'b16', lv: 1, en: 'The Wrong Lunch', zh: '攞錯飯盒', c: 'blue', em: 'lunch', p: [`
+Leo and his boss have the same blue lunch box.=阿 Leo 同佢老細有個一模一樣嘅藍色飯盒。
+Every day, they put them in the office fridge.=佢哋日日都放入公司雪櫃。
+You know what happened next.=你知跟住發生咩事㗎喇。`, `
+At one o'clock, Leo opened the box.=一點鐘，阿 Leo 打開個飯盒。
+There was fish, rice and a small note.=入面有魚、飯，仲有張細字條。
+"Do not worry about today, my dear. You are a good boss," it said.=上面寫：「親愛嘅，今日唔使擔心，你係個好老細。」`, `
+Leo stopped eating.=阿 Leo 冇再食落去。
+His boss never smiled. He always looked angry.=佢老細從來唔笑，成日好似好嬲咁。
+Was he only worried?=原來佢只係擔心？`, `
+Leo ran to the boss's room. The boss was holding Leo's lunch.=阿 Leo 跑去老細間房，老細揸住阿 Leo 個飯盒。
+There was a note in that box, too.=嗰個飯盒入面都有張字條。
+"Be nice to your boss today," said the note from Leo's mum. "He may be tired."=阿 Leo 阿媽寫：「今日對老細好啲，佢可能好攰。」`, `
+They looked at each other. The boss's face went red.=佢哋你望我、我望你，老細塊面紅晒。
+"Your mum cooks very well," he said.=「你阿媽煮嘢好好食，」佢話。
+And then, for the first time, he smiled.=然後，佢第一次笑咗。`],
+    q: [['點解會攞錯飯盒？', '兩個飯盒一模一樣', '有人玩嘢', '雪櫃太黑'], ['老細平時點解黑面？', '佢其實好擔心', '佢肚餓', '佢憎阿 Leo'], ['阿 Leo 阿媽張字條寫乜？', '對老細好啲', '食多啲菜', '早啲返屋企']] },
+
+  /* ───── 第五程加嘅連載：深夜電台 ───── */
+  { id: 'r1', lv: 2, sr: 'radio', ch: 1, en: 'Ten Seconds', zh: '深夜電台 一：十秒鐘', c: 'plum', em: 'radio', p: [`
+Dora's radio show began at midnight and went on until three.=Dora 嘅電台節目半夜開始，一直到三點。
+Hardly anyone listened: taxi drivers, bakers and people who could not sleep.=幾乎冇人聽，得的士司機、麵包師傅同瞓唔著嘅人。
+She liked them all.=佢個個都鍾意。`, `
+One Monday, at ten past two, the phone lit up.=有個星期一，兩點十分，電話著燈。
+"You're on the air," said Dora. "What's your name?"=「你已經接通喇，」Dora 話：「點稱呼？」
+Nobody answered. She was about to hang up.=冇人出聲，佢正想收線。`, `
+Then she heard a piano.=跟住佢聽到鋼琴聲。
+It was slow and a little out of tune, and it went on for only ten seconds.=琴聲好慢，有少少走音，得十秒鐘。
+Then the line went dead.=然後就斷咗線。`, `
+"Well," said Dora to the dark city, "that was the best call of the night."=「嗯，」Dora 對住黑漆漆嘅城市講：「呢個係今晚最好嘅電話。」
+On Tuesday, at ten past two, the phone lit up again.=星期二，兩點十分，電話又著燈。
+It was the same piano, but not the same ten seconds.=同一個琴，但唔係同一段十秒。`, `
+By Friday, Dora had five small pieces of music.=去到星期五，Dora 有咗五小段音樂。
+She played them one after another.=佢一段接一段咁播。
+All of a sudden, she stood up.=突然之間，佢企咗起身。
+They fitted together. Somebody was sending her a song.=佢哋駁得埋。有人傳緊一首歌俾佢。`],
+    q: [['Dora 做咩工作？', '半夜嘅電台主持', '的士司機', '鋼琴老師'], ['打嚟嗰個人有乜特別？', '唔出聲，淨係彈十秒琴', '成日鬧人', '次次唱同一首歌'], ['Dora 最後發現乜？', '五段音樂可以駁成一首歌', '電話壞咗', '有人偷咗佢個琴']] },
+
+  { id: 'r2', lv: 2, sr: 'radio', ch: 2, en: 'The Listeners', zh: '深夜電台 二：聽眾', c: 'plum', em: 'radio', p: [`
+"I need your help," Dora told her listeners the next week.=「我需要你哋幫手，」下個星期 Dora 同聽眾講。
+"Somebody out there is sending me a song, ten seconds at a time. Who is it?"=「有人每次十秒，傳緊一首歌俾我。係邊個？」
+Suddenly, every light on the phone was on.=一下子，電話上面啲燈全部著晒。`, `
+"Listen to the end of number three," said a baker.=「聽吓第三段最尾，」有個麵包師傅話。
+"There is a bell. It's the bell of the old church on Garden Road."=「有鐘聲，係花園道舊教堂嗰個鐘。」
+"And a tram," said a taxi driver. "It turns left. You can hear the wheels cry."=「仲有電車，」的士司機話：「佢轉左，聽到啲車轆喺度叫。」`, `
+Dora looked at her map. Only one street had both.=Dora 望住張地圖，得一條街兩樣都有。
+A nurse called after her night shift.=有個護士收夜更之後打嚟。
+"I walk down that street," she said. "There's a light on the third floor. It's always on."=「我行開嗰條街，」佢話：「三樓有盞燈，長期著住。」`, `
+After the show, Dora put on her coat and went out.=收咗工，Dora 著咗褸出門。
+The street was empty and wet.=條街冇人，濕晒。
+She looked up. There was the light, and behind the window, a piano.=佢擘高頭望，盞燈喺度，窗後面有個琴。`, `
+She rang the bell. Nobody came.=佢撳鐘，冇人嚟應門。
+She was on her way back down when something fell at her feet.=佢行返落樓嗰陣，有樣嘢跌落佢腳邊。
+It was a paper plane. She opened it up.=係隻紙飛機。佢打開嚟睇。
+"Please go away," it said. "But please do not stop the show."=上面寫：「請你走啦。但請你唔好停咗個節目。」`],
+    q: [['聽眾靠乜搵到條街？', '鐘聲同電車聲', '張相', '電話號碼'], ['三樓有乜特別？', '盞燈長期著住', '冇窗', '成日有人嗌交'], ['紙飛機上面寫乜？', '叫佢走，但唔好停個節目', '叫佢上樓', '叫佢報警']] },
+
+  { id: 'r3', lv: 2, sr: 'radio', ch: 3, en: 'The Quiet Man', zh: '深夜電台 三：唔出聲嘅人', c: 'plum', em: 'radio', p: [`
+The owner of the radio station had a red face and bad news.=電台老闆塊面紅紅，帶住壞消息。
+"Four hundred listeners," he said. "I can't pay for that. Your last show is on Sunday."=「四百個聽眾，」佢話：「我俾唔起呢筆錢。星期日係你最後一晚。」
+Dora thought of the paper plane.=Dora 諗起隻紙飛機。`, `
+She went back to Garden Road with a letter and a box of cakes.=佢帶住封信同一盒蛋糕，返去花園道。
+This time, the door opened a little.=今次，道門開咗少少。
+An old man stood there. He pointed to his throat and shook his head.=有個伯伯企喺度，佢指住自己喉嚨，擰擰頭。`, `
+His name was Mr Pak, and he had taught music for forty years.=佢叫白先生，教咗四十年音樂。
+Three years ago, an illness took away his voice.=三年前，一場病攞走咗佢把聲。
+He wrote on a small board: "People stop calling when you can't answer."=佢喺塊細板上面寫：「你答唔到人，人哋就唔再打嚟。」`, `
+"So why did you call me?" asked Dora.=「咁點解你打俾我？」Dora 問。
+He cleaned the board and wrote again.=佢抹乾淨塊板，再寫。
+"You always wait a little before you hang up. Nobody else does that."=「你收線之前，總會等一等。冇其他人會咁做。」`, `
+Dora read it twice. Then she told him about Sunday.=Dora 讀咗兩次，跟住同佢講星期日嘅事。
+Mr Pak looked at the piano for a long time.=白先生望住個琴好耐。
+At last, he picked up his pen.=最後佢執起支筆。
+"How long is the wire of your microphone?" he wrote.=佢寫：「你支咪條線有幾長？」`],
+    q: [['點解節目要停？', '聽眾太少，老闆俾唔起錢', 'Dora 病咗', '電台搬屋'], ['白先生點解唔出聲？', '病咗之後冇咗把聲', '佢嬲 Dora', '佢唔識廣東話'], ['佢點解揀打俾 Dora？', '佢收線之前會等一等', '佢哋係親戚', '電話費平']] },
+
+  { id: 'r4', lv: 2, sr: 'radio', ch: 4, en: 'On the Air', zh: '深夜電台 四：直播', c: 'plum', em: 'radio', p: [`
+On Sunday at midnight, Dora did not sit in her small room.=星期日半夜，Dora 冇坐喺佢間細房。
+She sat on Mr Pak's floor, with forty metres of wire and an old microphone.=佢坐喺白先生屋企地下，有四十米電線同一支舊咪。
+"Good evening," she said. "Tonight we are at a friend's home."=「晚安，」佢話：「今晚我哋喺一個朋友屋企。」`, `
+Mr Pak played all the pieces, one after another.=白先生將每一段逐一彈晒。
+This time, he did not stop after ten seconds.=今次佢冇喺十秒停低。
+He opened the window, and the music went out into the street.=佢打開隻窗，啲音樂飄咗出街。`, `
+A taxi stopped outside. Then another one came, and another.=有架的士喺出面停低，跟住又一架，又一架。
+The baker brought warm bread. The nurse came in her white shoes.=麵包師傅帶咗熱麵包嚟，護士著住白鞋嚟到。
+By two o'clock, there were nearly two hundred people under the window.=去到兩點，窗下面差唔多有二百人。
+Nobody spoke.=冇人出聲。`, `
+At ten past two, the song ended.=兩點十分，首歌完咗。
+It was so quiet that everyone on the radio heard a man crying.=靜到收音機前面人人都聽到有個男人喊。
+It was the owner of the station.=係電台老闆。`, `
+The show is still on every night. It has forty thousand listeners now.=個節目而家仲係晚晚播，有四萬個聽眾。
+Sometimes, the phone lights up and nobody speaks.=有時，電話著燈，但冇人出聲。
+Dora never hangs up. She waits.=Dora 從來唔收線，佢會等。
+Usually, someone is only looking for the right words.=通常，對方只係搵緊啱嘅字。`],
+    q: [['最後一晚個節目喺邊度做？', '白先生屋企', '電台間細房', '教堂'], ['邊個喊咗？', '電台老闆', '的士司機', 'Dora'], ['Dora 點解唔收線？', '對方可能只係搵緊啱嘅字', '佢瞓著咗', '電話壞咗']] },
+
+  /* ───── 第五程加嘅書：深 ───── */
+  { id: 'd13', lv: 3, en: 'Two Presents', zh: '兩份禮物', c: 'wine', em: 'comb', p: [`
+This story was first told by O. Henry in 1905.=呢個故事由歐·亨利喺 1905 年第一次講。
+Della and Jim were young, poor and very much in love.=Della 同 Jim 又年輕又窮，但好相愛。
+They owned only two things they were proud of: his gold watch and her long brown hair.=佢哋得兩樣嘢引以為傲：佢隻金錶，同佢把長長嘅啡色頭髮。`, `
+It was the day before Christmas, and Della had one dollar and eighty-seven cents.=聖誕前一日，Della 得一蚊八毫七仙。
+She counted it three times. Then she sat down and cried.=佢數咗三次，跟住坐低喊。
+All of a sudden, she stopped. She put on her old hat and ran down the stairs.=突然佢停咗，戴返頂舊帽，跑落樓梯。`, `
+The shop on the corner bought hair.=街角間舖收買頭髮。
+"Twenty dollars," said the woman, and it was over in a minute.=「二十蚊，」個女人話，一分鐘就搞掂。
+With the money, Della bought a fine chain for Jim's watch.=Della 用啲錢買咗條靚鏈，配 Jim 隻錶。
+At last, he could be proud to take it out in front of people.=佢終於可以喺人面前威威咁拎隻錶出嚟。`, `
+Jim came home at seven. He stood at the door and looked at her as if he could not understand.=Jim 七點返到屋企，企喺門口望住佢，好似諗唔明咁。
+"My hair will grow again," said Della. "I sold it because I could not live through Christmas without giving you a present."=「啲頭髮會再長，」Della 話：「我賣咗佢，因為聖誕冇禮物送俾你，我過唔到。」
+Slowly, he took a small box out of his coat.=佢慢慢由褸入面攞出一個細盒。`, `
+Inside were the beautiful combs she had wanted for years, made for long hair.=入面係佢想要咗好多年嗰套靚梳，係俾長頭髮用嘅。
+"Give me your watch," she said. "I want to see the chain on it."=「俾你隻錶我，」佢話：「我想睇吓條鏈襯唔襯。」
+Jim sat down and smiled. "I sold the watch," he said, "to buy your combs."=Jim 坐低笑咗：「我賣咗隻錶，」佢話：「嚟買你套梳。」
+Were they foolish? Perhaps. But nobody has ever given more.=佢哋係咪好傻？可能係。但冇人送過更多。`],
+    q: [['Della 點樣有錢買禮物？', '賣咗把頭髮', '問人借', '賣咗隻錶'], ['兩份禮物點解都用唔著？', '大家都賣咗要配嗰樣嘢', '買錯尺寸', '俾人偷咗'], ['作者最後點睇佢哋？', '傻，但冇人付出得更多', '應該慳啲', '唔夠愛對方']] },
+
+  { id: 'd14', lv: 3, en: 'The Necklace', zh: '項鏈', c: 'green', em: 'necklace', p: [`
+This story comes from Guy de Maupassant, who wrote it in 1884.=呢個故事出自莫泊桑，1884 年寫成。
+Mathilde was pretty, and she thought that she should have been rich.=Mathilde 好靚，佢覺得自己應該係個有錢人。
+Instead, she had married a quiet man with a small job in an office.=但佢嫁咗個文靜、做小文員嘅男人。`, `
+One evening, he came home with an invitation to a great party.=有一晚，佢帶住一張盛大宴會嘅請柬返嚟。
+She burst into tears. "I have nothing to wear!"=佢即刻喊出嚟：「我冇嘢好著！」
+So he gave her his savings for a dress, and she borrowed a diamond necklace from a rich friend.=於是佢將啲積蓄俾咗佢買裙，佢又向個有錢朋友借咗條鑽石項鏈。`, `
+That night, everyone looked at her. She danced until four in the morning.=嗰晚個個都望住佢，佢跳舞跳到凌晨四點。
+Back at home, she stood in front of the mirror for one last look, and cried out.=返到屋企，佢企喺鏡前睇最後一眼，跟住大叫一聲。
+The necklace was gone.=條項鏈唔見咗。`, `
+They searched the streets, but it never turned up.=佢哋搵勻條條街，始終搵唔返。
+In the end, they borrowed a huge amount of money, bought one that looked the same and gave it back without a word.=最後佢哋借咗一大筆錢，買咗條一樣嘅，靜靜雞還返。
+It took them ten years to pay off the debt.=佢哋用咗十年先還清啲債。
+She washed other people's floors, and her hands grew rough and red.=佢幫人洗地，對手變到又粗又紅。`, `
+One Sunday, she came across her old friend in the park and told her everything.=有個星期日，佢喺公園撞返個舊朋友，將成件事講晒出嚟。
+The friend took both her hands. "Oh, my poor Mathilde," she said.=個朋友捉住佢對手：「唉，我可憐嘅 Mathilde，」佢話。
+"Mine was not real. It was worth five hundred francs at most!"=「我嗰條係假㗎，最多值五百法郎！」`],
+    q: [['Mathilde 點解要借項鏈？', '想喺宴會威啲', '想賣咗佢', '老公叫佢借'], ['佢哋用咗十年做乜？', '還買項鏈嘅債', '搵返條項鏈', '開咗間舖'], ['結局點解咁諷刺？', '原來條項鏈係假嘅', '個朋友唔記得佢', '條項鏈喺屋企']] },
+
+  { id: 'd15', lv: 3, en: 'The Smell of Rain', zh: '雨嘅味道', c: 'blue', em: 'raindrop', p: [`
+You step outside after a long, dry week, and the first drops begin to fall.=乾咗成個星期，你行出門口，第一滴雨開始落。
+Before you even feel them, you smell something: fresh, warm and a little like earth.=未感覺到雨，你已經聞到一陣味：清新、暖暖地，有少少似泥土。
+Where does it come from? Water has no smell.=呢陣味由邊度嚟？水係冇味㗎喎。`, `
+In 1964, two scientists in Australia gave it a name: petrichor.=1964 年，兩位澳洲科學家幫佢改咗個名：petrichor。
+Part of the answer is in the plants.=一部分答案喺植物度。
+In dry weather, they give off oils, which sink into the stones and the ground.=天氣乾嗰陣，植物會放出油，滲入石頭同泥土。`, `
+The rest comes from tiny living things in the soil.=其餘就嚟自泥土入面好細嘅生物。
+They make something that human noses are extremely good at finding.=佢哋會整出一樣嘢，人類個鼻對佢特別敏感。
+We can smell just a few drops of it in a swimming pool full of water.=就算泳池咁多水，入面得幾滴，我哋都聞得到。`, `
+But how does the smell get up to your nose?=但係陣味點樣升到你個鼻度？
+Cameras that film very fast have shown us.=影得好快嘅攝影機，俾我哋見到真相。
+When a drop hits the ground, it traps small bubbles of air, which rise and burst, just like in a glass of beer.=雨點撞落地，會困住細細粒氣泡，氣泡升起再爆開，好似杯啤酒咁。
+Light rain works better than a storm.=微雨嘅效果仲好過暴雨。`, `
+Why should we care so much about wet ground?=點解我哋咁在意濕咗嘅泥土？
+Nobody is sure. Some people think that, long ago, the smell of rain meant that there would be food again.=冇人肯定。有人認為，好耐以前，雨嘅味道代表又會有嘢食。
+So the next time it rains, do not run inside at once.=所以下次落雨，唔好即刻跑返入屋。
+Stand still for a moment, and breathe in some very old good news.=企定一陣，吸一口好古老嘅好消息。`],
+    q: [['雨嘅味道主要由邊度嚟？', '植物嘅油同泥土入面嘅生物', '雲', '雨水本身'], ['陣味點樣升上嚟？', '雨點撞出氣泡，爆開', '俾太陽曬乾', '俾風吹上天'], ['「very old good news」指乜？', '以前落雨代表有嘢食', '舊報紙', '一封舊信']] },
+
+  { id: 'd16', lv: 3, en: 'The Phone in the Garden', zh: '花園入面嘅電話亭', c: 'forest', em: 'phonebox', p: [`
+On a hill above the sea in Otsuchi, in the north-east of Japan, there is a white phone box.=日本東北部大槌町，有座望住個海嘅小山，上面有個白色電話亭。
+Inside is an old black telephone. Its wire goes nowhere.=入面有部黑色舊電話，條線邊度都冇駁去。
+And yet, tens of thousands of people have come here to make a call.=但係，已經有幾萬人嚟過呢度打電話。`, `
+The owner of the garden, Itaru Sasaki, set it up in 2010, when his cousin was dying.=花園主人佐佐木格喺 2010 年，佢表兄病重嗰陣裝咗佢。
+He wanted to go on talking to him.=佢想繼續同佢傾偈。
+A normal phone line, he explained, could not carry his thoughts, so he wanted the wind to do it.=佢解釋過，普通電話線帶唔到佢心入面嘅說話，所以想俾風帶過去。`, `
+A few months later, in March 2011, a giant wave hit the coast.=幾個月後，2011 年三月，巨浪打落呢段海岸。
+In Otsuchi alone, more than a thousand people died or were never found.=單係大槌町，就有過千人死亡或者失蹤。
+Sasaki opened his garden to everyone.=佐佐木將花園開放俾所有人。`, `
+People began to come up the hill.=開始有人行上呢座山。
+Some say only a few words. Some tell the news of the day: the new school, the weather, what is for dinner.=有人淨係講幾句。有人講返當日嘅事：新學校、天氣、今晚食乜。
+Others pick up the phone, listen, and cannot say anything at all.=亦有人拎起電話，聽住，一句都講唔出。`, `
+Nobody answers, of course. That is not what the phone is for.=梗係冇人會答。部電話唔係為咗呢樣。
+Since then, people in other countries have built wind phones of their own.=自此之後，其他國家都有人起咗自己嘅「風之電話」。
+We cannot always say goodbye in time.=我哋未必趕得切講再見。
+But it seems that saying it late still helps.=但遲咗講，好似都仲有用。`],
+    q: [['部電話有乜特別？', '冇駁線，用嚟同唔喺度嘅人講嘢', '打去外國免費', '係全日本最舊'], ['佐佐木最初點解裝佢？', '想繼續同病重嘅表兄傾偈', '想賺錢', '政府叫佢裝'], ['最後兩句想講乜？', '遲咗講再見，都仲有用', '要早啲打電話', '電話比信好']] }
 ];
