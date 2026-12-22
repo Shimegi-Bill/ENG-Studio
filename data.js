@@ -1141,6 +1141,174 @@ window.ENG_DATA = {
           ['The choice~點揀|is~係|ours~我哋嘅事', 'SVC', '點揀，由我哋決定。', '2:our,us', 'The choice is our.', '後面冇嘢跟住：ours。', 'people question']
         ] }
       ]
+    },
+    {
+      name: '客氣求人', shape: 'VSVV', plus: 1, idea: '打電話求人，唔會直接叫人做。前面加一嚿軟墊：Would you mind …、Do you think you could …、I was wondering if …。聽到軟墊唔使緊張，後面先係佢想你做嘅事。',
+      ex: 0,
+      cmp: [['Would you mind to wait?', 'Would you mind waiting?', 'mind 後面個動作加 ing。'], ['I am wondering you can help me.', 'I was wondering if you could help me.', '最客氣：was wondering ＋ if ＋ could。']],
+      lessons: [
+        { name: '介唔介意', s: [
+          ['Would~（請問）|you~你|mind~介唔介意|holding~唔收線等一等', 'VSVV', '麻煩你唔好收線，等一等。', '3:to hold,hold', 'Would you mind to hold?', 'mind 後面加 ing：holding。', 'phone clock'],
+          ['Would~（請問）|you~你|mind~介唔介意|repeating~再講一次|that~嗰樣', 'VSVVO', '可唔可以再講一次？', '3:repeat,to repeat', 'Would you mind repeat that?', 'mind 後面加 ing：repeating。', 'phone question'],
+          ['Would~（請問）|you~你|mind~介唔介意|if I called back later~我遲啲再打嚟', 'VSVN', '我遲啲再打嚟，介唔介意？', '3:if I calling back later,that I call back later', 'Would you mind that I call back later?', '講自己想做：mind if I …。', 'phone calendar'],
+          ['Do~（請問）|you~你|mind~介唔介意|speaking~講嘢|a little louder~大聲少少', 'VSVVM', '麻煩你講大聲少少。', '4:a little loud,more louder', 'Do you mind speaking more louder?', '「大聲啲」：louder，唔使再加 more。', 'speech ball'],
+          ['Not at all,~完全唔介意|please~請|go ahead~講啦', 'MMV', '唔介意，請講。', '2:go away,go to ahead', 'Not at all, please go away.', '「請講、請做」：go ahead。go away 係叫人走。', 'smile speech']
+        ] },
+        { name: '你可唔可以', s: [
+          ['Do~（請問）|you~你|think~覺得|you could call him~你可唔可以打俾佢', 'VSVN', '你可唔可以幫我打俾佢？', '3:could you call him,you could to call him', 'Do you think could you call him?', '入面唔使倒轉：you could。', 'phone man'],
+          ['Could~可唔可以|you~你|possibly~如果方便|send~寄|me~我|a copy~一份副本', 'VSMVIO', '方便嘅話，可唔可以寄一份副本俾我？', '2:possible,impossible', 'Could you possible send me a copy?', '夾喺中間要有 ly：possibly。', 'mail book'],
+          ['Any chance~有冇可能|you could~你可以|move~改|my appointment~我個預約', 'MSVO', '有冇可能幫我改個預約？', '1:could you,you can to', 'Any chance could you move my appointment?', '講嘢慳咗 Is there，後面唔使倒轉：you could。', 'calendar arrow'],
+          ['Can~可唔可以|I~我|get~請|you~你|to spell your name~串一次個名', 'VSVOC', '麻煩你串一次你個名。', '4:spell your name,spelling your name', 'Can I get you spell your name?', 'get 人做嘢，中間要 to：to spell。', 'pen speech'],
+          ['Is~係|it~（件事）|all right~冇問題|if I leave a message~如果我留低口訊', 'VSCN', '我留低口訊得唔得？', '3:that I leaving a message,if I leaving a message', 'Is it all right if I leaving a message?', 'if 後面照平時講：I leave。', 'phone speech']
+        ] },
+        { name: '想請問吓', s: [
+          ['I~我|was wondering~想問|if you could help me~你可唔可以幫我', 'SVN', '唔好意思，想問吓你可唔可以幫我。', '2:could you help me,if could you help me', 'I was wondering could you help me.', '要有 if，入面唔使倒轉：if you could。', 'people question'],
+          ['I~我|am calling~打嚟|to ask~想問|about the job~份工', 'SVVM', '我打嚟係想問份工嘅事。', '2:for ask,asking', 'I am calling for ask about the job.', '講目的：to ask。', 'phone question'],
+          ['I~我|just~淨係|wanted to check~想確認|if you are open today~你哋今日開唔開門', 'SMVN', '我淨係想確認吓你哋今日開唔開門。', '3:are you open today,if are you open today', 'I just wanted to check are you open today.', '用 if 帶住，入面唔使倒轉。', 'door question'],
+          ['I~我|would appreciate~會好感激|it~（件事）|if you could hurry~如果你可以快啲', 'SVON', '你可以快啲就好喇。', '2:them,you', 'I would appreciate if you could hurry.', 'appreciate 後面唔好漏咗 it。', 'clock smile'],
+          ['It~（件事）|would be~會係|great~好好|if someone could call me back~如果有人覆我電話', 'SVCN', '有人覆我電話就好喇。', '3:if someone calling me back,when someone called me backs', 'It would be great if someone calling me back.', 'if 後面要有完整動詞：could call。', 'phone star']
+        ] }
+      ]
+    },
+    {
+      name: '叫大家做', shape: 'SVV', plus: 1, idea: '廣播唔會話 you must，會話 Passengers are asked to …（請各位乘客…）。聽到 are asked to、are reminded to，後面嗰個動作就係你要做嘅事。',
+      ex: 0,
+      cmp: [['Passengers are asking to wait.', 'Passengers are asked to wait.', '係人哋叫乘客做，用 asked。'], ['Please to stand clear.', 'Please stand clear.', 'please 後面直接講動作，唔使 to。']],
+      lessons: [
+        { name: '各位請', s: [
+          ['Passengers~乘客|are asked~請|to keep~睇住|their bags~行李|with them~喺身邊', 'SVVOM', '請各位乘客睇住自己嘅行李。', '1:are asking,ask', 'Passengers are asking to keep their bags with them.', '係人哋請乘客：are asked。', 'bag people'],
+          ['Visitors~參觀人士|are reminded~提提大家|not to touch~唔好掂|the paintings~啲畫', 'SVVO', '提提各位參觀人士，唔好掂啲畫。', '2:to not touching,not touch', 'Visitors are reminded not touch the paintings.', '叫人唔好做：not to touch。', 'paint cross'],
+          ['Customers~顧客|are advised~建議|that~（引出成句）|the store closes in ten minutes~仲有十分鐘就閂門', 'SVNN', '各位顧客請注意，仲有十分鐘就閂門。', '1:are advising,advise', 'Customers are advising that the store closes in ten minutes.', '係人哋通知顧客：are advised。', 'shop clock'],
+          ['All staff~全體員工|are requested~請|to leave~離開|by the back door~由後門', 'SVVM', '請全體員工由後門離開。', '2:leaving,leave', 'All staff are requested leave by the back door.', 'requested 後面要 to：to leave。', 'people door'],
+          ['Drivers~司機|are warned~警告|to expect~預咗|long delays~好耐嘅延誤', 'SVVO', '各位司機要預咗會大塞車。', '1:warn,are warning', 'Drivers are warning to expect long delays.', '司機係被人警告：are warned。', 'car clock']
+        ] },
+        { name: '請注意', s: [
+          ['Please~請|stand clear of~企開啲|the doors~車門', 'MVO', '請勿靠近車門。', '1:stand clean of,standing clear of', 'Please stand clean of the doors.', 'clear 係「離開啲」，clean 係「乾淨」。', 'train door'],
+          ['Please~請|have~準備好|your passport~你本護照|ready~準備好', 'MVOC', '請準備好護照。', '3:already,readily', 'Please have your passport already.', '「準備好」：ready。already 係「已經」。', 'book check'],
+          ['Would~請|Mr Lee~李先生|please~請|come~嚟|to the front desk~去前台', 'VSMVA', '請李先生嚟前台。', '3:comes,coming', 'Would Mr Lee please comes to the front desk?', 'would 後面用原形：come。', 'man table'],
+          ['Do not~唔好|leave~留低|children~細路|alone~單獨', 'VVOC', '唔好將細路單獨留低。', '3:lonely,only', 'Do not leave children lonely.', '「冇人陪」：alone。lonely 係覺得寂寞。', 'kid cross'],
+          ['Please~請|allow~留多|an extra hour~一個鐘|for security~過安檢', 'MVOM', '請預多一個鐘過安檢。', '1:allowing,to allow', 'Please to allow an extra hour for security.', 'please 後面直接講動作：allow。', 'plane clock']
+        ] },
+        { name: '而家情況', s: [
+          ['The 9:15 train~9:15 嗰班車|has been cancelled~取消咗', 'SV', '9:15 嗰班火車取消咗。', '1:has been cancelling,has cancelled', 'The 9:15 train has cancelled.', '車係俾人取消：has been cancelled。', 'train cross'],
+          ['Flight 208~208 號班機|is now boarding~而家上緊機|at gate 14~喺 14 號閘口', 'SVA', '208 號班機而家喺 14 號閘口上機。', '1:now board,is now boarded', 'Flight 208 now board at gate 14.', '而家做緊：is now boarding。', 'plane ticket'],
+          ['We~我哋|apologise~抱歉|for~為咗|any inconvenience~任何不便', 'SVMM', '不便之處，敬請原諒。', '2:to,about', 'We apologise to any inconvenience.', '為件事道歉用 for，向個人道歉先用 to。', 'speech heart'],
+          ['The lift~升降機|is~係|out of order~壞咗|until further notice~直到另行通知', 'SVCM', '升降機壞咗，直至另行通知。', '2:out of door,out of the order', 'The lift is out of the order until further notice.', '「壞咗」係一嚿：out of order，冇 the。', 'building cross'],
+          ['Due to heavy rain,~因為大雨|the match~場波|will start~會開始|an hour late~遲一個鐘', 'MSVM', '因為大雨，場波會遲一個鐘開始。', '0:Because heavy rain;,Due heavy rain;', 'Because heavy rain, the match will start an hour late.', '後面淨係一嚿名詞：due to 或者 because of。', 'rain ball']
+        ] }
+      ]
+    },
+    {
+      name: '講嘢慳字', shape: 'VO', plus: 1, idea: '閒聊好懶：聽得明就唔講。You want a coffee? 慳到得返 Want a coffee?。句尾仲鍾意加一條尾：isn\'t it? 等你和應。聽到半句唔使驚，自己補返個頭。',
+      ex: 0,
+      cmp: [["It is hot today, doesn't it?", "It is hot today, isn't it?", '前面係 is，條尾就用 isn\'t。'], ['What nice day!', 'What a nice day!', '「幾咁好嘅一日」：What a …。']],
+      lessons: [
+        { name: '慳咗個頭', s: [
+          ['Want~想唔想要|a coffee~杯咖啡', 'VO', '飲唔飲咖啡？', '0:Wants,Wanting', 'Wants a coffee?', '慳咗 Do you，動詞用原形：want。', 'cup question'],
+          ['Been~去過、嚟過|here~呢度|long~好耐', 'VAM', '嚟咗好耐未？', '0:Being,Be', 'Being here long?', '慳咗 Have you：Been。', 'clock question'],
+          ['Need~使唔使|a hand~幫手|with that~嗰樣嘢', 'VOM', '嗰樣嘢使唔使幫手？', '1:hand,a hands', 'Need hand with that?', '「幫手」：a hand，唔好漏咗 a。', 'box question'],
+          ['Sounds~聽落|good~幾好', 'VC', '好呀！', '1:well,goodly', 'Sounds well!', '聽落點樣，後面用形容詞：good。', 'smile check'],
+          ['Never~從未|been~去過|there~嗰度|myself~我自己', 'MVAM', '我自己就從未去過。', '1:was,be', 'Never was there myself.', '慳咗 I have，後面用 been。', 'map cross']
+        ] },
+        { name: '等你和應', s: [
+          ["It~（天氣）|is~係|hot today,~今日好熱|isn't it~係咪", 'SVCM', '今日好熱呀，可？', "3:doesn't it,is not", "It is hot today, doesn't it?", '前面係 is，條尾用 isn\'t it。', 'sun drop'],
+          ['You~你|live~住|upstairs,~樓上|don\'t you~係咪', 'SVAM', '你住樓上㗎可？', "3:aren't you,do not you", "You live upstairs, aren't you?", '前面係普通動詞 live，條尾用 don\'t you。', 'building question'],
+          ["You~你|haven't seen~冇見過|my dog,~我隻狗|have you~係咪", 'SVOM', '你冇見過我隻狗，係咪？', "3:haven't you,did you", "You haven't seen my dog, haven't you?", '前面講「冇」，條尾就用「有」：have you。', 'dog question'],
+          ['That~嗰套|was~係|a great film,~套好戲|wasn\'t it~係咪', 'SVCM', '套戲好好睇，可？', "3:isn't it,didn't it", "That was a great film, isn't it?", '前面係 was，條尾用 wasn\'t it。', 'film star'],
+          ["Let's~不如|sit~坐|outside,~出面|shall we~好唔好", 'SVAM', '不如坐出面，好唔好？', "3:will you,don't we", "Let's sit outside, don't we?", "let's 條尾一定係 shall we。", 'chair sun']
+        ] },
+        { name: '真係好…', s: [
+          ['What~幾咁|a lovely garden~靚嘅花園', 'MO', '個花園真係靚！', '1:lovely garden,a garden lovely', 'What lovely garden!', '一個花園：What a lovely garden。', 'leaf sun'],
+          ['How~幾咁|kind of you~你好人', 'MC', '你真係好人！', '0:What,So how', 'What kind of you!', '後面係形容詞 kind，用 How。', 'heart gift'],
+          ['You~你|must be~一定係|tired~好攰', 'SVC', '你一定好攰喇。', '1:must,must are', 'You must tired.', '「攰」唔係動詞，要有 be。', 'man zzz'],
+          ["I~我|haven't seen~冇見|you~你|in ages~好耐", 'SVOM', '好耐冇見你喇！', '3:in age,since ages', "I haven't seen you since ages.", '「好耐」：in ages 或者 for ages。', 'people clock'],
+          ['It~（見面）|was~係|so nice~好開心|talking to you~同你傾偈', 'SVCN', '同你傾偈好開心。', '3:talk to you,to talking to you', 'It was so nice talk to you.', '動作做主題要變身：talking。', 'people heart']
+        ] }
+      ]
+    },
+    {
+      name: '提議', shape: 'VSVO', plus: 1, idea: '開會冇人直接話「我要」。會話 Why don\'t we …、How about …、We might as well …。聽到 Why don\'t we 唔係問點解，係「不如」。',
+      ex: 0,
+      cmp: [["Why we don't start?", "Why don't we start?", '「不如」：Why don\'t we ＋ 動詞。'], ['How about meet on Friday?', 'How about meeting on Friday?', 'How about 後面個動作加 ing。']],
+      lessons: [
+        { name: '不如', s: [
+          ["Why don't~不如|we~我哋|take~休息|a short break~一陣", 'VSVO', '不如休息一陣。', '2:taking,to take', "Why don't we taking a short break?", 'why don\'t we 後面用原形：take。', 'cup clock'],
+          ['How about~不如|meeting~見面|on Thursday~星期四', 'MVM', '不如星期四見？', '1:meet,to meet', 'How about meet on Thursday?', 'How about 後面加 ing：meeting。', 'calendar people'],
+          ["Let's~我哋不如|leave~留低|that~嗰樣|for next week~留返下星期", 'SVOM', '嗰樣留返下星期先講。', '1:leaving,to leave', "Let's to leave that for next week.", "let's 後面直接講動作：leave。", 'list arrow'],
+          ['What if~如果|we~我哋|asked~問|the customers~啲客', 'MSVO', '不如問吓啲客？', '2:asking,to ask', 'What if we asking the customers?', 'What if 後面要有真動詞：we asked。', 'people question'],
+          ['Shall~好唔好|we~我哋|move on~講下一樣', 'VSV', '不如講下一樣？', '2:moving on,to move on', 'Shall we moving on?', 'shall 後面用原形：move on。', 'arrow list']
+        ] },
+        { name: '反正都係', s: [
+          ['We~我哋|might as well~不如索性|start~開始|now~而家', 'SVVM', '索性而家開始啦。', '2:to start,starting', 'We might as well to start now.', 'might as well 後面用原形：start。', 'clock check'],
+          ['You~你|had better~最好|save~儲存|the file~個檔案', 'SVVO', '你最好儲存咗個檔案先。', '2:to save,saved', 'You had better to save the file.', 'had better 後面用原形：save。', 'printer check'],
+          ['It~（件事）|might be~可能係|worth~值得|asking her~問吓佢', 'SVCN', '問吓佢可能都值得。', '3:to ask her,ask her', 'It might be worth to ask her.', 'worth 後面加 ing：asking。', 'woman question'],
+          ['There~（有）|is~有|no harm~冇蝕底|in trying~試吓', 'SVOM', '試吓都冇蝕底。', '3:to trying,in try', 'There is no harm to trying.', '固定拍檔：no harm in ＋ ing。', 'question smile'],
+          ['I~我|would suggest~建議|we~我哋|wait~等|for the figures~啲數字', 'SVNNN', '我建議等埋啲數字先。', '3:waiting,to wait', 'I would suggest we to wait for the figures.', 'suggest 後面塞成句：we wait。', 'graph clock']
+        ] },
+        { name: '同唔同意', s: [
+          ['That~嗰樣|makes~（令）|sense~有道理|to me~對我嚟講', 'SVOM', '我覺得有道理。', '2:a sense,senses', 'That makes a sense to me.', '「有道理」係一嚿：make sense，冇 a。', 'light check'],
+          ['I~我|see~明白|your point,~你講嘅嘢|but~不過|it~（件事）|is~係|too late~太遲', 'SVOMMMM', '我明你講乜，不過太遲喇。', '1:look,watch', 'I look your point, but it is too late.', '「明白」用 see。', 'speech clock'],
+          ["I~我|am~係|afraid~恐怕|we~我哋|can't do that~做唔到", 'SVCNN', '恐怕我哋做唔到。', "4:can't doing that,don't can do that", "I am afraid we don't can do that.", 'can 嘅「唔」：can\'t。', 'boss cross'],
+          ['Are~係咪|we~我哋|all~全部|on the same page~諗法一樣', 'VSMC', '大家係咪都明晒、諗法一樣？', '3:in the same page,on the same paper', 'Are we all in the same page?', '固定講法：on the same page。', 'people book'],
+          ["Let's~我哋不如|agree~同意|to disagree~大家唔同意", 'SVN', '大家睇法唔同，就算啦。', '2:disagree,disagreeing', "Let's agree disagree.", 'agree 後面要 to。', 'people heart']
+        ] }
+      ]
+    },
+    {
+      name: '應該點知唔係', shape: 'SVVO', plus: 1, idea: '劇情靠「應該點，點知唔係」推。was supposed to ＝本來要，should have ＝早知就，could have ＝差啲就。聽到呢三嚿，就知件事冇發生到。',
+      ex: 0,
+      cmp: [['You should told me.', 'You should have told me.', '「早知」：should have ＋ 過去分詞。'], ['He supposed to be here.', 'He was supposed to be here.', 'supposed to 前面唔漏得 was。']],
+      lessons: [
+        { name: '本來要', s: [
+          ['You~你|were supposed to~本來要|pick~接|me~我|up~（接走）', 'SVVOM', '你本來要嚟接我㗎。', '1:supposed to,were suppose to', 'You supposed to pick me up.', '前面唔漏得 were。', 'car woman'],
+          ['It~（件事）|was supposed to~本來要|be~係|a secret~秘密', 'SVVC', '本來要保守秘密㗎。', '2:being,been', 'It was supposed to being a secret.', 'to 後面用原形：be。', 'key door'],
+          ['We~我哋|were going to~本來想|call~打俾|you~你', 'SVVO', '我哋本來想打俾你。', '1:are going to,was going to', 'We was going to call you.', 'we 用 were。', 'phone people'],
+          ['I~我|meant to~本來想|tell~話俾|you~你|earlier~早啲', 'SVVIM', '我本來想早啲話你知。', '1:meaned to,meant', 'I meaned to tell you earlier.', 'mean 嘅過去式：meant。', 'man speech'],
+          ['Nobody~冇人|was supposed to~本來會|get hurt~受傷', 'SVV', '本來唔應該有人受傷㗎。', '1:were supposed to,supposed to', 'Nobody were supposed to get hurt.', 'nobody 當一個人：was。', 'people heart']
+        ] },
+        { name: '早知就', s: [
+          ['You~你|should have~早知就應該|told~話俾|me~我', 'SVVI', '你應該早啲話我知。', '2:tell,telling', 'You should have tell me.', 'should have 後面用過去分詞：told。', 'woman angry'],
+          ['I~我|should never have~早知就唔應該|left~離開|her~佢', 'SVVO', '我當初唔應該離開佢。', '1:should have never to,should never', 'I should never left her.', '「當初唔應該」：should never have。', 'man sad'],
+          ['She~佢|could have~本來可以|been killed~死咗', 'SVV', '佢差啲冇命。', '2:be killed,being killed', 'She could have be killed.', 'have 後面用 been。', 'woman fire'],
+          ['They~佢哋|must have~一定已經|taken~攞咗|the money~啲錢', 'SVVO', '啲錢一定係佢哋攞咗。', '2:took,take', 'They must have took the money.', 'have 後面用過去分詞：taken。', 'money question'],
+          ["He~佢|can't have~冇可能|gone~去咗|far~好遠", "SVVM", '佢冇可能走得遠。', '2:went,go', "He can't have went far.", 'have 後面用 gone。', 'man map']
+        ] },
+        { name: '但願', s: [
+          ['I~我|wish~但願|you~你|could stay a bit longer~可以留耐啲', 'SVNN', '你可以留耐啲就好喇。', '3:can stay longer,stay longer', 'I wish you can stay a bit longer.', '現實相反，動詞退一步：can 變 could。', 'woman heart'],
+          ['If only~如果|I~我|had known~早知', 'MSV', '早知就好喇！', '2:have known,known', 'If only I have known!', '講返以前，退多一步：had known。', 'man question'],
+          ['I~我|would rather~寧願|die~死|than tell you~都唔話你知', 'SVVM', '我死都唔會話你知。', '2:to die,dying', 'I would rather to die than tell you.', 'rather 後面用原形：die。', 'man cross'],
+          ['It~（而家）|is~係|time~時候|we told the truth~我哋講出真相', 'SVCN', '係時候講出真相喇。', '3:we telling the truth,we to tell the truth', 'It is time we telling the truth.', "it is time 後面動詞退一步：we told。", 'clock speech'],
+          ['Whatever~無論咩事|happens,~發生|stay~留|here~喺度', 'MMVA', '無論發生咩事，都留喺度。', '0:Whoever,Wherever', 'Whoever happens, stay here.', '「無論咩事」：whatever。', 'home check']
+        ] }
+      ]
+    },
+    {
+      name: '邊講邊諗', shape: 'SVC', plus: 1, idea: '真人講嘢會邊講邊諗：What I mean is …、The thing is …、It is not that …, it is just …。呢啲開頭唔係重點，係「準備好，重點嚟喇」。',
+      ex: 0,
+      cmp: [['The thing is that is expensive.', 'The thing is, it is expensive.', '停一停之後，要再講過完整一句。'], ['What I love are the food.', 'What I love is the food.', 'What I love 當一樣嘢，用 is。']],
+      lessons: [
+        { name: '重點嚟喇', s: [
+          ['The thing is,~問題係|nobody~冇人|told~話俾|us~我哋知', 'MSVI', '問題係，冇人話我哋知。', '0:Thing is that;,The thing are;', 'The thing are, nobody told us.', '一樣嘢：the thing is。', 'people question'],
+          ['What I mean~我嘅意思|is~係|we need more time~我哋要多啲時間', 'SVN', '我嘅意思係，我哋要多啲時間。', '0:What do I mean,That I mean', 'What do I mean is we need more time.', 'what 帶住嗰嚿，照平時次序：I mean。', 'speech clock'],
+          ['What I love about it~我鍾意佢嘅地方|is~係|the ending~個結局', 'SVC', '我最鍾意係個結局。', '1:are,am', 'What I love about it are the ending.', '前面成嚿當一樣嘢：is。', 'film heart'],
+          ['All I know~我淨係知|is~係|he left early~佢早走咗', 'SVN', '我淨係知佢早走咗。', '0:All what I know,What all I know', 'All what I know is he left early.', '「我知嘅全部」：all I know，唔使 what。', 'man door'],
+          ['The funny part~搞笑嘅係|is~係|I was not even there~我根本唔喺度', 'SVN', '最搞笑係，我根本唔喺度。', '2:I was not even in there it,not even I was there', 'The funny part is not even I was there.', 'is 後面塞完整一句：I was not even there。', 'smile cross']
+        ] },
+        { name: '講清楚啲', s: [
+          ["It~（件事）|is not that~唔係話|I don't like it;~我唔鍾意|it~佢|is just~只不過係|too loud~太嘈", 'SVNSVC', '唔係唔鍾意，只不過太嘈。', '4:just,are just', "It is not that I don't like it; it just too loud.", '後半句都要有 is：it is just。', 'ball cross'],
+          ['I~我|am not saying~唔係話|it~佢|is bad,~唔好|but~不過|it is slow~佢好慢', 'SVNNMN', '我唔係話佢唔好，不過佢好慢。', '1:am not say,not saying', 'I am not say it is bad, but it is slow.', 'am 後面要有 ing：saying。', 'speech scale'],
+          ['In other words,~即係話|we~我哋|ran out of~用晒|money~錢', 'MSVO', '即係話，我哋冇晒錢。', '0:In another words;,In other word;', 'In another words, we ran out of money.', '固定講法：in other words。', 'money cross'],
+          ['He~佢|sort of~有啲似|lost~失去|interest~興趣', 'SMVO', '佢可以話冇咗興趣。', '1:sort,sorts of', 'He sorts of lost interest.', '「有啲似、可以話」：sort of，唔使加 s。', 'man zzz'],
+          ['How~點|should I~我應該|put it~講好呢', 'MVV', '應該點講好呢？', '2:to put it,putting it', 'How should I putting it?', 'should 後面用原形：put。', 'question speech']
+        ] },
+        { name: '邀你一齊諗', s: [
+          ["Don't~（問）|you~你|find~覺得|that strange~嗰樣好怪", 'VSVN', '你唔覺得好怪咩？', '3:that strangely,strange that is', "Don't you find that strangely?", 'find 樣嘢點樣，用形容詞：strange。', 'question lens'],
+          ['You~你|would be~會|surprised~好驚訝|how many people do it~幾多人咁做', 'SVCN', '咁做嘅人多到你估唔到。', '2:surprising,surprise', 'You would be surprising how many people do it.', '人覺得驚訝：surprised。', 'people star'],
+          ['Have~有冇|you~你|ever~曾經|wondered~諗過|why we yawn~點解會打喊露', 'VSMVN', '有冇諗過點解我哋會打喊露？', '4:why do we yawn,why we yawning', 'Have you ever wondered why do we yawn?', '入面唔使倒轉：why we yawn。', 'question zzz'],
+          ['Tell~話俾|me~我知|what you think~你點睇', 'VIN', '話我知你點睇。', '2:what do you think,what you thinks', 'Tell me what do you think.', '入面唔使 do：what you think。', 'speech question'],
+          ['If you ask me,~我覺得|it~（件事）|is~係|a waste of time~嘥時間', 'MSVC', '照我睇，嘥時間。', '0:If you asking me;,If ask you me;', 'If you asking me, it is a waste of time.', 'if 後面要真動詞：you ask。', 'clock cross']
+        ] }
+      ]
     }
   ],
 

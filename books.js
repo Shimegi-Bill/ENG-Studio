@@ -1,4 +1,4 @@
-/* ENG Studio 書架：48 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：68 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -1177,5 +1177,173 @@ The first ones were as tall as a man, and they weighed more than three hundred k
 Were these men simply lucky? Not entirely.=佢哋純粹好彩？又唔係完全係。
 Plenty of people had stood next to that machine, and plenty of glue had failed.=企過喺嗰部機隔籬嘅人好多，整失敗嘅膠水亦好多。
 The difference is that when something went wrong, they did not only ask "How do I fix this?" They also asked "What is this good for?"=分別在於，出咗錯嗰陣，佢哋唔止問「點樣整返好？」，仲會問「咁呢樣嘢有乜用？」`],
-    q: [['Silver 本來想整乜？', '好強力嘅膠水', '黃色紙仔', '歌書'], ['Percy Spencer 點樣發現微波嘅用途？', '袋入面嘅朱古力溶咗', '隻蛋爆咗', '人哋話佢知'], ['作者覺得佢哋同人哋有乜唔同？', '出錯會問「有乜用」', '特別好彩', '讀書多']] }
+    q: [['Silver 本來想整乜？', '好強力嘅膠水', '黃色紙仔', '歌書'], ['Percy Spencer 點樣發現微波嘅用途？', '袋入面嘅朱古力溶咗', '隻蛋爆咗', '人哋話佢知'], ['作者覺得佢哋同人哋有乜唔同？', '出錯會問「有乜用」', '特別好彩', '讀書多']] },
+  /* ───── 第十版：多對話，學完「真聲音」啱睇 ───── */
+  { id: 'b21', lv: 1, en: 'Wrong Number', zh: '打錯電話', c: 'teal', em: 'phone', p: [`
+The phone rang at seven o'clock.=七點鐘，電話響。
+"Hi! Is that Sunny Pizza?" a man asked.=「喂！係咪 Sunny 薄餅？」有個男人問。
+"No, it isn't," said Mrs Lam. "You've got the wrong number."=「唔係呀，」林太話：「你打錯喇。」`, `
+At half past seven, it rang again.=七點半又響。
+"Two large pizzas, please!"=「兩個大薄餅，唔該！」
+"I'm not a pizza shop," said Mrs Lam. "I'm an old lady in my kitchen."=「我唔係薄餅舖，」林太話：「我係個喺廚房入面嘅阿婆。」`, `
+The next night, nine people called.=第二晚，有九個人打嚟。
+The last voice was slow and quiet.=最後嗰把聲又慢又細。
+"One small pizza, please. It's my birthday, and I'm on my own."=「一個細薄餅，唔該。今日我生日，得我一個人。」`, `
+Mrs Lam looked at her oven.=林太望住佢個焗爐。
+She had never made a pizza in her life.=佢一世人未整過薄餅。
+"Give me an hour," she said. "What's your address?"=「俾一個鐘我，」佢話：「你地址係乜？」`, `
+Old Mr Fong opened his door.=方伯打開門。
+The pizza had an egg on it, and some fish, and one candle.=個薄餅上面有隻蛋、有啲魚，仲有一支蠟燭。
+"This isn't from Sunny Pizza, is it?" he asked.=「呢個唔係 Sunny 薄餅整嘅，係咪？」佢問。
+"No," said Mrs Lam. "It's better. Now, are you going to let me in?"=「唔係，」林太話：「呢個正啲。喂，你俾唔俾我入嚟先？」`],
+    q: [['啲人點解打俾林太？', '以為佢係薄餅舖', '想識佢', '佢開咗間舖'], ['最後嗰個人點解特別？', '生日，得自己一個', '叫得最多', '講粗口'], ['個薄餅係邊個整？', '林太', 'Sunny 薄餅', '方伯自己']] },
+
+  { id: 'b22', lv: 1, en: 'Stuck in the Lift', zh: '困𨋢', c: 'plum', em: 'lift', p: [`
+Every day, Leo and Mr Au took the same lift.=Leo 同歐先生日日搭同一部𨋢。
+"Morning," said Leo.=「早晨，」Leo 話。
+"Morning," said Mr Au.=「早晨，」歐先生話。
+They said nothing else for three years.=三年嚟，佢哋冇講過第二句。`, `
+One Monday, the lift stopped between two floors.=有個星期一，部𨋢停咗喺兩層中間。
+"Oh no," said Leo.=「弊喇，」Leo 話。
+"Don't worry," said Mr Au. "They'll be here in ten minutes."=「唔使擔心，」歐先生話：「佢哋十分鐘就到。」`, `
+They weren't there in ten minutes.=十分鐘過咗，冇人嚟。
+Mr Au sat down on the floor and opened his bag.=歐先生坐喺地下，打開個袋。
+"Want half my sandwich?" he asked.=「要唔要半份三文治？」佢問。`, `
+They talked about food, and then about football.=佢哋傾食嘢，跟住傾足球。
+"You're a Harbour Rovers fan? No way! Me too!"=「你係 Harbour Rovers 球迷？唔係啩！我都係呀！」
+"Did you see the match on Saturday?"=「你有冇睇星期六嗰場？」`, `
+An hour later, the door opened.=一個鐘之後，門開咗。
+"Sorry about the wait," said the worker.=「唔好意思，要你哋等，」個工人話。
+Leo and Mr Au looked at each other.=Leo 同歐先生對望咗一眼。
+"Could you give us five more minutes?" they said.=「可唔可以俾多五分鐘我哋？」佢哋話。`],
+    q: [['頭三年佢哋日日講乜？', '淨係「早晨」', '足球', '天氣'], ['歐先生分咗乜俾 Leo？', '半份三文治', '張報紙', '支水'], ['佢哋點解唔想出去住？', '傾得好開心', '驚黑', '唔想返工']] },
+
+  /* ───── 連載：五樓 C 座 ───── */
+  { id: 'h1', lv: 2, sr: 'flat', ch: 1, en: 'The Spare Room', zh: '五樓 C 座 一：空房', c: 'forest', em: 'fdoor', p: [`
+Ivy had a spare room and not much money, so she put up an advert.=Ivy 有間空房，又冇乜錢，於是貼咗張廣告出嚟。
+The first person brought a drum.=第一個人帶住個鼓嚟。
+"I only play at night," he said.=「我淨係夜晚先打，」佢話。
+"Thanks for coming," said Ivy.=「多謝你嚟，」Ivy 話。`, `
+The second one looked in the fridge before she looked at the room.=第二個人未睇房，就睇咗雪櫃先。
+"Is this cheese yours or ours?" she asked.=「呢嚿芝士係你嘅定係我哋嘅？」佢問。
+"It's mine," said Ivy, and shut the door.=「係我嘅，」Ivy 話完就閂咗度門。`, `
+Then Max turned up, with one bag and a plant.=跟住 Max 嚟到，得一個袋同一盆植物。
+"I don't smoke, I don't sing, and I wash my own plates," he said.=「我唔食煙、唔唱歌，自己碗自己洗，」佢話。
+"That sounds too good to be true," said Ivy. "What's the bad news?"=「好到唔似真，」Ivy 話：「壞消息係乜？」`, `
+Max looked at his shoes.=Max 望住自己對鞋。
+"Well, I sort of talk in my sleep."=「咁……我有少少會講夢話。」
+"How bad is it?"=「有幾犀利？」
+"I've no idea. I'm always asleep."=「我唔知呀，我次次都瞓著咗。」`, `
+He moved in that weekend.=嗰個週末佢搬咗入嚟。
+At three in the morning, Ivy heard his voice through the wall.=凌晨三點，Ivy 隔住道牆聽到佢把聲。
+It was slow and very clear.=好慢，但係好清楚。
+"Look behind the fridge," it said.=佢話：「睇吓雪櫃後面。」`],
+    q: [['Ivy 點解出租間房？', '冇乜錢', '驚寂寞', '想搬走'], ['Max 有乜壞消息？', '會講夢話', '夜晚打鼓', '唔洗碗'], ['凌晨三點 Max 講咗乜？', '叫人睇雪櫃後面', '叫救命', '話肚餓']] },
+
+  { id: 'h2', lv: 2, sr: 'flat', ch: 2, en: 'Behind the Fridge', zh: '五樓 C 座 二：雪櫃後面', c: 'forest', em: 'fdoor', p: [`
+"I said what?" asked Max at breakfast.=「我講咗乜話？」Max 食早餐嗰陣問。
+"You told me to look behind the fridge."=「你叫我睇吓雪櫃後面。」
+"That's weird. I don't even know what's behind the fridge."=「奇怪喎，我都唔知雪櫃後面有乜。」`, `
+"Neither do I," said Ivy. "Shall we?"=「我都唔知，」Ivy 話：「睇唔睇？」
+They pulled the fridge out from the wall.=佢哋將雪櫃拉離道牆。
+There was dust, a spoon and an old blue sock.=有塵、有隻匙羹，仲有隻舊藍襪。`, `
+"Well, that was a waste of time," said Max.=「唉，嘥晒時間，」Max 話。
+"Hang on," said Ivy. "What's that?"=「等等，」Ivy 話：「嗰樣係乜？」
+Something small was shining in a hole in the wall.=牆上有個窿，入面有樣細細嘅嘢閃吓閃吓。
+It was a key.=係條鎖匙。`, `
+It was no longer than a finger, and it had a flower on the end.=佢長過手指少少都冇，尾端有朵花。
+They tried every door and every box in the flat.=佢哋試晒屋入面每度門、每個盒。
+Nothing opened.=冇一樣打得開。
+"Maybe you can ask yourself tonight," said Ivy.=「不如你今晚問吓自己，」Ivy 話。`, `
+At three in the morning, she was sitting outside his room with a pen.=凌晨三點，佢揸住支筆坐喺佢間房門口。
+"What's the key for?" she whispered.=「條鎖匙做乜用？」佢細細聲問。
+For a while, there was nothing.=靜咗一陣。
+Then the slow voice said, "It isn't for a door."=跟住嗰把慢吞吞嘅聲話：「佢唔係開門用嘅。」`],
+    q: [['雪櫃後面搵到乜有用嘅嘢？', '一條細鎖匙', '一隻襪', '一筆錢'], ['條鎖匙開到屋企邊樣嘢？', '冇一樣', '大門', '雪櫃'], ['第二晚把聲話乜？', '唔係開門用', '擺返低佢', '唔好再問']] },
+
+  { id: 'h3', lv: 2, sr: 'flat', ch: 3, en: 'The Man Downstairs', zh: '五樓 C 座 三：樓下個伯伯', c: 'forest', em: 'fdoor', p: [`
+"Not for a door," said Max. "Then what? A car? A bike?"=「唔係開門，」Max 話：「咁係乜？車？單車？」
+"With a flower on it? I don't think so."=「上面有朵花喎？我覺得唔係。」
+"We could ask Mr Grey in 4C. He's been here for ever."=「可以問吓四樓 C 座嘅 Grey 先生，佢住咗好耐好耐。」`, `
+Mr Grey opened the door and looked at the key.=Grey 先生開門，望住條鎖匙。
+He did not say a word.=佢一句都冇講。
+Then he had to sit down.=跟住佢要坐低。
+"Where did you find that?" he asked at last.=「你哋喺邊度搵到？」佢最後問。`, `
+"Behind our fridge," said Ivy.=「我哋雪櫃後面，」Ivy 話。
+"My wife used to live in your flat," he said.=「我太太以前住你哋嗰層，」佢話。
+"That was before she was my wife. I lived here, and she lived up there."=「嗰陣佢仲未係我太太。我住呢度，佢住上面。」`, `
+"I made her a clock," said Mr Grey.=「我整咗個鐘俾佢，」Grey 先生話。
+"You have to turn a key in the back, or it stops."=「要用鎖匙喺後面上鏈，唔係就會停。」
+He pointed to the wall. The clock said three.=佢指住道牆。個鐘停咗喺三點。
+"We lost the key when she moved down here. We looked everywhere."=「佢搬落嚟嗰陣，我哋唔見咗條鎖匙。周圍都搵過。」`, `
+"When was that?" asked Max.=「幾時嘅事？」Max 問。
+"Forty-one years ago."=「四十一年前。」
+"And your wife?"=「咁你太太呢？」
+Mr Grey smiled. "Oh, she's at the shops. She'll be back any minute."=Grey 先生笑咗：「哦，佢去咗買餸，就返㗎喇。」`],
+    q: [['Grey 太太以前住喺邊？', '五樓 C 座', '第二條街', '四樓 C 座'], ['條鎖匙做乜用？', '幫個鐘上鏈', '開大門', '開信箱'], ['Grey 太太而家喺邊？', '去咗買餸', '過咗身', '搬走咗']] },
+
+  { id: 'h4', lv: 2, sr: 'flat', ch: 4, en: 'Three in the Morning', zh: '五樓 C 座 四：凌晨三點', c: 'forest', em: 'fdoor', p: [`
+Mrs Grey came in with two heavy bags.=Grey 太太拎住兩大袋嘢入嚟。
+"Who are these young people, and why is my husband crying?"=「呢兩個後生仔係邊個？我老公做乜喊緊？」
+Ivy held up the key.=Ivy 舉高條鎖匙。
+Mrs Grey dropped the eggs.=Grey 太太跌咗啲蛋。`, `
+She turned the key in the back of the clock herself.=佢親手喺鐘後面上鏈。
+Tick. Tick. Tick.=滴答、滴答、滴答。
+"Well, I never," she said. "It still works."=「真係估唔到，」佢話：「仲行得喎。」`, `
+"But how did you know where to look?" asked Mr Grey.=「但你哋點知去邊度搵？」Grey 先生問。
+"Max told me," said Ivy. "He talks in his sleep."=「Max 話我知，」Ivy 話：「佢會講夢話。」
+Mrs Grey started to laugh.=Grey 太太笑咗出嚟。`, `
+"So does he!" she said, and pointed at her husband.=「佢都係呀！」佢指住老公話。
+"Every night, at three o'clock, for forty-one years!"=「四十一年嚟，每晚三點！」
+"His bed is right under yours. You must have heard him through the floor."=「佢張床就喺你張床正下面。你一定係隔住地板聽到佢講。」`, `
+Max went red.=Max 塊面紅晒。
+"So I just said what he said?"=「即係我淨係跟住佢講？」
+"In other words," said Ivy, "I've got two people talking all night, and only one of them pays rent."=「換句話講，」Ivy 話：「成晚有兩個人喺度講嘢，但得一個有交租。」`],
+    q: [['Grey 太太見到條鎖匙點反應？', '跌咗啲蛋', '好嬲', '話唔識'], ['Max 點解識講啲嘢？', '瞓著聽到樓下講', '佢睇過信', 'Ivy 教佢'], ['邊兩個人會講夢話？', 'Max 同 Grey 先生', 'Ivy 同 Max', 'Grey 夫婦']] },
+
+  { id: 'd21', lv: 3, en: 'The Babies Who Found the Words', zh: '識拆字嘅 BB', c: 'blue', em: 'ear', p: [`
+When you read, there is a small space between the words.=睇書嗰陣，字同字之間有個細細嘅空位。
+When you listen, there isn't.=聽嗰陣就冇。
+People don't stop after every word. They pour out one long line of sound.=人唔會講完一個字就停，佢哋係倒一條長長嘅聲出嚟。
+So how does anyone know where one word ends and the next one begins?=咁點樣知一個字喺邊度完，下一個字喺邊度開始？`, `
+In 1996, three scientists in the United States asked some experts: babies.=1996 年，美國三個科學家搵咗一班專家嚟問：BB。
+The babies were only eight months old.=啲 BB 得八個月大。
+They could not talk, and nobody could explain the rules to them.=佢哋未識講嘢，亦冇人可以同佢哋解釋規則。`, `
+The babies heard a computer voice for just two minutes.=BB 聽咗一把電腦聲，得兩分鐘。
+It said four made-up words again and again, with no stops: "bidakupadotigolabubidaku".=把聲不停重複四個作出嚟嘅字，中間完全冇停：「bidakupadotigolabubidaku」。
+It meant nothing at all. It was only sound.=完全冇意思，淨係聲音。`, `
+But some sounds always came together.=不過有啲聲永遠一齊出現。
+After "bi" there was always "da", and after "da" there was always "ku".=「bi」後面一定係「da」，「da」後面一定係「ku」。
+After "ku", almost anything could happen.=「ku」後面就差唔多乜都得。`, `
+Later, the babies heard the "words" again, and some new mixes.=之後，BB 再聽返嗰啲「字」，同埋一啲新砌嘅。
+They listened longer to the new ones.=佢哋聽新嗰啲聽得耐啲。
+In other words, the old ones were already boring. The babies knew them.=換句話講，舊嗰啲已經悶喇，BB 識咗。`, `
+The good news is that your ears can still do this.=好消息係，你對耳仲做得到。
+You don't need to catch every sound. You need to hear the same pieces many times.=你唔使聽到每個音，你要將同一啲「碎件」聽好多次。
+"I'm gonna", "do you wanna", "a cup of": at first they're noise.=「I'm gonna」「do you wanna」「a cup of」：初初係噪音。
+Then, one day, they're words.=然後有一日，佢哋就變咗做字。`],
+    q: [['聽嘢難過睇書，因為咩？', '字同字之間冇空位', '人講得細聲', '字比較深'], ['BB 靠乜拆到啲字出嚟？', '邊啲聲永遠一齊出現', '有人解釋規則', '睇住張圖'], ['作者想你點樣練耳？', '同一啲碎件聽好多次', '每個音都要聽到', '背晒啲規則']] },
+
+  { id: 'd22', lv: 3, en: 'The Story of OK', zh: 'OK 嘅故事', c: 'ochre', em: 'okb', p: [`
+It may be the best-known word in the world.=佢可能係全世界最多人識嘅字。
+You can say it in Tokyo, in Paris or on a small island, and people will understand.=喺東京、巴黎或者一個小島講，人哋都會明。
+But where does "OK" come from?=但係「OK」由邊度嚟？`, `
+The answer is a joke, and not a very good one.=答案係一個笑話，仲要唔係好好笑。
+In the 1830s, young people in Boston liked to spell things wrong for fun.=1830 年代，波士頓啲後生仔鍾意故意串錯字嚟玩。
+"All correct" became "oll korrect", and then just "o.k."=「All correct」變咗「oll korrect」，之後得返「o.k.」。`, `
+A newspaper in Boston printed it on 23 March 1839.=1839 年 3 月 23 日，波士頓一份報紙將佢印咗出嚟。
+Most jokes like this were dead within a year or two.=呢類笑話多數一兩年就冇人講。
+OK should have died too.=OK 本來都應該咁樣消失。`, `
+Then it got lucky.=不過佢行運。
+In 1840, a man called Martin Van Buren wanted to be president for a second time.=1840 年，有個叫 Martin Van Buren 嘅人想再做一任總統。
+He came from a town called Kinderhook, so his friends called him "Old Kinderhook": OK for short.=佢嚟自一個叫 Kinderhook 嘅鎮，所以朋友叫佢做「Old Kinderhook」，簡稱 OK。
+He lost, but the word won.=佢輸咗，但呢個字贏咗。`, `
+Later, people who sent messages along wires needed a short way to say "I've got it".=之後，用電線傳訊息嘅人需要一個短嘅方法講「收到」。
+Two letters were perfect.=兩個字母就啱晒。
+So OK travelled along the railways, from one side of the country to the other.=於是 OK 沿住鐵路，由國家一邊去到另一邊。`, `
+Today, OK can mean "yes", "I see", "not bad", or "let's move on".=今日，OK 可以係「好」「明白」「唔錯」或者「講下一樣」。
+It depends on how you say it.=睇你點講。
+A quick "OK!" is happy. A long, slow "OKaaay" usually isn't.=快快一聲「OK！」係開心；拖長嘅「OKaaay」通常就唔係。
+Not bad for a bad joke, is it?=一個爛笑話做到咁，都算唔錯啦，係咪？`],
+    q: [['OK 最初點嚟？', '故意串錯字嘅笑話', '一個人名', '一隻船'], ['Van Buren 點樣幫到 OK？', '佢花名都係 OK', '佢發明呢個字', '佢贏咗選舉'], ['拖長嘅「OKaaay」通常代表咩？', '唔係咁開心', '好興奮', '聽唔到']] }
 ];

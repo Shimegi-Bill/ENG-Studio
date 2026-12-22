@@ -15,18 +15,17 @@ def code(t):
     x=h(t,2166136261);return A[x&63]+A[x>>6&63]+A[x>>12&63]+A[x>>18&63]+A[x>>24&63]
 def main():
     L=json.load(open(sys.argv[1]));C=sys.argv[2];ver=sys.argv[3];os.makedirs(R+'/audio',exist_ok=True)
-    have={}
-    for f in glob.glob(C+'/*.json'):
-        if os.path.basename(f)[0]=='_':continue
-        d=json.load(open(f))
-        if 'at' in d and d.get('l')!=gen.LEAD:continue      # 舊校準
-        have[d['t']]=(f[:-5]+'.mp3',d)
+    g=say.make();gb=say.make(True)
+    def find(x,p):                                      # 用返錄嗰陣同一條路徑，唔會攞錯舊錄法
+        v,t=gen.who(x['t']);ps,at=say.phon(gb if v=='b' else g,t,x.get('at'),v=='b');f=f"{C}/{gen.path(ps,at,gen.tempo(p['n'],x),v)}"
+        return (f+'.mp3',json.load(open(f+'.json'))) if os.path.exists(f+'.json') else None
     P={};seen={};miss=n=0;tot=sec=0
     for p in L:
         H=[];B=[];c=''
         for x in p['t']:
-            if x['t'] not in have:miss+=1;continue
-            f,d=have[x['t']];k=norm(x['t']);q=code(k);v=h(k,40389)
+            r=find(x,p)
+            if not r:miss+=1;print('未錄：',x['t']) if miss<20 else 0;continue
+            f,d=r;k=norm(x['t']);q=code(k);v=h(k,40389)
             assert q not in seen,('撞碼',seen.get(q),k);seen[q]=k
             b=open(f,'rb').read();H.append([v,len(b)]+([d['at']] if 'at' in d else []));B.append(b);c+=q;n+=1;sec+=d['s']
         if not B:continue

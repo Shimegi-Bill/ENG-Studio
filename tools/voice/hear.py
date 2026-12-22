@@ -19,10 +19,10 @@ class Ear:
         s.m=WhisperModel(W,device='cpu',compute_type='int8',cpu_threads=1);s.g=g;s.c={}
     def words(s,t):
         """逐個字轉音標，所以同音字當一樣"""
-        t=re.sub(r"[^A-Za-z' ]",' ',say.norm(t.replace('’',"'"))[0].replace('-',' '));o=[]
+        t=re.sub(r"[^A-Za-z' ]",' ',say.norm(gen.who(t)[1].replace('’',"'"))[0].replace('-',' '));o=[]
         for w in t.split():
             k=w.lower()
-            if k not in s.c:s.c[k]=flat(say.FIX.get(w) or s.g(k)[0])
+            if k not in s.c:s.c[k]=flat(say.FIX.get(w) or say.RED.get(k) or s.g(k)[0])
             o.append(s.c[k])
         return o
     def hear(s,x):
@@ -31,9 +31,9 @@ class Ear:
         z=np.zeros(4800,np.float32);h=s.hear(np.concatenate([z,x,z]));a,b=''.join(s.words(t)),''.join(s.words(h));return round(dist(a,b)/max(1,len(a)),3),h
 if __name__=='__main__':
     L=json.load(open(sys.argv[1]));C,W,out=sys.argv[2:5];i,n=int(sys.argv[5]),int(sys.argv[6]);lim=float(sys.argv[7]) if len(sys.argv)>7 else 1e9
-    R=json.load(open(out)) if os.path.exists(out) else {};g=say.make();E=Ear(W,g);V=None;T0=time.time();A=[]
-    for x,tp in [(x,gen.tempo(p['n'])) for p in L for x in p['t']][i::n]:
-        ps,at=say.phon(g,x['t'],x.get('at'));k=gen.path(ps,at,tp)
+    R=json.load(open(out)) if os.path.exists(out) else {};g=say.make();gb=say.make(True);E=Ear(W,g);V=None;T0=time.time();A=[]
+    for x,tp in [(x,gen.tempo(p['n'],x)) for p in L for x in p['t']][i::n]:
+        v,t=gen.who(x['t']);ps,at=say.phon(gb if v=='b' else g,t,x.get('at'),v=='b');k=gen.path(ps,at,tp,v)
         if k not in R and os.path.exists(f'{C}/{k}.json'):A.append((k,x['t'],ps,at,tp,snd(f'{C}/{k}.mp3')))
     print(f'第 {i} 份：要聽 {len(A)} 段',flush=True);z=np.zeros(9600,np.float32)
     while A and time.time()-T0<lim:
@@ -48,7 +48,7 @@ if __name__=='__main__':
             if j not in bad:R[k]=[0,t,'✓'];continue
             sc,hd=E.one(x,t);best=[sc,t,hd]
             if sc>(0 if gen.short(t) else .06):                # 換錄法
-                V=V or gen.Voice()
+                V=(V or gen.Voice()).use(gen.who(t)[0])
                 for pre,sp in ((not gen.short(t),.92),(True,1.0),(True,.84),(False,1.0)):
                     w,o=gen.take(V,ps,at,tp,pre,sp);gen.save(f'{C}/_{i}',w,o,tp);s2,h2=E.one(snd(f'{C}/_{i}.mp3'),t)
                     if s2<best[0]-1e-6:

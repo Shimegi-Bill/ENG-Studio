@@ -1,12 +1,12 @@
 // 列出 App 會讀嘅每一句，分包：node tools/voice/list.js 出.json（要 Playwright）
-// 每包 {n 包名, t:[{t 交俾把聲嘅字, at 每粒磁石由第幾個字母開始}]}；同一句淨係錄一次
+// 每包 {n 包名, t:[{t 交俾把聲嘅字, at 每粒磁石由第幾個字母開始, tp 特別快慢}]}；同一句淨係錄一次；「m|…」＝第二把聲（m g n 男女聲、b 英國聲，睇 gen.py）
 const collect=()=>{
   const E=window.__ENG,D=window.ENG_DATA,R=window.ENG_ROUTE,W=window.ENG_DICT.WORD,packs=[],seen=new Map(),words=new Map(),spo=E.spo;let cur;
   const pk=n=>{cur=packs.find(x=>x.n===n);if(!cur)packs.push(cur={n,t:[]})};
   const tap=t=>{for(const m of t.matchAll(W)){const w=m[0],k=w.toLowerCase();if(!words.has(k)||w===k)words.set(k,w)}};
   const add=(t,at)=>{t=spo(t);const k=E.vNorm(t);if(!k||!/[a-z0-9]/.test(k))return;const o=seen.get(k);if(o){if(at&&!o.at)o.at=at;return}const x={t};if(at)x.at=at;seen.set(k,x);cur.t.push(x)};
   const row=(s,ch)=>{const{tx,at}=E.rowTx(s);const k=E.vNorm(tx),o=seen.get(k);if(o){if(!o.at){o.at=at;o.t=tx}}else{const x={t:tx,at};seen.set(k,x);cur.t.push(x)}if(ch)s.ch.forEach(c=>add(c.en))};
-  const line=(t)=>{add(t);tap(t)};
+  const line=t=>{add(t);tap(t)},vo=(t,v,tp)=>{const n=cur.t.length;add(v?v+'|'+spo(t):t);if(tp&&cur.t.length>n)cur.t[n].tp=tp;tap(t)};
   // 句子＋磁石
   for(const id in E.SENT){pk('s'+(/^[AB]/.test(id)?id[0]:id.split('-')[0]));row(E.SENT[id],1)}
   R.words.forEach((a,i)=>a.forEach(g=>g.w.forEach(x=>{const q=x.split('|');pk('w'+(i+1));add(q[0]);add(q[3])})));
@@ -14,15 +14,17 @@ const collect=()=>{
   pk('c');for(const k in E.PO.role)row(E.rowOf(E.PO.role[k].ex),0);for(const k in E.PO.cmp)E.PO.cmp[k][1].forEach(c=>row(E.rowOf(c),0));for(const k in E.PO.pos){const g=E.PO.pos[k].eg;if(g){add(g.map(e=>e.split(' ')[0]).join(', '));g.forEach(e=>add(e.split(' ')[0]));}}
   for(const id in E.TR){pk('t'+String(id).replace(/[^0-9-]/g,'').split('-')[0]);const t=E.TR[id];if(t.en)add(t.en)}
   R.tricks.forEach((t,i)=>{pk('t'+(i+1));add(t.ex[0].replace(/\*/g,''))});
-  const texts=(o,pre)=>{for(const id in o){const t=o[id];if(!t.L)continue;pk(pre?pre+id.replace(/^[a-z]+/,''):id);t.L.forEach(l=>line(l.en));if(t.w)t.w.forEach(w=>w.en&&add(w.en));if(t.sig)t.sig.forEach(x=>add(x[0]))}};
+  const texts=(o,pre)=>{for(const id in o){const t=o[id];if(!t.L)continue;pk(pre?pre+id.replace(/^[a-z]+/,''):id);t.L.forEach(l=>vo(l.en,l.vo));if(t.w)t.w.forEach(w=>w.en&&add(w.en));if(t.sig)t.sig.forEach(x=>add(x[0]))}};
   texts(E.TX);texts(E.LG);texts(E.DU);texts(E.RU);
   for(const id in E.MP){const m=E.MP[id];pk('b'+id.slice(1).split('-')[0]);if(m.L)m.L.forEach(l=>line(l.en));if(m.sig)m.sig.forEach(x=>typeof x[0]==='string'&&add(x[0]))}
   for(const id in E.PE){pk('g'+id.replace(/[^0-9]/g,''));for(const s of E.PE[id].S){line(s.en);s.c.forEach(c=>add(c.en));add(s.c.filter(c=>c.b).map(c=>c.en).join(' '))}}
+  for(const id in E.EA){pk(id);for(const x of E.EA[id].S){vo(x.sy[1].t,x.sy[1].vo,.95);vo(x.sy[0].t,x.sy[0].vo,x.sy[0].us?.95:0);vo(x.en)}}
+  texts(E.HE);texts(E.MO);
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   for(const id in E.WD){pk('x');add(E.WD[id].en);if(E.WD[id].ex)add(E.WD[id].ex)}
   // 撳字會讀嘅單字同片語
-  const ph=new Set();for(const t of[...seen.values()].map(x=>x.t)){const w=[...t.matchAll(W)].map(m=>m[0]);for(let i=0;i<w.length;i++){const r=window.ENG_DICT.phrase(t,i);if(r)ph.add(r.at.map(i=>w[i]).join(' '))}}
+  const ph=new Set();for(const t of[...seen.values()].map(x=>x.t.replace(/^[mgnb]\|/,''))){const w=[...t.matchAll(W)].map(m=>m[0]);for(let i=0;i<w.length;i++){const r=window.ENG_DICT.phrase(t,i);if(r)ph.add(r.at.map(i=>w[i]).join(' '))}}
   const all=[...words.values(),...ph];let q=0;for(const w of all){const k=E.vNorm(spo(w));if(seen.has(k))continue;pk('q'+E.vHash(k,7)%64);add(w)}
   return packs.filter(x=>x.t.length)};
 module.exports={collect};
@@ -31,6 +33,6 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),htt
 const srv=http.createServer((q,r)=>fs.readFile(path.join(R,q.url.split('?')[0].replace(/\/$/,'/index.html')),(e,b)=>{r.writeHead(e?404:200,{'Content-Type':/\.js/.test(q.url)?'text/javascript':'text/html'});r.end(e?'':b)}));
 await new Promise(r=>srv.listen(0,'127.0.0.1',r));const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('❌',e.message));await p.goto(`http://127.0.0.1:${srv.address().port}/`);
 const L=await p.evaluate(collect);
-const O='swctxqrgvbfk';L.sort((a,b)=>O.indexOf(a.n[0])-O.indexOf(b.n[0]));
+const O='swctxqrgvbfkehm';L.sort((a,b)=>O.indexOf(a.n[0])-O.indexOf(b.n[0]));
 const n=L.reduce((a,x)=>a+x.t.length,0),c=L.reduce((a,x)=>a+x.t.reduce((b,y)=>b+y.t.length,0),0);console.log(L.length,'包',n,'段',c,'字母');const g={};L.forEach(x=>{const k=x.n.replace(/[-0-9AB].*/,'')||x.n;g[k]=g[k]||[0,0,0];g[k][0]++;g[k][1]+=x.t.length;g[k][2]+=x.t.reduce((b,y)=>b+y.t.length,0)});console.log(g);
 fs.writeFileSync(process.argv[2],JSON.stringify(L));await b.close();srv.close()})();

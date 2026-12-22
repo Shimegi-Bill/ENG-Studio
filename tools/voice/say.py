@@ -41,7 +41,7 @@ RULES=[
  (r'\b(\d+) GB\b',lambda m:num(int(m[1]))+' gigabytes'),
  (r'\b\d[\d,]*\.\d+\b',lambda m:dec(m[0])),
  (r'\b\d{1,3}(?:,\d{3})+\b|\b\d+\b',lambda m:' '.join(O[int(c)] for c in m[0]) if len(m[0])>4 and ',' not in m[0] else num(int(m[0].replace(',','')))),
- (r'\bkm\b',lambda m:'kilometers'),(r'\bincl\.',lambda m:'including'),(r'\bexc\.',lambda m:'except'),(r'\bMon\.',lambda m:'Monday.'),
+ (r'\bfour C\.',lambda m:'four see.'),(r'\bkm\b',lambda m:'kilometers'),(r'\bincl\.',lambda m:'including'),(r'\bexc\.',lambda m:'except'),(r'\bMon\.',lambda m:'Monday.'),
  (r'\b([Aa])pprox\.?',lambda m:m[1]+'pproximately'),(r'…',lambda m:','),
 ]
 def norm(t,at=()):
@@ -66,7 +66,9 @@ def norm(t,at=()):
 # 人名、地名、外來字：音標自己定
 FIX={'Ms':'mˈɪz','Ng':'ˈɪŋ','Wong':'wˈɔŋ','Hong':'hˈɔŋ','Kong':'kˈɔŋ','Fong':'fˈɔŋ',"Fong's":'fˈɔŋz','Cheung':'ʧˈʌŋ','Au':'ˈW','Siu':'sjˈu','Lok':'lˈɑk','Mak':'mˈɑk','Pak':'pˈɑk',"Pak's":'pˈɑks',
  'Behrman':'bˈɛɹmən','Chekhov':'ʧˈɛkɔf','Ebbinghaus':'ˈɛbɪŋhˌWs','Haldane':'hˈɔldAn','Itaru':'ɪtˈɑɹu','Karin':'kˈɑɹɪn','Kamikatsu':'kˌɑmikˈɑtsu','Mathilde':'mətˈɪld','Maupassant':'mˌOpəsˈɑnt','Momofuku':'mˌOmOfˈuku',
- 'Otsuchi':'ˈOtsuʧˌi','Sasaki':'səsˈɑki','Velmara':'vɛlmˈɑɹə','Frisch':'fɹˈɪʃ','WiFi':'wˈIfˌI','wifi':'wˈIfˌI','ke-tsiap':'kˈA ʧˈɑp','kintsugi':'kɪntsˈuɡi','komorebi':'kˌOmOɹˈAbi','yuenyeung':'jˌuɛnjˈʌŋ','gursha':'ɡˈʊɹʃə','Payeng':'pˈIɛŋ','Gomera':'ɡOmˈɛɹə','detail':'dˈitˌAl','details':'dˈitˌAlz'}
+ 'Otsuchi':'ˈOtsuʧˌi','Sasaki':'səsˈɑki','Velmara':'vɛlmˈɑɹə','Frisch':'fɹˈɪʃ','WiFi':'wˈIfˌI','wifi':'wˈIfˌI','ke-tsiap':'kˈA ʧˈɑp','kintsugi':'kɪntsˈuɡi','komorebi':'kˌOmOɹˈAbi','yuenyeung':'jˌuɛnjˈʌŋ','gursha':'ɡˈʊɹʃə','Payeng':'pˈIɛŋ','Gomera':'ɡOmˈɛɹə','Yeung':'jˈʌŋ','Buren':'bjˈʊɹən','Karen':'kˈɛɹən','Lena':'lˈinə','Riverton':'ɹˈɪvəɹtᵊn','detail':'dˈitˌAl','details':'dˈitˌAlz'}
+# 口語黐埋一齊讀嘅字
+RED={'bi':'bˈi','da':'dˈɑ','dontcha':'dˈOnʧə','aww':'ˈɔ','brr':'bˈɜɹ','shh':'ʃˈʃ','ugh':'ˈʌɡ','hmm':'hˈʌm','okaaay':'ˌOkˈA','bidakupadotigolabubidaku':'bidˈɑkupɑdˈOtiɡOlˈɑbubidˈɑku','oll':'ˈɔl','korrect':'kəɹˈɛkt'}
 # 同形字：(邊啲句, 邊個字, 音標)
 HOM=[
  (r'^(The more you read|Others follow what you read|who argue that|Those who argue|I read (one|at|my)|When you read)','read','ɹˈid'),
@@ -79,12 +81,14 @@ def make(brit=False):
     import warnings;warnings.filterwarnings('ignore')
     from misaki import en,espeak
     return en.G2P(trf=False,british=brit,fallback=espeak.EspeakFallback(british=brit))
-def phon(g,t,at=None):
+def phon(g,t,at=None,uk=False):
     """回 (音標, 每粒磁石由第幾個音標開始)"""
     x,a=norm(t,at or ());_,tk=g(x);ps='';c=0;pos=[]
     for k in tk:
         p=k.phonemes or '';w=k.text
         if w in FIX:p=FIX[w]
+        elif w.lower() in RED:p=RED[w.lower()]
+        if uk and (w in FIX or w.lower() in RED):p=p.replace('O','Q').replace('ɾ','t')
         for rx,h,v in HOM:
             if w.lower()==h and re.search(rx,t):p=v
         pos.append((c,len(ps)));ps+=p+k.whitespace;c+=len(w)+len(k.whitespace)
