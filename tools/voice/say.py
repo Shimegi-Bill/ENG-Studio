@@ -66,7 +66,7 @@ def norm(t,at=()):
 # 人名、地名、外來字：音標自己定
 FIX={'Ms':'mˈɪz','Ng':'ˈɪŋ','Wong':'wˈɔŋ','Hong':'hˈɔŋ','Kong':'kˈɔŋ','Fong':'fˈɔŋ',"Fong's":'fˈɔŋz','Cheung':'ʧˈʌŋ','Au':'ˈW','Siu':'sjˈu','Lok':'lˈɑk','Mak':'mˈɑk','Pak':'pˈɑk',"Pak's":'pˈɑks',
  'Behrman':'bˈɛɹmən','Chekhov':'ʧˈɛkɔf','Ebbinghaus':'ˈɛbɪŋhˌWs','Haldane':'hˈɔldAn','Itaru':'ɪtˈɑɹu','Karin':'kˈɑɹɪn','Kamikatsu':'kˌɑmikˈɑtsu','Mathilde':'mətˈɪld','Maupassant':'mˌOpəsˈɑnt','Momofuku':'mˌOmOfˈuku',
- 'Otsuchi':'ˈOtsuʧˌi','Sasaki':'səsˈɑki','Velmara':'vɛlmˈɑɹə','Frisch':'fɹˈɪʃ','WiFi':'wˈIfˌI','wifi':'wˈIfˌI','ke-tsiap':'kˈA ʧˈɑp','kintsugi':'kɪntsˈuɡi','komorebi':'kˌOmOɹˈAbi','yuenyeung':'jˌuɛnjˈʌŋ','gursha':'ɡˈʊɹʃə','Payeng':'pˈIɛŋ','Gomera':'ɡOmˈɛɹə','Yeung':'jˈʌŋ','Buren':'bjˈʊɹən','Karen':'kˈɛɹən','Lena':'lˈinə','Riverton':'ɹˈɪvəɹtᵊn','detail':'dˈitˌAl','details':'dˈitˌAlz'}
+ 'Otsuchi':'ˈOtsuʧˌi','Sasaki':'səsˈɑki','Velmara':'vɛlmˈɑɹə','Frisch':'fɹˈɪʃ','Fok':'fˈOk','WiFi':'wˈIfˌI','wifi':'wˈIfˌI','ke-tsiap':'kˈA ʧˈɑp','kintsugi':'kɪntsˈuɡi','komorebi':'kˌOmOɹˈAbi','yuenyeung':'jˌuɛnjˈʌŋ','gursha':'ɡˈʊɹʃə','Payeng':'pˈIɛŋ','Gomera':'ɡOmˈɛɹə','Yeung':'jˈʌŋ','Buren':'bjˈʊɹən','Karen':'kˈɛɹən','Lena':'lˈinə','Riverton':'ɹˈɪvəɹtᵊn','detail':'dˈitˌAl','details':'dˈitˌAlz'}
 # 口語黐埋一齊讀嘅字
 RED={'bi':'bˈi','da':'dˈɑ','dontcha':'dˈOnʧə','aww':'ˈɔ','brr':'bˈɜɹ','shh':'ʃˈʃ','ugh':'ˈʌɡ','hmm':'hˈʌm','okaaay':'ˌOkˈA','bidakupadotigolabubidaku':'bidˈɑkupɑdˈOtiɡOlˈɑbubidˈɑku','oll':'ˈɔl','korrect':'kəɹˈɛkt'}
 # 同形字：(邊啲句, 邊個字, 音標)
