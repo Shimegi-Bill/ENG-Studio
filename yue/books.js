@@ -1,0 +1,1481 @@
+/* ENG Studio 書架：68 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+   一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
+   入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
+   ⚠ 進度用 id 儲存：唔好改 id */
+window.ENG_BOOKS = [
+  /* ───── 淺：短句、常用字 ───── */
+  { id: 'b1', lv: 1, en: 'The Lost Cat', zh: '唔見咗隻貓', c: 'red', em: 'cat', p: [`
+My cat is called Rice.=我隻貓叫飯飯。
+She is white and very fat.=佢係白色，仲好肥。
+Last Monday, she did not come home.=上星期一，佢冇返屋企。`, `
+I looked under the bed.=我睇過床底。
+I looked in the kitchen.=我睇過廚房。
+I asked the man at the shop downstairs.=我問過樓下舖頭個男人。
+Nobody knew where she was.=冇人知佢喺邊。`, `
+I put a photo of her on the wall by the lift.=我喺𨋢旁邊幅牆貼咗佢張相。
+"Please help me find my cat," I wrote.=我寫：「請幫我搵返隻貓。」
+I could not sleep that night.=嗰晚我瞓唔著。`, `
+The next day, the woman in flat 6B called me.=第二日，6B 個女人打俾我。
+"Your cat is on my sofa," she said.=「你隻貓喺我張梳化上面，」佢話。
+"But her name is not Rice. We call her Noodle."=「但係佢唔係叫飯飯喎。我哋叫佢做麵麵。」`, `
+Now I know why Rice is so fat.=而家我知點解飯飯咁肥。
+She has two homes, two names and two dinners every day!=佢有兩個屋企、兩個名，仲日日食兩餐晚飯！`],
+    q: [['隻貓最後喺邊？', '6B 張梳化上面', '床底', '樓下舖頭'], ['主角點樣搵隻貓？', '喺𨋢旁邊貼相', '報警', '出街叫佢'], ['隻貓點解咁肥？', '兩個屋企都有飯食', '成日瞓覺', '有咗 BB']] },
+
+  { id: 'b2', lv: 1, en: 'The Red Tram', zh: '紅色電車', c: 'green', em: 'tram', p: [`
+In Hong Kong, there is a very old and very slow way to travel.=喺香港，有一種好舊、好慢嘅交通工具。
+It is the tram.=就係電車。
+It started in 1904.=佢由 1904 年開始行。`, `
+The tram has two floors.=電車有兩層。
+The best seat is upstairs, at the front.=最好嘅位喺上層最前面。
+You can see the shops, the people and the street below.=你可以睇到舖頭、行人同下面條街。`, `
+Get on at the back.=喺車尾上車。
+Pay at the front when you get off.=落車嗰陣喺車頭俾錢。
+The price is the same for a short trip or a long one.=坐短途定長途，都係一樣價錢。`, `
+The tram makes a sound: ding ding!=電車會發出聲：叮叮！
+So people in Hong Kong call it the "ding ding".=所以香港人叫佢做「叮叮」。`, `
+A bus is faster. A train is much faster.=巴士快啲，火車快好多。
+But on a hot summer night, open the window and feel the wind.=但係喺炎熱嘅夏夜，打開個窗，吹住風。
+You will not want to be fast.=你就唔會想快。`],
+    q: [['電車幾時俾錢？', '落車嗰陣', '上車嗰陣', '坐低之後'], ['最好嘅位喺邊？', '上層最前面', '下層門口', '上層最後面'], ['點解叫「叮叮」？', '因為佢嘅聲', '因為司機個名', '因為車身紅色']] },
+
+  { id: 'b3', lv: 1, en: 'Tea, Coffee or Both?', zh: '茶、咖啡，定係兩樣？', c: 'ochre', em: 'cup', p: [`
+In the morning, some people need tea.=朝早，有啲人要飲茶。
+Some people need coffee.=有啲人要飲咖啡。
+In Hong Kong, you can have both in one cup!=喺香港，你可以一杯飲晒兩樣！`, `
+This drink is called yuenyeung.=呢款飲品叫鴛鴦。
+It is milk tea and coffee together.=就係奶茶加咖啡。
+You can drink it hot or cold.=可以熱飲或者凍飲。`, `
+My father has a small cafe.=我爸爸有間細細嘅茶餐廳。
+He makes milk tea every day at five in the morning.=佢日日朝早五點沖奶茶。
+"Good tea needs time," he says.=「好茶要時間，」佢話。`, `
+One day, a woman from another country came in.=有一日，有個外國女人入嚟。
+She read the menu for a long time.=佢睇咗張餐牌好耐。
+"I can't choose," she said. "Tea or coffee?"=「我揀唔到，」佢話：「茶定咖啡好？」`, `
+My father does not speak much English.=我爸爸唔係好識英文。
+He smiled and said one word: "Yes."=佢笑咗笑，淨係講咗一個字：「Yes。」
+He gave her a cup of yuenyeung.=佢俾咗杯鴛鴦佢。
+She came back every day for a week!=之後一個星期，佢日日都返嚟飲！`],
+    q: [['鴛鴦係乜？', '奶茶加咖啡', '兩杯茶', '凍咖啡'], ['個女人點解揀唔到？', '唔知飲茶定咖啡', '睇唔明餐牌', '冇帶錢'], ['爸爸答「Yes」係乜意思？', '兩樣都要', '佢聽唔明', '叫佢走']] },
+
+  { id: 'b4', lv: 1, en: 'The Wrong Soup', zh: '叫錯湯', c: 'blue', em: 'bowl', p: [`
+Ken is on holiday in Italy.=Ken 喺意大利度假。
+He is hungry, so he goes into a restaurant.=佢肚餓，所以入咗間餐廳。
+The menu has no photos.=張餐牌冇相。`, `
+Ken does not want to look silly.=Ken 唔想似個傻仔。
+He points at the first line and says, "This, please."=佢指住第一行話：「唔該要呢個。」
+The waiter looks at him. "Are you sure?"=侍應望住佢：「你肯定？」
+"Yes," says Ken. "A big one!"=「係，」Ken 話：「要大嘅！」`, `
+The waiter goes into the kitchen.=侍應入咗廚房。
+Ken hears people laughing.=Ken 聽到有人笑。
+Then a very old man comes out.=跟住，有個好老嘅伯伯行出嚟。`, `
+"Hello," says the old man. "I am Marco."=「你好，」伯伯話：「我係 Marco。」
+"You asked for me?"=「你叫我？」
+Ken looks at the menu again.=Ken 再望一望張餐牌。
+The first line says: Marco, owner since 1970.=第一行寫住：Marco，1970 年起嘅老闆。`, `
+Everyone laughs, and Ken laughs too.=個個都笑，Ken 都笑埋。
+Marco sits down and helps him with the menu.=Marco 坐低，教佢睇張餐牌。
+The soup is very good, and it is free!=碗湯好好味，仲唔使錢！`],
+    q: [['Ken 指住嗰行其實係乜？', '老闆個名', '一款湯', '電話號碼'], ['點解廚房有人笑？', 'Ken 叫咗個老闆', '啲湯跌咗', 'Ken 冇錢'], ['最後點？', '老闆幫佢睇餐牌', 'Ken 走咗', '老闆好嬲']] },
+
+  /* ───── 中：連載《夜更》四回 ───── */
+  { id: 'n1', lv: 2, ch: 1, en: 'The First Note', zh: '夜更 一：第一張字條', c: 'navy', em: 'note', p: [`
+Mr Fong works at night.=方伯返夜更。
+He sits at the front desk of a tall office building from ten at night until six in the morning.=由夜晚十點到朝早六點，佢坐喺一座高樓嘅大堂枱。
+Nothing ever happens.=從來都冇事發生。`, `
+He has a radio, a cup of tea and a small lamp.=佢有部收音機、一杯茶同一盞細燈。
+Most nights, he sees only three or four people.=大多數夜晚，佢淨係見到三四個人。
+They walk past him very fast. Nobody stops to talk.=佢哋行得好快。冇人停低傾偈。`, `
+One Monday, there was a yellow note on his desk.=有個星期一，佢張枱有張黃色字條。
+It was in English.=係英文嚟。
+Mr Fong left school when he was twelve. His English was very poor.=方伯十二歲就冇讀書，英文好差。`, `
+He could read only four words: please, light, floor and twelve.=佢淨係識四個字：請、燈、樓、十二。
+He looked at the lift. He looked at the note again.=佢望一望部𨋢，再望一望張字條。
+"Maybe somebody left a light on," he thought.=「可能有人冇熄燈，」佢諗。`, `
+He took the lift to the twelfth floor.=佢搭𨋢上十二樓。
+The office was dark, but one small lamp was still on.=寫字樓好黑，但係有盞細燈仲著住。
+He turned it off and smiled.=佢熄咗盞燈，笑咗。
+It was the first English letter he had ever answered.=呢封係佢人生第一次「回覆」嘅英文信。`],
+    q: [['方伯做邊份工？', '夜更看更', '清潔', '司機'], ['佢識張字條幾多個字？', '四個', '全部', '一個都唔識'], ['佢點樣估到張字條講乜？', '用識嘅字砌出意思', '問同事', '用電話翻譯']] },
+
+  { id: 'n2', lv: 2, ch: 2, en: 'The Yellow Book', zh: '夜更 二：黃色簿仔', c: 'navy', em: 'book', p: [`
+The next night, there was another note.=第二晚，又有張字條。
+"Thank you for the light! You are very kind. From A."=「多謝你幫我熄燈！你真係好人。A 上。」
+Mr Fong read it ten times.=方伯讀咗十次。`, `
+He wanted to write back, but he was afraid of making mistakes.=佢想回信，但係驚寫錯。
+In the end, he wrote only one word: "Welcome."=最後，佢淨係寫咗一個字：「Welcome。」
+Then he put the note in the lift.=跟住，佢將張字條放喺𨋢入面。`, `
+After that, a note came almost every night.=自此之後，差唔多晚晚都有字條。
+Some were about work. "The window on floor 12 does not close."=有啲講工作：「十二樓隻窗閂唔到。」
+Some were not. "Look at the moon tonight!"=有啲唔係：「今晚睇吓個月亮！」`, `
+Mr Fong bought a small yellow book.=方伯買咗本黃色簿仔。
+When he found a new word, he did not look it up at once.=見到新字，佢唔會即刻查。
+First, he read the words around it and made a guess.=佢會先睇隔籬啲字，估一估。
+Then he wrote it down and checked it in the morning.=之後抄低，朝早先對答案。`, `
+Sometimes he was wrong.=有時佢估錯。
+Once, he thought "heater" was a person who ate a lot!=有一次，佢以為「heater」係一個食好多嘢嘅人！
+But every week, the book had more words, and the notes were easier to read.=但係每個星期，本簿嘅字越嚟越多，啲字條越嚟越易睇。`],
+    q: [['方伯見到新字，第一步做乜？', '睇隔籬啲字，估一估', '即刻查字典', '唔理佢'], ['佢第一次回信寫咗乜？', '一個字', '一封長信', '佢個電話'], ['佢以為 heater 係乜？', '食好多嘢嘅人', '暖爐', '熱茶']] },
+
+  { id: 'n3', lv: 2, ch: 3, en: 'The Storm', zh: '夜更 三：風暴', c: 'navy', em: 'storm', p: [`
+In September, a big storm came.=九月，有個大風暴。
+The trains stopped, and everyone went home early.=火車停晒，個個都早走。
+Mr Fong stayed. It was his job.=方伯留低。呢份係佢嘅工作。`, `
+At two in the morning, all the lights went out.=凌晨兩點，全部燈都熄晒。
+The building was black and very quiet.=成座樓黑晒，好靜。
+Then the phone on his desk rang.=跟住，佢枱面個電話響。`, `
+"Hello?" said a woman. "I am in the lift. It stopped between two floors."=「喂？」有個女人講英文：「我喺𨋢入面。佢停咗喺兩層之間。」
+She spoke fast, and she sounded afraid.=佢講得好快，聽落好驚。
+Mr Fong's hands were shaking, but he listened carefully.=方伯隻手震緊，但係佢好留心聽。`, `
+He knew "lift". He knew "stopped". He knew "between".=佢識 lift，識 stopped，識 between。
+"Please sit down," he said slowly. "I will call for help. I will not go away."=「請坐低，」佢慢慢講：「我會搵人幫手。我唔會走開。」
+It was the longest thing he had ever said in English.=呢段係佢一世人講過最長嘅英文。`, `
+He called the lift company.=佢打咗俾𨋢公司。
+Then he talked to her for forty minutes, until the workers came.=之後，佢同佢傾咗四十分鐘，直到工人嚟到。
+They talked about the moon, and windows, and tea.=佢哋傾月亮、傾窗，仲傾茶。
+Slowly, Mr Fong began to understand who she was.=慢慢地，方伯開始明白佢係邊個。`],
+    q: [['個女人發生咩事？', '困咗喺𨋢', '蕩失路', '病咗'], ['方伯點做？', '打俾𨋢公司，再陪佢傾偈', '走上十二樓', '等天光'], ['個女人其實係邊個？', '寫字條嗰個 A', '𨋢公司職員', '方伯個女']] },
+
+  { id: 'n4', lv: 2, ch: 4, en: 'Morning', zh: '夜更 四：天光', c: 'navy', em: 'sun', p: [`
+The lift door opened at last.=𨋢門終於打開。
+A small old woman with white hair walked out.=一個白頭髮、細細粒嘅婆婆行出嚟。
+"I am Anna," she said. "I clean the twelfth floor."=「我係 Anna，」佢話：「我負責打掃十二樓。」`, `
+Mr Fong was surprised.=方伯好意外。
+"I thought you were a boss," he said.=「我以為你係老細，」佢話。
+Anna laughed. "And I thought you were an English teacher!"=Anna 笑咗：「我仲以為你係英文老師添！」`, `
+Anna came from the Philippines thirty years ago.=Anna 三十年前由菲律賓嚟。
+She worked at night too, and she had nobody to talk to.=佢都係返夜更，冇人同佢傾偈。
+"Your notes made me happy," she said.=「你啲字條令我好開心，」佢話。`, `
+Then she took a small blue book out of her bag.=跟住，佢喺個袋攞咗本藍色簿仔出嚟。
+It was full of Chinese words.=入面寫滿中文字。
+"I am learning too," she said. "Every night, one new word."=「我都學緊，」佢話：「每晚學一個新字。」`, `
+The rain stopped, and the sky turned pink.=雨停咗，天變咗粉紅色。
+Mr Fong made two cups of tea.=方伯沖咗兩杯茶。
+He put the yellow book next to the blue one.=佢將黃色簿仔放喺藍色嗰本隔籬。
+For the first time in years, he did not want the night to end.=好多年嚟第一次，佢唔想個夜晚完。`],
+    q: [['Anna 做乜工作？', '打掃十二樓', '英文老師', '老細'], ['藍色簿仔入面有乜？', '中文字', '英文字', '電話號碼'], ['點解方伯唔想個夜晚完？', '搵到個朋友', '仲未收工', '落緊雨']] },
+
+  /* ───── 深：長啲嘅文章同故事 ───── */
+  { id: 'd1', lv: 3, en: 'Why We Forget', zh: '點解我哋會唔記得', c: 'plum', em: 'brain', p: [`
+You learn ten new words on Monday.=你星期一學咗十個新字。
+On Tuesday, you remember only four of them.=到星期二，你淨係記得四個。
+You think, "I am too old. My memory is bad."=你諗：「我太老喇，記性唔好。」
+But that is not true. Forgetting is normal.=但係唔係咁。唔記得係正常嘅。`, `
+In 1885, a German man called Ebbinghaus tested himself.=1885 年，有個德國人叫 Ebbinghaus，佢攞自己嚟做測試。
+He learned lists of words that had no meaning.=佢背啲冇意思嘅字表。
+Then he waited, and checked how many he still knew.=跟住等一段時間，再睇仲記得幾多。
+He forgot most of them within a day.=一日之內，佢已經唔記得大部分。`, `
+But he also found some good news.=不過，佢都發現咗好消息。
+When he learned the same list again, it took less time.=再學同一張表，就用少啲時間。
+Each time he came back to it, he forgot more slowly.=每次溫返，佢都忘記得慢啲。`, `
+So what should you do?=咁你應該點做？
+First, don't study for three hours on one day. Study for ten minutes every day.=第一，唔好一日溫三個鐘，要日日溫十分鐘。
+Second, don't just read the word again. Cover the answer and test yourself.=第二，唔好淨係再睇多次個字。遮住答案，測吓自己。
+It feels harder, but it works better.=感覺會難啲，但係有效啲。`, `
+Third, meet the word in many places: in a sign, in an email, in a story.=第三，喺唔同地方見到嗰個字：路牌、email、故事。
+Each time, your brain says, "I know you!"=每一次，你個腦都會話：「我識你！」
+One day, you will not have to remember it. You will just know it.=有一日，你唔使再記，你自然就識。`],
+    q: [['Ebbinghaus 發現咗乜？', '一日之內會唔記得大部分', '老人家先會唔記得', '背十次就唔會忘記'], ['邊種溫習方法好啲？', '日日十分鐘，遮住答案測自己', '一日溫三個鐘', '淨係再睇多幾次'], ['篇文想講乜？', '唔記得好正常，溫啱方法就得', '記性差就唔好學', '背字表最好']] },
+
+  { id: 'd2', lv: 3, en: 'Is This Message Real?', zh: '呢個短訊係咪真？', c: 'wine', em: 'hook', p: [`
+"Your parcel is waiting. Pay $12 now, or we will send it back."=「你有件包裹等緊。即刻俾 $12，唔係就退返轉頭。」
+Many people get messages like this every day.=好多人日日都收到呢類短訊。
+Most of them are not real. They are scams.=大部分都唔係真，係騙案。`, `
+How can you tell? Look for three signs.=點樣分得出？睇三個記號。
+First, the message wants you to hurry.=第一，佢想你快。
+"Now", "today", "last chance": these words stop you from thinking.=「而家」「今日」「最後機會」：呢啲字令你冇時間諗。`, `
+Second, it asks for something a real company would never ask for.=第二，佢問你攞啲真公司絕對唔會問嘅嘢。
+Your bank already knows your card number.=你間銀行一早知你張卡嘅號碼。
+It will never ask for your password in a message.=佢唔會喺短訊問你攞密碼。`, `
+Third, look at the link, letter by letter.=第三，逐個字母睇清楚條連結。
+Is it the real name of the company, or almost the real name?=係間公司真正嘅名，定係「差唔多」？
+One wrong letter is enough.=錯一個字母已經夠。`, `
+If you are not sure, don't click and don't answer.=如果唔肯定，唔好撳，亦唔好覆。
+Find the company's phone number yourself, and call them.=自己搵間公司嘅電話，打去問。
+Real companies are happy to wait. Only thieves are in a hurry.=真公司等得你。得賊人先會趕住。`],
+    q: [['三個記號係乜？', '催你、問密碼、連結有古怪', '好長、有相、有名', '夜晚先傳嚟'], ['唔肯定嘅時候，點做？', '自己搵電話打去問', '撳入去睇吓', '覆佢問清楚'], ['點解騙徒要你快？', '等你冇時間諗', '佢哋好忙', '件包裹會壞']] },
+
+  { id: 'd3', lv: 3, en: 'Small Flat, Big Ideas', zh: '細屋仔，大諗頭', c: 'teal', em: 'home', p: [`
+When Joyce and her husband moved into their new flat, they had a problem.=Joyce 同老公搬入新屋嗰陣，有個難題。
+The flat was only 25 square metres.=間屋得 25 平方米。
+That is about the size of two car parking spaces.=差唔多等於兩個車位。`, `
+At first, they had boxes everywhere.=初初，周圍都係箱。
+"We couldn't open the bathroom door," says Joyce.=「我哋連廁所門都開唔到，」Joyce 話。
+So they made one rule: if something new comes in, something old must go out.=所以佢哋定咗一條規則：有新嘢入嚟，就要有舊嘢出去。`, `
+Next, they looked up.=跟住，佢哋望向上面。
+Most people use the floor, but they forget the walls.=大部分人淨係用地面，唔記得幅牆。
+Now their bikes, books and pans all hang on the wall.=而家佢哋嘅單車、書同鑊，全部掛喺牆。`, `
+They also bought furniture that does two jobs.=佢哋仲買咗啲一物兩用嘅傢俬。
+The bed has drawers under it. The table folds down to become a shelf.=張床下面有櫃桶。張枱摺埋就變層架。
+"Even our stairs are boxes!" Joyce laughs.=「連我哋啲樓梯都係箱！」Joyce 笑住話。`, `
+Is there anything they miss?=佢哋有冇乜嘢懷念？
+"A big sofa," says her husband.=「一張大梳化，」老公話。
+Joyce thinks for a moment. "But in a small flat, nobody can hide after a fight."=Joyce 諗咗一陣：「但係屋細，嗌完交冇人匿得埋。」
+"So we always say sorry quickly."=「所以我哋好快就會講對唔住。」`],
+    q: [['佢哋定咗咩規則？', '有新嘢入，就要有舊嘢出', '唔准買嘢', '每星期執屋'], ['佢哋點樣用幅牆？', '掛單車、書同鑊', '貼相', '油紅色'], ['細屋有乜好處？', '嗌完交好快和好', '唔使打掃', '梳化大啲']] },
+
+  { id: 'd4', lv: 3, en: 'The Letter That Came Late', zh: '遲到嘅信', c: 'forest', em: 'post', p: [`
+Last spring, workers were fixing the old post office on Bridge Street.=上年春天，工人喺 Bridge Street 維修間舊郵局。
+Behind a wall, they found a letter.=喺一幅牆後面，佢哋搵到一封信。
+The stamp on it was from 1974.=上面嘅郵票係 1974 年嘅。`, `
+The letter was for a Miss Lily Cheung.=封信係寄俾一位張莉莉小姐。
+Nobody at the post office knew her.=郵局冇人識佢。
+But a young worker called Jack did not want to throw it away.=但係有個後生職員叫 Jack，唔捨得掉咗佢。
+"Somebody waited for an answer," he said.=「有人等緊回覆㗎，」佢話。`, `
+Jack looked for Lily for three months.=Jack 搵咗莉莉三個月。
+He called every Cheung in the phone book.=佢打俾電話簿入面每一個姓張嘅人。
+At last, he found her. She was 71, and she lived only two streets away.=終於俾佢搵到。佢 71 歲，就住喺兩條街之外。`, `
+Lily opened the letter with shaking hands.=莉莉用震緊嘅手打開封信。
+It was from a boy called Peter.=係一個叫 Peter 嘅男仔寫嘅。
+"I am leaving on Sunday," it said. "If you want me to stay, meet me at the ferry."=信入面寫：「我星期日走。如果你想我留低，就嚟碼頭見我。」`, `
+For a long time, Lily did not say anything.=好耐，莉莉都冇出聲。
+Then she started to laugh, and called into the kitchen.=跟住佢笑咗出嚟，對住廚房叫。
+"Peter! Your letter is here. It is only fifty years late!"=「Peter！你封信到喇。遲咗五十年咋！」
+"I told you I wrote one!" an old man answered.=「我都話我有寫啦！」一個伯伯應佢。
+He had missed the ferry that Sunday, because he went back to ask her himself.=嗰個星期日佢冇搭到船，因為佢返轉頭，親口問佢。`],
+    q: [['封信喺邊度搵到？', '郵局幅牆後面', '莉莉屋企', '碼頭'], ['點解 Peter 冇走？', '佢返轉頭親口問莉莉', '間船公司停咗', '佢收到回信'], ['廚房嗰個伯伯係邊個？', 'Peter，佢哋一直喺埋一齊', 'Jack', '莉莉個仔']] },
+
+  /* ───── 第三程加嘅書：淺 ───── */
+  { id: 'b5', lv: 1, en: 'My Umbrella', zh: '我把遮', c: 'navy', em: 'umbrella', p: [`
+I have one blue umbrella.=我有把藍色遮。
+It is old, but it is strong.=佢好舊，但係好實淨。
+It was my father's umbrella.=佢以前係我爸爸把遮。`, `
+On Tuesday, I left it on the bus.=星期二，我漏咗佢喺巴士。
+I ran after the bus, but the bus was faster.=我追住架巴士，但係巴士快過我。
+I walked home in the rain.=我冒住雨行返屋企。`, `
+On Wednesday, I bought a new one.=星期三，我買咗把新嘅。
+It was black and very cheap.=佢係黑色，好平。
+On Thursday, the wind broke it.=星期四，陣風吹爛咗佢。`, `
+On Friday, I got on the same bus.=星期五，我上咗同一架巴士。
+A boy was sitting in my seat.=有個男仔坐咗我個位。
+He was holding a blue umbrella.=佢揸住把藍色遮。
+"Is this yours?" he asked. "I waited for you for three days."=「係咪你㗎？」佢問：「我等咗你三日。」`, `
+I said thank you, and gave him a cake.=我講咗多謝，送咗件蛋糕俾佢。
+Then it started to rain.=跟住開始落雨。
+He had no umbrella.=佢冇遮。
+So we walked to his school together, under my father's umbrella.=於是我哋一齊行去佢學校，擔住我爸爸把遮。`],
+    q: [['把藍色遮原本係邊個嘅？', '爸爸', '個男仔', '巴士司機'], ['新遮出咗咩事？', '俾風吹爛', '漏咗喺巴士', '俾人偷咗'], ['個男仔做咗乜？', '等咗三日還遮', '買咗把新遮', '追巴士']] },
+
+  { id: 'b6', lv: 1, en: 'Ten Minutes of Quiet', zh: '十分鐘安靜', c: 'forest', em: 'bench', p: [`
+Turn off your phone.=熄咗你部電話。
+Sit down near a window.=坐喺窗邊。
+Put your hands on your knees.=將對手放喺膝頭。
+You don't need anything else.=其他乜都唔使。`, `
+Now listen.=而家聽吓。
+What can you hear?=你聽到乜？
+A bus. A bird. Someone cooking next door.=一架巴士。一隻雀。隔籬有人煮飯。
+Don't think about the sounds. Just let them come and go.=唔好諗住啲聲，由得佢哋嚟，由得佢哋走。`, `
+Feel the air go in and out.=感受啲空氣入同出。
+In: one, two, three, four.=吸氣：一、二、三、四。
+Out: one, two, three, four, five, six.=呼氣：一、二、三、四、五、六。
+Do this ten times.=做十次。`, `
+You will start to think about work, or dinner, or money.=你會開始諗起工作、晚飯、錢。
+That is normal. Everybody does.=好正常，個個都係咁。
+Say "not now", and go back to your ten.=講句「遲啲先」，再返去數你嗰十次。`, `
+Open your eyes.=打開眼。
+The work is still there, and the dinner is still not cooked.=啲工作仲喺度，晚飯仲未煮。
+But you are a little lighter than before.=不過，你比之前輕咗少少。
+Same time tomorrow?=聽日同一時間？`],
+    q: [['開始之前要做乜？', '熄電話', '煮飯', '買張櫈'], ['諗起工作點算？', '正常，返去數氣', '即刻去做', '由頭嚟過'], ['做完之後會點？', '心情輕咗少少', '啲工作做完晒', '好眼瞓']] },
+
+  { id: 'b7', lv: 1, en: 'The Night Market', zh: '夜市', c: 'plum', em: 'lantern', p: [`
+At six o'clock, the street is empty.=六點，條街冇人。
+At seven, the lights come on.=七點，啲燈著晒。
+At eight, you cannot see the ground!=八點，你見唔到地下！`, `
+You can buy anything here.=喺度乜都買到。
+Shoes, watches, fish, old phones, even a chair.=鞋、錶、魚、舊電話，連櫈都有。
+Nothing has a price on it.=冇一樣嘢有價錢牌。
+You have to ask.=你要問。`, `
+"How much is this lamp?" I asked.=「呢盞燈幾錢？」我問。
+"For you, three hundred," said the woman.=「你買，三百，」個女人話。
+"That is too much. One hundred."=「太貴喇。一百。」
+"One hundred? My children need to eat!"=「一百？我啲仔女要食飯㗎！」`, `
+I started to walk away.=我開始行開。
+I counted: one, two, three.=我數：一、二、三。
+"Wait!" she called. "One hundred and fifty!"=「等等！」佢叫：「一百五！」
+I smiled and turned around.=我笑住擰返轉頭。`, `
+At home, I put the lamp on my desk.=返到屋企，我將盞燈放喺書枱。
+It is beautiful, but it does not work.=佢好靚，但係唔著。
+Tomorrow night I will go back.=聽晚我會返去。
+I will buy a light bulb, and count to three again.=我會買個燈膽，再數多次一二三。`],
+    q: [['點解要問價錢？', '冇價錢牌', '啲字太細', '佢睇唔明'], ['最後用幾錢買盞燈？', '$150', '$300', '$100'], ['佢點解行開數三聲？', '等人減價', '佢冇錢', '佢見到朋友']] },
+
+  { id: 'b8', lv: 1, en: 'Grandma\'s Phone', zh: '婆婆部電話', c: 'wine', em: 'phone', p: [`
+We gave Grandma a new phone.=我哋送咗部新電話俾婆婆。
+She is eighty-one.=佢八十一歲。
+She put it in a drawer.=佢將佢放咗入櫃桶。
+"It is too beautiful to use," she said.=「靚到唔捨得用，」佢話。`, `
+Every weekend, I taught her one thing.=每個週末，我教佢一樣嘢。
+First, how to turn it on.=首先，點樣開機。
+Then, how to call me.=跟住，點樣打俾我。
+Then, how to take a photo.=再跟住，點樣影相。`, `
+She was slow, and I was not always kind.=佢好慢，而我又唔係次次都好聲好氣。
+"I already told you!" I said one day.=「我咪講過囉！」有日我話。
+She closed the phone and made me some soup.=佢閂咗部電話，煲咗碗湯俾我。`, `
+That night, she sent me her first photo.=嗰晚，佢傳咗第一張相俾我。
+It was an old picture of me.=係我一張舊相。
+I was two years old, and she was teaching me to hold a spoon.=我兩歲，佢教緊我揸匙羹。
+Under it, she wrote: "You were slow too."=佢喺下面寫：「你當年都好慢。」`, `
+Now she sends me ten photos every day.=而家佢日日傳十張相俾我。
+Her lunch, her shoes, the neighbour's cat.=佢嘅午餐、佢對鞋、鄰居隻貓。
+Half of them show only her thumb.=有一半淨係影到佢隻手指公。
+I keep every one.=我全部都留住。`],
+    q: [['婆婆點解將電話放入櫃桶？', '太靚，唔捨得用', '壞咗', '唔識開'], ['「你當年都好慢」係講乜？', '佢以前教我用匙羹', '我遲咗返屋企', '我跑步好慢'], ['啲相點？', '一半淨係影到手指', '全部好靚', '全部係貓']] },
+
+  /* ───── 第三程加嘅書：中（連載《失物房》四回） ───── */
+  { id: 'm1', lv: 2, sr: 'lost', ch: 1, en: 'Room Nine', zh: '失物房 一：九號房', c: 'ochre', em: 'case', p: [`
+Under the main station, there is a small room with no windows.=總站地底有間冇窗嘅細房。
+The sign on the door says "Lost Things, Room 9".=門牌寫住「失物，九號房」。
+Mei started to work there last winter.=阿美舊年冬天開始喺度返工。`, `
+People lose everything on trains.=人喺火車上面乜都會漏低。
+Every day, Mei writes a list: twelve umbrellas, five phones, one left shoe.=阿美日日寫張清單：十二把遮、五部電話、一隻左腳鞋。
+Once, someone lost a wedding cake.=有一次，有人漏咗個結婚蛋糕。`, `
+The rule is simple.=規則好簡單。
+Room 9 keeps each thing for ninety days.=九號房每樣嘢都會留九十日。
+If nobody comes, it is sold or given away.=如果冇人嚟，就會賣咗或者送咗。`, `
+One evening, a cleaner brought down a small red suitcase.=有一晚，有個清潔工人攞咗個細細嘅紅色行李箱落嚟。
+There was no name on it.=上面冇寫名。
+"It was on the last train from the coast," he said.=「喺海邊開出嘅尾班車搵到，」佢話。`, `
+Mei opened it to look for an address.=阿美打開佢，想搵個地址。
+There were no clothes inside.=入面冇衫。
+There were only postcards, hundreds of them.=淨係有明信片，成幾百張。
+Every card had a stamp, but not one had been posted.=每張都貼咗郵票，但係冇一張寄出過。`],
+    q: [['九號房會留啲嘢幾耐？', '九十日', '九日', '一年'], ['個紅色行李箱喺邊度搵到？', '海邊開出嘅尾班車', '總站門口', '一間酒店'], ['啲明信片有乜古怪？', '貼咗郵票但冇寄出', '全部係空白', '全部寄俾阿美']] },
+
+  { id: 'm2', lv: 2, sr: 'lost', ch: 2, en: 'Dear Little Bird', zh: '失物房 二：親愛嘅小鳥', c: 'ochre', em: 'postcard', p: [`
+The postcards were all written by the same hand.=啲明信片全部係同一個人寫嘅。
+They all started the same way: "Dear Little Bird".=開頭全部一樣：「親愛嘅小鳥」。
+There was no family name and no address.=冇姓，又冇地址。`, `
+Mei was not supposed to read them.=阿美本來唔應該睇。
+But how could she find the owner if she did not?=但係唔睇，又點搵到物主？
+She made some tea, and picked up the first card.=佢沖咗杯茶，拎起第一張。`, `
+"Dear Little Bird, today I saw snow for the first time. I wish I could send you some. May 1986."=「親愛嘅小鳥，今日我第一次見到雪。真係想寄少少俾你。1986 年 5 月。」
+"Snow in May?" Mei thought. "Where was that?"=「五月落雪？」阿美諗：「即係邊度？」`, `
+She read until midnight.=佢睇到半夜。
+The writer had worked on ships and had been everywhere.=寫嘅人喺船上做嘢，去過好多地方。
+There was a card from every city, and one for every month of twenty years.=每個城市都有一張，二十年來每個月都有一張。`, `
+The last card was different.=最後嗰張唔同。
+"Dear Little Bird, I am too old for the sea now. I am coming home. If you still want to see me, I will be under the station clock."=「親愛嘅小鳥，我而家太老，行唔到船喇。我返緊嚟。如果你仲想見我，我會喺車站個大鐘下面。」
+There was a date. It was only two weeks ago.=上面有個日期，得兩個星期之前。`],
+    q: [['寫明信片嗰個人做乜工作？', '喺船上做', '喺郵局做', '做老師'], ['點解阿美要睇啲明信片？', '想搵返物主', '佢好得閒', '老細叫佢睇'], ['最後一張講乜？', '佢返嚟，約喺大鐘下面等', '佢唔會返嚟', '佢買咗張船票']] },
+
+  { id: 'm3', lv: 2, sr: 'lost', ch: 3, en: 'Under the Clock', zh: '失物房 三：大鐘下面', c: 'ochre', em: 'clock', p: [`
+Mei asked everyone who worked at the station.=阿美問晒喺車站返工嘅人。
+"An old sailor? Under the clock?"=「一個老水手？喺大鐘下面？」
+The man in the coffee shop nodded.=咖啡舖個男人點點頭。`, `
+"He came every day for a week," he said.=「佢嚟咗成個星期，日日都嚟，」佢話。
+"He always bought two cups, and drank only one."=「佢次次買兩杯，淨係飲一杯。」
+"Then one evening he fell down, and they took him to hospital."=「跟住有一晚佢跌低咗，俾人送咗去醫院。」`, `
+Now Mei understood.=阿美而家明喇。
+He had not lost the suitcase on the train.=佢唔係喺火車唔見個行李箱。
+He was going back to the coast, because nobody had come.=係因為冇人嚟，佢正準備返海邊。
+But what about Little Bird?=但係小鳥呢？`, `
+She looked at the first card again, very carefully.=佢再好小心咁睇第一張明信片。
+In the corner was a small drawing: a bird on a clock.=個角有幅細細嘅畫：一隻雀企喺個鐘上面。
+Under it were three words: "Bird's Clock Shop".=下面有幾個字：「小鳥鐘錶舖」。`, `
+Mei knew that shop.=阿美知道呢間舖。
+It was two streets away, and it was closing down.=就喺兩條街之外，佢就嚟執笠。
+She put on her coat and ran.=佢著返件褸，跑咗出去。`],
+    q: [['水手點解買兩杯咖啡？', '一杯留俾小鳥', '佢好口渴', '一杯俾阿美'], ['水手而家喺邊？', '醫院', '船上', '咖啡舖'], ['邊樣嘢令阿美搵到小鳥？', '明信片角落嗰幅畫', '咖啡舖個男人', '火車票']] },
+
+  { id: 'm4', lv: 2, sr: 'lost', ch: 4, en: 'Ninety Days', zh: '失物房 四：九十日', c: 'ochre', em: 'bird', p: [`
+The shop was full of boxes.=舖頭入面全部都係箱。
+A woman with grey hair was taking a clock off the wall.=有個灰白頭髮嘅女人除緊牆上面個鐘。
+"I'm sorry, we are closed," she said.=「對唔住，我哋閂咗門，」佢話。`, `
+Mei put one postcard on the table.=阿美將一張明信片放喺枱面。
+The woman read it, and sat down slowly.=個女人睇完，慢慢坐低。
+"My brother," she said. "He left after a fight with our father."=「係我阿哥，」佢話：「佢同爸爸嗌完交就走咗。」
+"Only he called me Little Bird."=「得佢一個叫我小鳥。」`, `
+"He never wrote," she said. "I thought he had forgotten me."=「佢從來冇寫過信，」佢話：「我以為佢唔記得咗我。」
+"He wrote every month," said Mei. "He was just too ashamed to post them."=「佢個個月都有寫，」阿美話：「佢只係覺得冇面，唔敢寄。」`, `
+That evening, they went to the hospital together.=嗰晚，佢哋一齊去醫院。
+The old man was looking out of the window.=個伯伯望住窗外面。
+The woman did not say hello.=個女人冇講你好。
+She said, "It never snows here in May, you know."=佢話：「呢度五月係唔會落雪㗎。」`, `
+On the ninetieth day, Mei took the red suitcase off her list.=第九十日，阿美喺張清單刪走咗個紅色行李箱。
+Next to it, she wrote one word: "Found".=喺隔籬，佢寫咗一個字：「搵返」。
+The clock shop is still open.=間鐘錶舖仲開緊。
+There are two cups on the table now, and both are empty by noon.=而家枱面有兩隻杯，去到中午，兩杯都飲晒。`],
+    q: [['小鳥係水手嘅乜人？', '阿妹', '太太', '個女'], ['點解佢冇寄啲明信片？', '覺得冇面', '冇錢買郵票', '唔知地址'], ['「兩杯都飲晒」即係點？', '兩兄妹而家喺埋一齊', '間舖好多客', '阿美日日去飲茶']] },
+
+  /* ───── 第三程加嘅書：深 ───── */
+  { id: 'd5', lv: 3, en: 'The Colour of Prices', zh: '價錢有顏色', c: 'red', em: 'tag', p: [`
+Walk into any supermarket and look for the colour red.=行入任何一間超級市場，搵吓紅色。
+You will find it on the price signs.=你會喺價錢牌度搵到。
+Most of us see red and think "cheap".=我哋大多數人見到紅色就諗起「平」。
+But is it really cheaper? Look again.=但係真係平咗咩？睇多次。`, `
+Shops know many small tricks.=舖頭識好多小把戲。
+$99 feels much less than $100, although it is only one dollar less.=$99 感覺平過 $100 好多，雖然其實只係差一蚊。
+Your brain reads the first number, and does not wait for the rest.=你個腦讀咗第一個數字，就唔等埋後面。`, `
+Here is another one.=再講多樣。
+A cafe sells a small coffee for $30 and a large one for $45.=有間 cafe，細杯咖啡 $30，大杯 $45。
+Not many people buy the large one.=冇乜人買大杯。
+So the cafe adds a medium coffee for $42.=於是 cafe 加咗個中杯，$42。
+Now the large one looks like a good idea!=而家大杯就睇落好抵！`, `
+Nobody is supposed to buy the medium cup.=本來就冇預你買中杯。
+It is only there to change how you see the other two.=佢放喺度，淨係為咗改變你點睇其他兩杯。
+And it works, even on people who know about it.=而且真係有用，連知道呢招嘅人都中招。`, `
+What can you do?=你可以點做？
+Before you go shopping, write a list and a number.=去買嘢之前，寫張清單同一個數目。
+In the shop, ask yourself one question: "Would I buy this if the sign were white?"=喺舖頭，問自己一條問題：「如果個牌係白色，我會唔會買？」
+If the answer is no, keep walking.=如果答案係唔會，就繼續行。`],
+    q: [['點解 $99 感覺平好多？', '個腦淨係讀第一個數字', '真係平好多', '因為紅色字'], ['間 cafe 點解加個中杯？', '令大杯睇落抵', '好多人想要', '細杯賣晒'], ['作者教你問自己乜？', '個牌係白色仲會唔會買', '屋企有冇位', '下星期會唔會再平']] },
+
+  { id: 'd6', lv: 3, en: 'A City Under the City', zh: '城市下面嘅城市', c: 'blue', em: 'metro', p: [`
+Every morning, millions of people go down a staircase and disappear.=每朝，幾百萬人行落樓梯，然後消失。
+Ten minutes later, they come up in another part of the city.=十分鐘之後，佢哋喺城市另一處行返上嚟。
+Few of them think about the world between those two doors.=好少人會諗起，嗰兩道門之間仲有個世界。`, `
+The first underground railway opened in London in 1863.=第一條地下鐵路 1863 年喺倫敦開通。
+The trains were pulled by steam engines.=啲列車用蒸汽火車頭拉。
+Imagine a tunnel full of smoke!=諗吓成條隧道都係煙！
+People complained, but they came back the next day.=啲人有投訴，但係第二日又再嚟搭。`, `
+Building under a busy city is difficult.=喺一個繁忙嘅城市下面起嘢好難。
+There are pipes, cables and the feet of tall buildings.=有水管、電線，仲有高樓嘅地基。
+Workers must dig without shaking the shops above their heads.=工人掘地嗰陣，唔可以震到頭頂啲舖頭。`, `
+At night, when the last train has gone, a second city wakes up.=夜晚尾班車走咗，第二個城市就醒。
+Workers walk along the tracks with lamps.=工人攞住燈，沿住路軌行。
+They have only about three hours to check, clean and repair.=佢哋得大約三個鐘檢查、清潔同維修。
+Then the first train comes, and everything must be perfect.=跟住頭班車就到，一切都要妥妥當當。`, `
+So the next time you are waiting, look into the dark tunnel.=所以下次你等車嗰陣，望吓條黑漆漆嘅隧道。
+While you were asleep, somebody was there with a lamp.=你瞓緊覺嗰陣，有人攞住盞燈喺嗰度。
+Your train is on time because they were.=你班車準時，係因為佢哋準時。`],
+    q: [['1863 年嗰條地下鐵有乜問題？', '成條隧道都係煙', '冇人肯搭', '行得太快'], ['夜晚工人有幾多時間？', '大約三個鐘', '成晚', '一個鐘'], ['最後一句想講乜？', '有人夜晚開工，你先有車搭', '啲車成日遲到', '你應該早啲瞓']] },
+
+  { id: 'd7', lv: 3, en: 'How to Say No', zh: '點樣講「唔得」', c: 'teal', em: 'hand', p: [`
+Some words are short but very heavy. "No" is one of them.=有啲字好短，但係好重。「No」就係其中一個。
+We say yes to extra work, to dinners we do not want, to people who never say thank you.=我哋應承額外嘅工作、唔想去嘅飯局、從來唔講多謝嘅人。
+Then we go home tired and angry with ourselves.=跟住返到屋企，又攰又嬲自己。`, `
+Why is it so hard?=點解咁難？
+Because we think "no" means "I don't like you".=因為我哋以為「唔得」即係「我唔鍾意你」。
+In fact, it only means "I can't do this now".=其實佢只係話「我而家做唔到」。`, `
+There is a polite way, and it has three parts.=有個客氣嘅方法，分三部分。
+First, show that you understand.=第一，表示你明白。
+"I know this project is important to you."=「我知呢個計劃對你好重要。」
+Second, say no clearly.=第二，清楚講唔得。
+"I'm afraid I can't work this weekend."=「不好意思，我今個週末返唔到工。」
+Third, if you can, offer something small.=第三，如果可以，提出少少幫忙。
+"I could look at it on Monday morning."=「我星期一朝早可以睇吓。」`, `
+Do not say sorry five times.=唔好講五次對唔住。
+Do not make up a long story about your sick cat.=唔好作個長篇故事，話你隻貓病咗。
+A good reason is one sentence, and "I need to rest" is a good reason.=好嘅理由一句就夠，「我要休息」就係好理由。`, `
+The first time will feel terrible.=第一次會覺得好難受。
+The second time, a little better.=第二次好少少。
+One day you will notice something strange.=有一日你會發覺一件怪事。
+People still like you. And when you say yes, they know that you mean it.=啲人仍然鍾意你。而當你講「得」，佢哋就知你係真心。`],
+    q: [['作者話「唔得」真正意思係乜？', '我而家做唔到', '我唔鍾意你', '你太煩'], ['客氣講「唔得」第一步係乜？', '表示你明白', '講五次對唔住', '作個故事'], ['學識講「唔得」之後會點？', '你講「得」人哋更加信', '冇人再搵你', '你會冇咗份工']] },
+
+  { id: 'd8', lv: 3, en: 'The Last Repair', zh: '最後一件維修', c: 'green', em: 'watch', p: [`
+Old Mr Tam had repaired watches for fifty-two years.=老譚師傅整錶整咗五十二年。
+His shop was two metres wide.=佢間舖得兩米闊。
+On the last Saturday of the year, he would lock the door for good.=今年最後一個星期六，佢就會永遠鎖上道門。
+There was one watch left on his table.=佢枱面仲剩返一隻錶。`, `
+A young man had brought it in that morning.=今朝有個後生仔攞嚟嘅。
+"It was my grandfather's," he said. "Five shops told me it is dead."=「係我爺爺嘅，」佢話：「有五間舖話我知佢冇得救。」
+"Watches do not die," said Mr Tam. "They stop. That is different."=「錶唔會死，」譚師傅話：「佢哋只係停咗。呢樣唔同㗎。」`, `
+He opened the back, and stood very still.=佢打開錶背，成個人定住咗。
+Inside, in letters too small to see without a glass, was a name and a date.=入面有個名同日期，啲字細到冇放大鏡睇唔到。
+Every repairer leaves a mark like that.=每個師傅都會咁樣留個記號。
+It said: Tam, 1974.=上面寫住：譚，1974。`, `
+It was the first watch he had ever repaired by himself.=係佢第一隻自己一個人整好嘅錶。
+He remembered the customer, a bus driver who was going to be married the next day.=佢記得個客，係個第二日就結婚嘅巴士司機。
+"Will it last?" the man had asked.=「佢襟唔襟用？」嗰個人當時問。
+"Longer than both of us," young Tam had said.=「耐過我同你，」後生嗰陣嘅阿譚話。`, `
+It took him six hours. The missing part was no longer made, so he made it.=佢整咗六個鐘。少咗嗰件零件已經冇人生產，佢就自己造一件。
+At five o'clock, the watch began to tick.=五點鐘，隻錶開始滴答滴答行。
+He wrote his name again, under the first one, and closed the back.=佢喺第一個名下面再寫多次自己個名，然後閂返錶背。`, `
+"How much do I owe you?" asked the young man.=「我要俾幾多錢你？」後生仔問。
+"Your grandfather already paid," said Mr Tam. "It is still under warranty."=「你爺爺已經俾咗，」譚師傅話：「仲喺保養期。」
+Then he turned off the lamp, and for the first time in fifty-two years, he did not look at the clock.=跟住佢熄咗盞燈，五十二年嚟第一次，冇望個鐘。`],
+    q: [['譚師傅點解打開錶背就定住咗？', '見到自己 1974 年嘅記號', '隻錶太貴', '入面空晒'], ['佢點樣處理少咗嘅零件？', '自己造一件', '叫人寄嚟', '用第二隻錶嘅'], ['「仲喺保養期」係乜意思？', '佢唔想收錢，亦守返承諾', '張保養單未過期', '後生仔要補錢']] },
+
+  /* ───── 第四程加嘅書：淺 ───── */
+  { id: 'b9', lv: 1, en: 'The Goal', zh: '入球', c: 'green', em: 'ball', p: [`
+Leo is ten years old.=里奧十歲。
+He plays football every Saturday.=佢逢星期六踢波。
+He is the smallest boy in the team.=佢係全隊最細粒嗰個。`, `
+Most of the time, he sits on the bench.=大部分時間佢都坐喺後備凳。
+He watches the ball. He watches the coach.=佢望住個波，又望住教練。
+"Maybe next week," the coach always says.=「可能下星期啦，」教練次次都咁講。`, `
+One rainy Saturday, two players were ill.=有個落雨嘅星期六，兩個球員病咗。
+"Leo," said the coach, "put on your boots."=「里奧，」教練話：「著波鞋。」
+His hands were shaking.=佢對手震緊。`, `
+In the last minute, the ball came to him.=最後一分鐘，個波去到佢腳邊。
+He kicked it as hard as he could.=佢用盡全力一踢。
+It hit a tall boy, then the post, then his own coach's hat.=個波撞到個高佬，再撞門柱，再撞到自己教練頂帽。
+Then it rolled into the net.=跟住就轆咗入網。`, `
+Nobody spoke for a second.=有一秒，冇人出聲。
+Then the whole team ran to him.=然後成隊人衝晒埋去。
+"Did you plan that?" asked the coach.=「你係咪計算好㗎？」教練問。
+"Of course," said Leo.=「梗係啦，」里奧話。`],
+    q: [['里奧平時做乜多？', '坐後備', '守龍門', '幫手執波'], ['佢點解有得落場？', '有兩個隊友病咗', '佢高咗', '教練生日'], ['個波點樣入網？', '撞咗幾次好彩轆入去', '直射入網', '教練踢入去']] },
+
+  { id: 'b10', lv: 1, en: 'Moon Soup', zh: '月亮湯', c: 'navy', em: 'moon', p: [`
+"Grandpa, what is for dinner?" asked Mimi.=「爺爺，今晚食乜？」咪咪問。
+Grandpa opened the fridge.=爺爺打開雪櫃。
+There was one egg and half an onion.=入面得一隻蛋同半個洋蔥。`, `
+"Tonight," he said, "we will make moon soup."=「今晚，」佢話：「我哋整月亮湯。」
+"What is moon soup?"=「乜嘢係月亮湯？」
+"Turn off the light," said Grandpa.=「熄燈先，」爺爺話。`, `
+He put the hot soup by the window.=佢將碗熱湯放喺窗邊。
+The moon was big and round that night.=嗰晚個月亮又大又圓。
+Mimi looked into the bowl.=咪咪望入個碗。
+There was a moon in her soup!=佢碗湯入面有個月亮！`, `
+"Eat slowly," said Grandpa. "Do not break it."=「慢慢食，」爺爺話：「唔好整爛佢。」
+She ate very, very slowly.=佢食得好慢好慢。
+When the bowl was empty, the moon was gone.=碗湯飲晒，月亮就唔見咗。
+"I ate the moon!" she said.=「我食咗個月亮呀！」佢話。`, `
+Mimi is thirty now, and she has a good job.=咪咪而家三十歲，有份好工。
+She can buy any dinner she likes.=想食乜晚飯都買得起。
+But on some nights, she turns off the light.=但係有啲夜晚，佢會熄咗盞燈。
+She cooks one egg and half an onion.=煮一隻蛋同半個洋蔥。`],
+    q: [['爺爺點解整「月亮湯」？', '屋企冇乜嘢食', '咪咪唔舒服', '嗰日係中秋'], ['點解湯入面有月亮？', '月光照咗入碗', '隻蛋係圓嘅', '爺爺畫上去'], ['咪咪大個咗點解仲會整？', '掛住爺爺同嗰晚', '冇錢食飯', '想減肥']] },
+
+  { id: 'b11', lv: 1, en: 'My First Exam at Sixty', zh: '六十歲，第一次考試', c: 'ochre', em: 'cap', p: [`
+I left school when I was twelve.=我十二歲就冇讀書。
+I had four little brothers, and we needed money.=我有四個細佬，屋企要錢。
+For forty-eight years, I worked in kitchens.=我喺廚房做咗四十八年。`, `
+Last year I stopped working.=舊年我退休喇。
+"What will you do now?" asked my daughter.=「你而家打算做乜？」個女問。
+"I will learn English," I said.=「我要學英文，」我話。
+She thought it was a joke.=佢以為我講笑。`, `
+Every Tuesday, I took the bus to evening class.=逢星期二，我搭巴士去夜校。
+The other students called me Uncle Fai.=其他同學叫我輝叔。
+I wrote new words on my hand, on the fridge and on the bathroom wall.=我將生字寫喺手、雪櫃同廁所幅牆。`, `
+In June, I had my first exam.=六月，我第一次考試。
+I put two pens in my bag. Then I put in two more.=我放咗兩支筆入袋，然後再放多兩支。
+The room was very quiet.=間房好靜。
+I could hear my own heart.=我聽到自己心跳。`, `
+The letter came three weeks later.=三個星期後，封信嚟咗。
+I read it in English, all by myself.=我自己一個，用英文睇晒佢。
+"We are happy to tell you," it said.=上面寫：「我哋好高興通知你。」
+I did not need to read the rest.=後面嗰啲，我唔使再睇。`],
+    q: [['輝叔點解十二歲就冇讀書？', '要賺錢養家', '成績差', '學校閂咗'], ['佢以前做乜嘢工？', '廚房', '司機', '老師'], ['點解佢唔使睇埋封信？', '睇到開頭已經知合格', '佢睇唔明', '個女話咗佢知']] },
+
+  { id: 'b12', lv: 1, en: 'The Talking Plant', zh: '識講嘢嘅植物', c: 'forest', em: 'plant', p: [`
+Mr Ho lives alone on the ninth floor.=何生一個人住喺九樓。
+He does not like people very much.=佢唔係咁鍾意人。
+One day, he found a small plant outside his door.=有一日，佢喺門口見到棵細細嘅植物。`, `
+There was a card on it.=上面有張卡。
+"Hello. My name is Bob," it said.=寫住：「你好，我叫阿 Bob。」
+"Please give me water on Mondays."=「請逢星期一俾水我飲。」
+"Don't be silly," said Mr Ho. But he gave it water.=「傻嘅，」何生話。但佢都淋咗水。`, `
+The next Monday, there was a new card.=下個星期一，又有張新卡。
+"Thank you. I would like some sun, please."=「多謝你。我想曬吓太陽，唔該。」
+Mr Ho moved Bob to the window.=何生將阿 Bob 搬去窗邊。
+He looked outside for the first time in weeks.=幾個星期嚟，佢第一次望出窗外。`, `
+Every Monday, Bob wrote again.=逢星期一，阿 Bob 都有寫嘢。
+"I like music." "Open the window." "Say good morning to someone."=「我鍾意音樂。」「開窗啦。」「同人講聲早晨啦。」
+Mr Ho did all of it, only for Bob.=何生全部照做，淨係為咗阿 Bob。`, `
+One Monday, he opened the door early.=有個星期一，佢好早就開門。
+A little girl stood there with a card and a pen.=門口企住個細路女，手入面有張卡同一支筆。
+Her face turned red.=佢塊面紅晒。
+"Good morning," said Mr Ho. "Bob would like to meet you."=「早晨，」何生話：「阿 Bob 想識你。」`],
+    q: [['啲卡係邊個寫？', '個細路女', '棵植物', '管理員'], ['阿 Bob 要求啲乜？', '水、太陽、音樂', '錢', '新花盆'], ['何生變咗啲乜？', '開始同人接觸', '搬咗屋', '更加唔鍾意人']] },
+
+  /* ───── 第三套連載：山頂郵局 ───── */
+  { id: 'p1', lv: 2, sr: 'hill', ch: 1, en: 'One Letter a Day', zh: '山頂郵局 一：一日一封信', c: 'teal', em: 'letter', p: [`
+The post office on Windy Hill has one room, one desk and one worker.=大風山上面間郵局得一間房、一張枱、一個員工。
+Her name is Nora, and she is twenty-six.=佢叫樂華，二十六歲。
+On her first day, one letter arrived. On the second day, there was one letter again.=第一日嚟咗一封信。第二日，又係得一封。`, `
+"Is it always this quiet?" she asked the driver.=「係咪一直都咁靜㗎？」佢問司機。
+"People here have phones now," he said.=「呢度啲人而家有電話喇，」佢話。
+"I give this place six months."=「我睇呢度仲有半年命。」`, `
+But the one letter was always for the same person: Mr Silva, at the last house on the hill.=但係嗰封信次次都寄俾同一個人：山上最後一間屋嘅施先生。
+The writing was always the same, too.=連啲字跡都次次一樣。
+There was never a name on the back.=信封後面從來冇寫名。`, `
+On Friday, it rained, and Nora walked up to the house herself.=星期五落雨，樂華自己行上去嗰間屋。
+An old man opened the door before she could knock.=佢未敲門，就有個老人家開門。
+"You are late," he said, and he held out his hand.=「你遲咗，」佢話，然後伸出手。`, `
+She gave him the letter. He did not open it.=佢俾封信佢。佢冇拆。
+He put it in a box, on top of hundreds of others.=佢將封信放入一個盒，疊喺幾百封信上面。
+Not one of them was open.=冇一封係拆過嘅。`],
+    q: [['司機覺得間郵局會點？', '半年內執', '越做越大', '搬落山'], ['施先生啲信有乜奇怪？', '收咗幾百封都冇拆', '全部係空', '冇寫地址'], ['樂華點解自己行上去？', '嗰日落雨，佢想送信', '司機病咗', '佢想食飯']] },
+
+  { id: 'p2', lv: 2, sr: 'hill', ch: 2, en: 'The Red Box', zh: '山頂郵局 二：紅色信箱', c: 'teal', em: 'pbox', p: [`
+"Why don't you open them?" Nora asked.=「點解你唔拆？」樂華問。
+"Because I know who sends them," said Mr Silva.=「因為我知係邊個寄，」施先生話。
+"Who?"=「邊個？」
+"I do."=「我自己。」`, `
+Every evening, he walked down to the red box by the bridge.=每晚佢都會行落橋邊嗰個紅色信箱。
+He posted one letter with nothing inside it.=寄一封入面乜都冇嘅信。
+Every morning, it came back up the hill.=每朝封信又返上山。`, `
+"This post office needs one letter a day to stay open," he said.=「呢間郵局一日要有一封信，先可以開落去，」佢話。
+"It is an old rule. I wrote it."=「係條舊規矩，我寫嘅。」
+He showed her a photo of a young man in a post office hat.=佢俾佢睇張相，有個後生仔戴住郵局頂帽。`, `
+"I worked at your desk for thirty-eight years," he said.=「我喺你張枱做咗三十八年，」佢話。
+"I read bad news to people who could not read.=「我幫唔識字嘅人讀壞消息。
+I wrote love letters for men who could not write."=幫唔識寫字嘅男人寫情信。」`, `
+Nora walked home in the dark, and thought about it.=樂華摸黑行返屋企，諗住呢件事。
+The next morning, there were two letters.=第二朝，有兩封信。
+One of them was for her.=其中一封係俾佢嘅。
+"Please don't tell the city," it said.=上面寫住：「請唔好話俾市政府知。」`],
+    q: [['啲信係邊個寄？', '施先生自己', '佢個仔', '市政府'], ['佢點解日日寄？', '想間郵局唔使閂', '掛住太太', '練習寫字'], ['施先生以前做乜？', '喺嗰間郵局做', '做司機', '做老師']] },
+
+  { id: 'p3', lv: 2, sr: 'hill', ch: 3, en: 'The Vote', zh: '山頂郵局 三：投票', c: 'teal', em: 'ballot', p: [`
+In October, a letter came from the city council.=十月，市議會寄咗封信嚟。
+"We know that your letters are empty," it said.=上面寫：「我哋知道你哋啲信係空嘅。」
+"The village will vote on Sunday: keep the post office, or build a car park."=「條村星期日投票：保留郵局，定係起停車場。」`, `
+Nora counted the houses. There were ninety-one.=樂華數過啲屋，一共九十一間。
+Then she had an idea.=跟住佢諗到個方法。
+She bought ninety-one cards, and she wrote to every house.=佢買咗九十一張卡，每間屋寫一張。`, `
+She did not ask for votes.=佢冇叫人投佢票。
+She only asked one question: "What was the best letter you ever got?"=佢淨係問一條問題：「你收過最好嘅信係邊封？」
+For two days, nothing happened.=兩日都冇動靜。`, `
+On Thursday, there were nine letters in the red box.=星期四，紅色信箱有九封信。
+On Friday, there were forty.=星期五有四十封。
+A farmer wrote about a letter from his son at sea.=有個農夫寫佢個仔喺海上寄返嚟嘅信。
+A grandmother sent a love letter from 1961, and asked for it back.=有個婆婆寄咗封 1961 年嘅情信嚟，仲叫佢記得還返。`, `
+On Sunday evening, the whole village stood in the rain.=星期日夜晚，成條村嘅人企喺雨入面。
+A woman from the council read out the result.=議會嚟嘅女人讀出結果。
+"For the car park: forty-four," she said.=「停車場：四十四票，」佢話。
+Then the wind took the paper out of her hand.=跟住陣風將張紙喺佢手吹走咗。`],
+    q: [['投票係為咗決定乜？', '留郵局定起停車場', '邊個做村長', '起唔起橋'], ['樂華寫信問乜？', '收過最好嘅信', '投唔投佢', '幾多歲'], ['村民有乜反應？', '寄咗好多信嚟', '全部唔理', '好嬲']] },
+
+  { id: 'p4', lv: 2, sr: 'hill', ch: 4, en: 'Last Post', zh: '山頂郵局 四：最後一封', c: 'teal', em: 'hill', p: [`
+A small boy caught the paper before it reached the river.=張紙未飛到落河，就俾個細路捉住咗。
+"For the post office," he read slowly, "forty-seven."=「郵局，」佢慢慢讀：「四十七票。」
+Somebody started to clap. Mr Silva sat down on the wet road.=有人開始拍手。施先生坐咗喺濕晒嘅路上面。`, `
+Winter came, and the hill turned white.=冬天到，座山變白咗。
+Now there were thirty or forty letters a day.=而家一日有三四十封信。
+People wrote to their neighbours, only because it was nice.=啲人寫信俾鄰居，淨係因為咁樣好好。`, `
+One morning in January, there was no letter for the last house.=一月有一朝，冇信寄去最後嗰間屋。
+Nora put on her coat and ran up the hill.=樂華著咗件褸，跑上山。
+The door was open, and the box was on the table.=道門開咗，個盒放喺枱面。`, `
+Mr Silva was asleep in his chair, with a pen in his hand.=施先生喺張凳瞓著咗，手入面仲揸住支筆。
+"You frightened me!" said Nora.=「你嚇死我呀！」樂華話。
+He opened one eye. "I was writing a real letter," he said. "It takes longer."=佢擘開一隻眼：「我寫緊封真嘅信，」佢話：「真嘅要耐啲。」`, `
+It was addressed to the city council.=封信係寄俾市議會。
+"I am eighty-three, and I would like my old job back," it said. "Mornings only."=上面寫：「我八十三歲，想要返我份舊工。淨係朝早。」
+There are two desks on Windy Hill now.=而家大風山有兩張枱。
+The driver has stopped counting the months.=司機冇再數仲有幾多個月。`],
+    q: [['投票結果點？', '郵局贏三票', '停車場贏', '打和'], ['嗰朝點解冇信寄去最後嗰間屋？', '施先生寫緊封真嘅信', '佢搬走咗', '落大雪封路'], ['最後一句想講乜？', '間郵局唔會執喇', '司機唔識數', '司機辭咗職']] },
+
+  /* ───── 第四程加嘅書：深 ───── */
+  { id: 'd9', lv: 3, en: 'How Long Is a Minute?', zh: '一分鐘有幾長？', c: 'plum', em: 'glass', p: [`
+Close your eyes, and open them when you think one minute has passed.=閂埋眼，你覺得過咗一分鐘就擘開。
+How close were you? Most people are wrong, and not all in the same way.=你估得有幾準？大部分人都估錯，而且錯法唔同。`, `
+In one study, young adults were asked to guess when three minutes had passed.=有個研究叫後生嘅成年人估幾時過咗三分鐘。
+They were almost perfect.=佢哋估得差不多全中。
+People over sixty waited about forty seconds too long.=六十歲以上嘅人，等多咗大約四十秒。
+For them, the real clock was running faster than the one inside their heads.=對佢哋嚟講，真鐘行得快過佢哋腦入面嗰個。`, `
+Fear does the opposite.=驚就相反。
+In another test, people were dropped backwards from a tower into a net.=另一個測試，將人由塔頂向後掉落網。
+Afterwards, they said that their own fall had lasted much longer than it really had.=事後，佢哋話自己跌嘅時間，長過實際好多。`, `
+Why? One idea is that the brain counts memories, not seconds.=點解？有個講法係，個腦數嘅係記憶，唔係秒數。
+When something is new or frightening, the brain writes down every detail.=遇到新鮮或者可怕嘅嘢，個腦會記低每個細節。
+When every day is the same, it writes almost nothing, and the year seems to disappear.=日日都一樣嘅時候，佢幾乎乜都唔記，成年就好似唔見咗。`, `
+That may be why the summers of childhood felt endless.=可能就係咁，童年嘅暑假先好似冇盡頭。
+You cannot add hours to your day.=你冇辦法令一日多幾個鐘。
+However, you can take a different road home, cook a strange vegetable or learn ten words of a new language.=但係你可以行第二條路返屋企、煮樣怪菜，或者學十個新語言嘅字。
+Your week will not be longer, but it will feel that way.=你個星期唔會長咗，但你會覺得長咗。`],
+    q: [['成本書想講乜？', '時間感覺長短要睇你記低幾多嘢', '時鐘成日唔準', '老人家唔識睇鐘'], ['點解日日一樣，一年好似好快？', '個腦冇乜嘢記低', '做嘢太忙', '瞓得太多'], ['作者建議點做？', '試多啲新嘢', '瞓少啲', '買隻新錶']] },
+
+  { id: 'd10', lv: 3, en: 'The Man Who Sold Nothing', zh: '賣「冇嘢」嘅人', c: 'wine', em: 'rock', p: [`
+One night in 1975, some friends in California were talking about their pets.=1975 年有一晚，加州有班朋友講起佢哋啲寵物。
+Dogs had to be walked. Cats destroyed the sofa.=狗要帶去散步，貓會抓爛梳化。
+Gary Dahl, who wrote advertisements for a living, said that he had no such problems.=寫廣告為生嘅 Gary Dahl 話佢冇呢啲煩惱。
+"I have a pet rock," he said.=「我養咗嚿石頭，」佢話。`, `
+Everybody laughed. The next day, Dahl was still thinking about it.=個個都笑。第二日，Dahl 仲諗住呢件事。
+He began to write a small book about how to look after a stone.=佢開始寫本細書，教人點樣照顧嚿石頭。
+"Sit" and "stay" were easy to teach, it said. "Roll over" needed a little help.=書入面話，「坐低」同「唔好郁」好易教，「碌地」就要幫少少手。`, `
+He bought smooth stones from a beach in Mexico, for about one cent each.=佢買咗墨西哥沙灘嘅滑石，大約一仙一嚿。
+He put each one in a box with air holes, so that it could breathe.=每嚿放入一個有氣窿嘅盒，等佢可以唞氣。
+Then he sold them for four dollars.=跟住賣四蚊一盒。`, `
+By Christmas, more than a million people had bought one.=去到聖誕，超過一百萬人買咗。
+Dahl was on television, and he was rich.=Dahl 上咗電視，亦發咗達。
+A few months later, nobody wanted a pet rock any more.=幾個月後，冇人再想要寵物石頭。
+The joke was over.=個笑話完咗。`, `
+What did people really pay for? It was certainly not the stone.=啲人到底俾錢買乜？肯定唔係嚿石頭。
+They bought a story that they could tell their friends.=佢哋買嘅係一個可以講俾朋友聽嘅故事。
+Look around your home. How many things did you buy for the same reason?=望吓你屋企，有幾多嘢係為咗同一個原因買？`],
+    q: [['Dahl 賣嘅係乜？', '一嚿有盒有書嘅石頭', '一隻狗', '一本食譜'], ['佢點解賺到咁多？', '成本平，賣貴好多', '啲石好罕有', '佢中咗獎'], ['作者認為啲人其實買緊乜？', '一個講得出口嘅故事', '一隻真寵物', '一件藝術品']] },
+
+  { id: 'd11', lv: 3, en: 'The Map That Was Wrong', zh: '畫錯嘅地圖', c: 'blue', em: 'compass', p: [`
+For more than a hundred years, there was an island called Sandy Island on maps of the Pacific.=有超過一百年，太平洋嘅地圖上面都有個島叫「沙島」。
+It lay between Australia and New Caledonia.=佢喺澳洲同新喀里多尼亞之間。
+It was as long as a city, and it had a name, a shape and a place.=佢有成個城市咁長，有名、有形狀、有位置。
+It had everything except land.=佢乜都有，淨係冇陸地。`, `
+In 1876, the crew of a ship had reported it.=1876 年，有隻船嘅船員話見到佢。
+Somebody drew it on a chart, and the next mapmaker copied that chart.=有人將佢畫咗上海圖，下一個畫地圖嘅人就照抄。
+In time, the island was copied into computers, too.=日子耐咗，連電腦都抄咗呢個島入去。
+Very few people checked, because almost every other map had it.=好少人去核實，因為差不多張張地圖都有。`, `
+In November 2012, some Australian scientists were working near the island.=2012 年 11 月，有班澳洲科學家喺個島附近工作。
+One map showed land, but another showed deep water.=一張地圖話係陸地，另一張就話係深水。
+They decided to sail there and see for themselves.=佢哋決定駛過去親眼睇。`, `
+The captain went slowly, in case the ship hit something.=船長慢慢駛，費事隻船撞到嘢。
+He did not need to worry.=佢其實唔使擔心。
+There was nothing but sea, and the water was more than a thousand metres deep.=嗰度乜都冇，得個海，水深超過一千米。
+They sailed right through the middle of the island.=佢哋喺個島正中間駛咗過去。`, `
+What did the sailors see in 1876?=1876 年啲船員見到嘅係乜？
+Perhaps it was a huge field of light stones, floating on the water after a volcano.=可能係火山爆發之後，浮喺水面嘅一大片輕石。
+Nobody can be sure.=冇人可以肯定。
+But the lesson is clear. A thing is not true because it has been copied a thousand times.=但道理好清楚：一樣嘢唔會因為俾人抄咗一千次，就變成真。`],
+    q: [['沙島有乜問題？', '根本唔存在', '太細', '改咗名'], ['點解錯咗咁耐冇人知？', '個個照抄，好少人核實', '冇人去過澳洲', '地圖太舊睇唔清'], ['作者想我哋學到乜？', '個個都咁講，唔代表係真', '唔好坐船', '電腦一定啱']] },
+
+  { id: 'd12', lv: 3, en: 'Small Voices', zh: '細細把聲', c: 'red', em: 'mega', p: [`
+Mrs Yu is seventy-two, and she crosses Station Road every morning to buy bread.=余太七十二歲，每朝都要過車站路買麵包。
+Every morning, the green man disappears when she is still in the middle.=每朝佢仲喺路中心，綠色公仔就冇咗。
+One day a van missed her by a few centimetres.=有一日，有架貨車差幾厘米就撞到佢。`, `
+She called the government.=佢打咗去政府。
+A polite young man told her that the light met all the rules.=有個好有禮貌嘅後生仔話，盞燈完全符合規定。
+"Then the rules do not know me," she said.=「咁啲規定就唔識我喇，」佢話。`, `
+Mrs Yu had been a bookkeeper for forty years, so she did what bookkeepers do.=余太做咗四十年簿記，所以佢做返簿記做嘅嘢。
+She sat by the road with a notebook, and she counted.=佢攞住本簿坐喺路邊，慢慢數。
+In thirty days, 1,206 people did not reach the other side in time.=三十日入面，有 1,206 個人趕唔切過到對面。
+She wrote down the date, the hour and the weather for each of them.=每一個，佢都寫低日期、時間同天氣。`, `
+The council gave her three minutes to speak.=議會俾佢三分鐘發言。
+She did not shout, and she did not cry.=佢冇嗌，亦冇喊。
+She put the notebook on the table and said, "Please walk across this room in seven seconds."=佢將本簿放喺枱面，話：「請你哋用七秒行過呢間房。」
+Two of the members could not do it.=有兩個議員做唔到。`, `
+In spring, the light on Station Road was changed from seven seconds to twelve.=春天，車站路盞燈由七秒改做十二秒。
+Later, forty other crossings were changed as well.=後來，另外四十個過路處都改埋。
+There is no sign with her name on it.=嗰度冇牌寫住佢個名。
+But if you go there at eight in the morning, you may see an old lady with a loaf of bread, walking slowly on purpose.=但如果你朝早八點去，可能會見到個婆婆拎住個麵包，特登慢慢行。`],
+    q: [['余太點樣說服議會？', '用數字，再叫佢哋自己試', '喺議會大嗌', '搵記者幫手'], ['「啲規定唔識我」係乜意思？', '規定冇諗過行得慢嘅人', '佢唔識睇規定', '個職員唔識佢'], ['最後佢點解特登慢慢行？', '享受自己爭取返嚟嘅時間', '佢隻腳痛', '等緊朋友']] },
+
+  /* ───── 第五程加嘅書：淺 ───── */
+  { id: 'b13', lv: 1, en: 'The Last Dumpling', zh: '最後一隻餃子', c: 'red', em: 'dumpling', p: [`
+There are five people at the table.=枱邊坐住五個人。
+There is one dumpling on the plate.=碟上面得返一隻餃子。
+Everybody looks at it. Nobody takes it.=個個都望住佢，冇人夾。`, `
+"You have it," says my father.=「你食啦，」阿爸話。
+"No, no, you have it," says my uncle.=「唔好唔好，你食啦，」阿叔話。
+"I am full," says my mother.=「我飽喇，」阿媽話。
+She is not full. I can see her eyes.=佢冇飽，我睇到佢對眼。`, `
+We wait. The dumpling gets cold.=我哋等，隻餃子凍咗。
+My grandmother puts down her cup.=婆婆放低隻杯。
+"Close your eyes," she says. "Then the hungry one can take it."=「閂埋眼，」佢話：「肚餓嗰個就可以攞。」`, `
+We all close our eyes.=我哋個個閂埋眼。
+I hear a small noise. Then I hear another one, and another.=我聽到細細一聲，跟住又一聲，又一聲。
+We open our eyes.=我哋擘開眼。`, `
+The dumpling is still there.=隻餃子仲喺度。
+But now there are four more on the plate!=但而家碟上面多咗四隻！
+Everyone had one in their bowl, and everyone gave it back.=原來個個碗入面都仲有一隻，個個都放返出嚟。`],
+    q: [['點解冇人夾最後一隻？', '個個都想讓俾人', '隻餃子壞咗', '個個都飽晒'], ['婆婆諗咗乜辦法？', '叫大家閂埋眼', '自己食咗佢', '再煮多碟'], ['擘開眼之後，碟上面有幾多隻？', '五隻', '一隻', '四隻']] },
+
+  { id: 'b14', lv: 1, en: 'Grandpa Learns to Text', zh: '爺爺學傳訊息', c: 'teal', em: 'textbub', p: [`
+Grandpa is seventy-nine. He got his first phone last week.=爺爺七十九歲，上星期先有第一部電話。
+I showed him how to send a message.=我教佢點樣傳訊息。
+"Easy," he said.=「好易啫，」佢話。`, `
+His first message was one letter: K.=佢第一個訊息得一個字母：K。
+"Does that mean OK?" I asked.=「係咪即係 OK？」我問。
+"No," he wrote ten minutes later. "I was looking for the letter L."=「唔係，」佢十分鐘後先寫返：「我搵緊 L 呢個字母。」`, `
+On Tuesday, he sent me a photo of his finger.=星期二，佢傳咗張自己手指嘅相俾我。
+On Wednesday, he sent me a photo of his ear.=星期三，佢傳咗張自己耳仔嘅相。
+"Turn the phone around, Grandpa!" I wrote.=「反轉部電話呀，爺爺！」我寫。`, `
+On Thursday, he sent nothing.=星期四，佢乜都冇傳。
+On Friday, he sent nothing. I was worried.=星期五都冇，我好擔心。
+I took the train to his flat.=我搭火車去佢屋企。`, `
+He opened the door with a big smile. There was hot soup on the table.=佢開門，笑到見牙唔見眼，枱面有熱湯。
+"You see?" he said. "I learned the best message of all."=「你睇？」佢話：「我學識咗最好嗰個訊息。」
+"What is it?" I asked.=「係乜呀？」我問。
+"No message," said Grandpa.=「就係冇訊息，」爺爺話。`],
+    q: [['第一個訊息點解得個 K？', '佢搵緊 L 呢個字母', '佢想講 OK', '部電話壞咗'], ['佢點解影到自己隻耳仔？', '部電話攞反咗', '佢隻耳仔痛', '佢想講笑'], ['點解「冇訊息」係最好嘅訊息？', '孫會擔心，跟住嚟探佢', '慳返啲錢', '佢唔鍾意個孫']] },
+
+  { id: 'b15', lv: 1, en: 'Stone Soup', zh: '石頭湯', c: 'ochre', em: 'pot', p: [`
+This is an old story, and people tell it in many countries.=呢個係個老故事，好多國家都有人講。
+A tired woman came to a small village. She was hungry.=有個攰透嘅女人嚟到一條細村，佢好肚餓。
+"We have no food," said the people, and they closed their doors.=「我哋冇嘢食，」啲村民話，跟住閂埋門。`, `
+The woman sat down in the middle of the village.=個女人喺條村中間坐低。
+She made a fire. She put water and one big stone in a pot.=佢生火，放水同一嚿大石頭入煲。
+"What are you doing?" asked a boy.=「你做緊乜？」有個男仔問。
+"I am making stone soup," she said.=「我煲緊石頭湯，」佢話。`, `
+Soon, five people were looking at the pot.=好快就有五個人圍住個煲。
+"It smells good," said the woman. "But it would be better with an onion."=「好香，」個女人話：「但係有個洋蔥就更加好。」
+"I have an onion," said an old man.=「我有洋蔥，」有個伯伯話。`, `
+"A carrot would be nice, too," she said.=「有紅蘿蔔都唔錯，」佢話。
+A girl ran home and came back with three.=有個女仔跑返屋企，拎咗三條嚟。
+Then came some salt, a little meat and some beans.=跟住有鹽、少少肉同啲豆。`, `
+That night, the whole village ate together.=嗰晚，成條村一齊食。
+"Such good soup," they said, "and from only one stone!"=「咁好飲嘅湯，」佢哋話：「淨係用一嚿石頭！」
+In the morning, the woman was gone.=到咗朝早，個女人走咗。
+She left the stone.=佢留低咗嚿石頭。`],
+    q: [['一開始啲村民點對個女人？', '話冇嘢食，閂埋門', '請佢食飯', '俾咗嚿石頭佢'], ['啲湯點解咁好飲？', '個個都加咗啲嘢', '石頭有味', '佢落咗好多鹽'], ['個故事想講乜？', '每人出少少，就夠個個食', '石頭可以食', '唔好信陌生人']] },
+
+  { id: 'b16', lv: 1, en: 'The Wrong Lunch', zh: '攞錯飯盒', c: 'blue', em: 'lunch', p: [`
+Leo and his boss have the same blue lunch box.=阿 Leo 同佢老細有個一模一樣嘅藍色飯盒。
+Every day, they put them in the office fridge.=佢哋日日都放入公司雪櫃。
+You know what happened next.=你知跟住發生咩事㗎喇。`, `
+At one o'clock, Leo opened the box.=一點鐘，阿 Leo 打開個飯盒。
+There was fish, rice and a small note.=入面有魚、飯，仲有張細字條。
+"Do not worry about today, my dear. You are a good boss," it said.=上面寫：「親愛嘅，今日唔使擔心，你係個好老細。」`, `
+Leo stopped eating.=阿 Leo 冇再食落去。
+His boss never smiled. He always looked angry.=佢老細從來唔笑，成日好似好嬲咁。
+Was he only worried?=原來佢只係擔心？`, `
+Leo ran to the boss's room. The boss was holding Leo's lunch.=阿 Leo 跑去老細間房，老細揸住阿 Leo 個飯盒。
+There was a note in that box, too.=嗰個飯盒入面都有張字條。
+"Be nice to your boss today," said the note from Leo's mum. "He may be tired."=阿 Leo 阿媽寫：「今日對老細好啲，佢可能好攰。」`, `
+They looked at each other. The boss's face went red.=佢哋你望我、我望你，老細塊面紅晒。
+"Your mum cooks very well," he said.=「你阿媽煮嘢好好食，」佢話。
+And then, for the first time, he smiled.=然後，佢第一次笑咗。`],
+    q: [['點解會攞錯飯盒？', '兩個飯盒一模一樣', '有人玩嘢', '雪櫃太黑'], ['老細平時點解黑面？', '佢其實好擔心', '佢肚餓', '佢憎阿 Leo'], ['阿 Leo 阿媽張字條寫乜？', '對老細好啲', '食多啲菜', '早啲返屋企']] },
+
+  /* ───── 第五程加嘅連載：深夜電台 ───── */
+  { id: 'r1', lv: 2, sr: 'radio', ch: 1, en: 'Ten Seconds', zh: '深夜電台 一：十秒鐘', c: 'plum', em: 'radio', p: [`
+Dora's radio show began at midnight and went on until three.=Dora 嘅電台節目半夜開始，一直到三點。
+Hardly anyone listened: taxi drivers, bakers and people who could not sleep.=幾乎冇人聽，得的士司機、麵包師傅同瞓唔著嘅人。
+She liked them all.=佢個個都鍾意。`, `
+One Monday, at ten past two, the phone lit up.=有個星期一，兩點十分，電話著燈。
+"You're on the air," said Dora. "What's your name?"=「你已經接通喇，」Dora 話：「點稱呼？」
+Nobody answered. She was about to hang up.=冇人出聲，佢正想收線。`, `
+Then she heard a piano.=跟住佢聽到鋼琴聲。
+It was slow and a little out of tune, and it went on for only ten seconds.=琴聲好慢，有少少走音，得十秒鐘。
+Then the line went dead.=然後就斷咗線。`, `
+"Well," said Dora to the dark city, "that was the best call of the night."=「嗯，」Dora 對住黑漆漆嘅城市講：「呢個係今晚最好嘅電話。」
+On Tuesday, at ten past two, the phone lit up again.=星期二，兩點十分，電話又著燈。
+It was the same piano, but not the same ten seconds.=同一個琴，但唔係同一段十秒。`, `
+By Friday, Dora had five small pieces of music.=去到星期五，Dora 有咗五小段音樂。
+She played them one after another.=佢一段接一段咁播。
+All of a sudden, she stood up.=突然之間，佢企咗起身。
+They fitted together. Somebody was sending her a song.=佢哋駁得埋。有人傳緊一首歌俾佢。`],
+    q: [['Dora 做咩工作？', '半夜嘅電台主持', '的士司機', '鋼琴老師'], ['打嚟嗰個人有乜特別？', '唔出聲，淨係彈十秒琴', '成日鬧人', '次次唱同一首歌'], ['Dora 最後發現乜？', '五段音樂可以駁成一首歌', '電話壞咗', '有人偷咗佢個琴']] },
+
+  { id: 'r2', lv: 2, sr: 'radio', ch: 2, en: 'The Listeners', zh: '深夜電台 二：聽眾', c: 'plum', em: 'radio', p: [`
+"I need your help," Dora told her listeners the next week.=「我需要你哋幫手，」下個星期 Dora 同聽眾講。
+"Somebody out there is sending me a song, ten seconds at a time. Who is it?"=「有人每次十秒，傳緊一首歌俾我。係邊個？」
+Suddenly, every light on the phone was on.=一下子，電話上面啲燈全部著晒。`, `
+"Listen to the end of number three," said a baker.=「聽吓第三段最尾，」有個麵包師傅話。
+"There is a bell. It's the bell of the old church on Garden Road."=「有鐘聲，係花園道舊教堂嗰個鐘。」
+"And a tram," said a taxi driver. "It turns left. You can hear the wheels cry."=「仲有電車，」的士司機話：「佢轉左，聽到啲車轆喺度叫。」`, `
+Dora looked at her map. Only one street had both.=Dora 望住張地圖，得一條街兩樣都有。
+A nurse called after her night shift.=有個護士收夜更之後打嚟。
+"I walk down that street," she said. "There's a light on the third floor. It's always on."=「我行開嗰條街，」佢話：「三樓有盞燈，長期著住。」`, `
+After the show, Dora put on her coat and went out.=收咗工，Dora 著咗褸出門。
+The street was empty and wet.=條街冇人，濕晒。
+She looked up. There was the light, and behind the window, a piano.=佢擘高頭望，盞燈喺度，窗後面有個琴。`, `
+She rang the bell. Nobody came.=佢撳鐘，冇人嚟應門。
+She was on her way back down when something fell at her feet.=佢行返落樓嗰陣，有樣嘢跌落佢腳邊。
+It was a paper plane. She opened it up.=係隻紙飛機。佢打開嚟睇。
+"Please go away," it said. "But please do not stop the show."=上面寫：「請你走啦。但請你唔好停咗個節目。」`],
+    q: [['聽眾靠乜搵到條街？', '鐘聲同電車聲', '張相', '電話號碼'], ['三樓有乜特別？', '盞燈長期著住', '冇窗', '成日有人嗌交'], ['紙飛機上面寫乜？', '叫佢走，但唔好停個節目', '叫佢上樓', '叫佢報警']] },
+
+  { id: 'r3', lv: 2, sr: 'radio', ch: 3, en: 'The Quiet Man', zh: '深夜電台 三：唔出聲嘅人', c: 'plum', em: 'radio', p: [`
+The owner of the radio station had a red face and bad news.=電台老闆塊面紅紅，帶住壞消息。
+"Four hundred listeners," he said. "I can't pay for that. Your last show is on Sunday."=「四百個聽眾，」佢話：「我俾唔起呢筆錢。星期日係你最後一晚。」
+Dora thought of the paper plane.=Dora 諗起隻紙飛機。`, `
+She went back to Garden Road with a letter and a box of cakes.=佢帶住封信同一盒蛋糕，返去花園道。
+This time, the door opened a little.=今次，道門開咗少少。
+An old man stood there. He pointed to his throat and shook his head.=有個伯伯企喺度，佢指住自己喉嚨，擰擰頭。`, `
+His name was Mr Pak, and he had taught music for forty years.=佢叫白先生，教咗四十年音樂。
+Three years ago, an illness took away his voice.=三年前，一場病攞走咗佢把聲。
+He wrote on a small board: "People stop calling when you can't answer."=佢喺塊細板上面寫：「你答唔到人，人哋就唔再打嚟。」`, `
+"So why did you call me?" asked Dora.=「咁點解你打俾我？」Dora 問。
+He cleaned the board and wrote again.=佢抹乾淨塊板，再寫。
+"You always wait a little before you hang up. Nobody else does that."=「你收線之前，總會等一等。冇其他人會咁做。」`, `
+Dora read it twice. Then she told him about Sunday.=Dora 讀咗兩次，跟住同佢講星期日嘅事。
+Mr Pak looked at the piano for a long time.=白先生望住個琴好耐。
+At last, he picked up his pen.=最後佢執起支筆。
+"How long is the wire of your microphone?" he wrote.=佢寫：「你支咪條線有幾長？」`],
+    q: [['點解節目要停？', '聽眾太少，老闆俾唔起錢', 'Dora 病咗', '電台搬屋'], ['白先生點解唔出聲？', '病咗之後冇咗把聲', '佢嬲 Dora', '佢唔識廣東話'], ['佢點解揀打俾 Dora？', '佢收線之前會等一等', '佢哋係親戚', '電話費平']] },
+
+  { id: 'r4', lv: 2, sr: 'radio', ch: 4, en: 'On the Air', zh: '深夜電台 四：直播', c: 'plum', em: 'radio', p: [`
+On Sunday at midnight, Dora did not sit in her small room.=星期日半夜，Dora 冇坐喺佢間細房。
+She sat on Mr Pak's floor, with forty metres of wire and an old microphone.=佢坐喺白先生屋企地下，有四十米電線同一支舊咪。
+"Good evening," she said. "Tonight we are at a friend's home."=「晚安，」佢話：「今晚我哋喺一個朋友屋企。」`, `
+Mr Pak played all the pieces, one after another.=白先生將每一段逐一彈晒。
+This time, he did not stop after ten seconds.=今次佢冇喺十秒停低。
+He opened the window, and the music went out into the street.=佢打開隻窗，啲音樂飄咗出街。`, `
+A taxi stopped outside. Then another one came, and another.=有架的士喺出面停低，跟住又一架，又一架。
+The baker brought warm bread. The nurse came in her white shoes.=麵包師傅帶咗熱麵包嚟，護士著住白鞋嚟到。
+By two o'clock, there were nearly two hundred people under the window.=去到兩點，窗下面差唔多有二百人。
+Nobody spoke.=冇人出聲。`, `
+At ten past two, the song ended.=兩點十分，首歌完咗。
+It was so quiet that everyone on the radio heard a man crying.=靜到收音機前面人人都聽到有個男人喊。
+It was the owner of the station.=係電台老闆。`, `
+The show is still on every night. It has forty thousand listeners now.=個節目而家仲係晚晚播，有四萬個聽眾。
+Sometimes, the phone lights up and nobody speaks.=有時，電話著燈，但冇人出聲。
+Dora never hangs up. She waits.=Dora 從來唔收線，佢會等。
+Usually, someone is only looking for the right words.=通常，對方只係搵緊啱嘅字。`],
+    q: [['最後一晚個節目喺邊度做？', '白先生屋企', '電台間細房', '教堂'], ['邊個喊咗？', '電台老闆', '的士司機', 'Dora'], ['Dora 點解唔收線？', '對方可能只係搵緊啱嘅字', '佢瞓著咗', '電話壞咗']] },
+
+  /* ───── 第五程加嘅書：深 ───── */
+  { id: 'd13', lv: 3, en: 'Two Presents', zh: '兩份禮物', c: 'wine', em: 'comb', p: [`
+This story was first told by O. Henry in 1905.=呢個故事由歐·亨利喺 1905 年第一次講。
+Della and Jim were young, poor and very much in love.=Della 同 Jim 又年輕又窮，但好相愛。
+They owned only two things they were proud of: his gold watch and her long brown hair.=佢哋得兩樣嘢引以為傲：佢隻金錶，同佢把長長嘅啡色頭髮。`, `
+It was the day before Christmas, and Della had one dollar and eighty-seven cents.=聖誕前一日，Della 得一蚊八毫七仙。
+She counted it three times. Then she sat down and cried.=佢數咗三次，跟住坐低喊。
+All of a sudden, she stopped. She put on her old hat and ran down the stairs.=突然佢停咗，戴返頂舊帽，跑落樓梯。`, `
+The shop on the corner bought hair.=街角間舖收買頭髮。
+"Twenty dollars," said the woman, and it was over in a minute.=「二十蚊，」個女人話，一分鐘就搞掂。
+With the money, Della bought a fine chain for Jim's watch.=Della 用啲錢買咗條靚鏈，配 Jim 隻錶。
+At last, he could be proud to take it out in front of people.=佢終於可以喺人面前威威咁拎隻錶出嚟。`, `
+Jim came home at seven. He stood at the door and looked at her as if he could not understand.=Jim 七點返到屋企，企喺門口望住佢，好似諗唔明咁。
+"My hair will grow again," said Della. "I sold it because I could not live through Christmas without giving you a present."=「啲頭髮會再長，」Della 話：「我賣咗佢，因為聖誕冇禮物送俾你，我過唔到。」
+Slowly, he took a small box out of his coat.=佢慢慢由褸入面攞出一個細盒。`, `
+Inside were the beautiful combs she had wanted for years, made for long hair.=入面係佢想要咗好多年嗰套靚梳，係俾長頭髮用嘅。
+"Give me your watch," she said. "I want to see the chain on it."=「俾你隻錶我，」佢話：「我想睇吓條鏈襯唔襯。」
+Jim sat down and smiled. "I sold the watch," he said, "to buy your combs."=Jim 坐低笑咗：「我賣咗隻錶，」佢話：「嚟買你套梳。」
+Were they foolish? Perhaps. But nobody has ever given more.=佢哋係咪好傻？可能係。但冇人送過更多。`],
+    q: [['Della 點樣有錢買禮物？', '賣咗把頭髮', '問人借', '賣咗隻錶'], ['兩份禮物點解都用唔著？', '大家都賣咗要配嗰樣嘢', '買錯尺寸', '俾人偷咗'], ['作者最後點睇佢哋？', '傻，但冇人付出得更多', '應該慳啲', '唔夠愛對方']] },
+
+  { id: 'd14', lv: 3, en: 'The Necklace', zh: '項鏈', c: 'green', em: 'necklace', p: [`
+This story comes from Guy de Maupassant, who wrote it in 1884.=呢個故事出自莫泊桑，1884 年寫成。
+Mathilde was pretty, and she thought that she should have been rich.=Mathilde 好靚，佢覺得自己應該係個有錢人。
+Instead, she had married a quiet man with a small job in an office.=但佢嫁咗個文靜、做小文員嘅男人。`, `
+One evening, he came home with an invitation to a great party.=有一晚，佢帶住一張盛大宴會嘅請柬返嚟。
+She burst into tears. "I have nothing to wear!"=佢即刻喊出嚟：「我冇嘢好著！」
+So he gave her his savings for a dress, and she borrowed a diamond necklace from a rich friend.=於是佢將啲積蓄俾咗佢買裙，佢又向個有錢朋友借咗條鑽石項鏈。`, `
+That night, everyone looked at her. She danced until four in the morning.=嗰晚個個都望住佢，佢跳舞跳到凌晨四點。
+Back at home, she stood in front of the mirror for one last look, and cried out.=返到屋企，佢企喺鏡前睇最後一眼，跟住大叫一聲。
+The necklace was gone.=條項鏈唔見咗。`, `
+They searched the streets, but it never turned up.=佢哋搵勻條條街，始終搵唔返。
+In the end, they borrowed a huge amount of money, bought one that looked the same and gave it back without a word.=最後佢哋借咗一大筆錢，買咗條一樣嘅，靜靜雞還返。
+It took them ten years to pay off the debt.=佢哋用咗十年先還清啲債。
+She washed other people's floors, and her hands grew rough and red.=佢幫人洗地，對手變到又粗又紅。`, `
+One Sunday, she came across her old friend in the park and told her everything.=有個星期日，佢喺公園撞返個舊朋友，將成件事講晒出嚟。
+The friend took both her hands. "Oh, my poor Mathilde," she said.=個朋友捉住佢對手：「唉，我可憐嘅 Mathilde，」佢話。
+"Mine was not real. It was worth five hundred francs at most!"=「我嗰條係假㗎，最多值五百法郎！」`],
+    q: [['Mathilde 點解要借項鏈？', '想喺宴會威啲', '想賣咗佢', '老公叫佢借'], ['佢哋用咗十年做乜？', '還買項鏈嘅債', '搵返條項鏈', '開咗間舖'], ['結局點解咁諷刺？', '原來條項鏈係假嘅', '個朋友唔記得佢', '條項鏈喺屋企']] },
+
+  { id: 'd15', lv: 3, en: 'The Smell of Rain', zh: '雨嘅味道', c: 'blue', em: 'raindrop', p: [`
+You step outside after a long, dry week, and the first drops begin to fall.=乾咗成個星期，你行出門口，第一滴雨開始落。
+Before you even feel them, you smell something: fresh, warm and a little like earth.=未感覺到雨，你已經聞到一陣味：清新、暖暖地，有少少似泥土。
+Where does it come from? Water has no smell.=呢陣味由邊度嚟？水係冇味㗎喎。`, `
+In 1964, two scientists in Australia gave it a name: petrichor.=1964 年，兩位澳洲科學家幫佢改咗個名：petrichor。
+Part of the answer is in the plants.=一部分答案喺植物度。
+In dry weather, they give off oils, which sink into the stones and the ground.=天氣乾嗰陣，植物會放出油，滲入石頭同泥土。`, `
+The rest comes from tiny living things in the soil.=其餘就嚟自泥土入面好細嘅生物。
+They make something that human noses are extremely good at finding.=佢哋會整出一樣嘢，人類個鼻對佢特別敏感。
+We can smell just a few drops of it in a swimming pool full of water.=就算泳池咁多水，入面得幾滴，我哋都聞得到。`, `
+But how does the smell get up to your nose?=但係陣味點樣升到你個鼻度？
+Cameras that film very fast have shown us.=影得好快嘅攝影機，俾我哋見到真相。
+When a drop hits the ground, it traps small bubbles of air, which rise and burst, just like in a glass of beer.=雨點撞落地，會困住細細粒氣泡，氣泡升起再爆開，好似杯啤酒咁。
+Light rain works better than a storm.=微雨嘅效果仲好過暴雨。`, `
+Why should we care so much about wet ground?=點解我哋咁在意濕咗嘅泥土？
+Nobody is sure. Some people think that, long ago, the smell of rain meant that there would be food again.=冇人肯定。有人認為，好耐以前，雨嘅味道代表又會有嘢食。
+So the next time it rains, do not run inside at once.=所以下次落雨，唔好即刻跑返入屋。
+Stand still for a moment, and breathe in some very old good news.=企定一陣，吸一口好古老嘅好消息。`],
+    q: [['雨嘅味道主要由邊度嚟？', '植物嘅油同泥土入面嘅生物', '雲', '雨水本身'], ['陣味點樣升上嚟？', '雨點撞出氣泡，爆開', '俾太陽曬乾', '俾風吹上天'], ['「very old good news」指乜？', '以前落雨代表有嘢食', '舊報紙', '一封舊信']] },
+
+  { id: 'd16', lv: 3, en: 'The Phone in the Garden', zh: '花園入面嘅電話亭', c: 'forest', em: 'phonebox', p: [`
+On a hill above the sea in Otsuchi, in the north-east of Japan, there is a white phone box.=日本東北部大槌町，有座望住個海嘅小山，上面有個白色電話亭。
+Inside is an old black telephone. Its wire goes nowhere.=入面有部黑色舊電話，條線邊度都冇駁去。
+And yet, tens of thousands of people have come here to make a call.=但係，已經有幾萬人嚟過呢度打電話。`, `
+The owner of the garden, Itaru Sasaki, set it up in 2010, when his cousin was dying.=花園主人佐佐木格喺 2010 年，佢表兄病重嗰陣裝咗佢。
+He wanted to go on talking to him.=佢想繼續同佢傾偈。
+A normal phone line, he explained, could not carry his thoughts, so he wanted the wind to do it.=佢解釋過，普通電話線帶唔到佢心入面嘅說話，所以想俾風帶過去。`, `
+A few months later, in March 2011, a giant wave hit the coast.=幾個月後，2011 年三月，巨浪打落呢段海岸。
+In Otsuchi alone, more than a thousand people died or were never found.=單係大槌町，就有過千人死亡或者失蹤。
+Sasaki opened his garden to everyone.=佐佐木將花園開放俾所有人。`, `
+People began to come up the hill.=開始有人行上呢座山。
+Some say only a few words. Some tell the news of the day: the new school, the weather, what is for dinner.=有人淨係講幾句。有人講返當日嘅事：新學校、天氣、今晚食乜。
+Others pick up the phone, listen, and cannot say anything at all.=亦有人拎起電話，聽住，一句都講唔出。`, `
+Nobody answers, of course. That is not what the phone is for.=梗係冇人會答。部電話唔係為咗呢樣。
+Since then, people in other countries have built wind phones of their own.=自此之後，其他國家都有人起咗自己嘅「風之電話」。
+We cannot always say goodbye in time.=我哋未必趕得切講再見。
+But it seems that saying it late still helps.=但遲咗講，好似都仲有用。`],
+    q: [['部電話有乜特別？', '冇駁線，用嚟同唔喺度嘅人講嘢', '打去外國免費', '係全日本最舊'], ['佐佐木最初點解裝佢？', '想繼續同病重嘅表兄傾偈', '想賺錢', '政府叫佢裝'], ['最後兩句想講乜？', '遲咗講再見，都仲有用', '要早啲打電話', '電話比信好']] },
+
+  /* ═════ 第七版：淺 b17–b20、小島報紙 k1–k4、深 d17–d20 ═════ */
+  { id: 'b17', lv: 1, en: 'The Red Kite', zh: '紅色風箏', c: 'blue', em: 'kite', p: [`
+Lily made a red kite with her father.=Lily 同爸爸整咗隻紅色風箏。
+It was not very good. One side was bigger than the other.=整得唔係幾好，一邊大過另一邊。
+"It will never fly," said her brother.=「佢實飛唔起㗎，」哥哥話。`, `
+On Sunday, they took it to the hill.=星期日，佢哋帶佢去山坡。
+Lily ran. The kite fell. She ran again. It fell again.=Lily 跑，風箏跌；佢再跑，又跌。
+All the other kites were high in the sky.=其他風箏個個都飛到好高。`, `
+Then the wind got stronger.=跟住風大咗。
+The beautiful blue kite broke. The big yellow one fell into a tree.=隻靚藍色風箏爛咗，隻大黃色嘅跌落樹。
+One by one, they all came down.=一隻接一隻，全部跌晒落嚟。`, `
+"Try now," said her father.=「而家試吓，」爸爸話。
+Lily held the kite up and ran as fast as she could.=Lily 舉高隻風箏，盡力咁跑。
+This time, it did not fall. It went up and up.=今次冇跌，愈飛愈高。`, `
+"How?" asked her brother.=「點解嘅？」哥哥問。
+Her father smiled. "Some kites need a bad day," he said.=爸爸笑咗：「有啲風箏，就係要等個壞天氣，」佢話。`],
+    q: [['隻紅色風箏有咩問題？', '一邊大一邊細', '太重', '冇線'], ['點解最後飛得起？', '風大咗', '換咗隻新嘅', '哥哥幫手跑'], ['爸爸最後想講乜？', '有啲人遇到難關先見到好處', '壞天氣唔好出街', '買嘅風箏好啲']] },
+
+  { id: 'b18', lv: 1, en: 'The Long Queue', zh: '好長嘅隊', c: 'ochre', em: 'queue', p: [`
+There was a long queue on my street this morning.=今朝我條街有條好長嘅隊。
+I did not know what it was for, but I joined it.=我唔知排乜，但都排埋。
+When many people wait, it must be something good.=咁多人等，實係好嘢。`, `
+"What are we waiting for?" I asked the man in front of me.=「我哋等緊乜？」我問前面個男人。
+"I do not know," he said. "Maybe free bread."=「唔知喎，」佢話：「可能係免費麵包。」
+"I heard it was cheap shoes," said a woman.=「我聽講係平鞋，」一個女人話。`, `
+We waited for an hour. We talked about our children, our jobs and our bad knees.=我哋等咗一個鐘，傾仔女、傾返工、傾對膝頭痛。
+Someone shared an orange. Someone told a joke.=有人分橙俾大家食，有人講笑話。
+It was the best morning I had had for weeks.=係我幾個星期以嚟最開心嘅朝早。`, `
+At last, I got to the front.=終於，我排到最前。
+There was no shop. There was only an old man on a chair.=冇舖頭，得一個老人家坐喺張櫈度。
+"Why are you all standing here?" he asked. "I only sat down to tie my shoe."=「你哋做咩企晒喺度？」佢問：「我坐低綁鞋帶咋。」`, `
+Nobody was angry. We laughed until we could not stand.=冇人嬲，我哋笑到企唔穩。
+"Same time tomorrow?" said the man in front of me.=「聽日同一時間？」前面個男人話。
+And do you know what? We all came.=你估點？我哋個個都嚟咗。`],
+    q: [['作者點解去排隊？', '見咁多人，估係好嘢', '想買麵包', '要買鞋'], ['最前面有乜？', '一個綁鞋帶嘅老人家', '一間麵包舖', '一架巴士'], ['點解聽日又嚟？', '傾得好開心', '嗰日先有免費麵包', '老人家叫佢哋嚟']] },
+
+  { id: 'b19', lv: 1, en: 'Two Tickets', zh: '兩張飛', c: 'wine', em: 'ticket', p: [`
+Mr Ho buys two cinema tickets every Friday.=何生逢星期五都買兩張戲飛。
+He always sits in the last row, and he puts his coat on the seat next to him.=佢次次坐最尾行，將件褸放喺隔籬位。
+Nobody ever comes.=從來都冇人嚟。`, `
+Amy sells the tickets. She is nineteen, and she wants to ask, but she is too shy.=Amy 負責賣飛，十九歲。佢想問，但好怕醜。
+"He is waiting for his wife," says the boy who sells the popcorn.=「佢等緊太太，」賣爆谷嘅男仔話。
+"She died three years ago."=「佢三年前過咗身。」`, `
+One Friday, it rained hard, and only one person came to the cinema.=有個星期五落大雨，得一個人嚟睇戲。
+"Two tickets, please," said Mr Ho.=「唔該兩張飛，」何生話。
+Amy looked at the empty room behind him.=Amy 望住佢後面空晒嘅戲院。`, `
+The film started. After ten minutes, the door opened.=套戲開始咗。十分鐘之後，道門打開。
+Amy came in with two cups of tea.=Amy 拎住兩杯茶入嚟。
+"Is anyone sitting here?" she asked.=「呢度有冇人坐？」佢問。`, `
+Mr Ho looked at her for a long time. Then he picked up his coat.=何生望咗佢好耐，然後拎起件褸。
+"She always talked during the film," he said.=「佢成日睇戲嗰陣講嘢，」佢話。
+"So do I," said Amy.=「我都係，」Amy 話。`],
+    q: [['何生點解買兩張飛？', '一張係為過咗身嘅太太', '佢想坐闊啲', '買一送一'], ['落雨嗰晚 Amy 做咗乜？', '拎茶入去陪佢睇戲', '叫佢返屋企', '唔賣飛俾佢'], ['何生拎起件褸即係點？', '請佢坐低', '準備走', '覺得凍']] },
+
+  { id: 'b20', lv: 1, en: 'The Lost Glove', zh: '唔見咗隻手套', c: 'green', em: 'glove', p: [`
+Joe found a small green glove on the bus.=阿 Joe 喺巴士執到隻細細嘅綠色手套。
+It was a child's glove, and it had the letter M on it.=係細路嘅手套，上面有個 M 字。
+The weather was very cold that week.=嗰個星期天氣好凍。`, `
+He put it on top of the bus stop, so that everyone could see it.=佢將佢放喺巴士站上面，等人人都見到。
+The next day, the glove was still there.=第二日，手套仲喺度。
+But now there was a blue one next to it.=但隔籬多咗隻藍色嘅。`, `
+On Wednesday, there were five gloves and a hat.=星期三，有五隻手套同一頂帽。
+On Thursday, somebody left a warm coat with a note.=星期四，有人留低件暖笠笠嘅褸同張字條。
+"If you are cold, take one," it said.=「如果你凍，就攞一件，」上面寫。`, `
+On Friday evening, Joe saw an old man there. He had no home.=星期五夜晚，阿 Joe 見到一個冇屋企嘅老人家喺度。
+The man put on the coat and closed his eyes for a moment.=佢著上件褸，合埋眼一陣。
+Then he took off his own hat and left it for someone else.=然後佢除低自己頂帽，留俾其他人。`, `
+Did the child ever find the green glove?=個細路有冇搵返隻綠色手套？
+On Saturday, it was gone. In its place, there was a drawing of a bus and one word: Thanks.=星期六，手套唔見咗。原本嗰個位有幅巴士圖畫，同一個字：Thanks。
+The letter under it was M.=下面簽咗個 M 字。`],
+    q: [['阿 Joe 將隻手套放喺邊？', '巴士站上面', '屋企', '警局'], ['後來啲人留低咩？', '手套、帽同褸', '錢', '食物'], ['最後隻綠色手套點？', '個細路攞返咗', '俾老人家攞走', '仲喺度']] },
+
+  { id: 'k1', lv: 2, sr: 'paper', ch: 1, en: 'The Last Page', zh: '小島報紙 一：最尾一頁', c: 'navy', em: 'paper', p: [`
+The island had one shop, one school and one newspaper.=個島得一間舖、一間學校同一份報紙。
+The paper came out every Friday, and it had only four pages.=份報紙逢星期五出，得四頁。
+When Mr Yip, the old editor, hurt his back, Rita Ng came home to take over.=老編輯葉生整親條腰，Rita Ng 就返嚟接手。`, `
+Rita had worked for a big paper in the city.=Rita 之前喺城市一份大報紙做。
+"Nothing happens here," she told her mother on the phone.=「呢度乜事都冇，」佢喺電話同媽媽講。
+The first story she wrote was about a cow on the road.=佢寫嘅第一篇新聞，係講條路有隻牛。`, `
+On Thursday night, she was checking the last page when she noticed a tiny advert.=星期四夜晚，佢對最尾一頁嗰陣，留意到一段好細嘅廣告。
+"Lost: one blue boat. Please bring her home."=「尋找：藍色小船一隻。請帶佢返屋企。」
+There was no name and no phone number.=冇名，亦冇電話。`, `
+She pulled out the paper from the week before. The same advert was there.=佢攞返上星期份報紙出嚟，一樣嘅廣告喺度。
+She opened the big book from last year, and then the one from ten years ago.=佢揭開上年嗰本大簿，再揭十年前嗰本。
+It was on every last page. It had never missed a week.=每份最尾一頁都有，從來冇漏過一個星期。`, `
+"Who pays for this?" she asked the boy who carried the papers.=「呢段係邊個俾錢？」佢問送報紙嘅男仔。
+"Nobody knows," he said. "There is always an envelope under the door."=「冇人知，」佢話：「次次都係門底有個信封。」
+Rita looked at the date on the first one. It was forty-one years old.=Rita 望吓第一段廣告嘅日期：四十一年前。`],
+    q: [['Rita 點解返小島？', '老編輯整親，佢接手報紙', '佢想養牛', '佢俾人炒咗'], ['最尾一頁有乜特別？', '每星期都有同一段搵船廣告', '印錯晒', '一片空白'], ['廣告嘅錢點樣嚟？', '門底有個信封', '網上過數', '送報男仔俾']] },
+
+  { id: 'k2', lv: 2, sr: 'paper', ch: 2, en: 'One Blue Boat', zh: '小島報紙 二：藍色小船', c: 'navy', em: 'boat', p: [`
+Rita asked everyone about the blue boat.=Rita 問匀個個藍色小船嘅事。
+The teacher changed the subject. The shopkeeper suddenly had a lot of boxes to move.=老師轉咗話題，舖頭老闆突然好多箱要搬。
+They were not angry. They just looked sad.=佢哋唔係嬲，只係好唔開心咁。`, `
+At last, an old woman called Helen Au put down her cup.=最後，一位叫 Helen Au 嘅婆婆放低隻杯。
+"There was a storm," she said. "Forty-one years ago, two brothers went out to help a ship."=「嗰年打大風，」佢話：「四十一年前，兩兄弟出海去救一隻船。」
+"They saved nine people. Only one brother came back."=「佢哋救咗九個人，但得一個兄弟返到嚟。」`, `
+"And the boat?" asked Rita.=「隻船呢？」Rita 問。
+"They never found it. She was called Silver Star, and she was as blue as the sky."=「一直搵唔返。佢叫『銀星號』，藍到好似個天咁。」
+"Who was the brother who lived?"=「生還嗰個兄弟係邊個？」`, `
+Helen looked out of the window for a while.=Helen 望咗窗外一陣。
+"He could not sit still after that," she said. "He needed something to do every single week."=「嗰次之後佢坐唔定，」佢話：「佢每個星期都要有嘢做。」
+"So he started a newspaper."=「於是佢辦咗份報紙。」`, `
+Rita walked back to the office in the rain.=Rita 淋住雨行返辦公室。
+Mr Yip's old coat was still behind the door.=葉生件舊褸仲掛喺門後面。
+In the pocket, there was a pile of small envelopes.=個袋入面，有一疊細信封。`],
+    q: [['啲人聽到藍色小船有咩反應？', '唔想講，好唔開心', '好嬲', '大笑'], ['嗰年兩兄弟做咗乜？', '出海救咗九個人', '賣咗隻船', '去咗第二個國家'], ['廣告係邊個落嘅？', '葉生自己', 'Helen', '老師']] },
+
+  { id: 'k3', lv: 2, sr: 'paper', ch: 3, en: 'The Headline', zh: '小島報紙 三：頭條', c: 'navy', em: 'paper', p: [`
+Rita did not sleep that night. She wrote.=Rita 嗰晚冇瞓，佢寫嘢。
+On Friday, the island read a story about a storm, two brothers and nine strangers.=星期五，全島讀到一個故事：一場風暴、兩兄弟同九個陌生人。
+At the top, in big letters, it said: PLEASE BRING HER HOME.=最頂用大字寫住：請帶佢返屋企。`, `
+Mr Yip did not call. Rita was afraid that she had made a terrible mistake.=葉生冇打嚟。Rita 好驚自己做錯咗大事。
+But somebody took a photo of the page and shared it.=但有人影低嗰頁，放咗上網。
+By Sunday, people had read it in six countries.=去到星期日，六個國家都有人讀過。`, `
+On Monday, the phone would not stop ringing.=星期一，電話響個不停。
+One man said, "I was one of the nine. I was four years old."=有個男人話：「我係嗰九個人之一。嗰年我四歲。」
+He could hardly speak. "I never knew their names," he said.=佢幾乎講唔到嘢：「我一直唔知佢哋個名，」佢話。`, `
+Then, on Wednesday, an email came from a small port two hundred kilometres to the north.=星期三，北面二百公里外一個細港口傳嚟封電郵。
+"There is an old boat in our school garden," it said. "The children grow flowers in it."=「我哋學校花園有隻舊船，」上面寫：「啲細路喺入面種花。」
+"We painted it green, but the paint is coming off."=「我哋油咗做綠色，但啲油開始甩。」`, `
+There was a photo.=仲有張相。
+Under the green, there was a little blue.=綠色下面，露出少少藍色。
+And under the blue, you could just read four letters: STAR.=藍色下面，啱啱睇到四個字母：STAR。`],
+    q: [['Rita 嗰晚做咗乜？', '將成件事寫成頭條', '執嘢返城市', '去搵葉生'], ['打電話嚟嗰個男人係邊個？', '當年獲救嘅細路', '葉生個仔', '另一份報紙嘅記者'], ['隻船原來喺邊？', '一間學校嘅花園', '海底', '博物館']] },
+
+  { id: 'k4', lv: 2, sr: 'paper', ch: 4, en: 'Found', zh: '小島報紙 四：搵到喇', c: 'navy', em: 'boat', p: [`
+The boat came back on a Saturday, on the back of an old truck.=隻船喺一個星期六返嚟，放喺一架舊貨車後面。
+The whole island was at the pier. Nobody had told Mr Yip why.=成個島嘅人都喺碼頭，冇人同葉生講做乜。
+He came slowly, with a stick, and he was a little annoyed.=佢拎住枴杖慢慢行嚟，仲有少少唔耐煩。`, `
+Then he saw it. The children had washed off the green.=跟住佢見到隻船，啲細路已經洗走晒綠色。
+He put his hand on the wood and did not say a word.=佢將手放喺木板上面，一句嘢都冇講。
+A tall man stepped out of the crowd. "You pulled me out of the water," he said.=一個高大男人喺人群行出嚟：「係你將我由水入面拉上嚟，」佢話。`, `
+Mr Yip looked at his face for a long time.=葉生望住佢塊面，望咗好耐。
+"You were very small," he said at last, "and you would not let go of your teddy bear."=「你嗰陣好細個，」佢終於開口：「點都唔肯放開隻熊仔。」
+The man began to laugh, and then he was crying, and so was everyone else.=個男人笑咗出嚟，跟住就喊，個個都喊埋一份。`, `
+On Thursday night, Rita sat down to finish the last page.=星期四夜晚，Rita 坐低整最尾一頁。
+There was an envelope under the door, as usual.=門底有個信封，同平時一樣。
+But this time, the advert was different, and it had only one word.=但今次個廣告唔同咗，得一個字。`, `
+"Found."=「搵到喇。」
+Rita put it in the middle of the page, with a lot of white space around it.=Rita 將佢放喺頁中間，四周留咗好多空白。
+Then she called her mother. "I am going to stay for a while," she said. "Things happen here."=然後佢打俾媽媽：「我會留耐啲，」佢話：「呢度有好多事發生。」`],
+    q: [['葉生點解有少少唔耐煩？', '冇人話佢知做乜叫佢嚟', '隻船整爛咗', '落緊雨'], ['葉生記得嗰個男仔啲乜？', '唔肯放手隻熊仔', '識游水', '戴頂藍帽'], ['Rita 最後點決定？', '留喺小島', '返城市', '執咗份報紙']] },
+
+  { id: 'd17', lv: 3, en: 'The Golden Crack', zh: '金色裂痕', c: 'ochre', em: 'crack', p: [`
+What do you do when your favourite cup breaks? Most of us throw it away and buy another.=你最鍾意嘅杯爛咗會點做？大部分人會掉咗，買過隻新嘅。
+In Japan, there is an old craft that does the opposite. It is called kintsugi, which means "joining with gold".=日本有一門老手藝，做法啱啱相反，叫 kintsugi（金繼），意思係「用金駁返」。`, `
+The broken pieces are put back together with a kind of natural glue that comes from a tree.=碎片會用一種樹上面嚟嘅天然膠水黐返埋。
+It cannot be rushed. The glue needs days, sometimes weeks, to become hard, and the best results come when the air is a little wet.=呢樣嘢急唔嚟。啲膠要幾日、有時幾個星期先乾硬，空氣有少少濕，效果最好。
+Only at the end does the maker cover the line with real gold.=去到最後，師傅先喺條線上面鋪真金。`, `
+There is a famous story about how it began, although nobody can prove it.=有個好出名嘅故事講佢點樣開始，雖然冇人證實到。
+Around five hundred years ago, a Japanese ruler sent a cracked tea bowl to China to be repaired.=大約五百幾年前，一位日本統治者將一隻裂咗嘅茶碗送去中國修理。
+It came back held together by ugly pieces of metal, so he asked his own craftsmen to find a more beautiful way.=送返嚟嗰陣，係用啲難睇嘅金屬片夾住，於是佢叫自己啲工匠諗個靚啲嘅方法。`, `
+What makes kintsugi unusual is that it does not hide the damage. It shows it.=金繼唔同嘅地方，係佢唔收埋啲裂痕，反而俾你睇。
+No two cups break in the same way, so every repaired bowl is unique.=冇兩隻杯會爛得一樣，所以每隻修好嘅碗都獨一無二。
+Some people even say that it is more beautiful than it was before.=有人甚至話，修完仲靚過之前。`, `
+It is easy to see why this idea has travelled far beyond the kitchen.=唔難明白點解呢個諗法走到廚房以外咁遠。
+We all have cracks: a job that we lost, a friend who left, a year that we would rather forget.=我哋個個都有裂痕：冇咗份工、走咗嘅朋友、一年想忘記嘅日子。
+The bowl does not tell us that breaking is good. It only says that broken is not the same as finished.=隻碗唔係話爛係好事，佢只係話：爛咗，唔等於完咗。`],
+    q: [['金繼點樣對待裂痕？', '用金畫出嚟俾人睇', '遮到完全睇唔到', '換過第二塊'], ['作者點講個起源故事？', '好出名，但冇人證實到', '百分百真', '係作者自己作'], ['最後隻碗想講乜？', '爛咗唔等於完咗', '爛嘢最值錢', '要買多幾隻碗']] },
+
+  { id: 'd18', lv: 3, en: 'The Bet', zh: '賭局', c: 'green', em: 'coins', p: [`
+This story is told again in simple English. Anton Chekhov, a Russian writer, first told it in 1889.=呢個故事用淺英文重新講一次。原著係俄國作家契訶夫，1889 年寫。
+One night, at a party, a rich banker and his guests were arguing. Which is worse: to die, or to spend your whole life in prison?=有晚喺派對，一個有錢銀行家同啲客人爭論：死，同坐一世監，邊樣慘啲？`, `
+"Any life is better than none," said a young lawyer. "I would choose the prison."=「有命好過冇命，」一個後生律師話：「我會揀坐監。」
+The banker hit the table. "Two million says you could not stay in one room for five years!"=銀行家拍枱：「我賭二百萬，你喺一間房留唔到五年！」
+"I will stay for fifteen," said the lawyer. It was a stupid bet, and they both knew it.=「我留十五年，」律師話。呢場賭好蠢，兩個人都知。`, `
+So he moved into a small house in the banker's garden. He could have books, wine and music, but he could not see a human face.=於是佢搬入銀行家花園一間細屋。書、酒、音樂都有，但唔可以見到人。
+In the first year, he was lonely and played the piano day and night.=第一年，佢好孤獨，日日夜夜彈琴。
+Then the music stopped, and he began to read: languages, history, religion, science, hundreds and hundreds of books.=後來琴聲停咗，佢開始睇書：語言、歷史、宗教、科學，成幾百本。`, `
+Fifteen years went by. The banker had lost most of his fortune, and he could no longer afford to pay.=十五年過去，銀行家輸咗大半身家，已經俾唔起。
+On the last night, he took a key and went into the little house with a terrible plan.=最後一晚，佢攞住條鎖匙，帶住一個可怕嘅計劃入去細屋。
+A thin old man was asleep at the table. He was only forty. In front of him, there was a letter.=一個又瘦又老嘅人伏喺枱瞓著咗，其實佢先四十歲。佢面前有封信。`, `
+"Your books have shown me the whole world," it said, "and now I know what your money is worth. I do not want it."=「你啲書令我見到成個世界，」信入面寫：「而家我知道你啲錢值幾多。我唔要。」
+"To prove it, I shall leave five hours early and lose."=「為咗證明，我會早五個鐘走，輸咗佢。」
+The banker kissed the sleeping man on the head and went home, crying. In the morning, the room was empty.=銀行家錫咗一下瞓緊嗰個人個頭，喊住返屋企。第二朝，間房空晒。`],
+    q: [['佢哋賭乜？', '律師可唔可以喺一間房留十五年', '邊個有錢啲', '邊個識彈琴'], ['銀行家最後一晚點解入去？', '佢俾唔起錢，諗住害佢', '想同佢傾偈', '想借本書'], ['律師點解唔要錢？', '讀完書，覺得錢唔算得係乜', '佢已經好有錢', '佢驚銀行家']] },
+
+  { id: 'd19', lv: 3, en: 'Words That Do Not Travel', zh: '翻譯唔到嘅字', c: 'teal', em: 'words', p: [`
+Every language has words that refuse to travel.=每種語言都有啲唔肯出門嘅字。
+You can explain them, but you need a whole sentence, and even then something is lost on the way.=你解釋到，但要成句先講得完，而且中途總會漏咗啲嘢。
+They are my favourite souvenirs, because nobody can take them off you at the airport.=佢哋係我最鍾意嘅手信，因為喺機場冇人收得走。`, `
+Take the Japanese word "komorebi": the light that comes down through the leaves of a tree.=例如日文「木漏れ日」：由樹葉中間漏落嚟嘅光。
+English speakers have seen it all their lives, but they never gave it a name.=講英文嘅人成世人都見到，但從來冇幫佢起過名。
+Once you know the word, you start to notice it everywhere.=你一識咗呢個字，就會周圍都留意到。`, `
+Danish has "hygge", which is not a thing but a feeling: candles, thick socks, old friends and nowhere to go.=丹麥文有「hygge」，唔係一樣嘢，係一種感覺：蠟燭、厚襪、老朋友，冇地方要去。
+In a country where winter days are short and dark, it is less a luxury than a way to survive.=喺一個冬天又短又黑嘅國家，呢樣嘢與其話係奢侈，不如話係生存方法。`, `
+Portuguese speakers talk about "saudade", a deep, sweet sadness for someone or something that is gone.=講葡萄牙文嘅人會講「saudade」：對已經冇咗嘅人或者事，一種又深又甜嘅掛念。
+It is not simply missing a person. It is being glad that there was somebody to miss.=唔單止係掛住一個人，而係慶幸有過一個值得掛住嘅人。`, `
+Does this mean that we can never understand one another? I would argue the opposite.=咁係咪代表我哋永遠明白唔到對方？我會話啱啱相反。
+I had felt every one of these things before I learned the words.=未識呢啲字之前，呢啲感覺我全部都有過。
+The words were new, but the feelings were already mine; they had merely been waiting for a name.=啲字係新嘅，但啲感覺早就係我嘅，佢哋只不過等緊一個名。`],
+    q: [['komorebi 係指乜？', '由樹葉漏落嚟嘅光', '一種樹', '夏天嘅風'], ['hygge 係點樣嘅感覺？', '同老朋友暖暖哋咁坐低', '一個人好悶', '趕時間'], ['作者最後想講乜？', '字唔同，但感覺人人都有', '外語好難學', '唔好翻譯']] },
+
+  { id: 'd20', lv: 3, en: 'Happy Accidents', zh: '好彩整錯咗', c: 'red', em: 'spark', p: [`
+In 1968, an American scientist called Spencer Silver was trying to make a very strong glue.=1968 年，美國科學家 Spencer Silver 想整一種好強力嘅膠水。
+What he got was the opposite: a glue so weak that you could pull it off with one finger.=點知整咗相反嘅嘢：弱到一隻手指就撕得開。
+Nobody at his company could think of a use for it, but he did not throw it away.=公司冇人諗到有乜用，但佢冇掉。`, `
+Six years later, a colleague, Art Fry, was having trouble in church.=六年後，同事 Art Fry 喺教會遇到個煩惱。
+The small pieces of paper in his song book kept falling out.=佢夾喺歌書入面嘅紙仔成日跌出嚟。
+Then he remembered the weak glue. In 1980, the little yellow notes went on sale all over America.=佢記起嗰種弱膠水。1980 年，黃色便利貼喺全美國開售。`, `
+Another happy accident had happened in 1945.=1945 年仲有另一次好彩嘅意外。
+An engineer called Percy Spencer was standing next to a machine that was made for radar when he noticed that the chocolate in his pocket had melted.=工程師 Percy Spencer 企喺一部雷達用嘅機器隔籬，發現袋入面嘅朱古力溶咗。
+Others might have been annoyed about their trousers. He sent someone out for popcorn.=換轉第二個人，可能只會嬲條褲污糟咗，佢就叫人去買爆谷。`, `
+The popcorn jumped all over the room. The next day, he tried an egg, which blew up in somebody's face.=啲爆谷彈到周圍都係。第二日佢試隻蛋，爆到人一面都係。
+That was the beginning of the microwave oven.=微波爐就係咁樣開始。
+The first ones were as tall as a man, and they weighed more than three hundred kilos.=最早嗰啲同人一樣高，重過三百公斤。`, `
+Were these men simply lucky? Not entirely.=佢哋純粹好彩？又唔係完全係。
+Plenty of people had stood next to that machine, and plenty of glue had failed.=企過喺嗰部機隔籬嘅人好多，整失敗嘅膠水亦好多。
+The difference is that when something went wrong, they did not only ask "How do I fix this?" They also asked "What is this good for?"=分別在於，出咗錯嗰陣，佢哋唔止問「點樣整返好？」，仲會問「咁呢樣嘢有乜用？」`],
+    q: [['Silver 本來想整乜？', '好強力嘅膠水', '黃色紙仔', '歌書'], ['Percy Spencer 點樣發現微波嘅用途？', '袋入面嘅朱古力溶咗', '隻蛋爆咗', '人哋話佢知'], ['作者覺得佢哋同人哋有乜唔同？', '出錯會問「有乜用」', '特別好彩', '讀書多']] },
+  /* ───── 第十版：多對話，學完「真聲音」啱睇 ───── */
+  { id: 'b21', lv: 1, en: 'Wrong Number', zh: '打錯電話', c: 'teal', em: 'phone', p: [`
+The phone rang at seven o'clock.=七點鐘，電話響。
+"Hi! Is that Sunny Pizza?" a man asked.=「喂！係咪 Sunny 薄餅？」有個男人問。
+"No, it isn't," said Mrs Lam. "You've got the wrong number."=「唔係呀，」林太話：「你打錯喇。」`, `
+At half past seven, it rang again.=七點半又響。
+"Two large pizzas, please!"=「兩個大薄餅，唔該！」
+"I'm not a pizza shop," said Mrs Lam. "I'm an old lady in my kitchen."=「我唔係薄餅舖，」林太話：「我係個喺廚房入面嘅阿婆。」`, `
+The next night, nine people called.=第二晚，有九個人打嚟。
+The last voice was slow and quiet.=最後嗰把聲又慢又細。
+"One small pizza, please. It's my birthday, and I'm on my own."=「一個細薄餅，唔該。今日我生日，得我一個人。」`, `
+Mrs Lam looked at her oven.=林太望住佢個焗爐。
+She had never made a pizza in her life.=佢一世人未整過薄餅。
+"Give me an hour," she said. "What's your address?"=「俾一個鐘我，」佢話：「你地址係乜？」`, `
+Old Mr Fong opened his door.=方伯打開門。
+The pizza had an egg on it, and some fish, and one candle.=個薄餅上面有隻蛋、有啲魚，仲有一支蠟燭。
+"This isn't from Sunny Pizza, is it?" he asked.=「呢個唔係 Sunny 薄餅整嘅，係咪？」佢問。
+"No," said Mrs Lam. "It's better. Now, are you going to let me in?"=「唔係，」林太話：「呢個正啲。喂，你俾唔俾我入嚟先？」`],
+    q: [['啲人點解打俾林太？', '以為佢係薄餅舖', '想識佢', '佢開咗間舖'], ['最後嗰個人點解特別？', '生日，得自己一個', '叫得最多', '講粗口'], ['個薄餅係邊個整？', '林太', 'Sunny 薄餅', '方伯自己']] },
+
+  { id: 'b22', lv: 1, en: 'Stuck in the Lift', zh: '困𨋢', c: 'plum', em: 'lift', p: [`
+Every day, Leo and Mr Au took the same lift.=Leo 同歐先生日日搭同一部𨋢。
+"Morning," said Leo.=「早晨，」Leo 話。
+"Morning," said Mr Au.=「早晨，」歐先生話。
+They said nothing else for three years.=三年嚟，佢哋冇講過第二句。`, `
+One Monday, the lift stopped between two floors.=有個星期一，部𨋢停咗喺兩層中間。
+"Oh no," said Leo.=「弊喇，」Leo 話。
+"Don't worry," said Mr Au. "They'll be here in ten minutes."=「唔使擔心，」歐先生話：「佢哋十分鐘就到。」`, `
+They weren't there in ten minutes.=十分鐘過咗，冇人嚟。
+Mr Au sat down on the floor and opened his bag.=歐先生坐喺地下，打開個袋。
+"Want half my sandwich?" he asked.=「要唔要半份三文治？」佢問。`, `
+They talked about food, and then about football.=佢哋傾食嘢，跟住傾足球。
+"You're a Harbour Rovers fan? No way! Me too!"=「你係 Harbour Rovers 球迷？唔係啩！我都係呀！」
+"Did you see the match on Saturday?"=「你有冇睇星期六嗰場？」`, `
+An hour later, the door opened.=一個鐘之後，門開咗。
+"Sorry about the wait," said the worker.=「唔好意思，要你哋等，」個工人話。
+Leo and Mr Au looked at each other.=Leo 同歐先生對望咗一眼。
+"Could you give us five more minutes?" they said.=「可唔可以俾多五分鐘我哋？」佢哋話。`],
+    q: [['頭三年佢哋日日講乜？', '淨係「早晨」', '足球', '天氣'], ['歐先生分咗乜俾 Leo？', '半份三文治', '張報紙', '支水'], ['佢哋點解唔想出去住？', '傾得好開心', '驚黑', '唔想返工']] },
+
+  /* ───── 連載：五樓 C 座 ───── */
+  { id: 'h1', lv: 2, sr: 'flat', ch: 1, en: 'The Spare Room', zh: '五樓 C 座 一：空房', c: 'forest', em: 'fdoor', p: [`
+Ivy had a spare room and not much money, so she put up an advert.=Ivy 有間空房，又冇乜錢，於是貼咗張廣告出嚟。
+The first person brought a drum.=第一個人帶住個鼓嚟。
+"I only play at night," he said.=「我淨係夜晚先打，」佢話。
+"Thanks for coming," said Ivy.=「多謝你嚟，」Ivy 話。`, `
+The second one looked in the fridge before she looked at the room.=第二個人未睇房，就睇咗雪櫃先。
+"Is this cheese yours or ours?" she asked.=「呢嚿芝士係你嘅定係我哋嘅？」佢問。
+"It's mine," said Ivy, and shut the door.=「係我嘅，」Ivy 話完就閂咗度門。`, `
+Then Max turned up, with one bag and a plant.=跟住 Max 嚟到，得一個袋同一盆植物。
+"I don't smoke, I don't sing, and I wash my own plates," he said.=「我唔食煙、唔唱歌，自己碗自己洗，」佢話。
+"That sounds too good to be true," said Ivy. "What's the bad news?"=「好到唔似真，」Ivy 話：「壞消息係乜？」`, `
+Max looked at his shoes.=Max 望住自己對鞋。
+"Well, I sort of talk in my sleep."=「咁……我有少少會講夢話。」
+"How bad is it?"=「有幾犀利？」
+"I've no idea. I'm always asleep."=「我唔知呀，我次次都瞓著咗。」`, `
+He moved in that weekend.=嗰個週末佢搬咗入嚟。
+At three in the morning, Ivy heard his voice through the wall.=凌晨三點，Ivy 隔住道牆聽到佢把聲。
+It was slow and very clear.=好慢，但係好清楚。
+"Look behind the fridge," it said.=佢話：「睇吓雪櫃後面。」`],
+    q: [['Ivy 點解出租間房？', '冇乜錢', '驚寂寞', '想搬走'], ['Max 有乜壞消息？', '會講夢話', '夜晚打鼓', '唔洗碗'], ['凌晨三點 Max 講咗乜？', '叫人睇雪櫃後面', '叫救命', '話肚餓']] },
+
+  { id: 'h2', lv: 2, sr: 'flat', ch: 2, en: 'Behind the Fridge', zh: '五樓 C 座 二：雪櫃後面', c: 'forest', em: 'fdoor', p: [`
+"I said what?" asked Max at breakfast.=「我講咗乜話？」Max 食早餐嗰陣問。
+"You told me to look behind the fridge."=「你叫我睇吓雪櫃後面。」
+"That's weird. I don't even know what's behind the fridge."=「奇怪喎，我都唔知雪櫃後面有乜。」`, `
+"Neither do I," said Ivy. "Shall we?"=「我都唔知，」Ivy 話：「睇唔睇？」
+They pulled the fridge out from the wall.=佢哋將雪櫃拉離道牆。
+There was dust, a spoon and an old blue sock.=有塵、有隻匙羹，仲有隻舊藍襪。`, `
+"Well, that was a waste of time," said Max.=「唉，嘥晒時間，」Max 話。
+"Hang on," said Ivy. "What's that?"=「等等，」Ivy 話：「嗰樣係乜？」
+Something small was shining in a hole in the wall.=牆上有個窿，入面有樣細細嘅嘢閃吓閃吓。
+It was a key.=係條鎖匙。`, `
+It was no longer than a finger, and it had a flower on the end.=佢長過手指少少都冇，尾端有朵花。
+They tried every door and every box in the flat.=佢哋試晒屋入面每度門、每個盒。
+Nothing opened.=冇一樣打得開。
+"Maybe you can ask yourself tonight," said Ivy.=「不如你今晚問吓自己，」Ivy 話。`, `
+At three in the morning, she was sitting outside his room with a pen.=凌晨三點，佢揸住支筆坐喺佢間房門口。
+"What's the key for?" she whispered.=「條鎖匙做乜用？」佢細細聲問。
+For a while, there was nothing.=靜咗一陣。
+Then the slow voice said, "It isn't for a door."=跟住嗰把慢吞吞嘅聲話：「佢唔係開門用嘅。」`],
+    q: [['雪櫃後面搵到乜有用嘅嘢？', '一條細鎖匙', '一隻襪', '一筆錢'], ['條鎖匙開到屋企邊樣嘢？', '冇一樣', '大門', '雪櫃'], ['第二晚把聲話乜？', '唔係開門用', '擺返低佢', '唔好再問']] },
+
+  { id: 'h3', lv: 2, sr: 'flat', ch: 3, en: 'The Man Downstairs', zh: '五樓 C 座 三：樓下個伯伯', c: 'forest', em: 'fdoor', p: [`
+"Not for a door," said Max. "Then what? A car? A bike?"=「唔係開門，」Max 話：「咁係乜？車？單車？」
+"With a flower on it? I don't think so."=「上面有朵花喎？我覺得唔係。」
+"We could ask Mr Grey in 4C. He's been here for ever."=「可以問吓四樓 C 座嘅 Grey 先生，佢住咗好耐好耐。」`, `
+Mr Grey opened the door and looked at the key.=Grey 先生開門，望住條鎖匙。
+He did not say a word.=佢一句都冇講。
+Then he had to sit down.=跟住佢要坐低。
+"Where did you find that?" he asked at last.=「你哋喺邊度搵到？」佢最後問。`, `
+"Behind our fridge," said Ivy.=「我哋雪櫃後面，」Ivy 話。
+"My wife used to live in your flat," he said.=「我太太以前住你哋嗰層，」佢話。
+"That was before she was my wife. I lived here, and she lived up there."=「嗰陣佢仲未係我太太。我住呢度，佢住上面。」`, `
+"I made her a clock," said Mr Grey.=「我整咗個鐘俾佢，」Grey 先生話。
+"You have to turn a key in the back, or it stops."=「要用鎖匙喺後面上鏈，唔係就會停。」
+He pointed to the wall. The clock said three.=佢指住道牆。個鐘停咗喺三點。
+"We lost the key when she moved down here. We looked everywhere."=「佢搬落嚟嗰陣，我哋唔見咗條鎖匙。周圍都搵過。」`, `
+"When was that?" asked Max.=「幾時嘅事？」Max 問。
+"Forty-one years ago."=「四十一年前。」
+"And your wife?"=「咁你太太呢？」
+Mr Grey smiled. "Oh, she's at the shops. She'll be back any minute."=Grey 先生笑咗：「哦，佢去咗買餸，就返㗎喇。」`],
+    q: [['Grey 太太以前住喺邊？', '五樓 C 座', '第二條街', '四樓 C 座'], ['條鎖匙做乜用？', '幫個鐘上鏈', '開大門', '開信箱'], ['Grey 太太而家喺邊？', '去咗買餸', '過咗身', '搬走咗']] },
+
+  { id: 'h4', lv: 2, sr: 'flat', ch: 4, en: 'Three in the Morning', zh: '五樓 C 座 四：凌晨三點', c: 'forest', em: 'fdoor', p: [`
+Mrs Grey came in with two heavy bags.=Grey 太太拎住兩大袋嘢入嚟。
+"Who are these young people, and why is my husband crying?"=「呢兩個後生仔係邊個？我老公做乜喊緊？」
+Ivy held up the key.=Ivy 舉高條鎖匙。
+Mrs Grey dropped the eggs.=Grey 太太跌咗啲蛋。`, `
+She turned the key in the back of the clock herself.=佢親手喺鐘後面上鏈。
+Tick. Tick. Tick.=滴答、滴答、滴答。
+"Well, I never," she said. "It still works."=「真係估唔到，」佢話：「仲行得喎。」`, `
+"But how did you know where to look?" asked Mr Grey.=「但你哋點知去邊度搵？」Grey 先生問。
+"Max told me," said Ivy. "He talks in his sleep."=「Max 話我知，」Ivy 話：「佢會講夢話。」
+Mrs Grey started to laugh.=Grey 太太笑咗出嚟。`, `
+"So does he!" she said, and pointed at her husband.=「佢都係呀！」佢指住老公話。
+"Every night, at three o'clock, for forty-one years!"=「四十一年嚟，每晚三點！」
+"His bed is right under yours. You must have heard him through the floor."=「佢張床就喺你張床正下面。你一定係隔住地板聽到佢講。」`, `
+Max went red.=Max 塊面紅晒。
+"So I just said what he said?"=「即係我淨係跟住佢講？」
+"In other words," said Ivy, "I've got two people talking all night, and only one of them pays rent."=「換句話講，」Ivy 話：「成晚有兩個人喺度講嘢，但得一個有交租。」`],
+    q: [['Grey 太太見到條鎖匙點反應？', '跌咗啲蛋', '好嬲', '話唔識'], ['Max 點解識講啲嘢？', '瞓著聽到樓下講', '佢睇過信', 'Ivy 教佢'], ['邊兩個人會講夢話？', 'Max 同 Grey 先生', 'Ivy 同 Max', 'Grey 夫婦']] },
+
+  { id: 'd21', lv: 3, en: 'The Babies Who Found the Words', zh: '識拆字嘅 BB', c: 'blue', em: 'ear', p: [`
+When you read, there is a small space between the words.=睇書嗰陣，字同字之間有個細細嘅空位。
+When you listen, there isn't.=聽嗰陣就冇。
+People don't stop after every word. They pour out one long line of sound.=人唔會講完一個字就停，佢哋係倒一條長長嘅聲出嚟。
+So how does anyone know where one word ends and the next one begins?=咁點樣知一個字喺邊度完，下一個字喺邊度開始？`, `
+In 1996, three scientists in the United States asked some experts: babies.=1996 年，美國三個科學家搵咗一班專家嚟問：BB。
+The babies were only eight months old.=啲 BB 得八個月大。
+They could not talk, and nobody could explain the rules to them.=佢哋未識講嘢，亦冇人可以同佢哋解釋規則。`, `
+The babies heard a computer voice for just two minutes.=BB 聽咗一把電腦聲，得兩分鐘。
+It said four made-up words again and again, with no stops: "bidakupadotigolabubidaku".=把聲不停重複四個作出嚟嘅字，中間完全冇停：「bidakupadotigolabubidaku」。
+It meant nothing at all. It was only sound.=完全冇意思，淨係聲音。`, `
+But some sounds always came together.=不過有啲聲永遠一齊出現。
+After "bi" there was always "da", and after "da" there was always "ku".=「bi」後面一定係「da」，「da」後面一定係「ku」。
+After "ku", almost anything could happen.=「ku」後面就差唔多乜都得。`, `
+Later, the babies heard the "words" again, and some new mixes.=之後，BB 再聽返嗰啲「字」，同埋一啲新砌嘅。
+They listened longer to the new ones.=佢哋聽新嗰啲聽得耐啲。
+In other words, the old ones were already boring. The babies knew them.=換句話講，舊嗰啲已經悶喇，BB 識咗。`, `
+The good news is that your ears can still do this.=好消息係，你對耳仲做得到。
+You don't need to catch every sound. You need to hear the same pieces many times.=你唔使聽到每個音，你要將同一啲「碎件」聽好多次。
+"I'm gonna", "do you wanna", "a cup of": at first they're noise.=「I'm gonna」「do you wanna」「a cup of」：初初係噪音。
+Then, one day, they're words.=然後有一日，佢哋就變咗做字。`],
+    q: [['聽嘢難過睇書，因為咩？', '字同字之間冇空位', '人講得細聲', '字比較深'], ['BB 靠乜拆到啲字出嚟？', '邊啲聲永遠一齊出現', '有人解釋規則', '睇住張圖'], ['作者想你點樣練耳？', '同一啲碎件聽好多次', '每個音都要聽到', '背晒啲規則']] },
+
+  { id: 'd22', lv: 3, en: 'The Story of OK', zh: 'OK 嘅故事', c: 'ochre', em: 'okb', p: [`
+It may be the best-known word in the world.=佢可能係全世界最多人識嘅字。
+You can say it in Tokyo, in Paris or on a small island, and people will understand.=喺東京、巴黎或者一個小島講，人哋都會明。
+But where does "OK" come from?=但係「OK」由邊度嚟？`, `
+The answer is a joke, and not a very good one.=答案係一個笑話，仲要唔係好好笑。
+In the 1830s, young people in Boston liked to spell things wrong for fun.=1830 年代，波士頓啲後生仔鍾意故意串錯字嚟玩。
+"All correct" became "oll korrect", and then just "o.k."=「All correct」變咗「oll korrect」，之後得返「o.k.」。`, `
+A newspaper in Boston printed it on 23 March 1839.=1839 年 3 月 23 日，波士頓一份報紙將佢印咗出嚟。
+Most jokes like this were dead within a year or two.=呢類笑話多數一兩年就冇人講。
+OK should have died too.=OK 本來都應該咁樣消失。`, `
+Then it got lucky.=不過佢行運。
+In 1840, a man called Martin Van Buren wanted to be president for a second time.=1840 年，有個叫 Martin Van Buren 嘅人想再做一任總統。
+He came from a town called Kinderhook, so his friends called him "Old Kinderhook": OK for short.=佢嚟自一個叫 Kinderhook 嘅鎮，所以朋友叫佢做「Old Kinderhook」，簡稱 OK。
+He lost, but the word won.=佢輸咗，但呢個字贏咗。`, `
+Later, people who sent messages along wires needed a short way to say "I've got it".=之後，用電線傳訊息嘅人需要一個短嘅方法講「收到」。
+Two letters were perfect.=兩個字母就啱晒。
+So OK travelled along the railways, from one side of the country to the other.=於是 OK 沿住鐵路，由國家一邊去到另一邊。`, `
+Today, OK can mean "yes", "I see", "not bad", or "let's move on".=今日，OK 可以係「好」「明白」「唔錯」或者「講下一樣」。
+It depends on how you say it.=睇你點講。
+A quick "OK!" is happy. A long, slow "OKaaay" usually isn't.=快快一聲「OK！」係開心；拖長嘅「OKaaay」通常就唔係。
+Not bad for a bad joke, is it?=一個爛笑話做到咁，都算唔錯啦，係咪？`],
+    q: [['OK 最初點嚟？', '故意串錯字嘅笑話', '一個人名', '一隻船'], ['Van Buren 點樣幫到 OK？', '佢花名都係 OK', '佢發明呢個字', '佢贏咗選舉'], ['拖長嘅「OKaaay」通常代表咩？', '唔係咁開心', '好興奮', '聽唔到']] },
+
+  /* ── 第十一版：覆訊息、多謝、投訴、寫信 ── */
+  { id: 'b23', lv: 1, en: 'The Wrong Group', zh: '發錯群組', c: 'teal', em: 'grpb', p: [`
+Raymond is on the bus. He takes out his phone.=Raymond 喺巴士上，佢拎電話出嚟。
+He types a message to his wife.=佢打個訊息俾老婆。
+"Hi, my little dumpling. I miss you. Please buy milk."=「喂，我嘅小餃子。掛住你呀。麻煩買奶。」`, `
+He presses "send". Then he looks again.=佢撳咗「傳送」，跟住再望一望。
+Oh no. It is not his wife.=弊，唔係佢老婆。
+It is the office group. There are forty people in it.=係公司群組，入面有四十個人。`, `
+His face is red. The phone goes ping, ping, ping.=佢塊面紅晒。電話叮、叮、叮咁響。
+"What kind of milk?" writes Grace.=Grace 寫：「邊隻奶？」
+"I miss you too," writes his boss.=佢老細寫：「我都掛住你。」`, `
+Raymond walks into the office. Everyone is quiet.=Raymond 行入公司，個個都好靜。
+There are nine boxes of milk on his desk.=佢張枱有九盒奶。
+A small card says: "From your dumplings."=有張細咭寫住：「你啲餃子敬上。」`, `
+That night, he tells his wife. She laughs for ten minutes.=嗰晚佢話俾老婆聽，佢笑咗十分鐘。
+Then she asks, "So where is the milk?"=跟住佢問：「咁啲奶呢？」`],
+    q: [['Raymond 做錯咗乜？', '訊息發錯去公司群組', '唔記得買奶', '搭錯巴士'], ['同事點樣同佢玩？', '放九盒奶喺佢張枱', '唔同佢講嘢', '叫佢煮餃子'], ['最後佢老婆問乜？', '啲奶喺邊', '邊個係 Grace', '幾點返屋企']] },
+
+  { id: 'b24', lv: 1, en: 'One Card a Day', zh: '一日一張咭', c: 'wine', em: 'tycard', p: [`
+Mrs Yuen is seventy. She has a box of old cards.=阮太七十歲，佢有一盒舊咭。
+The cards say "Thank You". There are thirty of them.=啲咭寫住「多謝」，一共三十張。
+"I will write one a day," she says.=佢話：「我一日寫一張。」`, `
+On the first day, she writes to the bus driver.=第一日，佢寫俾巴士司機。
+"Thank you for waiting when I walk slowly."=「多謝你喺我行得慢嗰陣等我。」
+He puts the card in the front window.=佢將張咭放喺車頭玻璃。`, `
+She writes to the baker, the nurse and the boy next door.=佢寫俾麵包師傅、護士同隔籬個男仔。
+She writes to a teacher from fifty years ago.=佢寫俾五十年前嘅老師。
+Some people call her. Some people cry.=有啲人打電話俾佢，有啲人喊。`, `
+On the last day, there is one card left.=最後一日，得返一張咭。
+She does not know who to write to.=佢唔知寫俾邊個好。
+Then she hears something fall through the door.=跟住佢聽到有嘢由門口跌入嚟。`, `
+It is a card. It says, "Thank you for your card."=係一張咭，寫住：「多謝你張咭。」
+There are twenty-nine names inside.=入面有二十九個名。`],
+    q: [['阮太每日做乜？', '寫一張多謝咭', '搭巴士', '買一張咭'], ['佢多謝巴士司機乜？', '佢行得慢，司機等佢', '司機送咭俾佢', '車費平咗'], ['最後邊個寫咭俾佢？', '收過咭嗰啲人', '佢個仔', '郵差']] },
+
+  { id: 'j1', lv: 2, en: 'The Letter Writer 1: The Table by the Stairs', zh: '寫信檔 一：樓梯口張枱', c: 'ochre', em: 'quill', p: [`
+There is a small table by the stairs of the old market.=舊街市樓梯口有張細枱。
+On it there is a lamp, a pen and a sign: "Letters written here."=上面有盞燈、一枝筆同一個牌：「代寫書信」。
+Behind it sits Mr Pang. He is eighty-one.=枱後面坐住彭先生，佢八十一歲。`, `
+Nina finds him on a rainy Tuesday. She has lost her job, and she needs a letter to get a new one.=Nina 喺一個落雨嘅星期二搵到佢。佢冇咗份工，需要一封求職信。
+"Can you write that I am the best?" she asks.=佢問：「你可唔可以寫我係最好嗰個？」
+"No," says Mr Pang. "Everyone writes that. Tell me one true thing you did."=彭先生話：「唔得，個個都咁寫。講一件你真係做過嘅事俾我聽。」`, `
+Nina thinks. "One night the lift broke, and I carried an old man's shopping up nine floors."=Nina 諗咗諗：「有一晚升降機壞咗，我幫一個伯伯抬啲嘢上九樓。」
+Mr Pang smiles and starts to write.=彭先生笑一笑，開始寫。
+The letter is only six lines long.=封信得六行。`, `
+A week later, Nina comes back with oranges.=一個星期後，Nina 帶咗橙返嚟。
+"I got the job," she says. "It starts next month. Until then, can I sit here and learn?"=佢話：「我搵到工喇，下個月先開始。咁之前，我可唔可以坐喺度學嘢？」
+Mr Pang moves his chair a little to the left.=彭先生將張櫈向左移咗少少。`],
+    q: [['彭先生做咩工？', '幫人寫信', '賣生果', '修理升降機'], ['佢點解唔肯寫「最好」？', '個個都咁寫，要寫真事', '佢唔識寫', 'Nina 唔夠錢'], ['Nina 返嚟想做乜？', '跟佢學寫信', '攞返錢', '賣橙']] },
+
+  { id: 'j2', lv: 2, en: 'The Letter Writer 2: The Angry Letter', zh: '寫信檔 二：嬲爆嘅信', c: 'ochre', em: 'quill', p: [`
+A man runs up to the table. Water is falling from his hat.=一個男人跑到枱前，帽上面仲滴緊水。
+"My landlord will not fix my roof," he shouts. "Write this: You are a thief and a pig!"=佢大叫：「我個業主唔肯整屋頂！你咁樣寫：你係賊，係豬！」
+Nina picks up the pen. Mr Pang puts his hand on the paper.=Nina 拎起枝筆。彭先生將隻手放喺張紙上面。`, `
+"We can write that," he says. "It will cost ten dollars, and it will feel very good.=佢話：「咁寫都得，收你十蚊，你會好爽。
+But what do you want? A good feeling or a dry bed?"=不過你想要乜？爽一陣，定係一張乾嘅床？」
+The man sits down. "A dry bed," he says quietly.=個男人坐低，細細聲話：「乾嘅床。」`, `
+So they write about the date, the rain and the three buckets on the floor.=於是佢哋寫日期、場雨，同埋地下嗰三個水桶。
+They write: "Please send someone before Friday."=佢哋寫：「請星期五之前派人嚟。」
+There are no pigs in the letter.=封信入面冇豬。`, `
+On Saturday, the man comes past with a big smile and dry shoes.=星期六，個男人行過，笑到見牙，對鞋乾爽晒。
+"Now can we write about the pig?" he asks.=佢問：「而家可唔可以寫返隻豬呀？」
+"Of course," says Mr Pang. "But we will not send it."=彭先生話：「當然得，不過我哋唔會寄。」`],
+    q: [['個男人想要乜？', '業主整好屋頂', '養豬', '一頂新帽'], ['封信點解有用？', '寫清楚事實同日期', '鬧得夠狠', '寫得好長'], ['最後彭先生肯寫乜？', '鬧人嗰封，但唔寄', '多謝信', '求職信']] },
+
+  { id: 'j3', lv: 2, en: 'The Letter Writer 3: Two Sisters', zh: '寫信檔 三：兩姊妹', c: 'ochre', em: 'quill', p: [`
+Now Nina writes the short letters, and Mr Pang drinks his tea.=而家短信由 Nina 寫，彭先生飲茶。
+One morning, an old woman in a green coat sits down.=有日朝早，一個著綠色褸嘅婆婆坐低。
+"I want to say sorry to my sister," she says. "We have not talked for twenty years."=佢話：「我想同我妹妹講對唔住，我哋二十年冇講過嘢。」`, `
+"What happened?" asks Nina.=Nina 問：「發生咩事？」
+"I sold our mother's ring. I never told her why. I needed to pay the hospital."=「我賣咗阿媽隻戒指，但從來冇同佢講點解。我要俾醫院嘅錢。」
+Nina writes it down, just like that. She does not add any beautiful words.=Nina 照樣寫低，冇加任何靚字眼。`, `
+At four o'clock, another old woman comes. Her coat is blue, but her eyes are the same.=四點鐘，另一個婆婆嚟。佢件褸係藍色，但對眼一樣。
+"I want to write to my sister," she says. "I said terrible things about a ring."=佢話：「我想寫信俾我家姐，我以前為咗隻戒指講咗好難聽嘅說話。」
+Nina looks at Mr Pang. Mr Pang looks at his tea.=Nina 望住彭先生，彭先生望住杯茶。`, `
+"We are not allowed to talk about other people's letters," he says slowly.=佢慢慢講：「我哋唔可以講人哋封信。」
+"But the noodle shop upstairs is very good. A lady in a green coat eats there every day at five."=「不過樓上間麵舖好好食，有位著綠色褸嘅女士日日五點喺度食。」`],
+    q: [['綠色褸婆婆想做乜？', '同妹妹道歉', '買返隻戒指', '去醫院'], ['點解話佢哋係兩姊妹？', '講緊同一隻戒指，對眼又一樣', '著同一件褸', 'Nina 識佢哋'], ['彭先生點樣幫佢哋？', '暗示佢去麵舖', '將封信俾佢睇', '叫佢走']] },
+
+  { id: 'j4', lv: 2, en: 'The Letter Writer 4: The Last Letter', zh: '寫信檔 四：最後一封', c: 'ochre', em: 'quill', p: [`
+The market is going to close. A new one will open across the road, with lights and lifts.=個街市就嚟閂門，對面會開個新嘅，有燈有升降機。
+"There is no place for a table by the stairs," says Mr Pang. "They have no stairs."=彭先生話：「樓梯口張枱冇位擺喇，佢哋冇樓梯。」`, `
+On the last day, nobody comes. Nina turns off the lamp.=最後一日，冇人嚟。Nina 熄咗盞燈。
+"One more," says Mr Pang. "I want to write a letter, and my hands are tired. Will you do it?"=彭先生話：「仲有一封。我想寫封信，但對手攰喇。你幫我寫好嗎？」
+Nina turns the lamp on again.=Nina 開返盞燈。`, `
+"Dear friend," he says. "I sat here for fifty-two years, and I wrote for people who could not find the words.=佢話：「親愛嘅朋友：我喺度坐咗五十二年，幫搵唔到字眼嘅人寫信。
+Then someone sat next to me, and I could not find mine. So here they are: thank you."=之後有個人坐喺我隔籬，輪到我自己搵唔到字眼。而家搵到喇：多謝你。」`, `
+"Who is it for?" asks Nina. Her pen has stopped.=Nina 問：「寫俾邊個？」佢枝筆停咗。
+"I don't know her address," says Mr Pang. "You had better keep it."=彭先生話：「我唔知佢地址，你收住佢好啲。」`, `
+In the new market there is a small table by the lift.=新街市嘅升降機旁邊，有張細枱。
+On it there is a lamp, a pen and a sign: "Letters written here, after 6 p.m."=上面有盞燈、一枝筆同一個牌：「代寫書信，下午六點後」。`],
+    q: [['彭先生最後封信寫俾邊個？', 'Nina', '佢太太', '街市經理'], ['封信最想講乜？', '多謝', '對唔住', '我要加價'], ['故事最尾，邊個喺度寫信？', 'Nina，收工之後', '一部機', '兩姊妹']] },
+
+  { id: 'd23', lv: 3, en: 'Merry Christmas, by Phone', zh: '第一個短訊', c: 'red', em: 'sms1', p: [`
+Today, people send billions of messages every day.=今日，人類每日傳幾十億個訊息。
+The first text message had only two words.=第一個手機短訊得兩個字。
+It was sent on 3 December 1992, and it said "Merry Christmas".=佢喺 1992 年 12 月 3 日傳出，寫住「聖誕快樂」。`, `
+The sender was Neil Papworth, a young engineer in England.=傳訊息嘅係英國一個年輕工程師 Neil Papworth。
+He did not type it on a phone. Phones could not do that yet.=佢唔係喺電話度打，嗰陣嘅電話仲未做到。
+He typed it on a computer and sent it to a man at a Christmas party.=佢喺電腦度打，傳俾一個喺聖誕派對嘅人。`, `
+The man could read the message, but his phone could not send one.=對方睇到訊息，但佢部電話傳唔到。
+If he wanted to say thank you, he had to call.=想講多謝，都要打電話。
+So the first text message in history got no message back.=所以歷史上第一個短訊，冇短訊覆返佢。`, `
+Why were text messages so short? The limit was 160 letters, and it came from a man with a typewriter.=點解短訊咁短？上限係 160 個字母，嚟自一個有部打字機嘅人。
+In the 1980s, a German engineer, Friedhelm Hillebrand, sat at a typewriter and typed questions and sentences.=1980 年代，德國工程師 Friedhelm Hillebrand 坐喺打字機前面，打咗好多問題同句子。
+He counted every letter and space. Almost all of them were shorter than 160.=佢數晒每個字母同空格，差唔多全部都短過 160。
+That was enough, he thought.=佢諗：夠晒喇。`, `
+Because messages were short, people invented a new way of writing: "c u l8r", "thx", "pls".=因為訊息短，啲人發明咗新寫法：「c u l8r」「thx」「pls」。
+Some teachers were afraid that English would die.=有啲老師驚英文會死。
+It did not. It only learned to travel light.=冇死到，佢只係學識咗輕裝上路。`],
+    q: [['第一個短訊寫乜？', '聖誕快樂', '生日快樂', '你好'], ['點解冇短訊覆返？', '佢部電話傳唔到訊息', '佢冇睇到', '佢好嬲'], ['160 個字母嘅上限點嚟？', '有人數過，多數句子都夠用', '電話芒太細', '老師定嘅']] },
+
+  { id: 'd24', lv: 3, en: 'The Oldest Complaint in the World', zh: '世界最舊嘅投訴信', c: 'plum', em: 'clay', p: [`
+You buy something. It is not what they promised. You write an angry letter.=你買咗樣嘢，同佢哋講嘅唔一樣，你寫封嬲爆嘅信。
+People have been doing this for almost four thousand years.=人類做呢件事，做咗差唔多四千年。`, `
+The British Museum has a very old piece of clay.=大英博物館藏有一嚿好舊嘅泥板。
+It is small enough to hold in your hand, and it is covered with tiny marks.=佢細到可以揸喺手，上面佈滿細細嘅刻痕。
+It is a letter from about 1750 BC, from a city called Ur, in what is now Iraq.=係一封大約公元前 1750 年嘅信，嚟自烏爾城，即係今日嘅伊拉克。`, `
+The writer was called Nanni. He was a customer, and he was not happy.=寫信嘅人叫 Nanni，佢係個客，而且好唔滿意。
+He had sent money to a trader called Ea-nasir for good copper.=佢俾咗錢一個叫 Ea-nasir 嘅商人，買靚銅。
+But the copper they showed his man was bad.=但佢哋俾佢個手下睇嘅銅好差。`, `
+Nanni's letter sounds very modern.=Nanni 封信聽落好現代。
+You promised me good copper, he says. You did not keep your promise.=佢話：你應承俾靚銅我，你冇守諾言。
+You were rude to the man I sent. Who do you think I am?=你對我派去嘅人好冇禮貌。你當我係乜人？
+From now on, I will choose the copper myself, in my own yard.=由而家開始，我會喺自己個院度親自揀。`, `
+Did he get his money back? Nobody knows.=佢有冇攞返啲錢？冇人知。
+But other angry letters to the same trader were found in the same house.=不過同一間屋，仲搵到其他人寫俾同一個商人嘅嬲信。
+Perhaps he kept them all.=可能佢全部收埋晒。`, `
+Empires have fallen since then. Languages have died.=之後，帝國倒咗，語言死咗。
+But one bad seller is still famous, because one customer wrote it down.=但一個衰賣家到今日仲好出名，因為有個客寫低咗。`],
+    q: [['封信投訴乜？', '啲銅好差', '間屋太貴', '泥板爛咗'], ['封信寫喺乜上面？', '泥板', '紙', '銅'], ['點解話 Ea-nasir 唔只得罪一個人？', '佢間屋仲有其他嬲信', '佢寫信道歉', '佢搬咗去倫敦']] }
+];

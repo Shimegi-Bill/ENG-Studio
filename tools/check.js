@@ -1,10 +1,10 @@
-// 上載前行一次：node tools/check.js（檢查教材格式同版本號）
-const fs=require('fs'),path=require('path'),root=path.join(__dirname,'..');
-global.window={};require(path.join(root,'data.js'));const D=window.ENG_DATA,html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+// 上載前行一次：node tools/check.js（檢查教材格式、版本號，書面語同口語兩套都查；node tools/check.js yue 淨係查口語嗰套）
+const fs=require('fs'),path=require('path'),root=path.join(__dirname,'..'),YU=process.argv[2]==='yue',TD=YU?path.join(root,'yue'):root;
+global.window={};require(path.join(TD,'data.js'));const D=window.ENG_DATA,html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 let bad=0;const err=m=>{bad++;console.log('❌ '+m)};
 const v=/__ENG_VER='([^']+)'/.exec(html)[1],FILES=['data','pos','route','route2','route3','route4','route5','route6','route7','route8','gist','books','dict'];
-for(const f of FILES){const x=(new RegExp(`src="${f}\\.js\\?v=([^"]+)"`).exec(html)||[])[1];if(x!==v)err(`${f}.js 版本號唔一樣：${v} / ${x}`)}
-if(!html.includes(`src="voice.js?v=${v}"`))err('voice.js 版本號唔一樣');
+/* 版本號得一個：14 個 .js 由載入器跟 __ENG_VER 開 */
+{const m=/\[([^\]]+)\]\.forEach\(f=>document\.write/.exec(html),l=m?m[1].replace(/'/g,'').split(','):[];if(l.filter(x=>x!=='voice').join()!==FILES.join()||!l.includes('voice'))err('載入器嘅 .js 清單唔啱：'+l);if((html.match(/__ENG_VER='/g)||[]).length!==1)err('版本號要啱啱好一個')}
 const glyphs=new Set([...html.slice(html.indexOf('const G={'),html.indexOf('const GC=')).matchAll(/(?:^|,|\(G,\{|\{|\n)([a-z]+):'/g)].map(m=>m[1]));
 const flat=t=>t.split('~')[0].replace(/^\[|\]$/g,'').replace(/:[A-Z](?= |$)/g,'').replace(/_/g,' ');
 let n=0;const seen=new Set();
@@ -15,7 +15,7 @@ D.stages.forEach((s,i)=>s.lessons.forEach((l,j)=>{if(l.s.length!==5)err(`${i+1}-
   if(seen.has(en))err(id+' 重複 '+en);seen.add(en)})}));
 for(const f of['A','B']){if(D.tests[f].length!==10)err('測試卷 '+f);D.tests[f].forEach((r,i)=>{const id=f+i,ch=r[0].split('|');if(ch.length!==r[1].length)err(id+' 數目唔同');if(seen.has(ch.join(' ')))err(id+' 同課堂重複');r[3].split(',').forEach(d=>ch.includes(d)&&err(id+' 多餘磁石同答案撞 '+d));r[4].split(' ').forEach(g=>glyphs.has(g)||err(id+' 冇圖 '+g))})}
 /* ── 路線教材 route.js ── */
-for(const f of FILES.slice(1))require(path.join(root,f+'.js'));const R=window.ENG_ROUTE,plain=t=>t.replace(/\*/g,''),need=f=>fs.existsSync(path.join(root,f))||err('冇檔案 '+f);
+for(const f of FILES.slice(1))require(path.join(TD,f+'.js'));const SNAP={};for(const k of['ENG_DATA','ENG_ROUTE','ENG_POS','ENG_GIST','ENG_BOOKS'])SNAP[k]=JSON.parse(JSON.stringify(window[k]));const R=window.ENG_ROUTE,plain=t=>t.replace(/\*/g,''),need=f=>fs.existsSync(path.join(root,f))||err('冇檔案 '+f);
 ['fonts/kai.woff2','fonts/lexend.woff2','art/board.webp','art/wood.webp','art/grain.webp'].forEach(need);
 [...html.matchAll(/url\((art\/[^)]+|fonts\/[^)]+)\)/g)].forEach(m=>need(m[1]));
 const three=(o,id,k=3)=>{if(!Array.isArray(o)||o.length!==k)err(`${id} 要 ${k} 個選擇`);else if(new Set(o).size!==o.length)err(id+' 選擇重複')};
@@ -106,6 +106,22 @@ for(const m of JSON.stringify([window.ENG_DATA,window.ENG_POS]).matchAll(/\[([^\
 {const G=window.ENG_GIST,len=s=>[...s.replace(/\*/g,'').replace(/[A-Za-z'’ .…-]+/g,m=>'x'.repeat(Math.ceil(m.trim().length/2)))].length,st=(s,id,m,hk)=>{if(!s)return err(id+' 冇字');if((s.match(/\*/g)||[]).length%2)err(id+' 標亮唔成對');if(hk&&!/\*[^*]+\*|「/.test(s))err(id+' 重點冇標亮');if(len(s)>m)err(`${id} 太長（${len(s)}）：${s}`)};
   if(G.s.length!==D.stages.length||G.t.length!==R.tricks.length)err('一句重點數目唔夾');G.s.forEach((a,i)=>{if(a.length!==3)err('句型重點 '+(i+1)+' 要 3 句');a.forEach((x,j)=>st(x,'句型重點 '+(i+1),j?18:16,!j))});G.t.forEach((a,i)=>{if(a.length!==3)err('招式重點 '+(i+1)+' 要 3 句');a.forEach((x,j)=>st(x,'招式重點 '+(i+1),j?18:16,!j))});
   for(const r in window.ENG_POS.role)st(G.r[r],'顏色問題 '+r,12);for(const k in window.ENG_POS.pos)if(window.ENG_POS.pos[k].say){const x=G.p[k];if(!x||x[0].length!==x[1].length)err('詞性動畫 '+k+' 唔齊')}for(const k in window.ENG_POS.cmp)if(!G.x[k]||G.x[k].length!==3)err('對比卡重點 '+k+' 唔齊');for(const k of'bfgekm')G[k].forEach((x,i)=>st(x,'重點 '+k+(i+1),18,1));if([6,12,6,6,6,6].join()!==['b','f','g','e','k','m'].map(k=>G[k].length).join())err('重點數目唔啱');for(const k in G.w){const x=G.w[k];if(typeof x[1]==='string'?!G.p[x[1]]:x[1].length!==x[2].length)err('文法詞 '+k+' 唔齊')}}
+/* ── 兩套文字：書面語（根目錄，預設）同口語（yue/）── */
+if(!YU){const Y={},W=SNAP,N=Object.keys(SNAP);
+  window={};for(const f of FILES)require(path.join(root,'yue',f+'.js'));N.forEach(k=>Y[k]=JSON.parse(JSON.stringify(window[k])));
+  const SP=/[嘅咗喺嗰唔佢哋嘢冇俾咩乜嚟嘥啱撳瞓攞搵揾噉咁㗎喎嗌睇嬲攰瞓諗掟嘈乸咪]|係咪|而家|邊個|點解|點樣|幾時|好似|鍾意|返工|今日|聽日|琴日|尋日|啲|㩒|揸|舖頭|傾偈|屋企/g,OKW=/咪高峯|咪高峰|咪咪|點解決/g;let ns=0;
+  const en=x=>(x.replace(/\b(BB|CV)\b/g,'').match(/[A-Za-z][A-Za-z'’]+/g)||[]).join(' ').toLowerCase();
+  const walk=(a,b,p)=>{if(typeof a!==typeof b||Array.isArray(a)!==Array.isArray(b))return err('兩套教材唔夾 '+p);if(typeof a==='string'){ns++;const z=a.replace(OKW,'').match(SP);if(z)err(`書面語仲有口語字「${z.join('')}」${p}：${a.slice(0,40)}`);if(!/[\u3400-\u9fff\ud840-\ud8ff]|^BB$/.test(b)&&a!==b||en(a)!==en(b))err(`兩套英文唔同 ${p}：${a.slice(0,60)} ／ ${b.slice(0,60)}`);return}if(a&&typeof a==='object'){const k=Object.keys(a);if(k.join()!==Object.keys(b).join())return err('兩套教材唔夾 '+p);k.forEach(i=>walk(a[i],b[i],p+'.'+i))}else if(a!==b)err('兩套教材唔夾 '+p)};
+  N.forEach(k=>walk(W[k],Y[k],k));const S2=Object.keys(window.ENG_DICT).length;if(S2!==Object.keys(X).length)err('兩本字典字數唔同');
+  /* 英文句尾係「?」定「.」由中文有冇「？」決定，兩套要一樣，否則讀音同錄音都會變 */
+  const q1=o=>JSON.stringify([...o.ENG_DATA.stages.flatMap(s=>s.lessons.flatMap(l=>l.s.map(r=>/？$/.test(r[2])))),...['A','B'].flatMap(f=>o.ENG_DATA.tests[f].map(r=>/？$/.test(r[2]))),...o.ENG_POS.les.flatMap(l=>l.q.map(q=>/？$/.test(q[q[0]==='h'?4:3])))]);if(q1(W)!==q1(Y))err('有句書面語同口語嘅「？」唔同，英文句尾會變');
+  /* 介面字：程式碼入面，口語字只可以喺 wy() 第二格 */
+  const js=html.slice(html.indexOf('/* 介面字：wy(')).replace(/\/\*[\s\S]*?\*\//g,'').replace(/(^|[^:'"])\/\/ .*$/gm,'$1').replace(/   \/\/ .*$/gm,'').replace(/^const ALT=.*$/m,''),pr=[...js.matchAll(/wy\('([^']*)','([^']*)'\)/g)];pr.forEach(m=>{const z=m[1].match(SP);if(z)err(`介面書面語仲有「${z.join('')}」：${m[1]}`);if(m[1]===m[2])err('wy 兩樣一樣：'+m[1])});
+  js.replace(/wy\('[^']*','[^']*'\)/g,'').split('\n').forEach(l=>{if(/YUE/.test(l))l=l.replace(/YUE\?[^;]*;|if\(YUE\)\{.*$/,'');const z=l.match(SP);if(z)err(`介面有口語字冇包 wy「${z.join('')}」：…${l.slice(Math.max(0,l.search(SP)-20),l.search(SP)+20)}…`)});
+  /* 溫習編號：第 8 招嘅字用中文做編號，書面語版要經 ALT 變返口語嗰個 */
+  const AL=Object.fromEntries([.../^const ALT=YUE\?\{\}:\{(.*)\};$/m.exec(html)[1].matchAll(/'([^']+)':'([^']+)'/g)].map(m=>[m[1],m[2]])),w8=t=>t.flat().flatMap(x=>x.w.filter(w=>w[1]===8).map(w=>[w[0],w[2][0]])),a8=w8(W.ENG_ROUTE.texts),b8=w8(Y.ENG_ROUTE.texts);a8.forEach((x,i)=>{if((AL[x[1]]||x[1])!==b8[i][1])err(`溫習編號會甩：${x[0]} ${x[1]} → ALT 要加 '${x[1]}':'${b8[i][1]}'`)});
+  console.log(`兩套文字：${ns} 截字對過、介面 ${pr.length} 處`);
+  const r=require('child_process').spawnSync(process.execPath,[__filename,'yue'],{encoding:'utf8'});if(r.status){bad++;console.log('── 口語嗰套 ──\n'+r.stdout.split('\n').filter(l=>l.includes('❌')).join('\n')+r.stderr)}}
 console.log(`書架：${B.length} 本、${nb} 個字`);
 console.log(`路線：${nw} 個字、${ng} 題估字、${nt} 篇文件、${nm} 段骨架、${nl} 篇長文、${nd} 套對住睇、${np} 句拆長句、${nr} 篇限時讀、${ne} 句黐埋聽、${nh} 段聽人傾、${no} 段聽住記、${nk} 句執錯、${nq1} 題回信、${npn} 行自己寫`);
 console.log(`${n} 句、${glyphs.size} 幅圖、版本 ${v}：${bad?bad+' 個問題':'冇問題'}`);process.exit(bad?1:0);

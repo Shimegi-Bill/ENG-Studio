@@ -2,8 +2,8 @@
 <html lang="zh-HK">
 <head>
 <meta charset="utf-8">
-<title>ENG Studio 睇得明英文</title>
-<meta name="claude:search" content="俾英文初學嘅成年人用嘅學英文 App：48 站路線，由英文短訊、告示、對話行到 email、文章、新聞、故事，再到租約、新聞圖表、履歷、簽證表格同演講，仲練埋聽：電話留言、機場廣播、會議、搞笑劇、podcast；最後學自己覆：覆訊息、多謝、推、投訴、跟進工作、介紹自己。用有顏色嘅磁石拆句子，仲有顏色同詞性（名詞、動詞、形容詞、副詞）指南，用 48 招估唔識嘅字，識快讀長文同兩份文件對住睇；書架有 76 本短讀物，撳字、撳片語都睇到中文；有字卡、溫習同前後測試。似 Duolingo，但係目標係睇得明。A reading-first English app for Cantonese-speaking adult beginners: a forty-eight-stop route from text messages to news, CVs, visa forms, long articles, speeches and real spoken English (voicemail, announcements, meetings, podcasts), then writing back: replies, thanks, saying no, complaints, graded readers with tap-to-translate phrases, word-guessing skills and coloured sentence magnets.">
+<title>ENG Studio 看得懂英文</title>
+<meta name="claude:search" content="給英文初學的成年人用的學英文 App：48 站路線，由英文短訊、告示、對話走到 email、文章、新聞、故事，再到租約、新聞圖表、履歷、簽證表格和演講，還會練聽力：電話留言、機場廣播、會議、搞笑劇、podcast；最後學習自己回覆：回覆訊息、道謝、推辭、投訴、跟進工作、介紹自己。用有顏色的磁石拆句子，還有顏色和詞性（名詞、動詞、形容詞、副詞）指南，用 48 招猜不懂的字，學會快讀長文和對照兩份文件；書架有 76 本短讀物，按字、按片語都看到中文；有字卡、溫習和前後測試；中文可選書面語或廣東話口語。類似 Duolingo，但目標是看得懂。A reading-first English app for Chinese-speaking adult beginners: a forty-eight-stop route from text messages to news, CVs, visa forms, long articles, speeches and real spoken English (voicemail, announcements, meetings, podcasts), then writing back: replies, thanks, saying no, complaints, graded readers with tap-to-translate phrases, word-guessing skills and coloured sentence magnets.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#17332d">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -13,9 +13,10 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
-<!-- ⚠ 每次上載之前：改下面版本號，同埋最尾 14 個 .js 嘅 ?v= 要一樣，否則手機唔會自動更新 -->
-<script>window.__ENG_VER='20261224-11';
-try{document.documentElement.dataset.board=(JSON.parse(localStorage.getItem('engstudio.v1')||'{}').set||{}).board||'dark'}catch(e){document.documentElement.dataset.board='dark'}</script>
+<!-- ⚠ 每次上載之前：改下面版本號（全個 App 得呢一個，14 個 .js 都跟佢），否則手機唔會自動更新 -->
+<script>window.__ENG_VER='20261224-12';
+/* 文字：預設書面語；設定揀咗「口語」先係廣東話（window.__YUE） */
+{let s={};try{s=JSON.parse(localStorage.getItem('engstudio.v1')||'{}').set||{}}catch(e){}document.documentElement.dataset.board=s.board||'dark';window.__YUE=s.lang==='yue'}</script>
 <link rel="preload" href="fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/kai.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -505,6 +506,7 @@ h1,h2,h3,h4,p,figure{margin:0}
 .ov{position:absolute;inset:0;z-index:40;background:rgba(5,18,15,.6);display:flex;align-items:flex-end;justify-content:center}
 .dl{width:100%;max-width:560px;max-height:88%;overflow-y:auto;background:var(--bg);border-radius:24px 24px 0 0;padding:22px 18px calc(env(safe-area-inset-bottom,0px) + 20px)}
 .dl h2{font-size:27px;margin-bottom:16px}.dl label{display:block;font-weight:600;margin:16px 0 8px}
+.stw{display:flex;align-items:center;gap:14px;margin-top:12px}.dl .stw label{width:40px;flex:none;margin:0}.stw .seg{flex:1}@media(max-height:680px){.stw{margin-top:6px}.dl .btns+.btn{margin-top:16px!important}}
 .dl textarea{width:100%;height:120px;border-radius:12px;border:2px solid var(--line);background:var(--bg2);color:var(--tx);font:16px/1.4 ui-monospace,monospace;padding:12px}
 .toast{position:absolute;left:50%;bottom:110px;transform:translateX(-50%);z-index:60;padding:12px 20px;border-radius:14px;background:var(--act);color:var(--actx);font-weight:600;visibility:hidden;opacity:0;transition:opacity .2s;white-space:nowrap}
 .toast.on{visibility:visible;opacity:1}
@@ -790,7 +792,7 @@ p>.ln.cv:last-child,.bu>.ln.cv:last-child{margin-bottom:0}.bu .ln.cv{width:min(c
 .wln.go{animation:kwr .55s linear both}.wk{display:inline-block;padding:0 4px;margin:0 -4px;border-radius:6px;cursor:pointer}.wk.new{animation:kwr .32s linear both}.wsp{display:inline-flex;gap:4px;margin:0 2px;vertical-align:baseline}.wsp i{min-width:.68em;height:1.36em;line-height:1.36em;text-align:center;font-style:normal;border-bottom:3px solid #8a9ac8}.wsp i.cur{border-color:#d6402f}.wsp i.on{border-color:transparent;color:#c22a1c;animation:lpp .22s cubic-bezier(.3,1.7,.5,1)}@keyframes lpp{from{transform:translateY(12px) scale(1.300)}}
 .wtr{display:flex;flex-wrap:wrap;justify-content:center;gap:9px 8px;margin-top:14px}.wtr .b{min-height:50px;padding:7px 14px}.wtr .b b{font-size:18px}.wtr .off{visibility:hidden}.lt1{gap:9px 7px;max-width:400px;margin-inline:auto}.lt1 .b{width:46px;height:50px;padding:0;display:grid;place-items:center}.lt1 .b b{font:600 23px/1 Lexend,sans-serif}.b.hot{animation:ght .8s infinite}@keyframes ght{50%{transform:scale(1.13);box-shadow:0 0 0 4px #ffc845}}
 .done .drf,.done .kpg,.done .wpg{text-align:left;margin-top:16px}.done .kl p,.done .wln{text-align:left}
-@media(min-width:900px){.lgs{grid-template-columns:repeat(8,1fr)!important}}@media(min-width:600px) and (max-width:899px){.lgs{grid-template-columns:repeat(8,1fr)!important}}
+@media(min-width:600px) and (max-width:899px){.lgs{grid-template-columns:repeat(8,1fr)!important}}
 @media(max-height:680px){.kl.nw p{line-height:42px}.wtr{margin-top:10px;gap:7px}.lt1 .b{height:46px}.wsit{font-size:18px;margin-bottom:11px}.cdf{padding-block:14px}.prc{height:66px}}
 @media(prefers-reduced-motion:reduce){.kb.on path{stroke-dashoffset:0;animation:none}.kl.go .kf *,.kdm .kf *,.wln.go,.wk.new,.car,.b.hot,.tpg i,.wsp i.on,.drf .new{animation:none!important}.b.hot{box-shadow:0 0 0 4px #ffc845}}
 /* 問緊邊個、揀咗邊個 */
@@ -850,13 +852,16 @@ p>.ln.cv:last-child,.bu>.ln.cv:last-child{margin-bottom:0}.bu .ln.cv{width:min(c
   <nav class="nav" id="nav"></nav>
   <div class="toast" id="toast" role="status"></div>
 </div>
-<script src="data.js?v=20261224-11"></script><script src="pos.js?v=20261224-11"></script><script src="voice.js?v=20261224-11"></script>
-<script src="route.js?v=20261224-11"></script><script src="route2.js?v=20261224-11"></script>
-<script src="route3.js?v=20261224-11"></script><script src="route4.js?v=20261224-11"></script><script src="route5.js?v=20261224-11"></script><script src="route6.js?v=20261224-11"></script><script src="route7.js?v=20261224-11"></script><script src="route8.js?v=20261224-11"></script><script src="gist.js?v=20261224-11"></script><script src="books.js?v=20261224-11"></script><script src="dict.js?v=20261224-11"></script>
+<script>
+/* 教材：書面語喺根目錄，口語喺 yue/（英文一樣，淨係中文唔同）；錄音目錄 voice.js 共用 */
+['data','pos','voice','route','route2','route3','route4','route5','route6','route7','route8','gist','books','dict'].forEach(f=>document.write('<script src="'+(window.__YUE&&f!=='voice'?'yue/':'')+f+'.js?v='+window.__ENG_VER+'"><\/script>'));
+</script>
 <script>
 {
 'use strict';
-const D=window.ENG_DATA, VER=window.__ENG_VER, KEY='engstudio.v1';
+const D=window.ENG_DATA, VER=window.__ENG_VER, KEY='engstudio.v1', YUE=!!window.__YUE;
+/* 介面字：wy(書面語, 口語)。兩樣一樣嘅字唔使包 */
+const wy=(w,y)=>YUE?y:w;document.title=wy('ENG Studio 看得懂英文','ENG Studio 睇得明英文');
 const $=s=>document.querySelector(s), V=$('#v'), NAV=$('#nav');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
@@ -965,7 +970,7 @@ add:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></s
 cards:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h11v13H9zM5 8v12h10"/></svg>',
 fwd:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
 has:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>'};
-const OK='<svg viewBox="0 0 24 24" stroke="var(--ok)" aria-label="啱"><path d="M4 13l5 5L20 6"/></svg>', NO='<svg viewBox="0 0 24 24" stroke="var(--bad)" aria-label="錯"><path d="M5 5l14 14M19 5L5 19"/></svg>';
+const OK='<svg viewBox="0 0 24 24" stroke="var(--ok)" aria-label="'+wy('對','啱')+'"><path d="M4 13l5 5L20 6"/></svg>', NO='<svg viewBox="0 0 24 24" stroke="var(--bad)" aria-label="錯"><path d="M5 5l14 14M19 5L5 19"/></svg>';
 
 /* ───────── 路線：八程、48 站，每站 句型、字、估字、閱讀、過關；第 1–6 站多一課顏色同詞性 ───────── */
 const DIC=window.ENG_DICT, RT=window.ENG_ROUTE, ST=RT.stations, WD={}, TR={}, TX={}, LG={}, DU={}, PE={}, RU={}, EA={}, HE={}, MO={}, KX={}, PX={}, SX={}, CL={}, STEPS=[], BY={};
@@ -986,7 +991,9 @@ function mkText(raw,id,st){
   let sp=-1;L.forEach((l,i)=>{const n=r=>l.c.filter(x=>x.r===r).length;if(n('S')===1&&n('V')===1&&l.c.length>=3&&(sp<0||l.c.length>L[sp].c.length))sp=i});
   return TX[id]={...raw,id,st,L,w,sp};
 }
-const addW=(en,r,zh,ex,exz,st,o,alt)=>{const id='w:'+en.toLowerCase()+(alt?'@'+zh:'');if(!WD[id])WD[id]={id,en,r,zh,ex,exz,st,o,gap:new RegExp('\\b'+en.replace(/[^a-z ]/gi,'.')+'\\b','i').test(ex)};return id};
+/* 溫習編號用咗中文：書面語版都要用返口語嗰個編號，否則舊進度會甩 */
+const ALT=YUE?{}:{'趕不上':'趕唔切','也算可以':'都算可以','載我們去':'車我哋去','搭配':'襯','很重要':'好緊要','適合你':'啱你','很容易醒的人':'好易醒嘅人','畫面上的框':'畫面嗰個框','儲存':'儲住','貴了':'貴咗','解開了':'解開咗','控告的理據':'控告嘅理據','可以坐':'坐得落','留下':'留低','更次（上班時間）':'更（返工時間）','再添':'添食','訂座':'訂枱','很快地去吃':'快快手去食','不收錢':'唔收錢','舉辦':'搞、舉辦','假裝':'扮','錯過（不要坐）':'錯過（唔好搭）','話、說':'話、講','想不想':'想唔想','很內疚':'好內疚','捱得到':'捱到','忍不住爆發':'忍唔住爆發','都可以':'都得','比…好':'好過','正在放假':'放緊假'};
+const addW=(en,r,zh,ex,exz,st,o,alt)=>{const id='w:'+en.toLowerCase()+(alt?'@'+(ALT[zh]||zh):'');if(!WD[id])WD[id]={id,en,r,zh,ex,exz,st,o,gap:new RegExp('\\b'+en.replace(/[^a-z ]/gi,'.')+'\\b','i').test(ex)};return id};
 const RE=RT.texts.map((a,i)=>a.map((t,j)=>mkText(t,`r${i+1}-${j+1}`,i)));mkText(RT.rt.A,'rtA',-1);mkText(RT.rt.B,'rtB',-1);
 RT.words.forEach((a,i)=>a.forEach(g=>g.ids=g.w.map(x=>{const[en,r,zh,ex,exz]=x.split('|');return addW(en,r,zh,ex,exz,i)})));
 const CUT=new Set([2,14,16,24,45,48]); /* 拆得開嘅招：喺個字度畫切線 */
@@ -1012,25 +1019,28 @@ for(const n in RT.mails){const m=RT.mails[n],id='p'+n,vo=m.vo&&m.vo!=='f'?m.vo:'
 for(const n in RT.pens){const m=RT.pens[n],id='s'+n;SX[id]={...m,id,w:[],S:m.l.map(([k,zh,t])=>{if(k==='b'){const ch=t.split('|');return{ch,en:ch.join(' '),zh,fr:/^(on|at|last|until|for \w+ years)\b/.test(ch[ch.length-1])}}const g=/^(.*?)\{([^}]+)\}(.*)$/.exec(t);return{a:g[1],w:g[2],z:g[3],en:g[1]+g[2]+g[3],zh}})};SX[id].L=SX[id].S.map(x=>ln1(x.en,x.zh))}
 /* 文章骨架：s 每格啱邊組卡、n 空格寫乜、to 箭咀、q 問法、eg 開場例子、r 啱咗變色 */
 const MP={}, MK={
-tree:{s:'mddd',n:['大意','細節','細節','細節'],to:[[0,1],[0,2],[0,3]],q:'邊張係大意？',eg:['呢間麵舖好正','湯底好靚','麵夠彈牙','阿姐好好人'],r:{m:'C',d:'O'}},
-vs:{s:'aabb',n:['','','',''],to:[],q:'每張屬於邊一邊？',hh:['巴士','的士'],eg:['平','慢啲','貴','快好多'],r:{a:'S',b:'A'}},
-fix:{s:'123',n:['問題','方法','結果'],to:[[0,1],[1,2]],q:'問題、方法、結果，有一張多咗',eg:['冇帶鎖匙','打俾阿媽','入到屋'],r:{1:'V',2:'O',3:'C'}},
-why:{s:'1234',n:['1','2','3','4'],to:[[0,1],[1,2],[2,3]],q:'由原因排到結果',eg:['落大雨','條路浸咗','巴士停駛','個個遲到'],r:{1:'V',2:'A',3:'O',4:'C'}},
-time:{s:'1234',n:['最早','2','3','最近'],to:[],q:'由最早排到最近',eg:['出世','返學','結婚','退休'],r:{1:'M',2:'S',3:'O',4:'C'}},
-case:{s:'ceez',n:['講法','證據','證據','結論'],to:[[0,1],[0,2],[1,3],[2,3]],q:'邊張係講法、證據、結論？',eg:['呢間餐廳好食','日日排長龍','朋友個個讚','今晚去試'],r:{c:'I',e:'O',z:'C'}}};
+tree:{s:'mddd',n:['大意','細節','細節','細節'],to:[[0,1],[0,2],[0,3]],q:wy('哪張是大意？','邊張係大意？'),eg:[wy('這家麵店很棒','呢間麵舖好正'),wy('湯底很鮮','湯底好靚'),'麵夠彈牙',wy('店員人很好','阿姐好好人')],r:{m:'C',d:'O'}},
+vs:{s:'aabb',n:['','','',''],to:[],q:wy('每張屬於哪一邊？','每張屬於邊一邊？'),hh:['巴士','的士'],eg:[wy('便宜','平'),wy('慢一點','慢啲'),'貴',wy('快很多','快好多')],r:{a:'S',b:'A'}},
+fix:{s:'123',n:['問題','方法','結果'],to:[[0,1],[1,2]],q:wy('問題、方法、結果，有一張多出來','問題、方法、結果，有一張多咗'),eg:[wy('沒帶鑰匙','冇帶鎖匙'),wy('打電話給媽媽','打俾阿媽'),wy('進了家門','入到屋')],r:{1:'V',2:'O',3:'C'}},
+why:{s:'1234',n:['1','2','3','4'],to:[[0,1],[1,2],[2,3]],q:'由原因排到結果',eg:[wy('下大雨','落大雨'),wy('路被水淹了','條路浸咗'),'巴士停駛',wy('人人遲到','個個遲到')],r:{1:'V',2:'A',3:'O',4:'C'}},
+time:{s:'1234',n:['最早','2','3','最近'],to:[],q:'由最早排到最近',eg:[wy('出生','出世'),wy('上學','返學'),'結婚','退休'],r:{1:'M',2:'S',3:'O',4:'C'}},
+case:{s:'ceez',n:[wy('說法','講法'),'證據','證據','結論'],to:[[0,1],[0,2],[1,3],[2,3]],q:wy('哪張是說法、證據、結論？','邊張係講法、證據、結論？'),eg:[wy('這家餐廳很好吃','呢間餐廳好食'),wy('每天排長龍','日日排長龍'),wy('朋友都說好','朋友個個讚'),'今晚去試'],r:{c:'I',e:'O',z:'C'}}};
 for(const n in RT.maps){const m=RT.maps[n];MP['b'+n]={...m,id:'b'+n};m.l.forEach((l,j)=>l.ids=l.s.map((g,k)=>{const id=`b${n}-${j+1}-${k+1}`;MP[id]={...g,id,k:m.k,cl:[...g.b.matchAll(/\*([^*]+)\*/g)].map(x=>x[1]).join('|'),L:g.b.trim().split('\n').map(x=>{x=x.trim();const e=x.lastIndexOf('=');return{en:plain(x.slice(0,e)),zh:x.slice(e+1)}})};return id}))}
-ST.forEach((s,i)=>{const n=i+1,l=LES.filter(x=>s.st.includes(x.st+1)),L=k=>({key:l[k].key,t:'L',g:null,sh:D.stages[l[k].st].shape,ty:D.stages[l[k].st].name,n:l[k].name}),W=k=>({key:`w${n}-${k}`,t:'W',g:'cards',ty:'識 8 個字',n:RT.words[i][k-1].n}),T=k=>({key:`t${n}-${k}`,t:'T',g:'lens',ty:'估字：'+RT.tricks[i].n,n:RT.tricks[i].l[k-1].n}),R=k=>({key:`r${n}-${k}`,t:'R',g:DOCG[RE[i][k-1].k],ty:i<6?'睇'+s.n:'閱讀',n:RE[i][k-1].t}),X={key:`r${n}-5`,t:'X',g:'stamp',ty:'過關',n:RE[i][4].t},F={key:`f${n}-1`,t:'F',g:'mpscan',ty:'長文搵位',n:(RT.longs[n]||{}).t},U={key:`d${n}-1`,t:'D',g:'mpduo',ty:'兩份對住睇',n:(RT.duos[n]||{}).t},G={key:`g${n}-1`,t:'G',g:'mppeel',ty:'拆長句',n:(RT.peel[n]||{}).t},Y={key:`v${n}-1`,t:'V',g:'mpdial',ty:'限時讀',n:(RT.runs[n]||{}).t},E={key:`e${n}-1`,t:'E',g:'ear',ty:'黐埋聽',n:(RT.ears[n]||{}).t},H={key:`h${n}-1`,t:'H',g:'hphone',ty:'聽人傾',n:(RT.hears[n]||{}).t},M={key:`m${n}-1`,t:'M',g:'pen',ty:'聽住記',n:(RT.memos[n]||{}).t},KS={key:`k${n}-1`,t:'K',g:'fixpen',ty:'執錯',n:(RT.fixes[n]||{}).t},PS={key:`p${n}-1`,t:'P',g:'pplane',ty:'回信',n:(RT.mails[n]||{}).t},SS={key:`s${n}-1`,t:'S',g:'wpen',ty:'自己寫',n:(RT.pens[n]||{}).t},m=RT.maps[n],B=k=>({key:`b${n}-${k}`,t:'B',g:'mp'+m.k,ty:'文章骨架：'+m.n,n:m.l[k-1].n});
-  s.steps=(RT.fixes[n]?[W(1),L(0),T(1),KS,R(1),W(2),L(1),PS,R(2),W(3),T(2),L(2),SS,R(3),W(4),R(4),X]:RT.ears[n]?[W(1),L(0),T(1),E,R(1),W(2),L(1),H,R(2),W(3),T(2),L(2),M,R(3),W(4),R(4),X]:RT.peel[n]?[W(1),L(0),T(1),R(1),W(2),L(1),G,R(2),W(3),T(2),L(2),R(3),F,W(4),Y,R(4),X]:RT.longs[n]?[W(1),L(0),T(1),R(1),W(2),L(1),F,R(2),W(3),T(2),L(2),R(3),W(4),U,R(4),X]:m?[W(1),L(0),T(1),R(1),W(2),L(1),B(1),R(2),W(3),T(2),L(2),R(3),W(4),B(2),R(4),X]:l.length===6?[W(1),L(0),L(1),T(1),R(1),W(2),L(2),T(2),R(2),W(3),L(3),L(4),R(3),W(4),L(5),R(4),X]:[W(1),L(0),T(1),R(1),W(2),L(1),T(2),R(2),W(3),L(2),R(3),W(4),R(4),X]);if(CL[`c${n}-1`]){const q=CL[`c${n}-1`].q;s.steps.splice(1,0,{key:`c${n}-1`,t:'C',ty:'顏色同詞性',n:CL[`c${n}-1`].n,rl:q.filter(x=>PO.role[x]).join('').slice(0,2),ps:q.find(x=>PO.pos[x])})}s.steps.forEach(x=>{x.st=i;STEPS.push(x);BY[x.key]=x})});
+ST.forEach((s,i)=>{const n=i+1,l=LES.filter(x=>s.st.includes(x.st+1)),L=k=>({key:l[k].key,t:'L',g:null,sh:D.stages[l[k].st].shape,ty:D.stages[l[k].st].name,n:l[k].name}),W=k=>({key:`w${n}-${k}`,t:'W',g:'cards',ty:wy('學 8 個字','識 8 個字'),n:RT.words[i][k-1].n}),T=k=>({key:`t${n}-${k}`,t:'T',g:'lens',ty:wy('猜字：','估字：')+RT.tricks[i].n,n:RT.tricks[i].l[k-1].n}),R=k=>({key:`r${n}-${k}`,t:'R',g:DOCG[RE[i][k-1].k],ty:i<6?wy('看','睇')+s.n:'閱讀',n:RE[i][k-1].t}),X={key:`r${n}-5`,t:'X',g:'stamp',ty:'過關',n:RE[i][4].t},F={key:`f${n}-1`,t:'F',g:'mpscan',ty:wy('長文找位置','長文搵位'),n:(RT.longs[n]||{}).t},U={key:`d${n}-1`,t:'D',g:'mpduo',ty:wy('兩份對照看','兩份對住睇'),n:(RT.duos[n]||{}).t},G={key:`g${n}-1`,t:'G',g:'mppeel',ty:'拆長句',n:(RT.peel[n]||{}).t},Y={key:`v${n}-1`,t:'V',g:'mpdial',ty:'限時讀',n:(RT.runs[n]||{}).t},E={key:`e${n}-1`,t:'E',g:'ear',ty:wy('聽連讀','黐埋聽'),n:(RT.ears[n]||{}).t},H={key:`h${n}-1`,t:'H',g:'hphone',ty:wy('聽對話','聽人傾'),n:(RT.hears[n]||{}).t},M={key:`m${n}-1`,t:'M',g:'pen',ty:wy('邊聽邊記','聽住記'),n:(RT.memos[n]||{}).t},KS={key:`k${n}-1`,t:'K',g:'fixpen',ty:wy('改錯','執錯'),n:(RT.fixes[n]||{}).t},PS={key:`p${n}-1`,t:'P',g:'pplane',ty:'回信',n:(RT.mails[n]||{}).t},SS={key:`s${n}-1`,t:'S',g:'wpen',ty:'自己寫',n:(RT.pens[n]||{}).t},m=RT.maps[n],B=k=>({key:`b${n}-${k}`,t:'B',g:'mp'+m.k,ty:'文章骨架：'+m.n,n:m.l[k-1].n});
+  s.steps=(RT.fixes[n]?[W(1),L(0),T(1),KS,R(1),W(2),L(1),PS,R(2),W(3),T(2),L(2),SS,R(3),W(4),R(4),X]:RT.ears[n]?[W(1),L(0),T(1),E,R(1),W(2),L(1),H,R(2),W(3),T(2),L(2),M,R(3),W(4),R(4),X]:RT.peel[n]?[W(1),L(0),T(1),R(1),W(2),L(1),G,R(2),W(3),T(2),L(2),R(3),F,W(4),Y,R(4),X]:RT.longs[n]?[W(1),L(0),T(1),R(1),W(2),L(1),F,R(2),W(3),T(2),L(2),R(3),W(4),U,R(4),X]:m?[W(1),L(0),T(1),R(1),W(2),L(1),B(1),R(2),W(3),T(2),L(2),R(3),W(4),B(2),R(4),X]:l.length===6?[W(1),L(0),L(1),T(1),R(1),W(2),L(2),T(2),R(2),W(3),L(3),L(4),R(3),W(4),L(5),R(4),X]:[W(1),L(0),T(1),R(1),W(2),L(1),T(2),R(2),W(3),L(2),R(3),W(4),R(4),X]);if(CL[`c${n}-1`]){const q=CL[`c${n}-1`].q;s.steps.splice(1,0,{key:`c${n}-1`,t:'C',ty:wy('顏色和詞性','顏色同詞性'),n:CL[`c${n}-1`].n,rl:q.filter(x=>PO.role[x]).join('').slice(0,2),ps:q.find(x=>PO.pos[x])})}s.steps.forEach(x=>{x.st=i;STEPS.push(x);BY[x.key]=x})});
 const stOf=k=>{const n=ST.findIndex(s=>s.st.includes(k+1));return n<0?0:n};
 const passed=i=>!!(DB.les[`r${i+1}-5`]||{}).pass;
 
 /* ───────── 存檔 ───────── */
-const DEF=()=>({v:1,sent:{},les:{},days:{},tests:[],start:0,skip:0,tk:{},bk:{},my:{},rd:[],z:null,set:{board:'dark',acc:'us',rate:'norm',sfx:1}});
+const DEF=()=>({v:1,sent:{},les:{},days:{},tests:[],start:0,skip:0,tk:{},bk:{},my:{},rd:[],z:null,set:{board:'dark',lang:'wr',acc:'us',rate:'norm',sfx:1}});
 let DB=DEF();
 const load=o=>{const d=DEF();return{...d,...o,set:{...d.set,...(o&&o.set)}}};
 try{DB=load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 /* 喺書入面自己加嘅字：DB.my → WD */
-const mine=()=>{for(const id in DB.my)if(!WD[id]){const m=DB.my[id];WD[id]={id,my:1,r:'D',st:0,o:null,...m,gap:new RegExp('\\b'+m.en.replace(/[^a-z ]/gi,'.')+'\\b','i').test(m.ex)}}};mine();
+const mine=()=>{let Z2;for(const id in DB.my)if(!WD[id]){
+  /* 記低嗰陣可能係另一種文字：中文由而家呢套教材再攞 */
+  if(!Z2){Z2=new Map();window.ENG_BOOKS.forEach(b=>b.p.join('\n').split('\n').forEach(l=>{l=l.trim();const k=l.lastIndexOf('=');if(k>0)Z2.set(l.slice(0,k),l.slice(k+1))}));[TX,LG,DU,RU,HE,PX].forEach(o=>Object.values(o).forEach(t=>(t.L||[]).forEach(l=>Z2.set(l.en,l.zh))))}
+  const o=DB.my[id],d=DIC.look(o.en),p=d?0:DIC.phrase(o.en,0),m={...o,zh:d?d[1]:p?p.zh:o.zh,exz:Z2.get(o.ex)||o.exz};WD[id]={id,my:1,r:'D',st:0,o:null,...m,gap:new RegExp('\\b'+m.en.replace(/[^a-z ]/gi,'.')+'\\b','i').test(m.ex)}}};mine();
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){}};
 const day=(add=0)=>{const d=new Date();d.setDate(d.getDate()+add);return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const GAP=[0,1,3,7,14,30,60];
@@ -1103,9 +1113,9 @@ const vWarm=a=>{const n=new Set();for(const t of a){const f=t&&vFind(t);if(f)n.a
 function vSay(f,r,cb,on,slow,tts){
   const no=sayNo,k=r>=.8?1:r>=.75?.85:.75;let done=0;const back=()=>{if(!done){done=1;tts()}},t=setTimeout(back,VP.get(f.n)&&VP.get(f.n).ok?700:1500);
   if(!acOn(4000)){clearTimeout(t);return back()}
-  (VD.has(f.h)?Promise.resolve(VD.get(f.h)):vLoad(f.n).then(m=>{const c=m.get(f.h);if(!c)throw Error('冇呢段');return AC.decodeAudioData(c.b.slice(c.o,c.o+c.l)).then(d=>{const x={d,t:c.t||[0]};VD.set(f.h,x);if(VD.size>24)VD.delete(VD.keys().next().value);return x})})).then(async({d,t:at})=>{
+  (VD.has(f.h)?Promise.resolve(VD.get(f.h)):vLoad(f.n).then(m=>{const c=m.get(f.h);if(!c)throw Error(wy('沒有這段','冇呢段'));return AC.decodeAudioData(c.b.slice(c.o,c.o+c.l)).then(d=>{const x={d,t:c.t||[0]};VD.set(f.h,x);if(VD.size>24)VD.delete(VD.keys().next().value);return x})})).then(async({d,t:at})=>{
     if(AC&&AC.state!=='running')await Promise.race([AC.resume(),new Promise(r=>setTimeout(r,250))]);
-    if(done||no!==sayNo)return clearTimeout(t);if(!AC||AC.state!=='running')throw Error('未開到聲');
+    if(done||no!==sayNo)return clearTimeout(t);if(!AC||AC.state!=='running')throw Error(wy('聲音未開','未開到聲'));
     clearTimeout(t);done=1;aSes('playback');
     if(k<1||slow&&at.length>1)[d,at]=vSlow(d,at,k,slow);
     const n=AC.createBufferSource(),ms=d.duration*1e3,tm=on?at.map((x,i)=>setTimeout(()=>{if(no===sayNo)on(i,true)},x)):[];n.buffer=d;n.connect(AC.destination);acEnd=0;acOn(ms);VS=n;
@@ -1175,7 +1185,7 @@ const from=()=>DB.from??(DB.start>9?0:stOf(DB.start));
 function nextStep(){const f=from();return STEPS.find(x=>x.st>=f&&!doneL(x.key)&&!skipC(x)&&!(x.t==='L'&&+x.key.split('-')[0]-1<DB.start))||STEPS.find(x=>!doneL(x.key))||null}
 function nav(){
   const n=due().length;
-  NAV.innerHTML='<i class="stk r-D" style="left:26px;width:44px"></i><i class="stk r-O" style="left:78px;width:27px;transform:rotate(-3deg)"></i><i class="stk r-I" style="left:113px;width:35px;transform:rotate(2deg)"></i><i class="ers"></i>'+[['home','學','learn'],['book','書架','shelf'],['rev','溫習','rev'],['mach','砌句機','mach'],['stat','成績','stat']].map(([k,t,i])=>`<button data-a="tab" data-k="${k}" ${tab===k?'aria-current="page"':''}>${I[i]}${t}${k==='rev'&&n?`<em>${n}</em>`:''}</button>`).join('');
+  NAV.innerHTML='<i class="stk r-D" style="left:26px;width:44px"></i><i class="stk r-O" style="left:78px;width:27px;transform:rotate(-3deg)"></i><i class="stk r-I" style="left:113px;width:35px;transform:rotate(2deg)"></i><i class="ers"></i>'+[['home','學','learn'],['book','書架','shelf'],['rev','溫習','rev'],['mach',wy('造句機','砌句機'),'mach'],['stat','成績','stat']].map(([k,t,i])=>`<button data-a="tab" data-k="${k}" ${tab===k?'aria-current="page"':''}>${I[i]}${t}${k==='rev'&&n?`<em>${n}</em>`:''}</button>`).join('');
   NAV.classList.remove('hide');
 }
 function scr(html,keep){const old=V.querySelector('.scr'),y=keep&&old?old.scrollTop:0;V.innerHTML=`<div class="scr"><div class="in">${html}</div></div>`;V.firstChild.scrollTop=y;nav()}
@@ -1244,16 +1254,16 @@ function home(keep){
   const rev=n?`<button class="btn o" data-a="review">溫習 ${n}</button>`:'';
   if(z){
     cur=BY[z.key]?BY[z.key].st:cur;
-    hero=`${mural(cur)}${plate(cur)}<h2>${esc(nameOf(z))}，未做完</h2><div class="btns"><button class="btn g" data-a="resume">繼續</button><button class="btn o" data-a="drop">唔做喇</button></div>`;
+    hero=`${mural(cur)}${plate(cur)}<h2>${esc(nameOf(z))}，未做完</h2><div class="btns"><button class="btn g" data-a="resume">繼續</button><button class="btn o" data-a="drop">${wy('不做了','唔做喇')}</button></div>`;
   }else if(!DB.tests.length&&!DB.skip&&!Object.keys(DB.les).length){
-    cur=-1;hero=`${mural(5)}<h2 style="margin-top:8px">英文 email、對話、文章，<br>睇得明，唔識都估得到</h2><p class="can" style="margin:-6px 0 18px;font-size:19px">先做個測試，睇吓你由邊站上車。</p><div class="btns"><button class="btn g" data-a="test">開始測試</button><button class="btn o" data-a="zero">由零開始</button></div>`;
+    cur=-1;hero=`${mural(5)}<h2 style="margin-top:8px">英文 email、對話、文章，<br>${wy('看得懂，不懂也猜得到','睇得明，唔識都估得到')}</h2><p class="can" style="margin:-6px 0 18px;font-size:19px">${wy('先做一個測試，看看你從哪一站上車。','先做個測試，睇吓你由邊站上車。')}</p><div class="btns"><button class="btn g" data-a="test">開始測試</button><button class="btn o" data-a="zero">${wy('從零開始','由零開始')}</button></div>`;
   }else if(nx)hero=`${mural(cur)}${plate(cur)}<h2>${esc(ST[cur].can)}</h2><div class="now">${icon(nx)}<div><strong>${esc(nx.n)}</strong><span>${esc(nx.ty)}</span></div></div><div class="btns"><button class="btn g" data-a="step" data-k="${nx.key}">開始</button>${rev}</div>`;
-  else hero=`${mural(ST.length-1)}<h2>${ST.length} 站行晒，你睇得明喇</h2><div class="btns">${n?`<button class="btn g" data-a="review">溫習 ${n}</button>`:''}<button class="btn ${n?'o':''}" data-a="test">再測一次</button></div>`;
-  const row=(s,i)=>{const p=prog(i),r=i%2;return`<button class="rs ${r?'r':''} ${i!==cur&&!p?'off':''}" data-a="place" data-k="s${i+1}"><span class="th"><img src="art/t${i+1}.webp" alt="" width="281" height="240">${passed(i)?'<span class="pass">過關</span>':''}</span><span class="tt"><span class="no ${i===cur?'on':''}">${i+1}</span><strong>${esc(s.n)}</strong><span>${esc(s.can)}</span><span class="pg1" aria-label="做咗 ${p} 步，共 ${s.steps.length} 步"><i style="width:${p/s.steps.length*100}%"></i></span></span></button>`};
+  else hero=`${mural(ST.length-1)}<h2>${ST.length}${wy(' 站走完了，你看得懂了',' 站行晒，你睇得明喇')}</h2><div class="btns">${n?`<button class="btn g" data-a="review">溫習 ${n}</button>`:''}<button class="btn ${n?'o':''}" data-a="test">再測一次</button></div>`;
+  const row=(s,i)=>{const p=prog(i),r=i%2;return`<button class="rs ${r?'r':''} ${i!==cur&&!p?'off':''}" data-a="place" data-k="s${i+1}"><span class="th"><img src="art/t${i+1}.webp" alt="" width="281" height="240">${passed(i)?'<span class="pass">過關</span>':''}</span><span class="tt"><span class="no ${i===cur?'on':''}">${i+1}</span><strong>${esc(s.n)}</strong><span>${esc(s.can)}</span><span class="pg1" aria-label="${wy('做了 ','做咗 ')}${p} 步，共 ${s.steps.length} 步"><i style="width:${p/s.steps.length*100}%"></i></span></span></button>`};
   const cn=i=>{const r=i%2,p=r?'M242 4c0 32-160 12-160 44':'M78 4c0 32 160 12 160 44',x=r?82:238;return`<svg class="cn ${i===cur?'now1':''}" viewBox="0 0 320 62" aria-hidden="true"><path class="ds" d="${p}"/><path d="M${x-11} 44l11 13 11-13"/>${i===cur&&!calm?`<circle r="6" fill="currentColor" stroke="none" style="color:#ffc845"><animateMotion dur="2.200s" repeatCount="indefinite" path="${p}"/></circle>`:''}</svg>`};
   const lg=leg<0?Math.max(0,LEG.findIndex(x=>cur<x[1])):leg,LN=['第一程','第二程','第三程','第四程','第五程','第六程','第七程','第八程'];
-  scr(`<div class="top"><h1>ENG Studio</h1>${st?`<span class="streak">連續 <b>${st}</b> 日</span>`:''}<button class="ic" data-a="set" aria-label="設定">${I.gear}</button></div>
-  <div class="hm"><section class="hero">${hero}<button class="gde" data-a="guide"><span class="mini">${[...'SVO'].map(r=>`<s class="r-${r}"></s>`).join('')}</span><b>顏色同詞性</b><span>${[...'nva'].map(psT).join('')}</span></button></section><section><h2 class="k sec">路線</h2><div class="seg lgs">${LN.map((t,i)=>`<button data-a="leg" data-i="${i}" aria-pressed="${lg===i}">${t}<small>${LEG[i][0]+1}–${LEG[i][1]} 站</small></button>`).join('')}</div><div class="route"><div class="goal sta">${lg?LN[lg]:'起點'}</div>${ST.map((s,i)=>i>=LEG[lg][0]&&i<LEG[lg][1]?row(s,i)+cn(i):'').join('')}${lg===LEG.length-1?`<div class="goal">${glyph('flag')}睇得明、聽得明，自己覆得返</div>`:`<button class="goal" data-a="leg" data-i="${lg+1}">${glyph('flag')}去${LN[lg+1]}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`}</div></section></div><p class="cr">由 Bill Chiu 開發・v${VER}</p>`,keep);
+  scr(`<div class="top"><h1>ENG Studio</h1>${st?`<span class="streak">連續 <b>${st}</b>${wy(' 天',' 日')}</span>`:''}<button class="ic" data-a="set" aria-label="設定">${I.gear}</button></div>
+  <div class="hm"><section class="hero">${hero}<button class="gde" data-a="guide"><span class="mini">${[...'SVO'].map(r=>`<s class="r-${r}"></s>`).join('')}</span><b>${wy('顏色和詞性','顏色同詞性')}</b><span>${[...'nva'].map(psT).join('')}</span></button></section><section><h2 class="k sec">路線</h2><div class="seg lgs">${LN.map((t,i)=>`<button data-a="leg" data-i="${i}" aria-pressed="${lg===i}">${t}<small>${LEG[i][0]+1}–${LEG[i][1]} 站</small></button>`).join('')}</div><div class="route"><div class="goal sta">${lg?LN[lg]:'起點'}</div>${ST.map((s,i)=>i>=LEG[lg][0]&&i<LEG[lg][1]?row(s,i)+cn(i):'').join('')}${lg===LEG.length-1?`<div class="goal">${glyph('flag')}${wy('看得懂、聽得懂，自己會回覆','睇得明、聽得明，自己覆得返')}</div>`:`<button class="goal" data-a="leg" data-i="${lg+1}">${glyph('flag')}去${LN[lg+1]}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`}</div></section></div><p class="cr">由 Bill Chiu 開發・v${VER}</p>`,keep);
 }
 /* 一站 */
 function place(k){
@@ -1264,10 +1274,10 @@ function place(k){
 function stage(no){
   const s=D.stages[no-1],ex=SENT[no+'-1-'+(s.ex+1)];
   scr(`<div class="back"><button class="ic" data-a="tab" data-k="mach" aria-label="返回">${I.back}</button><h1>${esc(s.name)}</h1></div>
-  <div class="itr"><div class="ith" style="align-items:flex-start"><p class="idea gs" style="flex:1">${hi(GI.s[no-1][0])}</p>${moB}</div>${moT(stT(no-1))}${anH(stS(no-1))}</div><div style="margin-top:22px;display:flex;align-items:center;gap:12px">${pic(ex.pic)}<span style="flex:1"></span>${gdB}<button class="ic" data-a="exsay" data-k="${ex.id}" aria-label="讀出嚟">${I.spk}</button></div><div style="margin:14px 0 26px">${sentRow(ex,{zh:1,id:'exrow',tap:1})}</div>
+  <div class="itr"><div class="ith" style="align-items:flex-start"><p class="idea gs" style="flex:1">${hi(GI.s[no-1][0])}</p>${moB}</div>${moT(stT(no-1))}${anH(stS(no-1))}</div><div style="margin-top:22px;display:flex;align-items:center;gap:12px">${pic(ex.pic)}<span style="flex:1"></span>${gdB}<button class="ic" data-a="exsay" data-k="${ex.id}" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div><div style="margin:14px 0 26px">${sentRow(ex,{zh:1,id:'exrow',tap:1})}</div>
   <div style="margin-top:22px">${s.lessons.map(l=>`<button class="ls" data-a="step" data-k="${l.key}"><b>${esc(l.name)}</b><span class="go ${doneL(l.key)?'d':''}">${doneL(l.key)?'再做':'開始'}</span></button>`).join('')}</div>`);anGo(V,stS(no-1),{mute:1});
 }
-const wordRow=w=>`<div class="sl"><div class="wl">${esc(w.en)}<small>${psT(PW[w.en])}${esc(w.zh)}</small></div><button class="ic" data-a="sayw" data-k="${esc(w.id)}" aria-label="讀出嚟">${I.spk}</button></div>`;
+const wordRow=w=>`<div class="sl"><div class="wl">${esc(w.en)}<small>${psT(PW[w.en])}${esc(w.zh)}</small></div><button class="ic" data-a="sayw" data-k="${esc(w.id)}" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div>`;
 /* 字簿會越儲越多（學晒有千幾樣）：每次畫 30 行，捲到尾先畫落去 */
 function more(box,arr,row){
   if(!box)return;let i=0;const e=document.createElement('i'),add=()=>{e.insertAdjacentHTML('beforebegin',arr.slice(i,i+=30).map(row).join(''));if(i<arr.length)return;io.disconnect();e.remove()};
@@ -1275,28 +1285,31 @@ function more(box,arr,row){
 }
 function review(){
   const n=due().length,known=Object.keys(DB.sent).filter(k=>(SENT[k]||WD[k])&&DB.sent[k].b>0);
-  if(!known.length){scr(`<div class="back"><h1>溫習</h1></div>${pic('book clock','xl')}<p class="idea">學過嘅字同句子會喺度出現，隔日、三日、七日再問返你。</p><div class="btns"><button class="btn" data-a="next">去做第一課</button></div>`);return}
+  if(!known.length){scr(`<div class="back"><h1>溫習</h1></div>${pic('book clock','xl')}<p class="idea">${wy('學過的字和句子會在這裏出現，隔一天、三天、七天再問你。','學過嘅字同句子會喺度出現，隔日、三日、七日再問返你。')}</p><div class="btns"><button class="btn" data-a="next">${wy('去上第一課','去做第一課')}</button></div>`);return}
   const nx=known.map(k=>DB.sent[k].d).sort()[0],ws=known.filter(k=>WD[k]).reverse(),ss=known.filter(k=>SENT[k]).reverse();
-  scr(`<div class="back"><h1>溫習</h1></div>${n?`<div class="num ck">${n}</div><p class="idea" style="margin:6px 0 18px">樣今日要溫</p><div class="btns" style="max-width:420px"><button class="btn" data-a="review">開始</button></div>`:`<p class="idea">今日溫晒喇。下次：${+nx.slice(5,7)} 月 ${+nx.slice(8)} 日</p>`}
+  scr(`<div class="back"><h1>溫習</h1></div>${n?`<div class="num ck">${n}</div><p class="idea" style="margin:6px 0 18px">${wy('項今天要溫習','樣今日要溫')}</p><div class="btns" style="max-width:420px"><button class="btn" data-a="review">開始</button></div>`:`<p class="idea">${wy('今天都溫習完了。下次：','今日溫晒喇。下次：')}${+nx.slice(5,7)} 月 ${+nx.slice(8)} 日</p>`}
   <div class="duo rvd" data-c="${ws.length?0:1}">${ws.length&&ss.length?`<div class="dtab" role="tablist">${[['字簿',ws],['句子',ss]].map(([n,a],i)=>`<button data-a="dtab" data-i="${i}" aria-pressed="${!i}">${n}<small>${a.length}</small></button>`).join('')}</div>`:''}${ws.length?`<section id="rvw" class="dpg" data-i="0"><h2 class="k sec">字簿</h2></section>`:''}
   ${ss.length?`<section id="rvs" class="dpg" data-i="1"><h2 class="k sec">句子</h2></section>`:''}</div>`);
   const tb=V.querySelector('.rvd .dtab'),sc=V.querySelector('.scr');if(tb){const y=()=>tb.classList.toggle('tbpin',tb.getBoundingClientRect().top>tb.parentNode.getBoundingClientRect().top+2);sc.addEventListener('scroll',y,{passive:true})}
-  more(V.querySelector('#rvw'),ws,k=>wordRow(WD[k]));more(V.querySelector('#rvs'),ss,x=>`<div class="sl sm"><div>${sentRow(SENT[x])}<p>${esc(SENT[x].zh)}</p></div><button class="ic" data-a="sayid" data-k="${x}" aria-label="讀出嚟">${I.spk}</button></div>`);
+  more(V.querySelector('#rvw'),ws,k=>wordRow(WD[k]));more(V.querySelector('#rvs'),ss,x=>`<div class="sl sm"><div>${sentRow(SENT[x])}<p>${esc(SENT[x].zh)}</p></div><button class="ic" data-a="sayid" data-k="${x}" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div>`);
 }
 
 /* ───────── 砌句機 ───────── */
-const P=[['I','am','was',0,'我'],['You','are','were',0,'你'],['He','is','was',1,'佢'],['She','is','was',1,'佢'],['We','are','were',0,'我哋'],['They','are','were',0,'佢哋'],['My boss','is','was',1,'我老細'],['My friends','are','were',0,'我啲朋友']].map(a=>({en:a[0],be:a[1],was:a[2],s3:a[3],zh:a[4]}));
-const TH=[['This song','呢首歌'],['My job','我份工'],['The news','個消息'],['This movie','呢套戲']].map(a=>({en:a[0],be:'is',was:'was',s3:1,zh:a[1]}));
+const P=[['I','am','was',0,'我'],['You','are','were',0,'你'],['He','is','was',1,wy('他','佢')],['She','is','was',1,wy('她','佢')],['We','are','were',0,wy('我們','我哋')],['They','are','were',0,wy('他們','佢哋')],['My boss','is','was',1,wy('我的老闆','我老細')],['My friends','are','were',0,wy('我的朋友','我啲朋友')]].map(a=>({en:a[0],be:a[1],was:a[2],s3:a[3],zh:a[4]}));
+const TH=[['This song',wy('這首歌','呢首歌')],['My job',wy('我的工作','我份工')],['The news',wy('那個消息','個消息')],['This movie',wy('這部電影','呢套戲')]].map(a=>({en:a[0],be:'is',was:'was',s3:1,zh:a[1]}));
 const W=(...a)=>a.map(x=>({en:x[0],s:x[1],p:x[2],zh:x[3],zp:x[4],st:x[5]})), T=(...a)=>a.map(x=>({en:x[0],zh:x[1],zp:x[2]||x[1]}));
-const ME=T(['me','我'],['him','佢'],['her','佢'],['us','我哋']);
+const ME=T(['me','我'],['him',wy('他','佢')],['her',wy('她','佢')],['us',wy('我們','我哋')]);
 const M=[
- {shape:'SVC',sl:{S:P,C:T(['tired','攰','好攰'],['busy','忙','好忙'],['happy','開心','好開心'],['nervous','緊張','好緊張'],['hungry','肚餓'],['free','得閒'])},be:1,z:o=>({a:o.C.zp,p:o.C.zp,b:o.C.zh,st:1,f:o.C.zp})},
- {shape:'SV',sl:{S:P,V:W(['work','works','worked','返工','返咗工'],['drive','drives','drove','揸車','揸咗車'],['cook','cooks','cooked','煮飯','煮咗飯'],['swim','swims','swam','游水','游咗水'],['smoke','smokes','smoked','食煙','食咗煙'])},z:o=>({a:o.V.zh,p:o.V.zp,b:o.V.zh})},
- {shape:'SVO',sl:{S:P,V:W(['buy','buys','bought','買','買咗'],['want','wants','wanted','想要','想要',1],['need','needs','needed','需要','需要',1],['use','uses','used','用','用咗'],['sell','sells','sold','賣','賣咗']),O:T(['a phone','一部電話'],['a bag','一個袋'],['a book','一本書'],['a car','一架車'],['this one','呢個'])},z:o=>({a:o.V.zh+o.O.zh,p:o.V.zp+o.O.zh,b:o.V.zh+o.O.zh,nb:o.V.zh+o.O.zh.replace(/^一./,''),st:o.V.st})},
- {shape:'SVA',sl:{S:P,V:W(['go','goes','went','去','去咗'],['walk','walks','walked','行路去','行路去咗'],['drive','drives','drove','揸車去','揸車去咗']),A:T(['to the office','公司'],['to the bank','銀行'],['to the hospital','醫院'],['to the market','街市'],['to the airport','機場'])},z:o=>({a:o.V.zh+o.A.zh,p:o.V.zp+o.A.zh,b:o.V.zh+o.A.zh})},
- {shape:'SVIO',sl:{S:P,V:W(['give','gives','gave','俾'],['send','sends','sent','寄'],['buy','buys','bought','買']),I:ME,O:T(['a card','張卡'],['a book','本書'],['a gift','份禮物'],['a phone','部電話'])},z:o=>{const f=v=>v+o.O.zh+(o.V.en==='give'?'':'俾')+o.I.zh;return{a:f(o.V.zh),p:f(o.V.zh+'咗'),b:f(o.V.zh)}}},
- {shape:'SVOC',sl:{S:TH,V:W(['make','makes','made','令']),O:ME,C:T(['happy','開心'],['sad','傷心'],['angry','嬲'],['tired','攰'],['nervous','緊張'])},z:o=>{const x='令'+o.O.zh;return{a:x+'好'+o.C.zh,p:x+'好'+o.C.zh,b:x+o.C.zh,f:x+'好'+o.C.zh}}},
- {shape:'SVOA',sl:{S:P,V:W(['put','puts','put','放']),O:T(['the bag','個袋'],['the phone','部電話'],['the key','條鎖匙'],['the book','本書']),A:T(['on the table','枱面'],['in the car','車入面'],['on the bed','床上面'],['in the box','個盒入面'],['under the chair','張櫈下面'])},z:o=>({a:`將${o.O.zh}放喺${o.A.zh}`,p:`將${o.O.zh}放咗喺${o.A.zh}`,b:`將${o.O.zh}放喺${o.A.zh}`})}
+ {shape:'SVC',sl:{S:P,C:T(['tired',wy('累','攰'),wy('很累','好攰')],['busy','忙',wy('很忙','好忙')],['happy','開心',wy('很開心','好開心')],['nervous','緊張',wy('很緊張','好緊張')],['hungry',wy('餓','肚餓'),wy('很餓','肚餓')],['free',wy('空閒','得閒'),wy('很空閒','得閒')])},be:1,z:o=>({a:o.C.zp,p:o.C.zp,b:o.C.zh,st:1,f:o.C.zp})},
+ {shape:'SV',sl:{S:P,V:W(['work','works','worked',wy('上班','返工'),wy('上了班','返咗工')],['drive','drives','drove',wy('開車','揸車'),wy('開了車','揸咗車')],['cook','cooks','cooked',wy('做飯','煮飯'),wy('做了飯','煮咗飯')],['swim','swims','swam',wy('游泳','游水'),wy('游了泳','游咗水')],['smoke','smokes','smoked',wy('吸煙','食煙'),wy('吸了煙','食咗煙')])},z:o=>({a:o.V.zh,p:o.V.zp,b:o.V.zh})},
+ {shape:'SVO',sl:{S:P,V:W(['buy','buys','bought','買',wy('買了','買咗')],['want','wants','wanted','想要','想要',1],['need','needs','needed','需要','需要',1],['use','uses','used','用',wy('用了','用咗')],['sell','sells','sold','賣',wy('賣了','賣咗')]),O:T(['a phone','一部電話'],['a bag',wy('一個袋子','一個袋')],['a book','一本書'],['a car',wy('一輛車','一架車')],['this one',wy('這個','呢個')])},z:o=>({a:o.V.zh+o.O.zh,p:o.V.zp+o.O.zh,b:o.V.zh+o.O.zh,nb:o.V.zh+o.O.zh.replace(/^一./,''),st:o.V.st})},
+ {shape:'SVA',sl:{S:P,V:W(['go','goes','went','去',wy('去了','去咗')],['walk','walks','walked',wy('走路去','行路去'),wy('走路去了','行路去咗')],['drive','drives','drove',wy('開車去','揸車去'),wy('開車去了','揸車去咗')]),A:T(['to the office','公司'],['to the bank','銀行'],['to the hospital','醫院'],['to the market','街市'],['to the airport','機場'])},z:o=>({a:o.V.zh+o.A.zh,p:o.V.zp+o.A.zh,b:o.V.zh+o.A.zh})},
+ {shape:'SVIO',sl:{S:P,V:W(['give','gives','gave',wy('給','俾')],['send','sends','sent','寄'],['buy','buys','bought','買']),I:ME,O:T(['a card',wy('一張卡','張卡')],['a book',wy('一本書','本書')],['a gift',wy('一份禮物','份禮物')],['a phone',wy('一部電話','部電話')])},z:o=>{const g=o.V.en==='give';
+  /* 次序唔同：書面「給他一張卡、寄一張卡給他」，口語「俾張卡佢、寄張卡俾佢」 */
+  if(YUE){const f=v=>v+o.O.zh+(g?'':'俾')+o.I.zh;return{a:f(o.V.zh),p:f(o.V.zh+'咗'),b:f(o.V.zh)}}
+  const f=(v,O)=>g?v+o.I.zh+O:v+O+'給'+o.I.zh;return{a:f(o.V.zh,o.O.zh),p:f(o.V.zh+'了',o.O.zh),b:f(o.V.zh,o.O.zh),nb:f(o.V.zh,o.O.zh.replace(/^一./,''))}}},
+ {shape:'SVOC',sl:{S:TH,V:W(['make','makes','made','令']),O:ME,C:T(['happy','開心'],['sad','傷心'],['angry',wy('生氣','嬲')],['tired',wy('累','攰')],['nervous','緊張'])},z:o=>{const x='令'+o.O.zh,v=x+wy('很','好')+o.C.zh;return{a:v,p:v,b:x+o.C.zh,f:v}}},
+ {shape:'SVOA',sl:{S:P,V:W(['put','puts','put','放']),O:T(['the bag',wy('袋子','個袋')],['the phone',wy('電話','部電話')],['the key',wy('鑰匙','條鎖匙')],['the book',wy('書','本書')]),A:T(['on the table',wy('桌子上','枱面')],['in the car',wy('車裏','車入面')],['on the bed',wy('牀上','床上面')],['in the box',wy('盒子裏','個盒入面')],['under the chair',wy('椅子下面','張櫈下面')])},z:o=>{const f=v=>wy('把','將')+o.O.zh+v+o.A.zh,a=f(wy('放在','放喺'));return{a,p:f(wy('放在','放咗喺')),b:a}}}
 ];
 let mc={p:0,t:0,m:0,i:{}};
 function build(){
@@ -1316,8 +1329,8 @@ function build(){
   for(const k of'IOCA'){if(o[k]&&k!=='V'){if(k==='O'||k==='I'||k==='C'||k==='A')ch.push({r:k,en:o[k].en,zh:''})}}
   if(m.shape==='SVOC'||m.shape==='SVOA'||m.shape==='SVIO'){const f=ch.filter(c=>c.r==='S'||c.r==='V');ch.length=0;ch.push(...f,...[...m.shape].slice(2).map(r=>({r,en:o[r].en,zh:''})))}
   if(t)add('M',t===1?'yesterday':'tomorrow');
-  const z=m.z(o),w=['','琴日','聽日'][t];
-  const zh=S.zh+w+(q?(t===2?'會唔會'+(z.f||z.b):'係咪'+(t===1?z.p:z.a)):neg?(t===2?'唔會':t===1?(z.st?'唔':'冇'):mc.p>4?'唔會':'唔')+(z.nb||z.b):t===2?'會'+(z.f||z.b):t===1?z.p:z.a)+(q?'？':'。');
+  const z=m.z(o),w=['',wy('昨天','琴日'),wy('明天','聽日')][t];
+  const zh=S.zh+w+(q?(t===2?wy('會不會','會唔會')+(z.f||z.b):wy('是不是','係咪')+(t===1?z.p:z.a)):neg?(t===2?wy('不會','唔會'):t===1?(z.st?wy('不','唔'):wy('沒有','冇')):mc.p>4?wy('不會','唔會'):wy('不','唔'))+(z.nb||z.b):t===2?'會'+(z.f||z.b):t===1?z.p:z.a)+(q?'？':'。');
   const roles=ch.map(c=>c.r).join('');return{ch,roles,zh,o,m,full:cap(ch.map(c=>c.en).join(' '))+(q?'?':'.')};
 }
 let ms=null;
@@ -1325,17 +1338,17 @@ function machine(keep){
   ms=build();const m=ms.m;
   const seg=(k,a,cur)=>`<div class="seg">${a.map((t,i)=>`<button data-a="mseg" data-k="${k}" data-i="${i}" aria-pressed="${cur===i}">${t}</button>`).join('')}</div>`;
   const pos=[...V.querySelectorAll('.chips')].map(e=>e.scrollLeft);
-  scr(`<div class="back"><h1 style="flex:1">砌句機</h1><button class="ic" data-a="mrand" aria-label="隨機">${I.dice}</button><button class="ic" data-a="msay" aria-label="讀出嚟">${I.spk}</button></div>
+  scr(`<div class="back"><h1 style="flex:1">${wy('造句機','砌句機')}</h1><button class="ic" data-a="mrand" aria-label="隨機">${I.dice}</button><button class="ic" data-a="msay" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div>
   <div class="chips">${M.map((x,i)=>`<button class="pt" data-a="mpat" data-i="${i}" aria-pressed="${i===mc.p}" aria-label="${esc(D.stages[i].name)}">${mini(x.shape)}</button>`).join('')}</div>
   <div class="mach">${sentRow(ms,{id:'mrow',cls:'mid'})}<p class="zh">${esc(ms.zh)}</p></div>
-  <div class="segs">${seg('t',['平時','琴日','聽日'],mc.t)}${seg('m',['正常','唔','問'],mc.m)}</div>
+  <div class="segs">${seg('t',['平時',wy('昨天','琴日'),wy('明天','聽日')],mc.t)}${seg('m',['正常',wy('不','唔'),'問'],mc.m)}</div>
   ${[...m.shape].filter(r=>m.sl[r]&&m.sl[r].length>1).map(r=>`<div class="chips wheel">${m.sl[r].map((x,i)=>blk({en:x.en,r},{tag:'button',cls:ms.o[r]===x?'sel':'',at:`data-a="mopt" data-k="${r}" data-i="${i}" aria-pressed="${ms.o[r]===x}"`})).join('')}</div>`).join('')}<div style="display:flex;align-items:center;justify-content:space-between"><h2 class="k sec">${D.stages.length} 種句型</h2>${gdB}</div><div class="sg">${D.stages.map(s=>`<button class="st" data-a="stage" data-k="${s.no}">${mini(s.shape)}<div><strong>${esc(s.name)}</strong><span class="en">${esc(SENT[s.no+'-1-'+(s.ex+1)].full)}</span></div></button>`).join('')}</div>`,keep);
   if(keep===true)[...V.querySelectorAll('.chips')].forEach((e,i)=>{if(pos[i])e.scrollLeft=pos[i]});
 }
 function mUpd(){const old=[...V.querySelectorAll('#mrow .b')].map(e=>e.textContent);machine(true);if(!calm)[...V.querySelectorAll('#mrow .b')].forEach((e,i)=>{if(e.textContent!==old[i])e.animate([{transform:'translateY(-22px)',opacity:0},{transform:'none',opacity:1}],{duration:240,easing:'cubic-bezier(.3,1.5,.5,1)'})});sClick();speak(ms.full)}
 
 /* ───────── 書架：布面燙金嘅書，撳書開嚟讀，撳字睇中文 ───────── */
-const LV=['淺啲','中等','深啲'], BOOKS=window.ENG_BOOKS.map(b=>{const P=b.p.map(s=>s.trim().split('\n').map(l=>{l=l.trim();const k=l.lastIndexOf('=');return{en:l.slice(0,k),zh:l.slice(k+1)}}));return{...b,P,wc:P.flat().reduce((n,l)=>n+l.en.split(/\s+/).length,0)}});
+const LV=[wy('淺一點','淺啲'),'中等',wy('深一點','深啲')], BOOKS=window.ENG_BOOKS.map(b=>{const P=b.p.map(s=>s.trim().split('\n').map(l=>{l=l.trim();const k=l.lastIndexOf('=');return{en:l.slice(0,k),zh:l.slice(k+1)}}));return{...b,P,wc:P.flat().reduce((n,l)=>n+l.en.split(/\s+/).length,0)}});
 const BB=Object.fromEntries(BOOKS.map(b=>[b.id,b])), bkOf=id=>DB.bk[id]||{p:0,n:0}, readW=()=>BOOKS.reduce((n,b)=>n+b.wc*bkOf(b.id).n,0), nextBook=()=>BOOKS.find(b=>bkOf(b.id).p>0)||BOOKS.find(b=>!bkOf(b.id).n)||null;
 /* 燙金圖（100 格）：f 實金、c 喺金上面刻線、k 挖穿見布、s 金線、w 粗金線 */
 const EM={
@@ -1409,16 +1422,16 @@ const cover=(b,c='')=>`<span class="bok ${c}" data-c="${b.c}"><svg viewBox="0 0 
 function shelf(){
   const nx=nextBook(),w=readW(),r=nx&&bkOf(nx.id);
   const one=b=>{const r=bkOf(b.id);return`<button class="bc" data-a="book" data-k="${b.id}" aria-label="${esc(b.zh)}${r.n?'，讀完':''}">${cover(b)}${r.p?'<i class="rib"></i>':''}${r.n?'<span class="seal">讀完</span>':''}<span class="lbl">${esc(b.zh)}</span></button>`};
-  scr(`<div class="back"><h1 style="flex:1">書架</h1>${w?`<span class="streak">讀咗 <b>${w.toLocaleString()}</b> 字</span>`:''}</div>
-  ${nx?`<section class="bh"><button data-a="book" data-k="${nx.id}" aria-label="${esc(nx.zh)}">${cover(nx)}</button><div><h2>${esc(nx.zh)}</h2><p>${nx.ch?`第 ${nx.ch} 回・`:''}${nx.wc} 字</p><button class="btn g" data-a="book" data-k="${nx.id}">${r.p?'讀落去':'開始讀'}</button></div></section>`:`<p class="idea">${BOOKS.length} 本讀晒喇，再揀一本重溫。</p>`}
+  scr(`<div class="back"><h1 style="flex:1">書架</h1>${w?`<span class="streak">${wy('讀了 ','讀咗 ')}<b>${w.toLocaleString()}</b> 字</span>`:''}</div>
+  ${nx?`<section class="bh"><button data-a="book" data-k="${nx.id}" aria-label="${esc(nx.zh)}">${cover(nx)}</button><div><h2>${esc(nx.zh)}</h2><p>${nx.ch?`第 ${nx.ch} 回・`:''}${nx.wc} 字</p><button class="btn g" data-a="book" data-k="${nx.id}">${r.p?wy('繼續讀','讀落去'):'開始讀'}</button></div></section>`:`<p class="idea">${BOOKS.length}${wy(' 本都讀完了，再選一本重讀。',' 本讀晒喇，再揀一本重溫。')}</p>`}
   ${LV.map((t,i)=>`<h2 class="k sec">${t}</h2><div class="shf">${BOOKS.filter(b=>b.lv===i+1).map(one).join('')}</div>`).join('')}`);
 }
 let BK=null,PP=null;
 const bkTime=()=>{const k=day(),d=DB.days[k]||(DB.days[k]={n:0,ok:0,s:0}),t=Date.now();d.s+=Math.min(90,Math.round((t-last)/1000));last=t};
-function bkRun(html,foot,pc){NAV.classList.add('hide');V.innerHTML=`<section class="run bkr"><header><button class="ic" data-a="bquit" aria-label="返書架">${I.x}</button><div class="bar"><i style="width:${pc}%"></i></div></header><div class="q">${html}</div>${foot?`<div class="foot"><div class="btns" style="flex-wrap:nowrap">${foot}</div></div>`:''}</section>`}
+function bkRun(html,foot,pc){NAV.classList.add('hide');V.innerHTML=`<section class="run bkr"><header><button class="ic" data-a="bquit" aria-label="${wy('回書架','返書架')}">${I.x}</button><div class="bar"><i style="width:${pc}%"></i></div></header><div class="q">${html}</div>${foot?`<div class="foot"><div class="btns" style="flex-wrap:nowrap">${foot}</div></div>`:''}</section>`}
 function openBook(id){
   const b=BB[id],r=bkOf(id);hush();closeP();Z=null;X=null;tab='book';BK={b,i:-1,ok:0,qi:0,add:[]};last=Date.now();
-  bkRun(`<div class="bop">${cover(b,'big')}<h2>${esc(b.zh)}</h2><p>${b.ch?`第 ${b.ch} 回・`:''}${b.wc} 字${r.w?`・最快每分鐘 ${r.w} 字`:''}</p></div>`,`${r.n&&!r.p?`<button class="btn o" data-a="btime"><svg viewBox="0 0 24 24" class="swi"><circle cx="12" cy="14" r="8"/><path d="M12 14l3-4M12 6V2.500M9 2.500h6M18.500 7.500l1.500-1.500"/></svg>計時</button>`:''}<button class="btn g" data-a="bopen">${r.p?'讀落去':r.n?'再讀':'開始讀'}</button>`,0);
+  bkRun(`<div class="bop">${cover(b,'big')}<h2>${esc(b.zh)}</h2><p>${b.ch?`第 ${b.ch} 回・`:''}${b.wc} 字${r.w?`・最快每分鐘 ${r.w} 字`:''}</p></div>`,`${r.n&&!r.p?`<button class="btn o" data-a="btime"><svg viewBox="0 0 24 24" class="swi"><circle cx="12" cy="14" r="8"/><path d="M12 14l3-4M12 6V2.500M9 2.500h6M18.500 7.500l1.500-1.500"/></svg>計時</button>`:''}<button class="btn g" data-a="bopen">${r.p?wy('繼續讀','讀落去'):r.n?'再讀':'開始讀'}</button>`,0);
   if(!calm)V.querySelector('.bok').animate([{transform:'translateY(30px) rotate(-3deg)',opacity:0},{transform:'none',opacity:1}],{duration:320,easing:'cubic-bezier(.2,.9,.3,1)'});sayIn2(b.en);vWarm([spo(b.P[0][0].en)]);
 }
 const sayIn2=t=>{const x=BK,i=BK.i;setTimeout(()=>{if(BK===x&&BK.i===i)speak(t)},350)};
@@ -1428,7 +1441,7 @@ function bookGo(i){
   if(i<0)i=Math.min(bkOf(b.id).p,n-1);
   const old=$('#bpg'),snap=old&&old.cloneNode(true),cov=!old&&V.querySelector('.bok.big')&&!calm;
   const go1=()=>{BK.i=i;const r=DB.bk[b.id]=bkOf(b.id);r.p=i;bkTime();save();
-    bkRun(`<div class="bks" data-c="${b.c}">${pageHTML(b,i)}</div>`,`<button class="btn o sq" data-a="bpage" data-i="${i-1}" aria-label="上一頁" ${i?'':'disabled'}>${I.back}</button><button class="btn o sq" data-a="bsay" aria-label="讀出嚟">${I.spk}</button><button class="btn" data-a="bpage" data-i="${i+1}">${i<n-1?'下一頁':BK.t0?'讀完':'答問題'}</button>`,(i+1)/(n+1)*100);tip();
+    bkRun(`<div class="bks" data-c="${b.c}">${pageHTML(b,i)}</div>`,`<button class="btn o sq" data-a="bpage" data-i="${i-1}" aria-label="上一頁" ${i?'':'disabled'}>${I.back}</button><button class="btn o sq" data-a="bsay" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button><button class="btn" data-a="bpage" data-i="${i+1}">${i<n-1?'下一頁':BK.t0?'讀完':'答問題'}</button>`,(i+1)/(n+1)*100);tip();
     if(snap&&!calm&&was!==i){tone([[900,0,.05,'sawtooth',.012],[500,.05,.09,'sawtooth',.014],[260,.13,.06,'triangle',.05]]);const p=$('#bpg');snap.removeAttribute('id');snap.classList.add('flp');
       if(i>was){p.parentElement.appendChild(snap);snap.animate([{transform:'rotateY(0)',filter:'brightness(1)'},{transform:'rotateY(-88deg)',filter:'brightness(.72)'}],{duration:340,easing:'cubic-bezier(.5,0,.9,.6)'}).onfinish=()=>snap.remove()}
       else{p.parentElement.insertBefore(snap,p);snap.classList.add('und');p.animate([{transform:'rotateY(-88deg)',filter:'brightness(.72)'},{transform:'rotateY(0)',filter:'brightness(1)'}],{duration:340,easing:'cubic-bezier(.1,.5,.4,1)'}).onfinish=()=>snap.remove()}}
@@ -1438,14 +1451,14 @@ function bookGo(i){
 function bookSay(){const w=hush(),n=sayNo,L=BK.b.P[BK.i];let i=0;closeP();const g=()=>{if(n!==sayNo)return;V.querySelectorAll('.ln.lit2').forEach(e=>e.classList.remove('lit2'));if(i>=L.length)return;const e=lnEl(i);e.classList.add('lit2');say(L[i++].en,0,()=>setTimeout(g,240))};w?setTimeout(g,90):g()}
 function bookQ(){
   const{b}=BK,q=b.q[BK.qi];BK.i=b.P.length;BK.done=0;BK.o=shuf(q.slice(1));bkTime();save();
-  bkRun(`<div class="bks" data-c="${b.c}"><div class="bpg qz"><small>${BK.qi+1} / ${b.q.length}</small><h3>${esc(q[0])}</h3>${BK.o.map((o,i)=>`<button class="opt" data-a="bopt" data-i="${i}">${esc(o)}</button>`).join('')}</div></div>`,`<button class="btn o" data-a="bpage" data-i="${b.P.length-1}" id="bre">睇返</button><button class="btn" data-a="bnext" id="bnx" disabled>繼續</button>`,(b.P.length+BK.qi/3)/(b.P.length+1)*100);
+  bkRun(`<div class="bks" data-c="${b.c}"><div class="bpg qz"><small>${BK.qi+1} / ${b.q.length}</small><h3>${esc(q[0])}</h3>${BK.o.map((o,i)=>`<button class="opt" data-a="bopt" data-i="${i}">${esc(o)}</button>`).join('')}</div></div>`,`<button class="btn o" data-a="bpage" data-i="${b.P.length-1}" id="bre">${wy('再看','睇返')}</button><button class="btn" data-a="bnext" id="bnx" disabled>繼續</button>`,(b.P.length+BK.qi/3)/(b.P.length+1)*100);
   if(!calm)V.querySelector('.bpg').animate([{opacity:0,transform:'translateX(18px)'},{opacity:1,transform:'none'}],{duration:200,easing:'ease-out'});
 }
 function bookOpt(i,e){if(BK.done)return;BK.done=1;const r=BK.b.q[BK.qi][1],ok=BK.o[i]===r;log(ok);if(ok)BK.ok++;save();e.classList.add(ok?'y':'n');[...V.querySelectorAll('[data-a=bopt]')].forEach((x,k)=>{if(BK.o[k]===r)x.classList.add('y')});ok?sOk():sNo();$('#bre').disabled=true;$('#bnx').disabled=false}
 function bookNext(){
   if(++BK.qi<BK.b.q.length)return bookQ();
   const{b,ok,add}=BK,r=DB.bk[b.id]=bkOf(b.id);r.p=0;r.n++;r.ok=Math.max(r.ok||0,ok);r.d=day();save();const w=readW(),n=(b.ch&&BOOKS.find(x=>x.sr===b.sr&&x.ch===b.ch+1&&!bkOf(x.id).n))||nextBook();hush();
-  bkRun(`<div class="slip"><div class="slh">ENG STUDIO LIBRARY</div><h3 class="en">${esc(b.en)}</h3><table><tr><th>DATE</th><th>WORDS</th><th>SCORE</th></tr><tr><td><span class="stmp">${day().slice(2).replace(/-/g,'.')}</span></td><td>${b.wc}</td><td>${ok}/3</td></tr><tr><td></td><td></td><td></td></tr></table></div><h2 class="k" style="font-size:28px;line-height:1.3;margin-top:24px">讀完「${esc(b.zh)}」</h2><p style="font-size:18px;margin-top:4px">書架讀咗 ${w.toLocaleString()} 字</p>${add.filter(k=>WD[k]).map(k=>wordRow(WD[k])).join('')}`,`<button class="btn o" data-a="bquit">書架</button>${n?`<button class="btn" data-a="book" data-k="${n.id}">${b.ch&&n.sr===b.sr&&n.ch===b.ch+1?'下一回':'下一本'}</button>`:''}`,100);
+  bkRun(`<div class="slip"><div class="slh">ENG STUDIO LIBRARY</div><h3 class="en">${esc(b.en)}</h3><table><tr><th>DATE</th><th>WORDS</th><th>SCORE</th></tr><tr><td><span class="stmp">${day().slice(2).replace(/-/g,'.')}</span></td><td>${b.wc}</td><td>${ok}/3</td></tr><tr><td></td><td></td><td></td></tr></table></div><h2 class="k" style="font-size:28px;line-height:1.3;margin-top:24px">讀完「${esc(b.zh)}」</h2><p style="font-size:18px;margin-top:4px">${wy('書架讀了 ','書架讀咗 ')}${w.toLocaleString()} 字</p>${add.filter(k=>WD[k]).map(k=>wordRow(WD[k])).join('')}`,`<button class="btn o" data-a="bquit">書架</button>${n?`<button class="btn" data-a="book" data-k="${n.id}">${b.ch&&n.sr===b.sr&&n.ch===b.ch+1?'下一回':'下一本'}</button>`:''}`,100);
   const s=V.querySelector('.stmp');if(!calm)s.animate([{transform:'rotate(-20deg) scale(3)',opacity:0},{transform:'rotate(-6deg) scale(.92)',opacity:1,offset:.75},{transform:'rotate(-6deg)',opacity:1}],{duration:380,delay:260,fill:'backwards',easing:'cubic-bezier(.5,0,.8,.4)'});
   setTimeout(()=>{if(s.isConnected){tone([[90,0,.18,'sine',.36],[60,.02,.2,'square',.05]]);dust(s,9)}},calm?0:560);setTimeout(()=>s.isConnected&&sWin(),calm?0:850);
 }
@@ -1453,7 +1466,7 @@ function bookNext(){
 function bookTime(){BK.ms=0;BK.t0=Date.now();DB.bk[BK.b.id]=bkOf(BK.b.id);bookGo(0)}
 function bookSpeed(){
   const{b}=BK,w=wpm(b.wc,runMs(BK)),r=DB.bk[b.id]=bkOf(b.id),p=r.w||0,ok=w<=WMAX;BK.t0=0;BK.i=b.P.length;r.p=0;if(ok){r.n++;r.d=day();r.w=Math.max(p,w);DB.rd.push({d:day(),k:b.id,w})}bkTime();save();
-  bkRun(`<div class="slip"><div class="slh">ENG STUDIO LIBRARY</div><h3 class="en">${esc(b.en)}</h3><table><tr><th>DATE</th><th>WORDS</th><th>SPEED</th></tr><tr><td><span class="stmp">${day().slice(2).replace(/-/g,'.')}</span></td><td>${b.wc}</td><td>${ok?w:'—'}</td></tr><tr><td></td><td></td><td></td></tr></table></div><h2 class="k" style="font-size:28px;line-height:1.3;margin-top:24px">${ok?(p&&w>p?'新紀錄！':'')+(p?w>p?`快咗 ${w-p} 字`:`最快仲係每分鐘 ${p} 字`:`每分鐘 ${w} 字`):'太快喇，睇真啲先計'}</h2>`,`<button class="btn o" data-a="bquit">書架</button><button class="btn" data-a="book" data-k="${b.id}">再讀</button>`,100);
+  bkRun(`<div class="slip"><div class="slh">ENG STUDIO LIBRARY</div><h3 class="en">${esc(b.en)}</h3><table><tr><th>DATE</th><th>WORDS</th><th>SPEED</th></tr><tr><td><span class="stmp">${day().slice(2).replace(/-/g,'.')}</span></td><td>${b.wc}</td><td>${ok?w:'—'}</td></tr><tr><td></td><td></td><td></td></tr></table></div><h2 class="k" style="font-size:28px;line-height:1.3;margin-top:24px">${ok?(p&&w>p?'新紀錄！':'')+(p?w>p?`${wy('快了 ','快咗 ')}${w-p} 字`:`${wy('最快仍是每分鐘 ','最快仲係每分鐘 ')}${p} 字`:`每分鐘 ${w} 字`):wy('太快了，看清楚才計算','太快喇，睇真啲先計')}</h2>`,`<button class="btn o" data-a="bquit">書架</button><button class="btn" data-a="book" data-k="${b.id}">再讀</button>`,100);
   const s=V.querySelector('.stmp');if(!calm)s.animate([{transform:'rotate(-20deg) scale(3)',opacity:0},{transform:'rotate(-6deg) scale(.92)',opacity:1,offset:.75},{transform:'rotate(-6deg)',opacity:1}],{duration:380,delay:260,fill:'backwards',easing:'cubic-bezier(.5,0,.8,.4)'});setTimeout(()=>s.isConnected&&(ok?sWin:sNo)(),calm?0:600);
 }
 /* 撳字小卡 */
@@ -1470,7 +1483,7 @@ function pop(b){
   const wd=[...b.closest('.ln').querySelectorAll('.w')],bi=wd.indexOf(b),ap=e=>e&&e.textContent[0]==="'",t=ap(b)?wd[bi-1].textContent+b.textContent:b.textContent+(ap(wd[bi+1])&&!b.dataset.w?wd[bi+1].textContent:''),lnE=b.closest('.ln'),i=+lnE.dataset.i,L=BK?BK.b.P[BK.i][i]:X.s.L[i],mk=!BK&&b.dataset.w&&X.s.w.find(w=>w.en===b.dataset.w),ph=mk?null:phAt(b,lnE,L.en),d=mk?[mk.en,mk.o[0]]:ph?[ph.en,ph.zh]:DIC.look(t);if(!DB.tip){DB.tip=1;V.querySelectorAll('.tip').forEach(e=>e.classList.remove('tip'))}
   const id=mk?(WD[mk.id]?mk.id:null):d?(Object.values(WD).find(w=>w.en.toLowerCase()===d[0]&&w.zh===d[1])||WD['w:'+d[0]]||{id:'w:'+d[0]}).id:null,has=id&&(DB.sent[id]||{}).b>0,a=$('#app'),el=document.createElement('div');
   PP={el,b,t:mk?mk.en:ph?ph.say:t,d,id,L,ph};b.classList.add('sel');if(ph)ph.els.forEach(e=>e.classList.add('sel'));el.className='pp';el.setAttribute('role','dialog');
-  el.innerHTML=`<div class="pp-h"><b>${esc(ph?ph.say:t)}</b><button class="ic" data-a="pw" aria-label="讀出嚟">${I.spk}</button></div><p>${esc(d?d[1]:'名')}</p>${d&&d[0].toLowerCase()!==(ph?ph.say:t).toLowerCase().replace(/’/g,"'")?`<small class="en">${esc(d[0])}</small>`:''}<div class="pp-b">${id?`<button class="${has?'on':''}" data-a="padd">${has?I.has:I.add}字簿</button>`:''}${BK?'<button data-a="pzh">成句</button>':''}</div>`;
+  el.innerHTML=`<div class="pp-h"><b>${esc(ph?ph.say:t)}</b><button class="ic" data-a="pw" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div><p>${esc(d?d[1]:wy('名字','名'))}</p>${d&&d[0].toLowerCase()!==(ph?ph.say:t).toLowerCase().replace(/’/g,"'")?`<small class="en">${esc(d[0])}</small>`:''}<div class="pp-b">${id?`<button class="${has?'on':''}" data-a="padd">${has?I.has:I.add}字簿</button>`:''}${BK?'<button data-a="pzh">'+wy('整句','成句')+'</button>':''}</div>`;
   a.appendChild(el);placeP();const up=el.classList.contains('up');
   if(!calm)el.animate([{opacity:0,transform:`translateY(${up?8:-8}px) scale(.96)`},{opacity:1,transform:'none'}],{duration:140,easing:'ease-out'});speak(PP.t,.8);
 }
@@ -1495,11 +1508,11 @@ function stats(){
   const vs=(p,q,g,m)=>`<div class="vs"><div><div class="num ck">${g(p)}<small>/${m}</small></div><p>第一次・${md(p.d)}</p></div>${q&&q!==p?`${ar}<div><div class="num ck">${g(q)}<small>/${m}</small></div><p>最近・${md(q.d)}</p></div>`:''}</div>`;
   const tk=RT.tricks.map((x,i)=>{const r=DB.tk[i+1]||{n:0,ok:0};return`<div class="tk2"><span>${esc(x.n)}</span><span class="pg1"><i style="width:${r.n?r.ok/r.n*100:0}%"></i></span><b>${r.n?Math.round(r.ok/r.n*100)+'%':'—'}</b></div>`}).join('');
   scr(`<div class="back"><h1 style="flex:1">成績</h1>${t.length?`<button class="btn o" style="min-height:46px;font-size:16px" data-a="share">分享</button>`:''}</div>
-  <div class="sg"><section>${r1?`<h2 class="k sec" style="margin-top:0">睇得明</h2>${vs(r1,r2,x=>x.rd,6)}`:''}
-  ${t.length?`<h2 class="k sec" style="margin-top:0">砌得啱</h2>${vs(a,b,x=>x.sc,10)}`:`${pic('question list')}<p class="idea">睇一封 email，再砌 10 句。學一排再測一次，就睇到有冇進步。</p>`}
+  <div class="sg"><section>${r1?`<h2 class="k sec" style="margin-top:0">${wy('看得懂','睇得明')}</h2>${vs(r1,r2,x=>x.rd,6)}`:''}
+  ${t.length?`<h2 class="k sec" style="margin-top:0">${wy('拼得對','砌得啱')}</h2>${vs(a,b,x=>x.sc,10)}`:`${pic('question list')}<p class="idea">${wy('看一封 email，再拼 10 句。學一段時間再測一次，就看到有沒有進步。','睇一封 email，再砌 10 句。學一排再測一次，就睇到有冇進步。')}</p>`}
   <div class="btns" style="max-width:420px"><button class="btn" data-a="test">${t.length?'再測一次':'開始測試'}</button></div>
-  <div class="fig"><div><b>${STEPS.filter(x=>doneL(x.key)).length}<span class="en">/${STEPS.length}</span></b><span>路線行咗</span></div><div><b>${kn(WD)}</b><span>記實咗嘅字</span></div><div><b>${readW().toLocaleString()}</b><span>書架讀咗嘅字</span></div><div><b>${kn(SENT)}</b><span>記實咗嘅句子</span></div><div><b>${n?Math.round(ok/n*100):0}%</b><span>答啱</span></div><div><b>${mins}</b><span>分鐘</span></div><div><b>${ds.filter(d=>d.n).length}</b><span>日有學</span></div></div>${speedC()}</section>
-  <section><h2 class="k sec" style="margin-top:0">估字 ${RT.tricks.length} 招</h2>${tk}${t.length?`<h2 class="k sec">10 種句型</h2>${D.stages.slice(0,10).map((s,i)=>`<div class="tr">${mini(s.shape)}<span>${esc(s.name)}</span>${two?(a.r[i]?OK:NO):'<i></i>'}${b.r[i]?OK:NO}</div>`).join('')}`:''}</section></div>`);
+  <div class="fig"><div><b>${STEPS.filter(x=>doneL(x.key)).length}<span class="en">/${STEPS.length}</span></b><span>${wy('路線走了','路線行咗')}</span></div><div><b>${kn(WD)}</b><span>${wy('記牢的字','記實咗嘅字')}</span></div><div><b>${readW().toLocaleString()}</b><span>${wy('書架讀了的字','書架讀咗嘅字')}</span></div><div><b>${kn(SENT)}</b><span>${wy('記牢的句子','記實咗嘅句子')}</span></div><div><b>${n?Math.round(ok/n*100):0}%</b><span>${wy('答對','答啱')}</span></div><div><b>${mins}</b><span>分鐘</span></div><div><b>${ds.filter(d=>d.n).length}</b><span>${wy('天有學習','日有學')}</span></div></div>${speedC()}</section>
+  <section><h2 class="k sec" style="margin-top:0">${wy('猜字 ','估字 ')}${RT.tricks.length} 招</h2>${tk}${t.length?`<h2 class="k sec">10 種句型</h2>${D.stages.slice(0,10).map((s,i)=>`<div class="tr">${mini(s.shape)}<span>${esc(s.name)}</span>${two?(a.r[i]?OK:NO):'<i></i>'}${b.r[i]?OK:NO}</div>`).join('')}`:''}</section></div>`);
 }
 
 /* ───────── 做題 ───────── */
@@ -1512,7 +1525,7 @@ const back1=()=>look(VW??Z.i,-1)>=0;
 const nvP=()=>back1()?`<button class="ic nvp" data-a="prev" aria-label="上一張">${I.back}</button>`:'';
 /* 卡嘅底排：上一張、下一張。睇返緊而下一版係題目，粒掣就寫「答題」 */
 const nvF=t=>{const k=VW==null?-1:look(VW,1);return`<div class="btns nvb">${nvP()}<button class="btn" data-a="next">${VW!=null&&(k<0||k===Z.i&&!LOOK.has((Z.q[Z.i]||[])[0]))?'答題':t}</button></div>`};
-const nvH=()=>X&&!LOOK.has(X.t)&&back1()?`<button class="ic" data-a="prev" aria-label="睇返張卡">${I.cards}</button>`:'';
+const nvH=()=>X&&!LOOK.has(X.t)&&back1()?`<button class="ic" data-a="prev" aria-label="${wy('再看這張卡','睇返張卡')}">${I.cards}</button>`:'';
 function begin(z){Z=z;Z.i=Z.i||0;VW=null;DB.z=Z;last=Date.now();save();step()}
 function lesson(k){
   const l=LES.find(x=>x.key===k),[a,b,c,d,e]=l.ids,q=[];
@@ -1528,7 +1541,7 @@ function frame(h,q,foot){
   V.innerHTML=`<section class="run ${lk?'lkv':''} ${foot?'':'nf'}"><header><button class="ic" data-a="quit" aria-label="離開">${I.x}</button><div class="bar" role="progressbar" aria-valuenow="${Z.i}" aria-valuemax="${Z.q.length}"><i style="width:${Z.i/Z.q.length*100}%"></i></div>${nvH()}</header><div class="q">${h?`<h3>${h}</h3>`:''}${q}</div>${foot?`<div class="foot">${foot}</div>`:''}</section>`;if(lk)swHold($('.run .q'));
   if(!calm)V.querySelector('.q').animate([{opacity:0,transform:`translateX(${DR*(lk?52:26)}px)`},{opacity:1,transform:'none'}],{duration:200,easing:'cubic-bezier(.2,.8,.3,1)'});
 }
-const spkBtns=`<button class="ic" data-a="say" aria-label="讀出嚟">${I.spk}</button><button class="ic" data-a="slow" aria-label="逐粒讀">${I.slow}</button>`;
+const spkBtns=`<button class="ic" data-a="say" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button><button class="ic" data-a="slow" aria-label="${wy('逐塊讀','逐粒讀')}">${I.slow}</button>`;
 function step(d=1){
   hush();closeP();SH=Date.now();DR=d;if(VW==null&&Z.i>=Z.q.length)return finish();
   const[t,id,k]=Z.q[VW??Z.i],s=SENT[id]||WD[id]||TR[id]||TX[id]||MP[id]||LG[id]||DU[id]||PE[id]||RU[id]||EA[id]||HE[id]||MO[id]||KX[id]||PX[id]||SX[id]||CL[id];X={t,id,k,s,done:false,miss:0,say:SENT[id]?SENT[id].full:''};
@@ -1541,7 +1554,7 @@ const next=()=>{if(VW!=null){const k=look(VW,1);VW=k<0||k>=Z.i?null:k}else{Z.i++
 function prev(){if(!Z)return;const k=look(VW??Z.i,-1);if(k<0)return;if(VW==null&&X&&X.done&&V.querySelector('.sheet,.dock.ok,.dock.no,#mtr h2')){Z.i++;save()}VW=k;step(-1)}
 function qIntro(){const st=D.stages[LES.find(l=>l.key===Z.key).st];const n=D.stages.indexOf(st);frame('',`<div class="itr" style="margin-block:auto"><div class="ith"><h1 class="k">${esc(st.name)}</h1>${moB}</div><p class="idea gs">${hi(GI.s[n][0])}</p>${moT(stT(n))}${anH(stS(n))}</div>`,nvF('明白'));anGo(V,stS(n))}
 function qLearn(s){
-  frame('睇同聽',`<div style="margin-block:auto">${pic(s.pic,'xl')}<p class="zh">${esc(s.zh)}</p>${sentRow(s,{zh:1,hide:VW==null,id:'lrow',cls:'big',tap:1})}<div style="display:flex;gap:12px;margin-top:26px">${spkBtns}</div></div>`,nvF('識喇'));
+  frame(wy('看和聽','睇同聽'),`<div style="margin-block:auto">${pic(s.pic,'xl')}<p class="zh">${esc(s.zh)}</p>${sentRow(s,{zh:1,hide:VW==null,id:'lrow',cls:'big',tap:1})}<div style="display:flex;gap:12px;margin-top:26px">${spkBtns}</div></div>`,nvF(wy('學會了','識喇')));
   const n=sayNo,x=X;setTimeout(()=>{if(X!==x||n!==sayNo)return;const r=$('#lrow');if(VW!=null)speakRow(r,s);else speakRow(r,s,()=>{const m=sayNo;setTimeout(()=>{if(m===sayNo)speakRow(r,s)},340)},true)},260);
 }
 function qOrder(s){
@@ -1549,8 +1562,8 @@ function qOrder(s){
   if(!easy)(t==='test'?s.dis:shuf(s.ga)).slice(0,2).forEach(w=>tiles.push({c:{en:w,r:t==='test'?'V':s.ch[s.gi].r,zh:''},i:-1,en:t==='test'?w:s.gi===0?low(w):w}));
   let o=shuf(tiles);for(let k=0;k<6&&s.key(o.map(x=>x.en)).startsWith(s.ok[0]);k++)o=shuf(tiles);
   X.tiles=o;X.neu=!easy;
-  frame(t==='test'?`砌出嚟 ${Z.i-5}/10`:'砌出嚟',`${pic(s.pic)}<p class="zh">${esc(s.zh)}</p>${easy?`<div class="sm" style="margin:-10px 0 14px">${mini(s.roles)}</div>`:''}<div class="row line" id="line"></div><div class="tray" id="tray">${o.map((x,i)=>`<div class="cell" data-c="${i}">${blk(x.c,{tag:'button',neu:!easy,t:x.en,at:`data-a="tile" data-i="${i}"`})}</div>`).join('')}</div>`,
-   t==='test'?`<div class="btns" style="flex-wrap:nowrap"><button class="btn o" data-a="skip">唔識</button><button class="btn" id="chk" data-a="check" disabled>下一題</button></div>`:`<button class="btn" style="width:100%" id="chk" data-a="check" disabled>睇吓啱唔啱</button>`);
+  frame(t==='test'?`${wy('拼出來 ','砌出嚟 ')}${Z.i-5}/10`:wy('拼出來','砌出嚟'),`${pic(s.pic)}<p class="zh">${esc(s.zh)}</p>${easy?`<div class="sm" style="margin:-10px 0 14px">${mini(s.roles)}</div>`:''}<div class="row line" id="line"></div><div class="tray" id="tray">${o.map((x,i)=>`<div class="cell" data-c="${i}">${blk(x.c,{tag:'button',neu:!easy,t:x.en,at:`data-a="tile" data-i="${i}"`})}</div>`).join('')}</div>`,
+   t==='test'?`<div class="btns" style="flex-wrap:nowrap"><button class="btn o" data-a="skip">${wy('不會','唔識')}</button><button class="btn" id="chk" data-a="check" disabled>下一題</button></div>`:`<button class="btn" style="width:100%" id="chk" data-a="check" disabled>${wy('看看對不對','睇吓啱唔啱')}</button>`);
   V.querySelectorAll('.cell').forEach(c=>{const r=c.getBoundingClientRect();c.style.width=r.width+'px';c.style.height=r.height+'px'});
 }
 function moveTile(e){
@@ -1571,7 +1584,7 @@ function check(){
 function testNext(ok){DB.days[day()]||log(false);Z.r.push(ok?1:0);next()}
 function qPaint(s){
   X.cur=0;const uniq=[...new Set(s.roles)],extra=['S','V','O','C','A','M'].filter(r=>!uniq.includes(r));const x1=shuf(extra)[0];X.pal=[...'SVIOCANDM'].filter(r=>uniq.includes(r)||r===x1);   // 干擾色只抽一次
-  frame(askW(cap(s.ch[0].en),'揀邊隻色？')+gdB,`<p class="zh">${esc(s.zh)}</p>${sentRow(s,{neu:1,zh:1,id:'prow'})}<div class="pal">${X.pal.map(r=>blk({en:D.roles[r].n,zh:D.roles[r].q,r},{tag:'button',zh:1,cls:'shape',at:`data-a="paint" data-k="${r}"`})).join('')}</div><div style="height:16px"></div>`);
+  frame(askW(cap(s.ch[0].en),wy('選哪種顏色？','揀邊隻色？'))+gdB,`<p class="zh">${esc(s.zh)}</p>${sentRow(s,{neu:1,zh:1,id:'prow'})}<div class="pal">${X.pal.map(r=>blk({en:D.roles[r].n,zh:D.roles[r].q,r},{tag:'button',zh:1,cls:'shape',at:`data-a="paint" data-k="${r}"`})).join('')}</div><div style="height:16px"></div>`);
   $('#prow').children[0].classList.add('cur');aim($('#prow').children[0]);
 }
 function paint(r,btn){
@@ -1581,10 +1594,10 @@ function paint(r,btn){
   sClick();X.cur++;if(row[X.cur]){row[X.cur].classList.add('cur');aim(row[X.cur]);$('#askw').textContent=X.s.ch[X.cur].en.replace(/,$/,'')}else{X.done=true;aimOff($('#prow'));grade(!X.miss,260)}
 }
 function qListen(s){const pool=LES.find(l=>l.ids.includes(s.id)).ids.filter(x=>x!==s.id);X.opts=shuf([s.id,...shuf(pool).slice(0,2)]);
-  frame('聽到乜？',`<button class="ic hear" data-a="say" aria-label="再聽">${I.spk}</button><div style="margin-top:auto;padding-bottom:14px">${X.opts.map((x,i)=>`<button class="opt" data-a="opt" data-i="${i}">${esc(SENT[x].zh)}</button>`).join('')}</div>`);setTimeout(()=>{if(X&&X.s===s&&X.t==='listen')speak(s.full)},240)}
-function qPick(s){X.opts=shuf([s.full,s.bad]);frame('邊句啱？',`${pic(s.pic,'xl')}<p class="zh">${esc(s.zh)}</p><div style="margin-top:auto;padding-bottom:14px">${X.opts.map((x,i)=>`<button class="opt en" data-a="opt" data-i="${i}">${esc(x)}</button>`).join('')}</div>`)}
+  frame(wy('聽到什麼？','聽到乜？'),`<button class="ic hear" data-a="say" aria-label="再聽">${I.spk}</button><div style="margin-top:auto;padding-bottom:14px">${X.opts.map((x,i)=>`<button class="opt" data-a="opt" data-i="${i}">${esc(SENT[x].zh)}</button>`).join('')}</div>`);setTimeout(()=>{if(X&&X.s===s&&X.t==='listen')speak(s.full)},240)}
+function qPick(s){X.opts=shuf([s.full,s.bad]);frame(wy('哪句對？','邊句啱？'),`${pic(s.pic,'xl')}<p class="zh">${esc(s.zh)}</p><div style="margin-top:auto;padding-bottom:14px">${X.opts.map((x,i)=>`<button class="opt en" data-a="opt" data-i="${i}">${esc(x)}</button>`).join('')}</div>`)}
 function qGap(s){const g=s.ch[s.gi];X.opts=shuf([g.en,...s.ga]).map(x=>s.gi===0?cap(x):x);
-  frame('爭邊粒？',`${pic(s.pic)}<p class="zh">${esc(s.zh)}</p><div class="row line" id="grow" style="border:0">${s.ch.map((c,i)=>i===s.gi?`<span class="slot r-${c.r}"></span>`:blk(c,{i,t:i?c.en:cap(c.en)})).join('')}</div><div class="tray" style="padding-bottom:30px">${X.opts.map((x,i)=>blk({en:x,r:g.r},{tag:'button',cls:'shape',at:`data-a="opt" data-i="${i}"`})).join('')}</div>`)}
+  frame(wy('少了哪塊？','爭邊粒？'),`${pic(s.pic)}<p class="zh">${esc(s.zh)}</p><div class="row line" id="grow" style="border:0">${s.ch.map((c,i)=>i===s.gi?`<span class="slot r-${c.r}"></span>`:blk(c,{i,t:i?c.en:cap(c.en)})).join('')}</div><div class="tray" style="padding-bottom:30px">${X.opts.map((x,i)=>blk({en:x,r:g.r},{tag:'button',cls:'shape',at:`data-a="opt" data-i="${i}"`})).join('')}</div>`)}
 function opt(i,e){
   if(X.done)return;if(X.t==='epick'){X.done=true;e.classList.add(i===X.ans?'y':'n');return gradeE(i===X.ans)}if(V.querySelector('.rd'))return optD(i,e);X.done=true;const v=X.opts[i],s=X.s,ok=X.ans!=null?i===X.ans:X.t==='listen'?v===s.id:X.t==='pick'?v===s.full:v.toLowerCase()===s.ch[s.gi].en.toLowerCase();
   if(X.t==='gap'){const sl=V.querySelector('.slot'),a=e.getBoundingClientRect(),n=document.createElement('div');n.innerHTML=blk({en:v,r:s.ch[s.gi].r},{i:s.gi,tab:hasTab(s.roles,s.gi)});const k=n.firstChild;sl.replaceWith(k);e.style.visibility='hidden';const b=k.getBoundingClientRect();if(!calm)k.animate([{transform:`translate(${a.left-b.left}px,${a.top-b.top}px)`},{transform:'none'}],{duration:240,easing:'cubic-bezier(.25,1.2,.4,1)'})}
@@ -1602,7 +1615,7 @@ function grade(ok,wait){
   const s=X.s,x=X,w=!!WD[s.id];if(!ok)requeue();score(ok,s.id);
   setTimeout(()=>{if(X!==x)return;ok?sOk():sNo();
     const el=document.createElement('div');el.className='sheet '+(ok?'ok':'no');
-    el.innerHTML=`<h2>${ok?TICK+['啱！','好！','冇錯！'][Math.random()*3|0]:w||x.t==='pick'&&!calm?'差少少':'差少少，啱嘅係：'}</h2>${w?(`<div class="wl" style="font:600 24px/1.3 Lexend,sans-serif">${esc(s.en)}　<span class="k">${esc(s.zh)}</span></div><p class="note en" style="margin-top:4px">${esc(s.ex)}</p>`):(ok&&(x.t!=='listen'&&x.t!=='pick')?'':x.t==='pick'&&!ok&&!calm?'<div class="anx fxm"></div>':sentRow(s,{zh:1,id:'frow',tap:1}))+(!ok||x.t==='pick'?`<p class="note">${rich(s.note)}</p>`:'')}<div class="btns">${w?spkB:spkBtns}<button class="btn" data-a="next">繼續</button></div>`;
+    el.innerHTML=`<h2>${ok?TICK+[wy('對！','啱！'),'好！',wy('沒錯！','冇錯！')][Math.random()*3|0]:w||x.t==='pick'&&!calm?wy('差一點','差少少'):wy('差一點，正確是：','差少少，啱嘅係：')}</h2>${w?(`<div class="wl" style="font:600 24px/1.3 Lexend,sans-serif">${esc(s.en)}　<span class="k">${esc(s.zh)}</span></div><p class="note en" style="margin-top:4px">${esc(s.ex)}</p>`):(ok&&(x.t!=='listen'&&x.t!=='pick')?'':x.t==='pick'&&!ok&&!calm?'<div class="anx fxm"></div>':sentRow(s,{zh:1,id:'frow',tap:1}))+(!ok||x.t==='pick'?`<p class="note">${rich(s.note)}</p>`:'')}<div class="btns">${w?spkB:spkBtns}<button class="btn" data-a="next">繼續</button></div>`;
     SH=Date.now();V.querySelector('.run').appendChild(el);if(!calm)el.animate([{transform:'translateY(100%)'},{transform:'none'}],{duration:240,easing:'cubic-bezier(.2,.9,.3,1)'});
     const fm=el.querySelector('.fxm');if(fm){const d=wdiff(s.bad,s.full);fm.innerHTML=mwA(d);setTimeout(()=>{if(X===x)fm.innerHTML=mwA(d,1)},420);setTimeout(()=>{if(X===x){morph(fm,d);sClick()}},1150)}
     const n=sayNo;setTimeout(()=>{if(X!==x||n!==sayNo)return;const r=$('#frow');r?speakRow(r,s):speak(w?s.en:s.full)},ok?380:fm?1500:520);
@@ -1625,34 +1638,34 @@ function qCard(w){
   const at=VW??Z.i;let a=at,b=at;while(a&&Z.q[a-1][0]==='card')a--;while(Z.q[b+1]&&Z.q[b+1][0]==='card')b++;
   const nt=psL(PW[w.en]);X.say=w.en;
   frame('',`<div class="dots" aria-label="第 ${at-a+1} 張，共 ${b-a+1} 張">${Array.from({length:b-a+1},(_,i)=>`<i class="${a+i===at?'on':''}"></i>`).join('')}</div><div class="fc r-${w.r}" id="fc"><button class="fi" data-a="flip"><span class="fs"><h2 style="--n:${longest(w.en)}">${esc(w.en)}</h2>${nt}<p class="en">${exHi(w)}</p></span><span class="fs bk"><h2 style="--n:1;font-size:${w.en.length>17?24:30}px">${esc(w.en)}</h2>${nt}<span class="kz" style="--m:${w.zh.length}">${esc(w.zh)}</span><p class="en">${exHi(w)}</p><p>${esc(w.exz)}</p></span></button></div>`,
-   `<div class="btns nvb"><button class="ic nvp" data-a="prev" aria-label="上一張" ${back1()?'':'disabled'}>${I.back}</button>${spkB}<button class="btn" id="fb" data-a="flip">揭開</button><button class="btn o nvn" data-a="next" aria-label="下一張">${I.fwd}</button></div>`);
+   `<div class="btns nvb"><button class="ic nvp" data-a="prev" aria-label="上一張" ${back1()?'':'disabled'}>${I.back}</button>${spkB}<button class="btn" id="fb" data-a="flip">${wy('翻開','揭開')}</button><button class="btn o nvn" data-a="next" aria-label="下一張">${I.fwd}</button></div>`);
   sayIn(w.en);
 }
 /* 撳張卡同撳中間粒掣淨係反轉，唔會跳去下一張：下一張喺右邊另一粒掣 */
 function flip(){
   const f=$('#fc');if(!f)return;const up=f.classList.toggle('up');tone([[520,0,.04,'triangle',.05],[300,.05,.05,'triangle',.05]]);
-  $('#fb').textContent=up?'反轉':'揭開';$('#fb').classList.toggle('o',up);V.querySelector('.nvn').classList.toggle('o',!up);SH=Date.now();speak(up?X.s.ex:X.s.en);
+  $('#fb').textContent=up?wy('翻轉','反轉'):wy('翻開','揭開');$('#fb').classList.toggle('o',up);V.querySelector('.nvn').classList.toggle('o',!up);SH=Date.now();speak(up?X.s.ex:X.s.en);
 }
 const sayIn=t=>{const x=X;setTimeout(()=>{if(X===x)speak(t)},300)};
-const spkB=`<button class="ic" style="width:54px;height:54px" data-a="say" aria-label="讀出嚟">${I.spk}</button>`;
+const spkB=`<button class="ic" style="width:54px;height:54px" data-a="say" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button>`;
 const optBtns=(o,en)=>o.map((x,i)=>`<button class="opt ${en?'en':''}" data-a="opt" data-i="${i}">${esc(x)}</button>`).join('');
 function setOpt(right,all){X.opts=shuf(all);X.ans=X.opts.indexOf(right)}
-function qWzh(w){X.say=w.en;setOpt(w.zh,zhOpt(w));frame('係咩意思？',`<div class="wd1"><b style="--n:${longest(w.en)}">${esc(w.en)}</b></div><div style="padding-bottom:14px">${optBtns(X.opts)}</div>`);sayIn(w.en)}
-function qWlis(w){X.say=w.en;setOpt(w.zh,zhOpt(w));frame('聽到乜？',`<button class="ic hear" data-a="say" aria-label="再聽">${I.spk}</button><div style="margin-top:auto;padding-bottom:14px">${optBtns(X.opts)}</div>`);sayIn(w.en)}
+function qWzh(w){X.say=w.en;setOpt(w.zh,zhOpt(w));frame(wy('是什麼意思？','係咩意思？'),`<div class="wd1"><b style="--n:${longest(w.en)}">${esc(w.en)}</b></div><div style="padding-bottom:14px">${optBtns(X.opts)}</div>`);sayIn(w.en)}
+function qWlis(w){X.say=w.en;setOpt(w.zh,zhOpt(w));frame(wy('聽到什麼？','聽到乜？'),`<button class="ic hear" data-a="say" aria-label="再聽">${I.spk}</button><div style="margin-top:auto;padding-bottom:14px">${optBtns(X.opts)}</div>`);sayIn(w.en)}
 const enOpt=w=>[w.en,...pool(w,x=>x.en)];
-function qWgap(w){X.say=w.ex;setOpt(w.en,enOpt(w));frame('爭邊個字？',`<div class="wd1"><div class="gp">${exHi(w,1)}</div><p>${esc(w.exz)}</p></div><div style="padding-bottom:14px">${optBtns(X.opts,1)}</div>`)}
-function qWen(w){X.say=w.en;setOpt(w.en,enOpt(w));frame('英文係？',`<div class="wd1"><div class="kz">${esc(w.zh)}</div></div><div style="padding-bottom:14px">${optBtns(X.opts,1)}</div>`)}
+function qWgap(w){X.say=w.ex;setOpt(w.en,enOpt(w));frame(wy('少了哪個字？','爭邊個字？'),`<div class="wd1"><div class="gp">${exHi(w,1)}</div><p>${esc(w.exz)}</p></div><div style="padding-bottom:14px">${optBtns(X.opts,1)}</div>`)}
+function qWen(w){X.say=w.en;setOpt(w.en,enOpt(w));frame(wy('英文是？','英文係？'),`<div class="wd1"><div class="kz">${esc(w.zh)}</div></div><div style="padding-bottom:14px">${optBtns(X.opts,1)}</div>`)}
 
 /* ───────── 顏色同詞性：顏色＝喺句子做緊咩工，詞性＝個字本身係咩身份 ───────── */
 const rowOf=c=>{const s=mk([c[0],c[1],'。','0:x','','',''],'tmp');delete SENT.tmp;return s};
 /* 例句：on ＝淨係呢粒有色，其他白色；hi ＝圈住呢粒 */
-const exRow=(c,on,hi)=>{const s=rowOf(c);return`<div class="row exr" data-a="exr" data-c="${esc(s.ch.map(x=>x.en).join('|'))}" role="button" tabindex="0" aria-label="讀出嚟">`+s.ch.map((x,i)=>blk(x,{i,zh:1,t:i?x.en:cap(x.en),neu:on!=null&&x.r!==on,tab:on==null&&hasTab(s.roles,i),cls:i===hi?'cur tgt':x.r===on?'tgt':''})).join('')+'</div>'};
+const exRow=(c,on,hi)=>{const s=rowOf(c);return`<div class="row exr" data-a="exr" data-c="${esc(s.ch.map(x=>x.en).join('|'))}" role="button" tabindex="0" aria-label="${wy('讀出來','讀出嚟')}">`+s.ch.map((x,i)=>blk(x,{i,zh:1,t:i?x.en:cap(x.en),neu:on!=null&&x.r!==on,tab:on==null&&hasTab(s.roles,i),cls:i===hi?'cur tgt':x.r===on?'tgt':''})).join('')+'</div>'};
 const tagW=t=>t.split(' ').map(x=>{const m=/^(\*?)(.+?)(\*?)\/(\w)$/.exec(x);return{t:m[2],on:!!m[1],p:m[4]}});
 const nmT=(k,o={})=>{const p=PO.pos[k];return`<${o.at?'button':'span'} class="nmt" ${o.at||''}>${psT(k)}<b>${esc(p.zh)}</b><i class="en">${esc(p.en)}</i></${o.at?'button':'span'}>`};
 const rlT=(r,o={})=>blk({en:D.roles[r].n,zh:PO.role[r].en,r},{zh:1,cls:'shape',...o});
 const liT=a=>`<ul class="gli">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
-const cardR=r=>{const x=PO.role[r];return`<div class="gcd r-${r}"><div class="gct">${rlT(r,{cls:'shape bg'})}<p>${esc(x.say)}</p></div><p class="qb">${hi(GI.r[r])}</p>${exRow(x.ex,r)}<div class="gcf"><div class="gjb">${x.job?`多數係${[...x.job].map(psL).join('')}`:''}</div>${moB}</div>${moT(liT(x.how))}</div>`};
-const cardP=k=>{const x=PO.pos[k];return`<div class="gcd"><div class="bdg"><header class="en">${esc(x.en)}<small>${esc(x.ab)}</small></header><div class="bdm">${psT(k)}<b>${esc(x.zh)}</b></div><p>${esc(x.say)}</p><div class="egs">${x.eg.map(e=>{const i=e.indexOf(' ');return`<button data-a="sayen" data-k="${esc(e.slice(0,i))}"><b class="en">${esc(e.slice(0,i))}</b>${esc(e.slice(i+1))}</button>`}).join('')}</div></div>${anH(poS(k),{more:1})}${moT(liT(x.how)+(x.job?`<div class="gjb">做得${[...x.job].map(r=>`<span class="b shape r-${r} sj"><b>${D.roles[r].n}</b></span>`).join('')}</div>`:''))}</div>`};
+const cardR=r=>{const x=PO.role[r];return`<div class="gcd r-${r}"><div class="gct">${rlT(r,{cls:'shape bg'})}<p>${esc(x.say)}</p></div><p class="qb">${hi(GI.r[r])}</p>${exRow(x.ex,r)}<div class="gcf"><div class="gjb">${x.job?`${wy('多數是','多數係')}${[...x.job].map(psL).join('')}`:''}</div>${moB}</div>${moT(liT(x.how))}</div>`};
+const cardP=k=>{const x=PO.pos[k];return`<div class="gcd"><div class="bdg"><header class="en">${esc(x.en)}<small>${esc(x.ab)}</small></header><div class="bdm">${psT(k)}<b>${esc(x.zh)}</b></div><p>${esc(x.say)}</p><div class="egs">${x.eg.map(e=>{const i=e.indexOf(' ');return`<button data-a="sayen" data-k="${esc(e.slice(0,i))}"><b class="en">${esc(e.slice(0,i))}</b>${esc(e.slice(i+1))}</button>`}).join('')}</div></div>${anH(poS(k),{more:1})}${moT(liT(x.how)+(x.job?`<div class="gjb">${wy('可以做','做得')}${[...x.job].map(r=>`<span class="b shape r-${r} sj"><b>${D.roles[r].n}</b></span>`).join('')}</div>`:''))}</div>`};
 const cardX=k=>{const[t,a,z]=PO.cmp[k];return`<div class="gcd gcx"><div class="ith"><h1 class="k">${esc(t)}</h1>${moB}</div>${moT(richP(z))}${a.map((c,i)=>`<div class="gcp">${exRow(c,null,c[2])}<p class="xc"><span>${hi(GI.x[k][i])}</span>${c[4]?`<span class="xw"><b class="en">${esc(c[3])}</b>${psT(c[4])}</span>`:''}</p></div>`).join('')}<p class="idea gs">${hi(GI.x[k][2])}</p></div>`};
 const cardC=k=>PO.role[k]?cardR(k):PO.pos[k]?cardP(k):cardX(k);
 function color(k){const id=k;begin({kind:'color',key:k,q:CL[id].q.map((x,i)=>[typeof x==='string'?PO.role[x]?'crole':PO.pos[x]?'cpos':'ccmp':'cq',id,i]),ok:0,n:0,miss:{}})}
@@ -1662,12 +1675,12 @@ function qCol(s,k){const c=s.q[k],r=PO.role[c];X.say=r?rowOf(r.ex).full:PO.pos[c
 const wdRow=(a,tap)=>`<div class="qws" id="qws">${a.map((w,i)=>`<${tap?'button data-a="cw"':'span'} class="qwd ${w.on?'on':''}" data-i="${i}"><b>${esc(i?w.t:cap(w.t))}</b><small>${psT(w.p)}</small></${tap?'button':'span'}>`).join('')}<svg class="mln" aria-hidden="true"></svg></div>`;
 function qCq(s,k){
   const q=s.q[k],t=q[0];X.c=q;X.s=s;X.f=t;let h,b,m='';
-  if(t==='r'){const e=rowOf(q.slice(1));X.e=e;X.say=e.full;X.why=q[5];const r=e.ch[q[3]].r;setOpt(r,[r,...q[4]]);h=askW(q[3]?e.ch[q[3]].en:cap(e.ch[0].en),'揀邊隻色？');b=sentRow(e,{neu:1,zh:1,id:'crow'});m=`<div class="pal ${X.opts.length>2?'p3':''}">${X.opts.map((x,i)=>blk({en:D.roles[x].n,zh:D.roles[x].q,r:x},{tag:'button',zh:1,cls:'shape',at:`data-a="copt" data-i="${i}"`})).join('')}</div>`}
-  else if(t==='w'){X.say=q[1].replace('___',q[2]);X.why=q[5];setOpt(q[2],[q[2],q[3]]);h='邊個啱？';b=`<div class="wd1" style="margin:0 auto"><div class="gp">${esc(q[1]).replace('___','<i>?</i>')}</div><p>${esc(q[4])}</p></div>`;m=`<div class="pal">${X.opts.map((x,i)=>`<button class="opt en" style="margin:0;justify-content:center" data-a="copt" data-i="${i}">${esc(x)}</button>`).join('')}</div>`}
+  if(t==='r'){const e=rowOf(q.slice(1));X.e=e;X.say=e.full;X.why=q[5];const r=e.ch[q[3]].r;setOpt(r,[r,...q[4]]);h=askW(q[3]?e.ch[q[3]].en:cap(e.ch[0].en),wy('選哪種顏色？','揀邊隻色？'));b=sentRow(e,{neu:1,zh:1,id:'crow'});m=`<div class="pal ${X.opts.length>2?'p3':''}">${X.opts.map((x,i)=>blk({en:D.roles[x].n,zh:D.roles[x].q,r:x},{tag:'button',zh:1,cls:'shape',at:`data-a="copt" data-i="${i}"`})).join('')}</div>`}
+  else if(t==='w'){X.say=q[1].replace('___',q[2]);X.why=q[5];setOpt(q[2],[q[2],q[3]]);h=wy('哪個對？','邊個啱？');b=`<div class="wd1" style="margin:0 auto"><div class="gp">${esc(q[1]).replace('___','<i>?</i>')}</div><p>${esc(q[4])}</p></div>`;m=`<div class="pal">${X.opts.map((x,i)=>`<button class="opt en" style="margin:0;justify-content:center" data-a="copt" data-i="${i}">${esc(x)}</button>`).join('')}</div>`}
   else{const a=X.a=tagW(q[1]);X.say=cap(a.map(w=>w.t).join(' '))+(/？$/.test(q[t==='h'?4:3])?'?':'.');const z=q[t==='h'?4:3];X.why=q[t==='h'?5:4];
-    if(t==='k'){const r=a.find(w=>w.on).p;setOpt(r,[r,...q[2]]);h=askW(a.find(w=>w.on).t,'係咩詞？');m=`<div class="pal p3">${X.opts.map((x,i)=>nmT(x,{at:`data-a="copt" data-i="${i}"`})).join('')}</div>`}
-    if(t==='f'){X.n=a.filter(w=>w.p===q[2]).length;h=`撳晒啲${psL(q[2])}`;b=`<div class="dots big">${'<i></i>'.repeat(X.n)}</div>`}
-    if(t==='h'){a[q[2]].on=true;h=askW(a[q[2]].t,'形容緊邊個字？')}
+    if(t==='k'){const r=a.find(w=>w.on).p;setOpt(r,[r,...q[2]]);h=askW(a.find(w=>w.on).t,wy('是什麼詞？','係咩詞？'));m=`<div class="pal p3">${X.opts.map((x,i)=>nmT(x,{at:`data-a="copt" data-i="${i}"`})).join('')}</div>`}
+    if(t==='f'){X.n=a.filter(w=>w.p===q[2]).length;h=`${wy('按出所有','撳晒啲')}${psL(q[2])}`;b=`<div class="dots big">${'<i></i>'.repeat(X.n)}</div>`}
+    if(t==='h'){a[q[2]].on=true;h=askW(a[q[2]].t,wy('形容哪個字？','形容緊邊個字？'))}
     b=wdRow(a,t!=='k')+`<p class="zh" style="font-size:22px;margin:24px 0 0">${esc(z)}</p>`+(b||'')}
   frame(h,`<div class="cqb ${m?'':'lo'}">${b}</div>${m}`);if(t==='r'){const e=$('#crow').children[q[3]];e.classList.add('cur');aim(e)}else if($('#qws .on')){aim($('#qws .on'));$('#qws').classList.toggle('pk',t==='h')}sayIn(X.say);
 }
@@ -1692,7 +1705,7 @@ function arrow(a,b){
 }
 function gradeC(ok){
   const x=X,k=Z.q[Z.i],g='cq'+k[1]+k[2];if(!ok){Z.ag=Z.ag||{};if(!Z.ag[g]){Z.ag[g]=1;Z.q.push(k.slice())}}score(ok,null);
-  setTimeout(()=>{if(X!==x)return;ok?sOk():sNo();sheet(ok,`<h2>${ok?TICK+'啱！':'差少少'}</h2>${x.f==='r'?rlL(x.e.ch[x.c[3]].r):x.f==='k'?psL(x.a.find(w=>w.on).p):''}<p class="note" style="margin-top:8px">${rich(x.why)}</p>`,spkB);liftQ();sayIn(x.say)},calm?60:420);
+  setTimeout(()=>{if(X!==x)return;ok?sOk():sNo();sheet(ok,`<h2>${ok?TICK+wy('對！','啱！'):wy('差一點','差少少')}</h2>${x.f==='r'?rlL(x.e.ch[x.c[3]].r):x.f==='k'?psL(x.a.find(w=>w.on).p):''}<p class="note" style="margin-top:8px">${rich(x.why)}</p>`,spkB);liftQ();sayIn(x.say)},calm?60:420);
 }
 /* 細畫面：結果板升上嚟會遮住句嘢，將句嘢推高啱啱好嘅距離 */
 function liftQ(){
@@ -1707,13 +1720,13 @@ const rlL=r=>`<span class="rll"><s class="r-${r}"></s>${D.roles[r].n}<i class="e
 function popM(b){
   const s=SENT[b.dataset.k],i=+b.dataset.i,c=s.ch[i],tk=PO.tk[s.id][i];if(!DB.tipm){DB.tipm=1;save();V.querySelectorAll('.tipm').forEach(e=>e.classList.remove('tipm'))}hush();
   const ws=c.en.replace(/,$/,'').split(' ').filter(w=>w!=='—');
-  popEl(b,`<div class="pp-h"><b>${esc(c.en.replace(/,$/,''))}</b><button class="ic" data-a="pw" aria-label="讀出嚟">${I.spk}</button></div>${rlL(c.r)}<p>${esc(PO.role[c.r].say)}</p><div class="pws">${ws.map((w,k)=>`<span><b class="en">${esc(w)}</b>${psT(tk[k])}<small>${esc(PO.pos[tk[k]].zh)}</small></span>`).join('')}</div><div class="pp-b"><button data-a="guide" data-k="${c.r}">點分辨</button></div>`,c.en);speak(c.en,.8);
+  popEl(b,`<div class="pp-h"><b>${esc(c.en.replace(/,$/,''))}</b><button class="ic" data-a="pw" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div>${rlL(c.r)}<p>${esc(PO.role[c.r].say)}</p><div class="pws">${ws.map((w,k)=>`<span><b class="en">${esc(w)}</b>${psT(tk[k])}<small>${esc(PO.pos[tk[k]].zh)}</small></span>`).join('')}</div><div class="pp-b"><button data-a="guide" data-k="${c.r}">${wy('怎樣分辨','點分辨')}</button></div>`,c.en);speak(c.en,.8);
 }
 /* 指南：一張張卡，左右揭 */
 const GDK={r:[...'SVCOIANDM'],p:[...'npvadict'],x:Object.keys(PO.cmp)};let GD=null;
 function guide(k){
   closeP();hush();const t=!k||PO.role[k]?'r':PO.pos[k]?'p':'x';GD={t,i:k?GDK[t].indexOf(k):0};
-  modal(`<div class="gdh"><div class="seg" id="gds">${[['r','顏色'],['p','詞性'],['x','易撈亂']].map(([v,n])=>`<button data-a="gdt" data-k="${v}">${n}</button>`).join('')}</div><button class="ic" data-a="close" aria-label="閂">${I.x}</button></div><div class="gdi" id="gdi"></div><div class="gdc" id="gdc"></div><div class="btns nvb"><button class="ic nvp" data-a="gdp" aria-label="上一張">${I.back}</button><button class="btn o" id="gdl" data-a="gdgo">練習</button><button class="btn nvn" data-a="gdn" aria-label="下一張">${I.fwd}</button></div>`);
+  modal(`<div class="gdh"><div class="seg" id="gds">${[['r','顏色'],['p','詞性'],['x',wy('易混淆','易撈亂')]].map(([v,n])=>`<button data-a="gdt" data-k="${v}">${n}</button>`).join('')}</div><button class="ic" data-a="close" aria-label="${wy('關閉','閂')}">${I.x}</button></div><div class="gdi" id="gdi"></div><div class="gdc" id="gdc"></div><div class="btns nvb"><button class="ic nvp" data-a="gdp" aria-label="上一張">${I.back}</button><button class="btn o" id="gdl" data-a="gdgo">練習</button><button class="btn nvn" data-a="gdn" aria-label="下一張">${I.fwd}</button></div>`);
   $('.dl').classList.add('gd');swHold($('#gdc'));guideD(0);
 }
 function guideD(d){
@@ -1773,7 +1786,7 @@ function morph(x,d){
 /* 黑板：S 一幕幕 {sh 句型, ex 例句} {w 錯句, r 啱句, c 字幕} {f 上一步, t 呢一步, c 字幕} */
 let AN=null;
 const anH=(S,o={})=>calm?`<div class="ans">${S.map(s=>s.sh?shapeRow(s.sh):s.w?`<div class="cmp"><p class="x">${NO}<span class="en">${esc(s.w)}</span></p><p class="y">${OK}<span class="en">${esc(s.r)}</span></p><small>${hi(s.c)}</small></div>`:`<p class="ast"><b class="en">${esc(s.t)}</b><span>${hi(s.c)}</span></p>`).join('')}${o.more?moB:''}</div>`
-  :`<div class="anw"><div class="anb ${o.c||''}" data-a="ann" role="button" tabindex="0" aria-label="下一幕"><div class="anx"></div><p class="anc"></p></div><div class="anf"><span class="and">${S.map((_,i)=>`<i data-i="${i}"></i>`).join('')}</span><button class="tb anr" data-a="anr">${I.redo||''}再睇</button>${o.more?moB:''}</div></div>`;
+  :`<div class="anw"><div class="anb ${o.c||''}" data-a="ann" role="button" tabindex="0" aria-label="下一幕"><div class="anx"></div><p class="anc"></p></div><div class="anf"><span class="and">${S.map((_,i)=>`<i data-i="${i}"></i>`).join('')}</span><button class="tb anr" data-a="anr">${I.redo||''}${wy('再看','再睇')}</button>${o.more?moB:''}</div></div>`;
 const anStop=()=>{if(AN){AN.tm.forEach(clearTimeout);AN.tm=[]}};
 function anGo(root,S,o={}){
   anStop();AN=null;const el=root.querySelector('.anw');if(!el)return;const x=el.querySelector('.anx'),c=el.querySelector('.anc'),b=el.querySelector('.anb');
@@ -1829,14 +1842,14 @@ const paper=(s,zh)=>`<div class="doc sp1"><p class="ln" data-a="lnsay">${markup(
 const markup=(s,on)=>esc(s).replace(/\*([^*]+)\*/g,(m,w)=>`<mark class="wd ${on?'on':''}" data-w="${w}">${w}</mark>`);
 function qTint(i){
   const t=RT.tricks[i],g=GI.t[i],w=/\*([^*]+)\*/.exec(t.ex[0])[1];X.s={full:plain(t.ex[0])};X.say=plain(t.ex[0]);
-  frame('',`<div style="margin-block:auto"><div class="ti dr">${glyph('lens')}<div><span>估字第 ${i+1} 招</span><h1>${esc(t.n)}</h1></div>${moB}</div>${gist(g[0],t.idea+'\n'+t.ex[1])}${paper(t.ex[0])}<p class="tcl off0"><span>${hi(g[1])}</span></p><p class="tme off0"><b>${esc(w)}</b>＝<em>${enw(g[2])}</em></p></div>`,nvF('明白'));
+  frame('',`<div style="margin-block:auto"><div class="ti dr">${glyph('lens')}<div><span>${wy('猜字第 ','估字第 ')}${i+1} 招</span><h1>${esc(t.n)}</h1></div>${moB}</div>${gist(g[0],t.idea+'\n'+t.ex[1])}${paper(t.ex[0])}<p class="tcl off0"><span>${hi(g[1])}</span></p><p class="tme off0"><b>${esc(w)}</b>＝<em>${enw(g[2])}</em></p></div>`,nvF('明白'));
   /* 個字彈個問號 → 圈住線索 → 意思彈出嚟 */
   const x=X,m=V.querySelector('.wd'),at=(d,f)=>setTimeout(()=>{if(X===x)f()},calm?60:d),up=e=>{e=V.querySelector(e);e.classList.remove('off0');if(!calm)e.animate([{opacity:0,transform:'translateY(12px) scale(.94)'},{opacity:1,transform:'none'}],{duration:280,easing:'cubic-bezier(.3,1.4,.5,1)'})};
   if(!calm)m.classList.add('ask');at(1500,()=>{rings(V.querySelector('.doc'),t.ex[2],m,CUT.has(i+1)&&t.ex[1]);up('.tcl')});at(3200,()=>{m.classList.remove('ask');sClick();up('.tme')});sayIn(X.say);
 }
 function qGuess(s){
   X.say=s.en;setOpt(s.o[0],s.o);
-  rFrame(s.id,paper(s.s,s.zh),`<div class="wh"><b>${esc(s.w)}</b><button class="ic" style="width:46px;height:46px" data-a="sayw1" aria-label="讀出嚟">${I.spk}</button><button class="tb" data-a="hint">${LENS}線索</button></div>${optBtns(X.opts)}`);
+  rFrame(s.id,paper(s.s,s.zh),`<div class="wh"><b>${esc(s.w)}</b><button class="ic" style="width:46px;height:46px" data-a="sayw1" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button><button class="tb" data-a="hint">${LENS}線索</button></div>${optBtns(X.opts)}`);
   sayIn(s.en);
 }
 const LENS='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg>';
@@ -1880,7 +1893,7 @@ function qMIntro(m){
 const mapDoc=s=>`<div class="doc mpd"><h4>${esc(s.t)}</h4><p>${s.L.map((l,i)=>`<span class="ln" data-a="ln" data-i="${i}">${esc(l.en)}<span class="lz">${esc(l.zh)}</span></span>`).join(' ')}</p></div>`;
 function qMFill(s){
   const m=MK[s.k];let o;do o=shuf(s.c);while(o.map(c=>c[1]).join('').startsWith(m.s));X.o=o;
-  rFrame(s.id,mapDoc(s),`<div class="qt">${m.q}</div>${mapB(s.k,s.h)}<div class="mtr" id="mtr">${o.map((c,i)=>`<div class="mce"><button class="mcd" data-a="mcard" data-i="${i}">${esc(c[0])}</button></div>`).join('')}<button class="btn mgo" data-a="mcheck">睇吓啱唔啱</button></div>`);
+  rFrame(s.id,mapDoc(s),`<div class="qt">${m.q}</div>${mapB(s.k,s.h)}<div class="mtr" id="mtr">${o.map((c,i)=>`<div class="mce"><button class="mcd" data-a="mcard" data-i="${i}">${esc(c[0])}</button></div>`).join('')}<button class="btn mgo" data-a="mcheck">${wy('看看對不對','睇吓啱唔啱')}</button></div>`);
   V.querySelector('.rd .q').scrollTop=0;mapCur();mapLn();
 }
 const mSl=()=>[...V.querySelectorAll('#mpb .msl')], mCard=e=>e.querySelector('.mcd');
@@ -1897,7 +1910,7 @@ function mapCheck(){
   a.forEach((e,i)=>{const c=mCard(e),g=X.o[c.dataset.i][1];if(g===m.s[i])c.disabled=true;else bad.push(c)});
   if(bad.length){X.miss++;sNo();bad.forEach(c=>{if(!calm)c.animate([{transform:'none'},{transform:'translateX(-7px)'},{transform:'translateX(7px)'},{transform:'none'}],{duration:220})});const x=X;X.done=1;setTimeout(()=>{if(X!==x)return;X.done=false;bad.map(mapBack).forEach(f=>f());mapCur();mapLn()},calm?60:300);return}
   X.done=true;a.forEach((e,i)=>setTimeout(()=>{const c=mCard(e);c.classList.add('r-'+m.r[m.s[i]]);if(!calm)c.animate([{transform:'scale(1.1)'},{transform:'none'}],{duration:220})},calm?0:i*90));mapLn(1);score(!X.miss,null);
-  const x=X;setTimeout(()=>{if(X!==x)return;sOk();$('#mtr').innerHTML=`<h2>${TICK}${X.miss?'砌好喇':'一次就啱！'}</h2><button class="btn" style="flex:1" data-a="next">繼續</button>`},calm?0:460);
+  const x=X;setTimeout(()=>{if(X!==x)return;sOk();$('#mtr').innerHTML=`<h2>${TICK}${X.miss?wy('拼好了','砌好喇'):wy('一次就對！','一次就啱！')}</h2><button class="btn" style="flex:1" data-a="next">繼續</button>`},calm?0:460);
 }
 function qMSig(s){setOpt(s.q[1],s.q.slice(1));rFrame(s.id,mapDoc(s),`<div class="qt">${esc(s.q[0])}</div>${optBtns(X.opts,1)}`)}
 
@@ -1908,14 +1921,14 @@ const wrapW=t=>{let o='',i=0;const a=/^'\w+/.exec(t);if(a){o=`<span class="w" da
 const chunkW=t=>t.split(/\*([^*]+)\*/).map((x,i)=>i%2?`<mark class="wd w" data-a="w" data-w="${esc(x)}">${esc(x)}</mark>`:wrapW(x)).join('');
 const ln=(t,j,full)=>{const l=t.L[j],i=j+(t.o||0);if(l.row){const c=l.c.map(x=>`<span>${full?chunkW(x.t):chunk(x.t)}</span>`),z=`<span class="lz">${esc(l.zh)}</span>`;return t.k==='chart'?`<span class="ln bar1" data-a="ln" data-i="${i}">${c[0]} <div><i style="--v:${(+l.c[1].t/Math.max(...t.L.filter(x=>x.row).map(x=>+x.c[1].t))).toFixed(3)}"></i><b>${l.c[1].t+t.unit}</b></div>${z}</span>`:`<span class="ln rw" data-a="ln" data-i="${i}">${c.join(' ')}${z}</span>`}return`<span class="ln" data-a="ln" data-i="${i}">${jnC(l.c,c=>full?(c.r!=='-'?`<span class="hl r-${c.r}">${chunkW(c.t)}</span>`:chunkW(c.t)):chunk(c.t))}<span class="lz">${esc(l.zh)}</span></span>`};
 const paras=(t,f,ok)=>{const g=[];t.L.forEach((l,i)=>{if(ok&&!ok(l))return;const row=!!l.row,solo=!row&&l.c.every(c=>c.r==='-'),p=g[g.length-1];if(p&&!solo&&!p.solo&&p.p===l.p&&p.row===row)p.a.push(i);else g.push({p:l.p,solo,row,a:[i]})});return g.map(p=>p.row&&t.k==='line'?lineC(t,p.a,f):p.row?`<div class="${t.k==='chart'?'cht':'rws'}">${p.a.map(i=>ln(t,i,f)).join('')}</div>`:`<p${p.solo?' class="so1"':''}>${p.a.map(i=>ln(t,i,f)).join(' ')}</p>`).join('')};
-const stars=n=>`<span class="str" role="img" aria-label="${n} 粒星">${[0,1,2,3,4].map(i=>`<svg viewBox="0 0 24 24"><path d="M12 2.500l2.900 6.200 6.800.8-5 4.600 1.300 6.700-6-3.400-6 3.400 1.300-6.700-5-4.600 6.800-.8z" fill="#d9d2c0"/><path d="M12 2.500l2.900 6.200 6.800.8-5 4.600 1.300 6.700-6-3.400-6 3.400 1.300-6.700-5-4.600 6.800-.8z" fill="#ff9f1a" style="clip-path:inset(0 ${100-Math.max(0,Math.min(1,n-i))*100}% 0 0)"/></svg>`).join('')}</span>`;
+const stars=n=>`<span class="str" role="img" aria-label="${n}${wy(' 顆星',' 粒星')}">${[0,1,2,3,4].map(i=>`<svg viewBox="0 0 24 24"><path d="M12 2.500l2.900 6.200 6.800.8-5 4.600 1.300 6.700-6-3.400-6 3.400 1.300-6.700-5-4.600 6.800-.8z" fill="#d9d2c0"/><path d="M12 2.500l2.900 6.200 6.800.8-5 4.600 1.300 6.700-6-3.400-6 3.400 1.300-6.700-5-4.600 6.800-.8z" fill="#ff9f1a" style="clip-path:inset(0 ${100-Math.max(0,Math.min(1,n-i))*100}% 0 0)"/></svg>`).join('')}</span>`;
 /* 折線圖：一條線、每點一格可以撳 */
 const lineC=(t,a,f)=>{const v=a.map(i=>+t.L[i].c[1].t),m=Math.max(...v),n=v.length,y=x=>100-x/m*100;return`<div class="dlg"><small>${esc(t.cap)}</small><div class="dlc"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100H100M0 50H100" stroke="#d9d6ca" stroke-width="1" vector-effect="non-scaling-stroke"/></svg><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="ldr" d="M${v.map((x,k)=>((k+.5)/n*100).toFixed(2)+' '+y(x).toFixed(2)).join('L')}" vector-effect="non-scaling-stroke"/></svg>${a.map((i,k)=>`<span class="ln lp" data-a="ln" data-i="${i+(t.o||0)}" style="--v:${(v[k]/m).toFixed(3)}"><span>${esc(t.L[i].c[0].t)}</span> <b>${esc(t.pre+t.L[i].c[1].t)}</b><i></i><span class="lz">${esc(t.L[i].zh)}</span></span>`).join('')}</div></div>`};
 /* 文件入面嘅插圖 */
 const FIG={
-ice:'<svg class="fgx" viewBox="0 0 280 168" role="img" aria-label="冰浮喺水面"><ellipse cx="116" cy="157" rx="66" ry="7" fill="#24465e" opacity=".18"/><path d="M62 14h108l-11 132c-.500 5-4 8-9 8H82c-5 0-8.500-3-9-8z" fill="#eef8fc" stroke="#24465e" stroke-width="2.600"/><path d="M66.500 62h99l-7 82c-.400 4-3 6-7 6H80.500c-4 0-6.600-2-7-6z" fill="#86c6ea"/><path d="M66.500 62c16-6 33 6 49.500 0s33 6 49.500 0l-.900 10c-16 5-32-5-48.600 0s-32-5-48.600 0z" fill="#c2e6f8"/><g class="fl1" stroke="#24465e" stroke-width="2.400" stroke-linejoin="round"><g transform="rotate(-13 98 60)"><rect x="79" y="40" width="38" height="38" rx="7" fill="#fafeff"/><path d="M87 49h13M87 57h6" fill="none" stroke="#9fd2ee" stroke-linecap="round"/></g><g transform="rotate(15 138 64)"><rect x="121" y="46" width="34" height="34" rx="6" fill="#f2fbff"/><path d="M128 54h11" fill="none" stroke="#9fd2ee" stroke-linecap="round"/></g></g><g fill="#fff" opacity=".85"><circle cx="92" cy="112" r="4"/><circle cx="104" cy="130" r="3"/><circle cx="136" cy="118" r="3.500"/></g><path d="M74 26l3 40" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/><g fill="none" stroke="#b3331d" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M202 42c-14-3-26 2-40 12M170 44l-8 10 13 2"/><path d="M202 116c-16 2-30 0-44-4M168 106l-10 6 9 8"/></g><text x="209" y="49">ice</text><text x="209" y="123">water</text></svg>',
-bee:'<svg class="fgx" viewBox="0 0 280 176" role="img" aria-label="蜜蜂行 8 字"><g stroke="#8a5a00" stroke-width="2.200"><circle cx="36" cy="38" r="17" fill="#ffc845"/><path d="M36 10v7M36 59v7M8 38h7M57 38h7M16 18l5 5M51 53l5 5M16 58l5-5M51 23l5-5" stroke-linecap="round"/></g><g stroke="#8a2a4a" stroke-width="2" stroke-linejoin="round"><path d="M243 66v44M243 96c10-12 16-8 18-4-4 8-12 8-18 6" fill="none" stroke="#3f7a3a" stroke-width="3" stroke-linecap="round"/>'+[0,60,120,180,240,300].map(a=>`<ellipse cx="243" cy="33" rx="8.500" ry="13" fill="#ff9bb0" transform="rotate(${a} 243 47)"/>`).join('')+'<circle cx="243" cy="47" r="8" fill="#ffd34a"/></g><g fill="none" stroke="#24465e" stroke-width="2.400" stroke-linecap="round" stroke-dasharray="1 7"><path d="M140 34C206 14 206 158 140 142"/><path d="M140 34C74 14 74 158 140 142"/></g><path d="M140 142c8-7-8-13 0-20s-8-13 0-20-8-13 0-20-8-13 0-20-4-10 0-22M131 50l9-13 9 13" fill="none" stroke="#b3331d" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/><g>'+(calm?'':'<animateMotion dur="9s" repeatCount="indefinite" rotate="auto" path="M140 142V34C206 14 206 158 140 142V34C74 14 74 158 140 142"/>')+`<g ${calm?'transform="translate(140 96) rotate(-90)"':''} stroke="#3a2408" stroke-width="1.800"><ellipse cx="-2" cy="-9" rx="6" ry="9" fill="#e6f5ff" transform="rotate(-24)"/><ellipse cx="-2" cy="9" rx="6" ry="9" fill="#e6f5ff" transform="rotate(24)"/><ellipse rx="13" ry="8" fill="#ffc21f"/><path d="M-5-7v14M1-8v16" stroke-width="3.400"/><circle cx="13" r="5" fill="#3a2408"/></g></g><text x="18" y="88">sun</text><text x="214" y="138">flower</text></svg>`,
-bags:'<svg class="fgx" viewBox="0 0 300 124" role="img" aria-label="綠色、藍色、灰色三款袋">'+[['#4fa35a','#2c6b38',52],['#3f86cf','#22558c',150],['#8d979e','#59636a',248]].map(([c,d,x])=>`<g transform="translate(${x} 50)" stroke="${d}" stroke-width="2.600" stroke-linejoin="round"><path d="M-28 30C-36 2-15-14-7-20l-9-13 11 4 5-6 5 6 11-4-9 13C15-14 36 2 28 30c-7 9-49 9-56 0z" fill="${c}"/><path d="M-8-19h16M-14-2c-6 8-8 16-7 24M9-6c5 6 8 12 8 20" fill="none" stroke-linecap="round" opacity=".7"/><path d="M-17 6c-3 6-4 10-4 14" fill="none" stroke="#fff" stroke-linecap="round" opacity=".7"/></g>`).join('')+'<g text-anchor="middle"><text x="52" y="108">food</text><text x="150" y="108">paper, plastic</text><text x="248" y="108">the rest</text></g></svg>'};
+ice:'<svg class="fgx" viewBox="0 0 280 168" role="img" aria-label="'+wy('冰浮在水面','冰浮喺水面')+'"><ellipse cx="116" cy="157" rx="66" ry="7" fill="#24465e" opacity=".18"/><path d="M62 14h108l-11 132c-.500 5-4 8-9 8H82c-5 0-8.500-3-9-8z" fill="#eef8fc" stroke="#24465e" stroke-width="2.600"/><path d="M66.500 62h99l-7 82c-.400 4-3 6-7 6H80.500c-4 0-6.600-2-7-6z" fill="#86c6ea"/><path d="M66.500 62c16-6 33 6 49.500 0s33 6 49.500 0l-.900 10c-16 5-32-5-48.600 0s-32-5-48.600 0z" fill="#c2e6f8"/><g class="fl1" stroke="#24465e" stroke-width="2.400" stroke-linejoin="round"><g transform="rotate(-13 98 60)"><rect x="79" y="40" width="38" height="38" rx="7" fill="#fafeff"/><path d="M87 49h13M87 57h6" fill="none" stroke="#9fd2ee" stroke-linecap="round"/></g><g transform="rotate(15 138 64)"><rect x="121" y="46" width="34" height="34" rx="6" fill="#f2fbff"/><path d="M128 54h11" fill="none" stroke="#9fd2ee" stroke-linecap="round"/></g></g><g fill="#fff" opacity=".85"><circle cx="92" cy="112" r="4"/><circle cx="104" cy="130" r="3"/><circle cx="136" cy="118" r="3.500"/></g><path d="M74 26l3 40" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/><g fill="none" stroke="#b3331d" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M202 42c-14-3-26 2-40 12M170 44l-8 10 13 2"/><path d="M202 116c-16 2-30 0-44-4M168 106l-10 6 9 8"/></g><text x="209" y="49">ice</text><text x="209" y="123">water</text></svg>',
+bee:'<svg class="fgx" viewBox="0 0 280 176" role="img" aria-label="'+wy('蜜蜂走 8 字','蜜蜂行 8 字')+'"><g stroke="#8a5a00" stroke-width="2.200"><circle cx="36" cy="38" r="17" fill="#ffc845"/><path d="M36 10v7M36 59v7M8 38h7M57 38h7M16 18l5 5M51 53l5 5M16 58l5-5M51 23l5-5" stroke-linecap="round"/></g><g stroke="#8a2a4a" stroke-width="2" stroke-linejoin="round"><path d="M243 66v44M243 96c10-12 16-8 18-4-4 8-12 8-18 6" fill="none" stroke="#3f7a3a" stroke-width="3" stroke-linecap="round"/>'+[0,60,120,180,240,300].map(a=>`<ellipse cx="243" cy="33" rx="8.500" ry="13" fill="#ff9bb0" transform="rotate(${a} 243 47)"/>`).join('')+'<circle cx="243" cy="47" r="8" fill="#ffd34a"/></g><g fill="none" stroke="#24465e" stroke-width="2.400" stroke-linecap="round" stroke-dasharray="1 7"><path d="M140 34C206 14 206 158 140 142"/><path d="M140 34C74 14 74 158 140 142"/></g><path d="M140 142c8-7-8-13 0-20s-8-13 0-20-8-13 0-20-8-13 0-20-4-10 0-22M131 50l9-13 9 13" fill="none" stroke="#b3331d" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/><g>'+(calm?'':'<animateMotion dur="9s" repeatCount="indefinite" rotate="auto" path="M140 142V34C206 14 206 158 140 142V34C74 14 74 158 140 142"/>')+`<g ${calm?'transform="translate(140 96) rotate(-90)"':''} stroke="#3a2408" stroke-width="1.800"><ellipse cx="-2" cy="-9" rx="6" ry="9" fill="#e6f5ff" transform="rotate(-24)"/><ellipse cx="-2" cy="9" rx="6" ry="9" fill="#e6f5ff" transform="rotate(24)"/><ellipse rx="13" ry="8" fill="#ffc21f"/><path d="M-5-7v14M1-8v16" stroke-width="3.400"/><circle cx="13" r="5" fill="#3a2408"/></g></g><text x="18" y="88">sun</text><text x="214" y="138">flower</text></svg>`,
+bags:'<svg class="fgx" viewBox="0 0 300 124" role="img" aria-label="'+wy('綠色、藍色、灰色三款袋子','綠色、藍色、灰色三款袋')+'">'+[['#4fa35a','#2c6b38',52],['#3f86cf','#22558c',150],['#8d979e','#59636a',248]].map(([c,d,x])=>`<g transform="translate(${x} 50)" stroke="${d}" stroke-width="2.600" stroke-linejoin="round"><path d="M-28 30C-36 2-15-14-7-20l-9-13 11 4 5-6 5 6 11-4-9 13C15-14 36 2 28 30c-7 9-49 9-56 0z" fill="${c}"/><path d="M-8-19h16M-14-2c-6 8-8 16-7 24M9-6c5 6 8 12 8 20" fill="none" stroke-linecap="round" opacity=".7"/><path d="M-17 6c-3 6-4 10-4 14" fill="none" stroke="#fff" stroke-linecap="round" opacity=".7"/></g>`).join('')+'<g text-anchor="middle"><text x="52" y="108">food</text><text x="150" y="108">paper, plastic</text><text x="248" y="108">the rest</text></g></svg>'};
 const PHT='<div class="ph-t"><span>9:41</span><i></i><svg viewBox="0 0 22 12" aria-hidden="true"><rect x=".7" y=".7" width="18" height="10.6" rx="3" fill="none" stroke="#22312d" stroke-width="1.3"/><rect x="2.6" y="2.6" width="12" height="6.8" rx="1.5" fill="#22312d"/><rect x="20" y="4" width="1.6" height="4" rx=".8" fill="#22312d"/></svg></div>',
 LEC='<svg class="lec" viewBox="0 0 320 92" aria-hidden="true"><path d="M160-8L40 92h240z" fill="#ffe9a8" opacity=".55"/><g stroke="#4a2412" stroke-width="2.600" stroke-linejoin="round"><path d="M112 92l9-44h78l9 44z" fill="#a8622c"/><path d="M108 44h104v9H108z" fill="#d08a45"/><path d="M141 62h38v20h-38z" fill="#e6b368"/></g><path d="M160 66l2.600 5 5.600.8-4 4 1 5.600-5.200-2.600-5.200 2.600 1-5.600-4-4 5.600-.8z" fill="#8a3a12"/><path d="M160 44V30c0-6 5-8 10-9" fill="none" stroke="#2b2b2b" stroke-width="3.200" stroke-linecap="round"/><rect x="168" y="13" width="19" height="12" rx="6" fill="#444" stroke="#2b2b2b" stroke-width="2"/><g fill="#6b4428" opacity=".85">'+[14,42,70,250,278,306].map((x,i)=>`<circle cx="${x}" cy="${78-i%2*4}" r="9"/><path d="M${x-15} 96c0-14 30-14 30 0z"/>`).join('')+'</g></svg>',
 BSV='<svg class="bsv" viewBox="0 0 320 74" aria-hidden="true"><g fill="#0f1433"><path d="M0 60V30h26v-9h20v24h20V18h28v32h22V34h24v20h30V26h22v28h24V36h26v18h22V22h26v30h30v8z" opacity=".8"/><path d="M0 60h320v14H0z"/></g><g fill="#ffd97a"><path d="M8 38h4v5H8zM32 28h4v5h-4zM74 26h4v5h-4zM84 34h4v5h-4zM196 34h4v5h-4zM268 30h4v5h-4zM278 40h4v5h-4z"/></g><path d="M20 68h22M70 68h22M250 68h22" stroke="#8a90c8" stroke-width="2.500" stroke-linecap="round"/><g>'+(calm?'':'<animateTransform attributeName="transform" type="translate" values="-22 0;22 0;-22 0" keyTimes="0;.5;1" dur="16s" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/>')+'<path d="M212 52l70 14v6h-70z" fill="#ffe9a8" opacity=".32"/><rect x="118" y="30" width="96" height="36" rx="7" fill="#d9483b" stroke="#fff3dc" stroke-width="2"/><path d="M126 37h15v13h-15zM146 37h15v13h-15zM166 37h15v13h-15zM186 37h20v13h-20z" fill="#ffe9a8"/><path d="M118 56h96" stroke="#fff3dc" stroke-width="2"/><circle cx="170" cy="45" r="4" fill="#33306b"/><path d="M164 50c1-5 11-5 12 0z" fill="#33306b"/><g fill="#1b1b2e" stroke="#fff3dc" stroke-width="2"><circle cx="139" cy="66" r="6.500"/><circle cx="193" cy="66" r="6.500"/></g></g></svg>';
@@ -1997,24 +2010,24 @@ const clearMarks=()=>{V.querySelectorAll('.ln.ev,.ln.lit2').forEach(e=>e.classLi
 const lnEl=i=>V.querySelector(`.ln[data-i="${i}"]`);
 function show(e){if(!e)return;const pg=e.closest('.dpg');if(pg)duoTab(+pg.dataset.i,1);const q=V.querySelector('.rd .q'),a=q.getBoundingClientRect(),r=e.getBoundingClientRect(),y=q.scrollTop+r.top-a.top-(a.height-Math.min(r.height,a.height))/2;q.scrollTo({top:Math.max(0,y),behavior:calm?'auto':'smooth'})}
 const exam=()=>Z&&(Z.kind==='exam'||Z.kind==='test');
-const dkBtn=()=>exam()&&Z.kind==='test'?`<button class="btn o w" style="margin-top:12px;min-height:46px" data-a="dunno">唔識</button>`:'';
+const dkBtn=()=>exam()&&Z.kind==='test'?`<button class="btn o w" style="margin-top:12px;min-height:46px" data-a="dunno">${wy('不會','唔識')}</button>`:'';
 function qAsk(id,i){const t=TX[id],q=t.q[i],v=t.vo&&t.st<42&&Z.kind==='exam';X.s=t;X.ev=q[4];setOpt(q[1],q.slice(1,4));if(v){cFrame(id,docHTML(t),lsQ(q[0])+optBtns(X.opts),()=>1);if(!i)lsGo(t.L.map((_,k)=>k));else X.play=t.L.map((_,k)=>k);return}rFrame(id,docHTML(t),`<div class="qt">${esc(q[0])}</div>${optBtns(X.opts)}${dkBtn()}`);if(!i){const q=V.querySelector('.rd .q');q.scrollTop=0}}
 function qWord(id,i){const t=TX[id],w=t.w[i];X.s=t;X.w=w;X.say=w.en;setOpt(w.o[0],w.o);unCov();
-  rFrame(id,docHTML(t),`<div class="wh"><b>${esc(w.en)}</b><button class="ic" style="width:46px;height:46px" data-a="say" aria-label="讀出嚟">${I.spk}</button>${exam()?'':`<button class="tb" data-a="hint">${LENS}線索</button>`}</div>${optBtns(X.opts)}${dkBtn()}`);
+  rFrame(id,docHTML(t),`<div class="wh"><b>${esc(w.en)}</b><button class="ic" style="width:46px;height:46px" data-a="say" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button>${exam()?'':`<button class="tb" data-a="hint">${LENS}線索</button>`}</div>${optBtns(X.opts)}${dkBtn()}`);
   const m=V.querySelector(`.wd[data-w="${w.en}"]`);if(m){m.classList.remove('kn');m.classList.add('on');show(m.closest('.ln').getBoundingClientRect().height>220?m:m.closest('.ln'))}if(!exam())sayIn(w.en)}
 function qSplit(id){const t=TX[id],l=t.L[t.sp];X.s=t;X.cur='S';X.say=l.en;
-  rFrame(id,docHTML(t),`<div class="qt" id="sq">呢句講緊邊個？</div><div class="row sm" id="srow" style="margin-top:16px">${l.c.map((c,i)=>blk({en:plain(c.t),r:c.r==='-'?'D':c.r},{tag:'button',neu:1,i,at:`data-a="split" data-i="${i}"`})).join('')}</div>`);
+  rFrame(id,docHTML(t),`<div class="qt" id="sq">${wy('這句在說誰？','呢句講緊邊個？')}</div><div class="row sm" id="srow" style="margin-top:16px">${l.c.map((c,i)=>blk({en:plain(c.t),r:c.r==='-'?'D':c.r},{tag:'button',neu:1,i,at:`data-a="split" data-i="${i}"`})).join('')}</div>`);
   lnEl(t.sp).classList.add('lit2');show(lnEl(t.sp))}
 function split(i,e){
   if(X.done)return;const l=X.s.L[X.s.sp],c=l.c[i];
   if(c.r!==X.cur){X.miss++;sNo();if(!calm)e.animate([{transform:'none'},{transform:'translateX(-7px)'},{transform:'translateX(7px)'},{transform:'none'}],{duration:220});return}
   e.classList.remove('neu');e.classList.add('r-'+c.r);sClick();dust(e);
-  if(X.cur==='S'){X.cur='V';$('#sq').textContent='佢做乜？係點？';return}
+  if(X.cur==='S'){X.cur='V';$('#sq').textContent=wy('做什麼？怎樣？','佢做乜？係點？');return}
   X.done=true;[...$('#srow').children].forEach((b,k)=>setTimeout(()=>{const r=l.c[k].r;if(r!=='-'){b.classList.remove('neu');b.classList.add('r-'+r)}},120+k*70));
   gradeD(!X.miss,`<p class="note">${esc(l.zh)}</p>`,300+l.c.length*70,1);
 }
 function qFull(id){const t=TX[id],rs=Object.keys(D.roles).filter(r=>t.L.some(l=>l.c.some(c=>c.r===r)));X.s=t;
-  rFrame(id+'f',`<div class="lg">${rs.map(r=>`<span class="r-${r}">${esc(D.roles[r].n)}</span>`).join('')}</div>`+docHTML(t,1),`<div class="btns" style="margin:0"><button class="btn o" data-a="playall">${PLAY}聽成篇</button><button class="btn" data-a="next">睇完</button></div>`);tip()}
+  rFrame(id+'f',`<div class="lg">${rs.map(r=>`<span class="r-${r}">${esc(D.roles[r].n)}</span>`).join('')}</div>`+docHTML(t,1),`<div class="btns" style="margin:0"><button class="btn o" data-a="playall">${PLAY}${wy('聽整篇','聽成篇')}</button><button class="btn" data-a="next">${wy('看完','睇完')}</button></div>`);tip()}
 const PLAY='<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 4.500v15l12-7.500z"/></svg>';
 function playL(a,cb,r){const t=X.s,w=hush(),n=sayNo;let i=0;const go1=()=>{if(n!==sayNo)return;V.querySelectorAll('.ln.lit2').forEach(e=>e.classList.remove('lit2'));if(i>=a.length)return cb&&cb();const k=a[i++],l=t.L[k],e=lnEl(k);if(e){e.classList.add('lit2');show(e)}say(l.en,r||0,()=>setTimeout(go1,l.vo!=null&&t.L[a[i]]&&t.L[a[i]].who!==l.who?340:260),0,vk(l.en,l.vo))};w?setTimeout(go1,90):go1()}
 const playAll=()=>playL(X.s.L.map((_,i)=>i));
@@ -2023,7 +2036,7 @@ function sayLn(i){const e=lnEl(i);V.querySelectorAll('.ln.lit2').forEach(x=>x.cl
 function gradeD(ok,html,wait,keep){
   const x=X;score(ok,X.w&&X.w.id||null);
   setTimeout(()=>{if(X!==x)return;SH=Date.now();ok?sOk():sNo();const d=V.querySelector('.dock');d.className='dock '+(ok?'ok':'no');
-    const h=`<h2>${ok?TICK+'啱！':'差少少'}</h2>${html}<div class="btns">${X.say?spkB:''}<button class="btn" data-a="next">繼續</button></div>`;
+    const h=`<h2>${ok?TICK+wy('對！','啱！'):wy('差一點','差少少')}</h2>${html}<div class="btns">${X.say?spkB:''}<button class="btn" data-a="next">繼續</button></div>`;
     if(keep){const r=$('#srow');d.innerHTML='';d.appendChild(r);d.insertAdjacentHTML('beforeend',h);d.querySelector('h2').style.marginTop='16px'}else d.innerHTML=h;
     d.scrollTop=0;if(!calm)d.animate([{transform:'translateY(30px)'},{transform:'none'}],{duration:220,easing:'cubic-bezier(.2,.9,.3,1)'});
     if(x.ev!=null){const a=[].concat(x.ev).map(lnEl);a.forEach(e=>{unCov(e);e.classList.add('ev')});a.length>1?duoDots():show(a[0])}
@@ -2037,8 +2050,8 @@ function optD(i,e){
   if(X.t==='guess'){tkLog(s.n,ok);V.querySelector('.sp1').classList.add('sz');rings(V.querySelector('.doc'),s.cl,V.querySelector('.wd.on'),CUT.has(s.n)&&s.note);gradeD(ok,`<p class="note"><b class="en">${esc(s.w)}</b>：${esc(right)}</p><p class="note">${rich(s.note)}</p>`,260);if(!ok)requeue()}
   else if(X.t==='msig'){const d=V.querySelector('.mpd'),l=s.L.find(l=>l.en.toLowerCase().includes(right.toLowerCase()));X.say=right;d.classList.add('szz');rings(d,s.cl);gradeD(ok,`<p class="note"><b class="en">${esc(right)}</b></p><p class="note">${esc(l.zh)}</p>`,260)}
   else if(X.t==='rword'){const w=X.w;tkLog(w.n,ok);rings(V.querySelector('.doc'),w.cl,V.querySelector('.wd.on'),CUT.has(w.n)&&w.note);gradeD(ok,`<span class="tg">${esc(RT.tricks[w.n-1].n)}</span><p class="note"><b class="en">${esc(w.en)}</b>：${esc(w.o[0])}</p><p class="note">${rich(w.note)}</p>`,260)}
-  else if(X.nt!=null){if(X.play){hush();V.querySelectorAll('.ln.lit2').forEach(x=>x.classList.remove('lit2'))}if(X.aft)X.aft();gradeD(ok,`<p class="note">${ok?'':'啱嘅係：'}${esc(right)}</p>${X.nt}`,260)}
-  else gradeD(ok,`<p class="note">${ok?'':'啱嘅係：'}${esc(right)}</p><p class="note">${esc(s.L[X.ev].zh)}</p>`,200);
+  else if(X.nt!=null){if(X.play){hush();V.querySelectorAll('.ln.lit2').forEach(x=>x.classList.remove('lit2'))}if(X.aft)X.aft();gradeD(ok,`<p class="note">${ok?'':wy('正確是：','啱嘅係：')}${esc(right)}</p>${X.nt}`,260)}
+  else gradeD(ok,`<p class="note">${ok?'':wy('正確是：','啱嘅係：')}${esc(right)}</p><p class="note">${esc(s.L[X.ev].zh)}</p>`,200);
 }
 const tkLog=(n,ok)=>{const r=DB.tk[n]||(DB.tk[n]={n:0,ok:0});r.n++;if(ok)r.ok++};
 function requeue(){const k=X.t+X.id;Z.ag=Z.ag||{};if(!Z.ag[k]){Z.ag[k]=1;Z.q.push([X.t,X.id])}}
@@ -2058,7 +2071,7 @@ function qFIntro(t){
 function qLong(t,k){
   const q=t.q[k],m=q[0];X.s=t;X.kd=m;
   const tag=x=>`<span class="tg">${x}</span>`,Q=x=>`<div class="qt">${esc(x)}</div>`;
-  const D={sec:()=>tag('撳啱嗰段')+Q(q[1]),line:()=>`<div class="wh" style="margin:0">${tag('撳啱嗰句')}<button class="tb" data-a="fhint" style="margin-left:auto">${LENS}線索</button></div>`+Q(q[1]),head:()=>{setOpt(q[2][0],q[2]);return Q('呢段嘅標題應該係？')+optBtns(X.opts,1)},sum:()=>{setOpt(q[2],q.slice(2,5));return Q(q[1])+optBtns(X.opts)}}[m]();
+  const D={sec:()=>tag(wy('按正確的一段','撳啱嗰段'))+Q(q[1]),line:()=>`<div class="wh" style="margin:0">${tag(wy('按正確的一句','撳啱嗰句'))}<button class="tb" data-a="fhint" style="margin-left:auto">${LENS}線索</button></div>`+Q(q[1]),head:()=>{setOpt(q[2][0],q[2]);return Q(wy('這段的標題應該是？','呢段嘅標題應該係？'))+optBtns(X.opts,1)},sum:()=>{setOpt(q[2],q.slice(2,5));return Q(q[1])+optBtns(X.opts)}}[m]();
   rFrame(t.id,'',D);const b=V.querySelector('.rd .q'),md=m==='sec'?'sk':'',old=b.querySelector('.mag'),was=old&&old.dataset.m;b.innerHTML=magHTML(t,md,m==='head'?q[1]:-1);b.firstChild.dataset.m=md||'f';
   if(was!==(md||'f')){b.scrollTop=0;if(!calm&&old)b.firstChild.animate([{opacity:.2,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:240,easing:'cubic-bezier(.2,.8,.3,1)'})}else if(m!=='head')b.scrollTop=0;
   if(m==='sec')X.sec=1;
@@ -2074,7 +2087,7 @@ function magSec(j,e){
 }
 function magHint(){const q=X.s.q[X.k];if(X.done||q[0]!=='line')return;const e=mgS(q[2]);V.querySelectorAll('.mgs.hot').forEach(x=>x.classList.remove('hot'));e.classList.add('hot');show(e);const h=V.querySelector('[data-a=fhint]');if(h)h.style.visibility='hidden'}
 function qFFull(t){X.s=t;rFrame(t.id+'f',docHTML(t,1),FTB);tip()}
-const FTB=`<div class="btns" style="margin:0"><button class="btn o" data-a="playall"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 4.500v15l12-7.500z"/></svg>聽成篇</button><button class="btn" data-a="next">睇完</button></div>`;
+const FTB=`<div class="btns" style="margin:0"><button class="btn o" data-a="playall"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 4.500v15l12-7.500z"/></svg>${wy('聽整篇','聽成篇')}</button><button class="btn" data-a="next">${wy('看完','睇完')}</button></div>`;
 
 /* ───────── 兩份對住睇 ───────── */
 function duo(k){const id=k.split('-')[0];begin({kind:'duo',key:k,q:[...DU[id].q.map((_,i)=>['dq',id,i]),['dgap',id],['dfull',id]],ok:0,n:0,miss:{}})}
@@ -2114,21 +2127,21 @@ function qPIntro(t){
   bone.forEach(i=>at(()=>plOn(E[i],s.c[i]),480));d+=250;rest.forEach(i=>at(()=>plFold(E[i],true),260));at(()=>{const p=V.querySelector('.pld');p.classList.add('in2');if(!calm)p.animate([{opacity:0,transform:'translateY(-10px)'},{opacity:1,transform:'none'}],{duration:260})},0);
 }
 const plAsk=(tag,q)=>{const d=V.querySelector('.dock');d.innerHTML=`<div class="wh" style="margin:0"><span class="tg" style="margin:0">${tag}</span><button class="tb" data-a="plh" style="margin-left:auto">${LENS}線索</button></div><div class="qt" style="margin-top:9px">${esc(q)}</div>`;if(!calm)d.animate([{transform:'translateY(24px)',opacity:.4},{transform:'none',opacity:1}],{duration:200,easing:'cubic-bezier(.2,.9,.3,1)'})};
-function qPeel(t,k){const s=t.S[k];X.s={id:t.id,w:[],L:[s]};X.pe=s;X.ph='S';X.say=s.en;rFrame(t.id+'-'+k,plHTML(s),'');plAsk('撳啱嗰截','成句講緊邊個？')}
+function qPeel(t,k){const s=t.S[k];X.s={id:t.id,w:[],L:[s]};X.pe=s;X.ph='S';X.say=s.en;rFrame(t.id+'-'+k,plHTML(s),'');plAsk(wy('按正確的一截','撳啱嗰截'),wy('整句在說誰？','成句講緊邊個？'))}
 const plWant=i=>{const s=X.pe,c=s.c[i];return X.ph==='S'?c.b&&c.r==='S':X.ph==='V'?c.b&&c.r==='V':X.ph==='Q'&&i===s.a};
 const plHint=()=>{if(!X||!X.pe||X.done)return;const i=X.pe.c.findIndex((_,i)=>plWant(i)&&!plE(i).classList.contains('on')),e=plE(i);if(!e)return;e.classList.remove('hot');void e.offsetWidth;e.classList.add('hot');show(e)};
 function plTap(i,e){
   const s=X&&X.pe;if(!s||X.done||!'SVQ'.includes(X.ph)||!X.ph||e.classList.contains('on'))return;const x=X;
   if(!plWant(i))return shake(e,()=>X.miss%2===0&&plHint());
-  if(X.ph==='S'){plOn(e,s.c[i]);X.ph='V';return plAsk('撳啱嗰截',s.c.some(c=>c.b&&c.r==='C')?'佢係點？做咗乜？':'佢做乜？')}
+  if(X.ph==='S'){plOn(e,s.c[i]);X.ph='V';return plAsk(wy('按正確的一截','撳啱嗰截'),s.c.some(c=>c.b&&c.r==='C')?wy('怎樣？做了什麼？','佢係點？做咗乜？'):wy('做什麼？','佢做乜？'))}
   if(X.ph==='V'){
     plOn(e,s.c[i]);X.ph='';let d=calm?0:260;const at=(f,g)=>{calm?f():setTimeout(()=>{if(X===x&&e.isConnected)f()},d);d+=g};
     s.c.forEach((c,j)=>{if(c.b&&!plE(j).classList.contains('on'))at(()=>plOn(plE(j),c),200)});d+=120;s.c.forEach((c,j)=>{if(!c.b)at(()=>plFold(plE(j),true),170)});
-    at(()=>{speak(s.c.filter(c=>c.b).map(c=>c.en).join(' '))},500);return at(()=>{X.ph='Q';plAsk('打開啱嗰截',s.q)},0);
+    at(()=>{speak(s.c.filter(c=>c.b).map(c=>c.en).join(' '))},500);return at(()=>{X.ph='Q';plAsk(wy('打開正確的一截','打開啱嗰截'),s.q)},0);
   }
   X.ph='';Z.n++;if(!X.miss)Z.ok++;log(!X.miss);e.classList.remove('hot');e.classList.add('got');plFold(e,false);dust(e,5);speak(s.c[i].en,.85);show(e);
   setTimeout(()=>{if(X!==x)return;X.nt=`<p class="note">${esc(s.zh)}</p>`;X.aft=()=>{V.querySelectorAll('.plc.fo').forEach(b=>plFold(b,false));V.querySelector('.plx').classList.add('zz')};setOpt(s.o[0],s.o);
-    const d=V.querySelector('.dock');d.innerHTML=`<div class="qt">成句想講乜？</div>${optBtns(X.opts)}`;if(!calm)d.animate([{transform:'translateY(24px)',opacity:.4},{transform:'none',opacity:1}],{duration:200,easing:'cubic-bezier(.2,.9,.3,1)'})},calm?0:900);
+    const d=V.querySelector('.dock');d.innerHTML=`<div class="qt">${wy('整句想說什麼？','成句想講乜？')}</div>${optBtns(X.opts)}`;if(!calm)d.animate([{transform:'translateY(24px)',opacity:.4},{transform:'none',opacity:1}],{duration:200,easing:'cubic-bezier(.2,.9,.3,1)'})},calm?0:900);
 }
 
 /* ───────── 限時讀：同自己鬥 ───────── */
@@ -2157,17 +2170,17 @@ const runPause=h=>{const x=BK&&BK.t0?BK:X&&X.t0?X:null;if(!x)return;if(h){x.ms+=
 const runMs=x=>x.ms+Date.now()-x.t0;
 function runStop(){
   if(!X||!X.t0)return;const w=wpm(X.s.wc,runMs(X));X.t0=0;tone([[1400,0,.03,'square',.05],[900,.06,.03,'square',.05]]);
-  if(w>WMAX){frame('',`<div class="rns">${watch(300)}<h1 class="k">太快喇，<br>睇真啲先計</h1></div>`,`<button class="btn" style="width:100%" data-a="vagain">再讀一次</button>`);return sweep(300)}
+  if(w>WMAX){frame('',`<div class="rns">${watch(300)}<h1 class="k">${wy('太快了，','太快喇，')}<br>${wy('看清楚才計算','睇真啲先計')}</h1></div>`,`<button class="btn" style="width:100%" data-a="vagain">再讀一次</button>`);return sweep(300)}
   Z.w=w;save();frame('',`<div class="rns">${watch(w)}<div class="num ck">${w}</div><h1 class="k" style="margin-top:4px">字一分鐘</h1></div>`,`<button class="btn" style="width:100%" data-a="next">答 4 條問題</button>`);sweep(w);
 }
 function qVQ(t,k){const q=t.q[k];X.s=t;X.nt='';setOpt(q[1],q.slice(1));rFrame(t.id+'q',`<div class="doc rnp shut"><header>${pic(t.pic)}<h4>${esc(t.head)}</h4></header></div>`,`<div class="qt">${esc(q[0])}</div>${optBtns(X.opts)}`)}
 function qVFull(t){X.s=t;rFrame(t.id+'f',runHTML(t,1),FTB);tip()}
 /* 講返同上次比點 */
-const vsLast=(w,p)=>!p?'第一個紀錄':w>p?`比上次快咗 ${w-p} 字`:w<p?`比上次慢 ${p-w} 字`:'同上次一樣快';
+const vsLast=(w,p)=>!p?'第一個紀錄':w>p?`${wy('比上次快了 ','比上次快咗 ')}${w-p} 字`:w<p?`比上次慢 ${p-w} 字`:wy('和上次一樣快','同上次一樣快');
 /* 成績頁：讀速折線，最多最近 12 次 */
 function speedC(){
   const a=DB.rd.slice(-12);if(!a.length)return'';const v=a.map(x=>x.w),hi=Math.max(...v),lo=Math.min(...v),n=a.length,y=w=>hi===lo?50:96-(w-lo)/Math.max(20,hi-lo)*84,b=v.indexOf(Math.max(...v));
-  return`<h2 class="k sec">每分鐘讀幾多字</h2><div class="rdc">${n>1?`<svg viewBox="0 0 100 118" preserveAspectRatio="none" aria-hidden="true"><path d="M${v.map((w,i)=>((i+.5)/n*100).toFixed(2)+' '+y(w).toFixed(1)).join('L')}" vector-effect="non-scaling-stroke"/></svg>`:''}${a.map((x,i)=>`<button data-a="rdp" data-i="${DB.rd.length-n+i}" class="${i===0||i===n-1||i===b?'rdl':''}" style="--y:${y(x.w).toFixed(1)}" aria-pressed="false" aria-label="${x.d.slice(5)}，${x.w} 字"><b>${x.w}</b><i></i></button>`).join('')}</div><p class="rdt">${rdT(a[n-1])}</p>`;
+  return`<h2 class="k sec">${wy('每分鐘讀多少字','每分鐘讀幾多字')}</h2><div class="rdc">${n>1?`<svg viewBox="0 0 100 118" preserveAspectRatio="none" aria-hidden="true"><path d="M${v.map((w,i)=>((i+.5)/n*100).toFixed(2)+' '+y(w).toFixed(1)).join('L')}" vector-effect="non-scaling-stroke"/></svg>`:''}${a.map((x,i)=>`<button data-a="rdp" data-i="${DB.rd.length-n+i}" class="${i===0||i===n-1||i===b?'rdl':''}" style="--y:${y(x.w).toFixed(1)}" aria-pressed="false" aria-label="${x.d.slice(5)}，${x.w} 字"><b>${x.w}</b><i></i></button>`).join('')}</div><p class="rdt">${rdT(a[n-1])}</p>`;
 }
 const rdT=x=>{const t=RU[x.k]||BB[x.k],d=x.d.split('-');return`${+d[1]} 月 ${+d[2]} 日・${esc(t?t.zh||t.t:'')}`};
 function rdPick(i,e){V.querySelectorAll('.rdc button').forEach(b=>b.setAttribute('aria-pressed',b===e));V.querySelector('.rdt').innerHTML=rdT(DB.rd[i]);sClick()}
@@ -2178,7 +2191,7 @@ const covE=(e,i)=>{const l=X.s.L[i];e.style.setProperty('--k',18+l.en.length*1.3
 function cFrame(id,html,dock,cv){const o=V.querySelector('.rd'),keep=o&&o.dataset.id===id;rFrame(id,html,dock);if(!keep)V.querySelectorAll('.rd .ln').forEach(e=>{if(cv(+e.dataset.i))covE(e,+e.dataset.i)})}
 function unCov(e){(e?[e]:[...V.querySelectorAll('.rd .ln.cv')]).forEach((x,i)=>{if(!x.classList.contains('cv'))return;x.classList.remove('cv');if(!calm)x.animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:240,delay:Math.min(i,8)*40,fill:'backwards'})})}
 /* 題目旁邊兩粒：再聽、慢啲聽 */
-const lsQ=(q,h='')=>`<div class="lsq"><div class="qt">${esc(q)}</div><button class="ic" data-a="lsp" aria-label="再聽">${I.spk}</button><button class="ic" data-a="lsp" data-r="1" aria-label="慢啲聽">${I.slow}</button></div>${h}`;
+const lsQ=(q,h='')=>`<div class="lsq"><div class="qt">${esc(q)}</div><button class="ic" data-a="lsp" aria-label="再聽">${I.spk}</button><button class="ic" data-a="lsp" data-r="1" aria-label="${wy('慢一點聽','慢啲聽')}">${I.slow}</button></div>${h}`;
 const lsGo=a=>{X.play=a;const x=X,n=sayNo;setTimeout(()=>{if(X===x&&n===sayNo)playL(a)},420)};
 const upTo=(a,b)=>Array.from({length:b-a},(_,i)=>a+i);
 /* 黐埋聽：先示範兩粒點黐，再聽一句揀寫法、聽一句砌返出嚟 */
@@ -2193,20 +2206,20 @@ function glu(on){const e=V.querySelector('.glu');if(!e||e.classList.contains('uk
 const eBtn=t=>t.uk?'':`<div class="ebt">${t.lb.map((n,i)=>`<button class="btn o" data-a="esy" data-i="${i}">${I[i?'spk':'slow']}${n}</button>`).join('')}</div>`;
 function esy(f){if(!X||!X.es)return;const b=V.querySelectorAll('[data-a=esy]');b.forEach((x,i)=>x.classList.toggle('on',i===f));if(!X.s.uk)glu(f);sayE(X.es,f,()=>b.forEach(x=>x.classList.remove('on')))}
 function qEIntro(t){
-  X.es=t.S[0];const x=X;frame('',`<div style="margin-block:auto;width:100%"><div class="ti dr">${glyph('ear')}<div><span>黐埋聽</span><h1>${esc(t.tip[0])}</h1></div>${moB}</div>${gist(GI.e[t.id.slice(1)-37],t.tip[1])}${gl2(X.es,t.uk)}<p class="gls en">${esc(X.es.en)}</p>${eBtn(t)}</div>`,nvF('明白'));
+  X.es=t.S[0];const x=X;frame('',`<div style="margin-block:auto;width:100%"><div class="ti dr">${glyph('ear')}<div><span>${wy('聽連讀','黐埋聽')}</span><h1>${esc(t.tip[0])}</h1></div>${moB}</div>${gist(GI.e[t.id.slice(1)-37],t.tip[1])}${gl2(X.es,t.uk)}<p class="gls en">${esc(X.es.en)}</p>${eBtn(t)}</div>`,nvF('明白'));
   const n=sayNo;setTimeout(()=>{if(X!==x||n!==sayNo)return;const b=V.querySelectorAll('[data-a=esy]');b[0].classList.add('on');sayE(x.es,0,()=>{b[0].classList.remove('on');setTimeout(()=>{if(X===x)esy(1)},420)})},500);
 }
-function qEPick(t,k){const s=X.es=t.S[k];setOpt(s.en,[s.en,...s.bad]);frame('聽到邊句？',`<button class="ic hear" data-a="esr" aria-label="再聽">${I.spk}</button><div style="margin-top:auto;padding-bottom:14px">${optBtns(X.opts,1)}</div>`);const x=X;setTimeout(()=>{if(X===x&&!x.done)sayE(s,1)},300)}
+function qEPick(t,k){const s=X.es=t.S[k];setOpt(s.en,[s.en,...s.bad]);frame(wy('聽到哪句？','聽到邊句？'),`<button class="ic hear" data-a="esr" aria-label="再聽">${I.spk}</button><div style="margin-top:auto;padding-bottom:14px">${optBtns(X.opts,1)}</div>`);const x=X;setTimeout(()=>{if(X===x&&!x.done)sayE(s,1)},300)}
 function qEBuild(t,k){
   const s=X.es=t.S[k],ps=s.pt.map((p,i)=>(i?p:low(p)).replace(/[.,?!]$/,'')),o0=ps.map((en,i)=>({c:{en,r:'D',zh:''},i,en}));let o=shuf(o0);for(let i=0;i<8&&o.map(x=>x.en).join(' ')===ps.join(' ');i++)o=shuf(o0);
   X.tiles=o;X.neu=true;X.s={...t,ch:o0.map(x=>x.c),ok:[ps.join(' ').toLowerCase()],key:a=>a.join(' ').toLowerCase()};
-  frame('聽住砌',`<button class="ic hear sm1h" data-a="esr" aria-label="再聽">${I.spk}</button><p class="zh" style="text-align:center">${esc(s.zh)}</p><div class="row line" id="line"></div><div class="tray" id="tray">${o.map((x,i)=>`<div class="cell" data-c="${i}">${blk(x.c,{tag:'button',neu:1,t:x.en,at:`data-a="tile" data-i="${i}"`})}</div>`).join('')}</div>`,`<button class="btn" style="width:100%" id="chk" data-a="check" disabled>睇吓啱唔啱</button>`);
+  frame(wy('邊聽邊拼','聽住砌'),`<button class="ic hear sm1h" data-a="esr" aria-label="再聽">${I.spk}</button><p class="zh" style="text-align:center">${esc(s.zh)}</p><div class="row line" id="line"></div><div class="tray" id="tray">${o.map((x,i)=>`<div class="cell" data-c="${i}">${blk(x.c,{tag:'button',neu:1,t:x.en,at:`data-a="tile" data-i="${i}"`})}</div>`).join('')}</div>`,`<button class="btn" style="width:100%" id="chk" data-a="check" disabled>${wy('看看對不對','睇吓啱唔啱')}</button>`);
   V.querySelectorAll('.cell').forEach(c=>{const r=c.getBoundingClientRect();c.style.width=r.width+'px';c.style.height=r.height+'px'});const x=X;setTimeout(()=>{if(X===x&&!x.done)sayE(s,1)},300);
 }
 function gradeE(ok){
   const s=X.es,x=X,t=EA[X.id];hush();if(!ok){Z.ag=Z.ag||{};const k=X.t+X.id+X.k;if(!Z.ag[k]){Z.ag[k]=1;Z.q.push([X.t,X.id,X.k])}}score(ok,null);
   setTimeout(()=>{if(X!==x)return;ok?sOk():sNo();const el=document.createElement('div');el.className='sheet '+(ok?'ok':'no');
-    el.innerHTML=`<h2>${ok?TICK+'啱！':'差少少，啱嘅係：'}</h2><p class="gls en">${esc(s.en)}</p><p class="note" style="margin:2px 0 14px">${esc(s.zh)}</p>${gl2(s,t.uk)}${eBtn(t)}<div class="btns"><button class="btn" style="width:100%" data-a="next">繼續</button></div>`;
+    el.innerHTML=`<h2>${ok?TICK+wy('對！','啱！'):wy('差一點，正確是：','差少少，啱嘅係：')}</h2><p class="gls en">${esc(s.en)}</p><p class="note" style="margin:2px 0 14px">${esc(s.zh)}</p>${gl2(s,t.uk)}${eBtn(t)}<div class="btns"><button class="btn" style="width:100%" data-a="next">繼續</button></div>`;
     X.s=t;SH=Date.now();V.querySelector('.run').appendChild(el);if(!calm)el.animate([{transform:'translateY(100%)'},{transform:'none'}],{duration:240,easing:'cubic-bezier(.2,.9,.3,1)'});
     const n=sayNo;setTimeout(()=>{if(X===x&&n===sayNo)esy(1)},ok?420:560)},180);
 }
@@ -2216,7 +2229,7 @@ const hPart=(t,p)=>t.L.map((l,i)=>l.p===p?i:-1).filter(i=>i>=0);
 function qHGist(t){const q=t.q[0];X.nt='';setOpt(q[1],q.slice(1,4));cFrame(t.id,docHTML(t),lsQ(q[0])+optBtns(X.opts),()=>1);lsGo(upTo(0,t.n))}
 function qHq(t,k){const q=t.q[k],a=hPart(t,k-1);X.ev=q[4];X.nt=`<p class="note">${esc(t.L[q[4]].zh)}</p>`;setOpt(q[1],q.slice(1,4));cFrame(t.id,docHTML(t),lsQ(q[0])+optBtns(X.opts),i=>i>=a[0]);X.aft=()=>a.forEach(i=>unCov(lnEl(i)));show(lnEl(a[0]));lsGo(a)}
 function qHNx(t){
-  const o=t.nx[1].map(enzh),pr=t.L[t.n];X.nt=`<p class="note">${esc(o[0][1])}</p>`;setOpt(o[0][0],o.map(x=>x[0]));cFrame(t.id,docHTML(t),lsQ('佢等緊你講乜？')+optBtns(X.opts,1),i=>i>=t.n);
+  const o=t.nx[1].map(enzh),pr=t.L[t.n];X.nt=`<p class="note">${esc(o[0][1])}</p>`;setOpt(o[0][0],o.map(x=>x[0]));cFrame(t.id,docHTML(t),lsQ(wy('對方在等你說什麼？','佢等緊你講乜？'))+optBtns(X.opts,1),i=>i>=t.n);
   const nx=V.querySelectorAll('.nx1');nx[0].classList.add('on');X.aft=()=>{unCov(lnEl(t.n));nx[1].classList.add('on');unCov(lnEl(t.n+1));const x=X;setTimeout(()=>{if(X===x){show(lnEl(t.n+1));playL([t.n+1])}},700)};show(lnEl(t.n));lsGo([t.n]);
 }
 function qHFull(t){rFrame(t.id+'f',docHTML(t,1),FTB);tip()}
@@ -2238,9 +2251,9 @@ const kFix=s=>`<span class="kf"><em>${esc(s.o[1])}</em><s><i>${esc(s.o[0])}</i><
 const kWord=(t,hit)=>t.split(/(\s+)/).map(x=>/\S/.test(x)?`<span class="kw" role="button" tabindex="0" data-a="kw" ${hit?'data-h="1"':''}>${esc(x)}</span>`:x).join('');
 const kLine=(s,i,n)=>{const tl=/^\S*/.exec(s.z)[0];return`<div class="kl ${i<n?'dn':i===n?'nw':''}" data-i="${i}"><b>${i+1}</b><p>${i<n?esc(s.a)+kFix(s)+esc(s.z):i>n?esc(s.a+s.o[0]+s.z):kWord(s.a)+`<span class="kb">${kWord(s.o[0],1)}<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M52 3C20 1 2 9 3 21s24 17 50 16 45-8 44-19S74 2 44 5" pathLength="1"/></svg></span>`+esc(tl)+kWord(s.z.slice(tl.length))}</p></div>`};
 const kPage=(t,n)=>`<div class="doc kpg"><header>To: ${esc(t.to)}</header>${t.S.map((s,i)=>kLine(s,i,n)).join('')}</div>`;
-function qKIntro(t){const c=D.stages[ST[t.n-1].st[0]-1].cmp[0];frame('',`<div style="margin-block:auto;width:100%"><div class="ti dr">${glyph('fixpen')}<div><span>執錯</span><h1>${esc(t.tip[0])}</h1></div>${moB}</div>${gist(GI.k[t.n-43],t.tip[1])}<div class="doc kpg kdm"><div class="kl dn"><p><span class="kf"><em>${esc(c[1])}</em><s><i>${esc(c[0])}</i></s></span></p></div></div></div>`,nvF('明白'));const x=X;setTimeout(()=>{if(X===x)speak(c[1])},1300)}
+function qKIntro(t){const c=D.stages[ST[t.n-1].st[0]-1].cmp[0];frame('',`<div style="margin-block:auto;width:100%"><div class="ti dr">${glyph('fixpen')}<div><span>${wy('改錯','執錯')}</span><h1>${esc(t.tip[0])}</h1></div>${moB}</div>${gist(GI.k[t.n-43],t.tip[1])}<div class="doc kpg kdm"><div class="kl dn"><p><span class="kf"><em>${esc(c[1])}</em><s><i>${esc(c[0])}</i></s></span></p></div></div></div>`,nvF('明白'));const x=X;setTimeout(()=>{if(X===x)speak(c[1])},1300)}
 const kAsk=(tag,q)=>`<div class="wh" style="margin:0"><span class="tg" style="margin:0">${tag}</span><button class="tb" data-a="khint" style="margin-left:auto">${LENS}線索</button></div><div class="qt" style="margin-top:9px">${esc(q)}</div>`;
-function qKq(t,k){const s=X.ks=t.S[k];X.ph='F';rFrame(t.id,kPage(t,k),kAsk('撳唔啱嗰截',s.zh));const o=V.querySelector(`.kl[data-i="${k}"]`);if(!o.classList.contains('nw'))o.outerHTML=kLine(s,k,k);show(V.querySelector('.kl.nw'))}
+function qKq(t,k){const s=X.ks=t.S[k];X.ph='F';rFrame(t.id,kPage(t,k),kAsk(wy('按寫錯的一截','撳唔啱嗰截'),s.zh));const o=V.querySelector(`.kl[data-i="${k}"]`);if(!o.classList.contains('nw'))o.outerHTML=kLine(s,k,k);show(V.querySelector('.kl.nw'))}
 function kw(e,b){
   const x=X;if(!x||x.t!=='kq'||x.ph!=='F'||!b.closest('.kl.nw'))return;
   if(e.h)return kFound();x.miss++;sNo();if(!calm)b.animate([{transform:'none'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'none'}],{duration:220});b.classList.add('ok');if(x.miss>1)setTimeout(()=>{if(X===x&&x.ph==='F')kFound()},320);
@@ -2249,7 +2262,7 @@ function kFound(){
   const x=X,s=x.ks;x.ph='P';Z.n++;if(!x.miss)Z.ok++;log(!x.miss);V.querySelector('.kl.nw .kb').classList.add('on');tone([[1700,0,.05,'sawtooth',.014],[1300,.07,.06,'sawtooth',.014],[1900,.15,.05,'sawtooth',.012]]);
   X.say=s.en;X.nt=`<p class="note">${rich(s.note)}</p>`;setOpt(s.o[1],s.o.slice(1));SH=Date.now();
   X.aft=()=>{const e=V.querySelector('.kl.nw');e.outerHTML=kLine(s,x.k,x.k+1);const n=V.querySelector(`.kl[data-i="${x.k}"]`);n.classList.add('go');tone([[1500,.05,.09,'sawtooth',.013],[1800,.26,.04,'sawtooth',.012],[1400,.34,.05,'sawtooth',.012],[2000,.43,.04,'sawtooth',.012]]);const m=sayNo;setTimeout(()=>{if(X===x&&m===sayNo)speak(s.en)},900)};
-  setTimeout(()=>{if(X!==x)return;const d=V.querySelector('.dock');d.innerHTML=`<div class="qt">應該點寫？</div>${optBtns(X.opts,1)}`;if(!calm)d.animate([{transform:'translateY(24px)',opacity:.4},{transform:'none',opacity:1}],{duration:200,easing:'cubic-bezier(.2,.9,.3,1)'});show(V.querySelector('.kl.nw'))},calm?0:420);
+  setTimeout(()=>{if(X!==x)return;const d=V.querySelector('.dock');d.innerHTML=`<div class="qt">${wy('應該怎樣寫？','應該點寫？')}</div>${optBtns(X.opts,1)}`;if(!calm)d.animate([{transform:'translateY(24px)',opacity:.4},{transform:'none',opacity:1}],{duration:200,easing:'cubic-bezier(.2,.9,.3,1)'});show(V.querySelector('.kl.nw'))},calm?0:420);
 }
 function qKFull(t){rFrame(t.id+'f',`<div class="doc kpg full"><header>To: ${esc(t.to)}</header>${t.L.map((_,i)=>`<div class="kl"><b>${i+1}</b><p>${ln(t,i,1)}</p></div>`).join('')}</div>`,FTB);tip()}
 
@@ -2259,18 +2272,18 @@ function reply(k){const id=k.split('-')[0];begin({kind:'reply',key:k,q:[['pread'
 const pSub=(t,a,b,o)=>({...t,o:a,L:t.L.slice(a,b),...o});
 const pDoc=(t,full)=>docHTML(pSub(t,0,t.n0),full);
 const pDraft=(t,n)=>`<div class="drf ${t.k}"><header>${glyph('wpen')}<span>To: ${esc(t.from)}</span></header><div class="drb">${t.L.slice(t.n0,t.n0+n).map(l=>`<span>${esc(l.en)} </span>`).join('')}<i class="car"></i></div></div>`;
-function qPRead(t){X.s={...t,L:t.L.slice(0,t.n0)};rFrame(t.id,pDoc(t)+pDraft(t,0),`<div class="ith"><span class="tg" style="margin:0">${esc(t.tip[0])}</span><button class="tb mob" data-a="more" aria-expanded="false" style="margin-left:auto">詳細</button></div><p class="idea gs" style="font-size:22px;margin:8px 0 0">${hi(GI.m[t.id.slice(1)-43])}</p>${moT(richP(t.tip[1]))}<div class="btns"><button class="ic" style="width:54px;height:54px" data-a="playall" aria-label="讀出嚟">${I.spk}</button><button class="btn" data-a="next">開始覆</button></div>`);tip()}
+function qPRead(t){X.s={...t,L:t.L.slice(0,t.n0)};rFrame(t.id,pDoc(t)+pDraft(t,0),`<div class="ith"><span class="tg" style="margin:0">${esc(t.tip[0])}</span><button class="tb mob" data-a="more" aria-expanded="false" style="margin-left:auto">詳細</button></div><p class="idea gs" style="font-size:22px;margin:8px 0 0">${hi(GI.m[t.id.slice(1)-43])}</p>${moT(richP(t.tip[1]))}<div class="btns"><button class="ic" style="width:54px;height:54px" data-a="playall" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button><button class="btn" data-a="next">${wy('開始回覆','開始覆')}</button></div>`);tip()}
 function qLq(t,k){
   const p=t.p[k];X.s={...t,L:t.L.slice(0,t.n0)};setOpt(p[1][0],p.slice(1).map(x=>x[0]));X.nt='';X.say=p[1][0];
-  rFrame(t.id,pDoc(t)+pDraft(t,k),`<span class="tg">你想講</span><div class="qt">${esc(p[0])}</div>${optBtns(X.opts,1)}`);const x=X;let b=V.querySelector('.drb');if(b.children.length!==k+1){V.querySelector('.drf').outerHTML=pDraft(t,k);b=V.querySelector('.drb')}show(V.querySelector('.drf'));
-  X.pick=i=>{const w=p.find(y=>y[0]===X.opts[i]);X.nt=i===X.ans?`<p class="note">${esc(p[1][1])}</p>`:`<p class="note"><b class="dn2">你揀</b>${esc(w[1])}</p>`};
+  rFrame(t.id,pDoc(t)+pDraft(t,k),`<span class="tg">${wy('你想說','你想講')}</span><div class="qt">${esc(p[0])}</div>${optBtns(X.opts,1)}`);const x=X;let b=V.querySelector('.drb');if(b.children.length!==k+1){V.querySelector('.drf').outerHTML=pDraft(t,k);b=V.querySelector('.drb')}show(V.querySelector('.drf'));
+  X.pick=i=>{const w=p.find(y=>y[0]===X.opts[i]);X.nt=i===X.ans?`<p class="note">${esc(p[1][1])}</p>`:`<p class="note"><b class="dn2">${wy('你選','你揀')}</b>${esc(w[1])}</p>`};
   X.aft=()=>{const e=document.createElement('span');e.className='new';e.textContent=p[1][0]+' ';b.insertBefore(e,b.lastChild);type1(e);show(V.querySelector('.drf .car'));const m=sayNo;setTimeout(()=>{if(X===x&&m===sayNo)speak(p[1][0])},420)};
 }
 /* 打字咁一個個字母彈出嚟 */
 function type1(e){if(calm)return;const t=e.textContent,n=t.length,x=X;let i=0;e.innerHTML=`<span></span><span style="opacity:0">${esc(t)}</span>`;const a=e.firstChild,b=e.lastChild,go1=()=>{if(!e.isConnected)return;i=Math.min(n,i+2);a.textContent=t.slice(0,i);b.textContent=t.slice(i);if(i%6===0)tone([[900+Math.random()*300,0,.02,'square',.02]]);if(i<n)setTimeout(go1,16);else e.textContent=t};go1()}
 const pBack=(t,full)=>docHTML(pSub(t,t.n0+5,t.L.length,{sub:'Re: '+(t.sub||''),head:'',on:'online'}),full);
 function qPSend(t){
-  X.s={...t,L:t.L};rFrame(t.id,pDoc(t)+pDraft(t,5),`<div class="qt">寫好喇，寄俾 ${esc(t.from)}</div><button class="btn snd" data-a="psend">${PLN}寄出</button>`);if(V.querySelector('.drb').children.length!==6)V.querySelector('.drf').outerHTML=pDraft(t,5);show(V.querySelector('.drf'));
+  X.s={...t,L:t.L};rFrame(t.id,pDoc(t)+pDraft(t,5),`<div class="qt">${wy('寫好了，寄給 ','寫好喇，寄俾 ')}${esc(t.from)}</div><button class="btn snd" data-a="psend">${PLN}寄出</button>`);if(V.querySelector('.drb').children.length!==6)V.querySelector('.drf').outerHTML=pDraft(t,5);show(V.querySelector('.drf'));
 }
 function psend(e,b){
   const x=X,t=PX[x.id];if(x.done)return;x.done=true;hush();Z.i++;save();Z.i--;const d=V.querySelector('.drf'),p=b.querySelector('.pln'),r=p.getBoundingClientRect(),a=$('#app'),o=a.getBoundingClientRect(),f=p.cloneNode(true);b.disabled=true;p.style.visibility='hidden';
@@ -2278,7 +2291,7 @@ function psend(e,b){
   const W=o.width,H=o.height,X0=r.left-o.left,Y0=r.top-o.top;
   if(calm)f.remove();else f.animate([{transform:'none'},{transform:`translate(${W*.16}px,${-H*.2}px) rotate(-14deg) scale(1.5)`,offset:.35},{transform:`translate(${-W*.1}px,${-H*.42}px) rotate(-44deg) scale(1.35)`,offset:.6},{transform:`translate(${W-X0+60}px,${-Y0-80}px) rotate(12deg) scale(.7)`}],{duration:1150,easing:'cubic-bezier(.4,.1,.6,1)'}).onfinish=()=>f.remove();
   setTimeout(()=>{if(X!==x)return;const l=t.L[t.n0+5],w=document.createElement('div');w.className='bk1';w.innerHTML=`<div class="tpg"><i></i><i></i><i></i></div>`;V.querySelector('.rd .q').appendChild(w);show(w);
-    setTimeout(()=>{if(X!==x)return;w.innerHTML=pBack(t);show(w);sWin();if(!calm)w.animate([{opacity:0,transform:'translateY(26px) scale(.96)'},{opacity:1,transform:'none'}],{duration:320,easing:'cubic-bezier(.3,1.5,.5,1)'});const g=V.querySelector('.dock');SH=Date.now();g.className='dock ok';g.innerHTML=`<h2>${TICK}${esc(t.from)} 覆咗你</h2><p class="note">${esc(l.zh)}</p><div class="btns"><button class="btn" data-a="next">繼續</button></div>`;const n=sayNo;setTimeout(()=>{if(X===x&&n===sayNo)speak(l.en,0,0,vk(l.en,l.vo))},620)},calm?0:900)},calm?0:950);
+    setTimeout(()=>{if(X!==x)return;w.innerHTML=pBack(t);show(w);sWin();if(!calm)w.animate([{opacity:0,transform:'translateY(26px) scale(.96)'},{opacity:1,transform:'none'}],{duration:320,easing:'cubic-bezier(.3,1.5,.5,1)'});const g=V.querySelector('.dock');SH=Date.now();g.className='dock ok';g.innerHTML=`<h2>${TICK}${esc(t.from)}${wy(' 回覆你了',' 覆咗你')}</h2><p class="note">${esc(l.zh)}</p><div class="btns"><button class="btn" data-a="next">繼續</button></div>`;const n=sayNo;setTimeout(()=>{if(X===x&&n===sayNo)speak(l.en,0,0,vk(l.en,l.vo))},620)},calm?0:900)},calm?0:950);
 }
 const pMine=(t,full)=>`<div class="drf ${t.k} sent"><header>${glyph('wpen')}<span>To: ${esc(t.from)}</span></header><div class="drb ${full?'full':''}">${t.L.slice(t.n0,t.n0+5).map((l,i)=>full?ln(t,t.n0+i,1):`<span>${esc(l.en)} </span>`).join('')}</div></div>`;
 function qPFull(t){rFrame(t.id+'f',pDoc(t,1)+pMine(t,1)+`<div class="bk1">${pBack(t,1)}</div>`,FTB);tip()}
@@ -2292,7 +2305,7 @@ function wOpen(t,k,dock){rFrame(t.id,wPage(t,k),dock);const L=V.querySelectorAll
 const lowT=s=>s.replace(/[.?!]$/,'');
 function qSB(t,k){
   const s=X.sw=t.S[k];X.say=s.en;X.put=[];const o0=s.ch.map((c,i)=>({i,en:lowT(i?c:low(c))}));let o=shuf(o0);for(let i=0;i<8&&o.every((x,j)=>x.i===j);i++)o=shuf(o0);X.tl=o;
-  wOpen(t,k,`<span class="tg">砌句</span><div class="qt">${esc(s.zh)}</div><div class="wtr">${o.map((x,i)=>blk({en:x.en,r:'D',zh:''},{tag:'button',neu:1,t:x.en,at:`data-a="wt" data-i="${i}"`})).join('')}</div>`);
+  wOpen(t,k,`<span class="tg">${wy('拼句','砌句')}</span><div class="qt">${esc(s.zh)}</div><div class="wtr">${o.map((x,i)=>blk({en:x.en,r:'D',zh:''},{tag:'button',neu:1,t:x.en,at:`data-a="wt" data-i="${i}"`})).join('')}</div>`);
 }
 function wDraw(n){const e=V.querySelector('.wln.nw .wsl');e.innerHTML=X.put.map((i,j)=>`<span class="wk ${j===n?'new':''}" role="button" tabindex="0" data-a="wu" data-i="${j}">${esc(j?X.tl[i].en:cap(X.tl[i].en))}</span>`).join(' ');V.querySelectorAll('.wtr .b').forEach((b,i)=>b.classList.toggle('off',X.put.includes(i)))}
 function wt(e){const x=X,i=+e.i;if(x.t!=='sb'||x.done||x.busy||x.put.includes(i))return;x.put.push(i);wDraw(x.put.length-1);tone([[1600,0,.04,'sawtooth',.012],[2000,.06,.04,'sawtooth',.012]]);speak(x.tl[i].en,.85);if(x.put.length===x.tl.length){x.busy=1;setTimeout(()=>{if(X===x)wCheck()},calm?0:480)}}
@@ -2309,7 +2322,7 @@ function wDone(ok){
 /* 串字：字母磁石一粒粒上，撳錯即刻知；有實體鍵盤都打得 */
 function qSS(t,k){
   const s=X.sw=t.S[k],w=s.w.toLowerCase();X.say=s.en;X.at=0;const ex=shuf([...'aeioustnrlc'].filter(c=>!w.includes(c))).slice(0,2),b=shuf([...w,...ex]);
-  wOpen(t,k,`<div class="wh" style="margin:0"><span class="tg" style="margin:0">串字</span><button class="tb" data-a="whint" style="margin-left:auto">${LENS}線索</button></div><div class="qt" style="margin-top:9px">${esc(s.zh)}</div><div class="wtr lt1">${b.map(c=>`<button class="b neu" data-a="wl" data-c="${c}"><b>${c}</b></button>`).join('')}</div>`);
+  wOpen(t,k,`<div class="wh" style="margin:0"><span class="tg" style="margin:0">${wy('拼字','串字')}</span><button class="tb" data-a="whint" style="margin-left:auto">${LENS}線索</button></div><div class="qt" style="margin-top:9px">${esc(s.zh)}</div><div class="wtr lt1">${b.map(c=>`<button class="b neu" data-a="wl" data-c="${c}"><b>${c}</b></button>`).join('')}</div>`);
   V.querySelector('.wsp').firstChild.classList.add('cur');
 }
 function wl(e,b){
@@ -2334,7 +2347,7 @@ function finish(){
     const sum=a=>a.reduce((x,y)=>x+y,0),sc=sum(z.r),rd=sum(z.rr),first=!DB.tests.length,rt=TX['rt'+z.form];DB.tests.push({d:day(),f:z.form,sc,r:z.r,rd,rr:z.rr});
     if(first){const w=z.r.indexOf(0);DB.start=w<0?10:w;DB.from=w<0?(rd===6?6:rd===5?3:rd>=3?2:0):stOf(w);DB.skip=1}save();
     const p=DB.tests[0];sWin();
-    V.innerHTML=`<section class="run"><div class="q done"><div class="vs" style="margin-bottom:10px"><div><div class="num ck">${rd}<small>/6</small></div><p>睇得明</p></div><div><div class="num ck">${sc}<small>/10</small></div><p>砌得啱</p></div></div><h2 style="margin:12px 0 20px">${first?`由第 ${DB.from+1} 站「${esc(ST[DB.from].n)}」上車`:(d=>d>0?`比第一次多咗 ${d} 分`:d<0?'今次低咗，溫多幾日再試':'同第一次一樣')(sc+rd-p.sc-(p.rd??rd))}</h2>
+    V.innerHTML=`<section class="run"><div class="q done"><div class="vs" style="margin-bottom:10px"><div><div class="num ck">${rd}<small>/6</small></div><p>${wy('看得懂','睇得明')}</p></div><div><div class="num ck">${sc}<small>/10</small></div><p>${wy('拼得對','砌得啱')}</p></div></div><h2 style="margin:12px 0 20px">${first?`${wy('從第 ','由第 ')}${DB.from+1} 站「${esc(ST[DB.from].n)}」上車`:(d=>d>0?`${wy('比第一次多了 ','比第一次多咗 ')}${d} 分`:d<0?wy('這次低了，多溫習幾天再試','今次低咗，溫多幾日再試'):wy('和第一次一樣','同第一次一樣'))(sc+rd-p.sc-(p.rd??rd))}</h2>
     ${rt.w.map((w,i)=>`<div class="sl"><div class="wl">${esc(w.en)}<small>${esc(w.o[0])}</small></div>${tick(z.rr[i])}</div>`).join('')}${rt.q.map((q,i)=>`<div class="sl"><div>${esc(q[0])}<p>${esc(q[1])}</p></div>${tick(z.rr[rt.w.length+i])}</div>`).join('')}
     ${z.r.map((ok,i)=>{const s=SENT[z.form+i];return`<div class="sl sm"><div>${sentRow(s)}<p>${esc(s.zh)}</p></div>${tick(ok)}</div>`}).join('')}</div>${foot(nxBtn('開始學'))}`;Z=null;X=null;return;
   }
@@ -2342,18 +2355,18 @@ function finish(){
   if(t)t.w.forEach(w=>WD[w.id]&&ids.push(w.id));
   if(z.kind!=='rev'){const l=DB.les[z.key]||(DB.les[z.key]={n:0,best:0});l.n++;l.best=Math.max(l.best,pc);l.d=day();if(z.kind==='exam'&&z.n-z.ok<=1)l.pass=1;ids.forEach(put)}
   save();const n=due().length,miss=ids.filter(i=>z.miss[i]).length;
-  const list=ids.map(i=>WD[i]?wordRow(WD[i]):`<div class="sl sm"><div>${sentRow(SENT[i])}<p>${esc(SENT[i].zh)}</p></div><button class="ic" data-a="sayid" data-k="${i}" aria-label="讀出嚟">${I.spk}</button></div>`).join('');
+  const list=ids.map(i=>WD[i]?wordRow(WD[i]):`<div class="sl sm"><div>${sentRow(SENT[i])}<p>${esc(SENT[i].zh)}</p></div><button class="ic" data-a="sayid" data-k="${i}" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div>`).join('');
   if(z.kind==='exam'){
     const i=t.st,ok=z.n-z.ok<=1;
-    V.innerHTML=`<section class="run"><div class="q done">${ok?`${postmark(i,day())}<h2>${esc(ST[i].can)}</h2>${ST[i+1]?`<p class="idea" style="margin:10px 0">下一站：${esc(ST[i+1].n)}</p>`:'<p class="idea" style="margin:10px 0">行到終點喇！</p>'}`:`${pic('stamp','xl')}<h2>差少少，錯咗 ${z.n-z.ok} 題</h2><p class="idea" style="margin:10px 0">錯一題以內就過關。</p>`}${list}</div>${foot(ok?nxBtn('去下一站'):`<button class="btn" data-a="step" data-k="${z.key}">再試</button>`)}`;
+    V.innerHTML=`<section class="run"><div class="q done">${ok?`${postmark(i,day())}<h2>${esc(ST[i].can)}</h2>${ST[i+1]?`<p class="idea" style="margin:10px 0">下一站：${esc(ST[i+1].n)}</p>`:'<p class="idea" style="margin:10px 0">'+wy('到達終點了！','行到終點喇！')+'</p>'}`:`${pic('stamp','xl')}<h2>${wy('差一點，錯了 ','差少少，錯咗 ')}${z.n-z.ok} 題</h2><p class="idea" style="margin:10px 0">錯一題以內就過關。</p>`}${list}</div>${foot(ok?nxBtn('去下一站'):`<button class="btn" data-a="step" data-k="${z.key}">再試</button>`)}`;
     if(ok){const p=V.querySelector('.pm');if(!calm)p.animate([{transform:'rotate(-24deg) scale(2.6)',opacity:0},{transform:'rotate(-9deg) scale(.94)',opacity:1,offset:.7},{transform:'rotate(-9deg) scale(1)',opacity:1}],{duration:420,delay:200,fill:'backwards',easing:'cubic-bezier(.5,0,.8,.4)'});setTimeout(()=>{if(p.isConnected){tone([[90,0,.2,'sine',.4],[60,.02,.25,'square',.06]]);dust(p,14);if(!calm)V.firstChild.animate([{transform:'none'},{transform:'translate(3px,4px)'},{transform:'translate(-2px,-2px)'},{transform:'none'}],{duration:180})}},calm?0:500);setTimeout(sWin,calm?0:900)}else sNo();
   }else if(z.kind==='run'){
     const id=z.key.split('-')[0],ok=z.ok>=3&&z.w,p=DB.rd.length?DB.rd[DB.rd.length-1].w:0,top=ok&&z.w>best()&&p;if(ok){DB.rd.push({d:day(),k:id,w:z.w});save()}
-    V.innerHTML=`<section class="run"><div class="q done"><div class="rns">${watch(z.w||0)}<div class="num ck">${z.w||0}<small>字一分鐘</small></div><h2 style="margin-top:12px">${ok?(top?'新紀錄！<br>':'')+vsLast(z.w,p):'慢啲讀，睇明先計'}</h2><p>4 題啱 ${z.ok} 題${ok?'':'，啱 3 題先入紀錄'}</p><button class="btn o" style="margin:22px auto 0" data-a="step" data-k="${z.key}">再讀一次</button></div></div>${foot(nxBtn())}`;
+    V.innerHTML=`<section class="run"><div class="q done"><div class="rns">${watch(z.w||0)}<div class="num ck">${z.w||0}<small>字一分鐘</small></div><h2 style="margin-top:12px">${ok?(top?'新紀錄！<br>':'')+vsLast(z.w,p):wy('慢一點讀，看懂才計算','慢啲讀，睇明先計')}</h2><p>${wy('4 題對 ','4 題啱 ')}${z.ok} 題${ok?'':wy('，對 3 題才記錄','，啱 3 題先入紀錄')}</p><button class="btn o" style="margin:22px auto 0" data-a="step" data-k="${z.key}">再讀一次</button></div></div>${foot(nxBtn())}`;
     sweep(z.w||0);setTimeout(ok?sWin:sNo,calm?0:900);
   }else{
-    sWin();const h={rev:`溫咗 ${ids.length} 樣`,lesson:`識多咗 ${ids.length} 句`,words:`識多咗 ${ids.length} 個字`,color:'分得開顏色，<br>識得詞性',trick:'識多咗一招',long:`搵得到位：<br>${z.kind==='long'?esc(LG[z.key.split('-')[0]].t):''}`,duo:`對得啱：<br>${z.kind==='duo'?esc(DU[z.key.split('-')[0]].t):''}`,fix:`執得正：<br>${z.kind==='fix'?esc(KX[z.key.split('-')[0]].t):''}`,reply:`覆得好：<br>${z.kind==='reply'?esc(PX[z.key.split('-')[0]].t):''}`,write:`自己寫到：<br>${z.kind==='write'?esc(SX[z.key.split('-')[0]].t):''}`,ears:`聽得出：<br>${z.kind==='ears'?esc(EA[z.key.split('-')[0]].t):''}`,hears:`聽得明：<br>${z.kind==='hears'?esc(HE[z.key.split('-')[0]].t):''}`,memos:`記得低：<br>${z.kind==='memos'?esc(MO[z.key.split('-')[0]].t):''}`,peel:`拆得開：<br>${z.kind==='peel'?esc(PE[z.key.split('-')[0]].t):''}`,map:`識睇「${z.kind==='map'?RT.maps[z.key.slice(1).split('-')[0]].n:''}」`,read:`睇完「${t?esc(t.t):''}」`}[z.kind];
-    V.innerHTML=`<section class="run"><div class="q done">${pic({trick:'lens check',words:'cards check',map:z.kind==='map'?BY[z.key].g+' check':'',read:t?DOCG[t.k]+' check':'',long:'mpscan check',duo:'mpduo check',peel:'mppeel check',ears:'ear check',hears:'hphone check',memos:'pen check',fix:'fixpen check',reply:'pplane check',write:'wpen check'}[z.kind]||'smile check','xl dr')}<h2 style="margin-top:14px">${h}</h2><p style="font-size:18px;margin-bottom:10px">${z.kind==='read'?`估中 ${t.w.filter(w=>!z.miss[w.id]).length} 個生字，共 ${t.w.length} 個`:`${pc}% 答啱${miss?`，有 ${miss} 樣聽日再問你`:''}`}</p>${z.kind==='color'?CL[z.key].q.filter(c=>PO.role[c]||PO.pos[c]).map(c=>`<div class="sx"><span>${PO.role[c]?rlL(c):psL(c)}</span><span>${esc((PO.role[c]||PO.pos[c]).say)}</span></div>`).join(''):z.kind==='fix'?(m=>m.S.map((x,i)=>`<div class="sl"><div class="wl">${esc(x.en)}<small>${esc(x.zh)}</small></div><button class="ic" data-a="exs" data-k="${m.id}:${i}" aria-label="讀出嚟">${I.spk}</button></div>`).join(''))(KX[z.key.split('-')[0]]):z.kind==='reply'?pMine(PX[z.key.split('-')[0]]):z.kind==='write'?(m=>`<div class="doc wpg ${m.k}"><header>To: ${esc(m.to)}</header><div class="wbd">${wInk(m,9)}</div></div>`)(SX[z.key.split('-')[0]]):z.kind==='ears'?(m=>m.S.map((x,i)=>`<div class="sl"><div class="wl">${esc(x.en)}<small>${esc(m.uk?x.gl[2]:x.gl[0].en+' ＋ '+x.gl[1].en+' ＝ '+x.gl[2])}</small></div><button class="ic" data-a="exs" data-k="${m.id}:${i}" aria-label="讀出嚟">${I.spk}</button></div>`).join(''))(EA[z.key.split('-')[0]]):z.kind==='memos'?npd(MO[z.key.split('-')[0]],9):z.kind==='hears'?(m=>m.q.filter(q=>q[4]!=null).map(q=>[].concat(q[4])[0]).filter((x,i,a)=>a.indexOf(x)===i).sort((a,b)=>a-b).map(i=>`<div class="sl"><div class="wl">${esc(m.L[i].en)}<small>${esc(m.L[i].zh)}</small></div><button class="ic" data-a="exs" data-k="${m.id}:${i}" aria-label="讀出嚟">${I.spk}</button></div>`).join(''))(HE[z.key.split('-')[0]]):z.kind==='trick'?`<p class="idea">${esc(RT.tricks[TR[z.q[1][1]].n-1].idea)}</p>`:z.kind==='long'?(x=>`<p class="idea">${esc(x[0])}：${esc(x[1])}</p>`)(LG[z.key.split('-')[0]].tip):z.kind==='peel'?(x=>`<p class="idea">${esc(x[0])}：${esc(x[1])}</p>`)(PE[z.key.split('-')[0]].tip):z.kind==='duo'?`<p class="idea">${esc(DU[z.key.split('-')[0]].gap[3])}</p>`:z.kind==='map'?RT.maps[z.key.slice(1).split('-')[0]].sig.map(x=>`<div class="sl"><div class="wl">${esc(x[0])}<small>${esc(x[1])}</small></div><button class="ic" data-a="sayen" data-k="${esc(x[0])}" aria-label="讀出嚟">${I.spk}</button></div>`).join(''):list}</div>${foot(z.kind==='rev'&&n?`<button class="btn" data-a="review">再溫 ${Math.min(12,n)}</button>`:nxBtn())}`;
+    sWin();const h={rev:`${wy('溫習了 ','溫咗 ')}${ids.length}${wy(' 項',' 樣')}`,lesson:`${wy('多學了 ','識多咗 ')}${ids.length} 句`,words:`${wy('多學了 ','識多咗 ')}${ids.length} 個字`,color:''+wy('分得清顏色，<br>認得詞性','分得開顏色，<br>識得詞性')+'',trick:wy('多學了一招','識多咗一招'),long:`${wy('找得到：','搵得到位：')}<br>${z.kind==='long'?esc(LG[z.key.split('-')[0]].t):''}`,duo:`${wy('對得準：','對得啱：')}<br>${z.kind==='duo'?esc(DU[z.key.split('-')[0]].t):''}`,fix:`${wy('改得對：','執得正：')}<br>${z.kind==='fix'?esc(KX[z.key.split('-')[0]].t):''}`,reply:`${wy('回得好：','覆得好：')}<br>${z.kind==='reply'?esc(PX[z.key.split('-')[0]].t):''}`,write:`${wy('自己會寫：','自己寫到：')}<br>${z.kind==='write'?esc(SX[z.key.split('-')[0]].t):''}`,ears:`聽得出：<br>${z.kind==='ears'?esc(EA[z.key.split('-')[0]].t):''}`,hears:`${wy('聽得懂：','聽得明：')}<br>${z.kind==='hears'?esc(HE[z.key.split('-')[0]].t):''}`,memos:`${wy('記得下：','記得低：')}<br>${z.kind==='memos'?esc(MO[z.key.split('-')[0]].t):''}`,peel:`拆得開：<br>${z.kind==='peel'?esc(PE[z.key.split('-')[0]].t):''}`,map:`${wy('會看「','識睇「')}${z.kind==='map'?RT.maps[z.key.slice(1).split('-')[0]].n:''}」`,read:`${wy('看完「','睇完「')}${t?esc(t.t):''}」`}[z.kind];
+    V.innerHTML=`<section class="run"><div class="q done">${pic({trick:'lens check',words:'cards check',map:z.kind==='map'?BY[z.key].g+' check':'',read:t?DOCG[t.k]+' check':'',long:'mpscan check',duo:'mpduo check',peel:'mppeel check',ears:'ear check',hears:'hphone check',memos:'pen check',fix:'fixpen check',reply:'pplane check',write:'wpen check'}[z.kind]||'smile check','xl dr')}<h2 style="margin-top:14px">${h}</h2><p style="font-size:18px;margin-bottom:10px">${z.kind==='read'?`${wy('猜中 ','估中 ')}${t.w.filter(w=>!z.miss[w.id]).length} 個生字，共 ${t.w.length} 個`:`${pc}${wy('% 答對','% 答啱')}${miss?`，有 ${miss}${wy(' 項明天再問你',' 樣聽日再問你')}`:''}`}</p>${z.kind==='color'?CL[z.key].q.filter(c=>PO.role[c]||PO.pos[c]).map(c=>`<div class="sx"><span>${PO.role[c]?rlL(c):psL(c)}</span><span>${esc((PO.role[c]||PO.pos[c]).say)}</span></div>`).join(''):z.kind==='fix'?(m=>m.S.map((x,i)=>`<div class="sl"><div class="wl">${esc(x.en)}<small>${esc(x.zh)}</small></div><button class="ic" data-a="exs" data-k="${m.id}:${i}" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div>`).join(''))(KX[z.key.split('-')[0]]):z.kind==='reply'?pMine(PX[z.key.split('-')[0]]):z.kind==='write'?(m=>`<div class="doc wpg ${m.k}"><header>To: ${esc(m.to)}</header><div class="wbd">${wInk(m,9)}</div></div>`)(SX[z.key.split('-')[0]]):z.kind==='ears'?(m=>m.S.map((x,i)=>`<div class="sl"><div class="wl">${esc(x.en)}<small>${esc(m.uk?x.gl[2]:x.gl[0].en+' ＋ '+x.gl[1].en+' ＝ '+x.gl[2])}</small></div><button class="ic" data-a="exs" data-k="${m.id}:${i}" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div>`).join(''))(EA[z.key.split('-')[0]]):z.kind==='memos'?npd(MO[z.key.split('-')[0]],9):z.kind==='hears'?(m=>m.q.filter(q=>q[4]!=null).map(q=>[].concat(q[4])[0]).filter((x,i,a)=>a.indexOf(x)===i).sort((a,b)=>a-b).map(i=>`<div class="sl"><div class="wl">${esc(m.L[i].en)}<small>${esc(m.L[i].zh)}</small></div><button class="ic" data-a="exs" data-k="${m.id}:${i}" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div>`).join(''))(HE[z.key.split('-')[0]]):z.kind==='trick'?`<p class="idea">${esc(RT.tricks[TR[z.q[1][1]].n-1].idea)}</p>`:z.kind==='long'?(x=>`<p class="idea">${esc(x[0])}：${esc(x[1])}</p>`)(LG[z.key.split('-')[0]].tip):z.kind==='peel'?(x=>`<p class="idea">${esc(x[0])}：${esc(x[1])}</p>`)(PE[z.key.split('-')[0]].tip):z.kind==='duo'?`<p class="idea">${esc(DU[z.key.split('-')[0]].gap[3])}</p>`:z.kind==='map'?RT.maps[z.key.slice(1).split('-')[0]].sig.map(x=>`<div class="sl"><div class="wl">${esc(x[0])}<small>${esc(x[1])}</small></div><button class="ic" data-a="sayen" data-k="${esc(x[0])}" aria-label="${wy('讀出來','讀出嚟')}">${I.spk}</button></div>`).join(''):list}</div>${foot(z.kind==='rev'&&n?`<button class="btn" data-a="review">${wy('再溫習 ','再溫 ')}${Math.min(12,n)}</button>`:nxBtn())}`;
   }
   if(!calm)V.querySelectorAll('.sl').forEach((e,i)=>e.animate([{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:260,delay:120+Math.min(i,10)*70,fill:'backwards',easing:'ease-out'}));
   Z=null;X=null;
@@ -2364,20 +2377,22 @@ const tick=ok=>(ok?OK:NO).replace('<svg','<svg style="width:22px;height:22px;fle
 function modal(html){closeM();const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="dl" role="dialog" aria-modal="true">${html}</div>`;$('#app').appendChild(o);if(!calm)o.firstChild.animate([{transform:'translateY(60px)',opacity:0},{transform:'none',opacity:1}],{duration:200,easing:'ease-out'})}
 function closeM(){const o=$('.ov');if(o)o.remove()}
 function settings(){
-  const s=DB.set,seg=(k,a)=>`<div class="seg">${a.map(([v,t])=>`<button data-a="setv" data-k="${k}" data-v="${v}" aria-pressed="${String(s[k])===v}">${t}</button>`).join('')}</div>`;
-  modal(`<h2>設定</h2><label>板</label>${seg('board',[['dark','黑板'],['light','白板']])}<label>口音</label>${seg('acc',[['us','美國'],['uk','英國']])}<label>讀嘅速度</label>${seg('rate',[['slow','慢'],['norm','正常']])}<label>聲效</label>${seg('sfx',[['1','開'],['0','關']])}<label>進度</label><div class="btns"><button class="btn o" data-a="exp">匯出</button><button class="btn o" data-a="imp">匯入</button><button class="btn o" data-a="wipe">重新開始</button></div><button class="btn" style="width:100%;margin-top:26px" data-a="close">完成</button>`);
+  const s=DB.set,seg=(k,n,a)=>`<div class="stw"><label>${n}</label><div class="seg">${a.map(([v,t])=>`<button data-a="setv" data-k="${k}" data-v="${v}" aria-pressed="${String(s[k])===v}">${t}</button>`).join('')}</div></div>`;
+  modal(`<h2>設定</h2>${seg('lang','文字',[['wr','書面語'],['yue','口語']])}${seg('board','板',[['dark','黑板'],['light','白板']])}${seg('acc','口音',[['us','美國'],['uk','英國']])}${seg('rate',wy('朗讀','讀'),[['slow','慢'],['norm','正常']])}${seg('sfx','聲效',[['1','開'],['0','關']])}<label>進度</label><div class="btns"><button class="btn o" data-a="exp">匯出</button><button class="btn o" data-a="imp">匯入</button><button class="btn o" data-a="wipe">重新開始</button></div><button class="btn" style="width:100%;margin-top:26px" data-a="close">完成</button>`);
 }
+/* 轉文字：教材要重新載入，所以儲存之後重開頁面 */
+function setLang(v){const o=DB.set.lang;if(v===o)return;DB.set.lang=v;save();let ok=false;try{ok=JSON.parse(localStorage.getItem(KEY)).set.lang===v}catch(e){}if(ok)location.reload();else{DB.set.lang=o;toast(wy('未能儲存設定','存唔到設定'))}}
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1900)};
-async function copy(t,el){try{await navigator.clipboard.writeText(t);toast('已複製')}catch(e){if(el){el.focus();el.select();try{document.execCommand('copy');toast('已複製')}catch(_){toast('請自己揀晒再複製')}}else toast('複製唔到')}}
+async function copy(t,el){try{await navigator.clipboard.writeText(t);toast('已複製')}catch(e){if(el){el.focus();el.select();try{document.execCommand('copy');toast('已複製')}catch(_){toast(wy('請自行全選再複製','請自己揀晒再複製'))}}else toast(wy('未能複製','複製唔到'))}}
 async function saveFile(){
   const t=JSON.stringify(DB),n=`eng-studio-${day()}.json`,f=new File([t],n,{type:'application/json'});
   try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'ENG Studio 進度'});return}}catch(e){if(e.name==='AbortError')return}
   const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
 }
 function doImport(){
-  try{const o=JSON.parse($('#impt').value.trim());if(!o||typeof o!=='object'||!o.sent||!o.les||!Array.isArray(o.tests))throw 0;DB=load(o);DB.z=null;mine();save();document.documentElement.dataset.board=DB.set.board;closeM();go('home');toast('匯入咗')}catch(e){toast('呢段唔係 ENG Studio 進度')}
+  try{const o=JSON.parse($('#impt').value.trim());if(!o||typeof o!=='object'||!o.sent||!o.les||!Array.isArray(o.tests))throw 0;DB=load(o);DB.z=null;mine();save();if((DB.set.lang==='yue')!==YUE)return location.reload();document.documentElement.dataset.board=DB.set.board;closeM();go('home');toast(wy('已匯入','匯入咗'))}catch(e){toast(wy('這段不是 ENG Studio 進度','呢段唔係 ENG Studio 進度'))}
 }
-async function share(){const t=DB.tests,a=t[0],b=t[t.length-1],p=x=>`${x.rd!=null?`睇得明 ${x.rd}/6、`:''}砌得啱 ${x.sc}/10`,m=`ENG Studio 英文測試：${t.length>1?`第一次 ${p(a)}；而家 ${p(b)}`:p(b)}。路線行咗 ${STEPS.filter(x=>doneL(x.key)).length}/${STEPS.length} 步`;try{if(navigator.share){await navigator.share({text:m});return}}catch(e){if(e.name==='AbortError')return}copy(m)}
+async function share(){const t=DB.tests,a=t[0],b=t[t.length-1],p=x=>`${x.rd!=null?`${wy('看得懂 ','睇得明 ')}${x.rd}/6、`:''}${wy('拼得對 ','砌得啱 ')}${x.sc}/10`,m=`ENG Studio 英文測試：${t.length>1?`第一次 ${p(a)}${wy('；現在 ','；而家 ')}${p(b)}`:p(b)}${wy('。路線走了 ','。路線行咗 ')}${STEPS.filter(x=>doneL(x.key)).length}/${STEPS.length} 步`;try{if(navigator.share){await navigator.share({text:m});return}}catch(e){if(e.name==='AbortError')return}copy(m)}
 
 /* 左右掃：卡跟住手指行，掃過一段先轉 */
 let SW=null,SWT=0;
@@ -2409,10 +2424,10 @@ const ACT={
   tile:(e,b)=>moveTile(b),check,skip:()=>testNext(false),paint:(e,b)=>paint(e.k,b),opt:(e,b)=>opt(+e.i,b),
   mpat:e=>{mc.p=+e.i;mUpd()},mseg:e=>{mc[e.k]=+e.i;if(e.k==='m'&&mc.m===2&&!mc.i[mc.p+'S']&&mc.p!==5)mc.i[mc.p+'S']=1;mUpd()},mopt:e=>{mc.i[mc.p+e.k]=+e.i;mUpd()},msay:()=>speakRow($('#mrow'),ms),
   mrand:()=>{const m=M[mc.p];for(const k in m.sl)mc.i[mc.p+k]=Math.random()*m.sl[k].length|0;mc.t=Math.random()*3|0;mc.m=Math.random()*3|0;mUpd()},
-  setv:e=>{DB.set[e.k]=e.k==='sfx'?+e.v:e.v;save();document.documentElement.dataset.board=DB.set.board;tc();if(e.k==='acc')pick();[...document.querySelectorAll(`.seg [data-k="${e.k}"]`)].forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e.v));if(e.k==='acc'||e.k==='rate')speak('I am ready.');else sClick()},
+  setv:e=>{if(e.k==='lang')return setLang(e.v);DB.set[e.k]=e.k==='sfx'?+e.v:e.v;save();document.documentElement.dataset.board=DB.set.board;tc();if(e.k==='acc')pick();[...document.querySelectorAll(`.seg [data-k="${e.k}"]`)].forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e.v));if(e.k==='acc'||e.k==='rate')speak('I am ready.');else sClick()},
   exp:()=>modal(`<h2>匯出進度</h2><textarea id="expt" readonly>${esc(JSON.stringify(DB))}</textarea><div class="btns" style="margin-top:14px"><button class="btn" data-a="cp">複製</button>${window.self===window.top?'<button class="btn o" data-a="file">存成檔案</button>':''}<button class="btn o" data-a="close">完成</button></div>`),cp:()=>copy($('#expt').value,$('#expt')),file:saveFile,
-  imp:()=>modal(`<h2>匯入進度</h2><textarea id="impt" placeholder="貼上匯出嘅內容" aria-label="匯出嘅內容"></textarea><div class="btns" style="margin-top:14px"><button class="btn" data-a="doimp">匯入</button><button class="btn o" data-a="set">取消</button></div>`),doimp:doImport,
-  wipe:()=>modal(`<h2>全部進度會刪走，番唔到轉頭</h2><div class="btns"><button class="btn o" data-a="wipe2">刪走</button><button class="btn" data-a="set">唔好</button></div>`),wipe2:()=>{const s=DB.set;DB=DEF();DB.set=s;save();closeM();go('home')},share
+  imp:()=>modal(`<h2>匯入進度</h2><textarea id="impt" placeholder="${wy('貼上匯出的內容','貼上匯出嘅內容')}" aria-label="${wy('匯出的內容','匯出嘅內容')}"></textarea><div class="btns" style="margin-top:14px"><button class="btn" data-a="doimp">匯入</button><button class="btn o" data-a="set">取消</button></div>`),doimp:doImport,
+  wipe:()=>modal(`<h2>${wy('全部進度會刪除，無法復原','全部進度會刪走，番唔到轉頭')}</h2><div class="btns"><button class="btn o" data-a="wipe2">${wy('刪除','刪走')}</button><button class="btn" data-a="set">${wy('取消','唔好')}</button></div>`),wipe2:()=>{const s=DB.set;DB=DEF();DB.set=s;save();closeM();go('home')},share
 };
 ACT['next']=()=>{if(Z)next();else{const l=nextStep();if(l)doStep(l.key)}};
 document.addEventListener('click',ev=>{
