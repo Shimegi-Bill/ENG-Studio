@@ -28,7 +28,7 @@ def clock(m):
     h,b,ap=int(m[1]),m[2],m[3]
     return num(h)+(('' if ap else " o'clock") if b=='00' else ' oh '+O[int(b)] if b[0]=='0' else ' '+num(int(b)))+(ap or '')
 RULES=[
- (r'\b(\d{1,2}):(\d\d)( [ap]\.m\.)?',clock),
+ (r'\b(\d{1,2}):(\d\d)( [ap]\.m\.)?',clock),(r'\b(\d{1,2})\.(\d\d)( [ap]\.m\.)',clock),(r'\bm²',lambda m:'square meters'),(r'\b(\d{1,2})(?:st|nd|rd|th)\b',lambda m:ordn(int(m[1]))),
  (r'\$([\d,]*\d(?:\.\d\d)?)()'+ADJ,lambda m:money(type('M',(),{'group':lambda s,i:[0,m[1],' '][i]})()).rstrip()),
  (r'\$([\d,]*\d(?:\.\d\d)?)()',money),
  (r'\b(\d{1,2}) or (?=\d{1,2} (?:'+'|'.join(MON)+r')\b)',lambda m:'the '+ordn(int(m[1]))+' or '),
@@ -42,7 +42,7 @@ RULES=[
  (r'\b\d[\d,]*\.\d+\b',lambda m:dec(m[0])),
  (r'\b\d{1,3}(?:,\d{3})+\b|\b\d+\b',lambda m:' '.join(O[int(c)] for c in m[0]) if len(m[0])>4 and ',' not in m[0] else num(int(m[0].replace(',','')))),
  (r'\bfour C\.',lambda m:'four see.'),(r'\bkm\b',lambda m:'kilometers'),(r'\bincl\.',lambda m:'including'),(r'\bexc\.',lambda m:'except'),(r'\bMon\.',lambda m:'Monday.'),
- (r'\b([Aa])pprox\.?',lambda m:m[1]+'pproximately'),(r'…',lambda m:','),
+ (r'\b([Aa])pprox\b\.?',lambda m:m[1]+'pproximately'),(r'…',lambda m:','),
 ]
 def norm(t,at=()):
     """回 (新字, 新位置)：每條規則換完，磁石位置跟住郁"""
@@ -66,7 +66,8 @@ def norm(t,at=()):
 # 人名、地名、外來字：音標自己定
 FIX={'Ms':'mˈɪz','Ea-nasir':'ˌAə nɑsˈɪɹ',"Ea-nasir's":'ˌAə nɑsˈɪɹz','Nanni':'nˈɑni',"Nanni's":'nˈɑniz','Ng':'ˈɪŋ','Wong':'wˈɔŋ','Hong':'hˈɔŋ','Kong':'kˈɔŋ','Fong':'fˈɔŋ',"Fong's":'fˈɔŋz','Cheung':'ʧˈʌŋ','Au':'ˈW','Siu':'sjˈu','Lok':'lˈɑk','Mak':'mˈɑk','Pak':'pˈɑk',"Pak's":'pˈɑks',
  'Behrman':'bˈɛɹmən','Chekhov':'ʧˈɛkɔf','Ebbinghaus':'ˈɛbɪŋhˌWs','Haldane':'hˈɔldAn','Itaru':'ɪtˈɑɹu','Karin':'kˈɑɹɪn','Kamikatsu':'kˌɑmikˈɑtsu','Mathilde':'mətˈɪld','Maupassant':'mˌOpəsˈɑnt','Momofuku':'mˌOmOfˈuku',
- 'Otsuchi':'ˈOtsuʧˌi','Sasaki':'səsˈɑki','Velmara':'vɛlmˈɑɹə','Frisch':'fɹˈɪʃ','Fok':'fˈOk','WiFi':'wˈIfˌI','wifi':'wˈIfˌI','ke-tsiap':'kˈA ʧˈɑp','kintsugi':'kɪntsˈuɡi','komorebi':'kˌOmOɹˈAbi','yuenyeung':'jˌuɛnjˈʌŋ','gursha':'ɡˈʊɹʃə','Payeng':'pˈIɛŋ','Gomera':'ɡOmˈɛɹə','Yeung':'jˈʌŋ','Buren':'bjˈʊɹən','Karen':'kˈɛɹən','Lena':'lˈinə','Riverton':'ɹˈɪvəɹtᵊn','detail':'dˈitˌAl','details':'dˈitˌAlz'}
+ 'Otsuchi':'ˈOtsuʧˌi','Sasaki':'səsˈɑki','Velmara':'vɛlmˈɑɹə','Frisch':'fɹˈɪʃ','Fok':'fˈOk','WiFi':'wˈIfˌI','wifi':'wˈIfˌI','ke-tsiap':'kˈA ʧˈɑp','kintsugi':'kɪntsˈuɡi','komorebi':'kˌOmOɹˈAbi','yuenyeung':'jˌuɛnjˈʌŋ','gursha':'ɡˈʊɹʃə','Payeng':'pˈIɛŋ','Gomera':'ɡOmˈɛɹə','Yeung':'jˈʌŋ','Buren':'bjˈʊɹən','Karen':'kˈɛɹən','Lena':'lˈinə','Riverton':'ɹˈɪvəɹtᵊn','detail':'dˈitˌAl','details':'dˈitˌAlz',
+ 'Semmelweis':'sˈɛməlvˌIs','Barbier':'bɑɹbjˈA','Boateng':'bwˈɑtɛŋ','Ellory':'ˈɛləɹi'}
 # 口語黐埋一齊讀嘅字
 RED={'bi':'bˈi','da':'dˈɑ','dontcha':'dˈOnʧə','aww':'ˈɔ','brr':'bˈɜɹ','shh':'ʃˈʃ','ugh':'ˈʌɡ','hmm':'hˈʌm','okaaay':'ˌOkˈA','bidakupadotigolabubidaku':'bidˈɑkupɑdˈOtiɡOlˈɑbubidˈɑku','oll':'ˈɔl','korrect':'kəɹˈɛkt'}
 # 同形字：(邊啲句, 邊個字, 音標)

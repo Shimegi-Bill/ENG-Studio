@@ -84,7 +84,7 @@ S We|V imagine|O a storm,|- and|S it|V was only|C a *kettle* boiling.=我們幻�
 - So|V give|O people|O time.=所以，給別人時間。
 M If you can't answer now,|S one short line|V is|C enough:|- "Saw this, will reply tonight."=如果你現在答不了，一句短短的就夠：「看到了，今晚回覆你。」
 S It|V takes|M five seconds,|- and|S it|V *puts their mind at rest*.=只是五秒，就令對方安心。`,
-        w: [['vanish', 30, ['弄丟了', '變大', '動來動去'], 'nothing comes', '代回進去：那些點不見了，之後什麼都沒有。'], ['kettle', 3, ['水壺', '朋友', '天氣'], 'boiling', '會滾，又沒什麼大不了：水壺。'], ['puts their mind at rest', 17, ['令他安心', '叫他睡覺', '令他很累'], 'will reply tonight', '心情可以休息：即是安心。']],
+        w: [['vanish', 30, ['消失了', '變大', '動來動去'], 'nothing comes', '代回進去：那些點不見了，之後什麼都沒有。'], ['kettle', 3, ['水壺', '朋友', '天氣'], 'boiling', '會滾，又沒什麼大不了：水壺。'], ['puts their mind at rest', 17, ['令他安心', '叫他睡覺', '令他很累'], 'will reply tonight', '心情可以休息：即是安心。']],
         q: [['文章想說什麼？', '別人還沒回覆，不要想太多', '不要用電話', '怎樣打字快一點', 7], ['別人沒有回覆，多數因為什麼？', '剛剛有事做', '生了你的氣', '不想理你', 5], ['現在沒時間回覆，怎樣做好？', '先回覆短短一句', '假裝看不到', '打電話去', 8]] },
       { k: 'im', t: '幫忙看貓', from: 'Lena', on: 'online', vo: 'gm', b: `
 A>- Hi!|V Are|S you|C around|M next weekend?=你好！你下個週末在家嗎？

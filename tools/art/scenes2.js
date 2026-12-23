@@ -86,3 +86,4 @@ Object.assign(S,require('./scenes6.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=
 Object.assign(S,require('./scenes7.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));
 Object.assign(S,require('./scenes8.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));
 Object.assign(S,require('./scenes9.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));
+Object.assign(S,require('./scenes10.js')({cone,g,r,R,rr,many,F,star,spark,seed:n=>seed=n}));

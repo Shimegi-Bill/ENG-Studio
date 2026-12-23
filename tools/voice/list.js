@@ -24,6 +24,10 @@ const collect=()=>{
   for(const id in E.KX){pk('y'+id.slice(1));E.KX[id].S.forEach(s=>line(s.en))}
   for(const id in E.PX){pk('y'+id.slice(1));E.PX[id].L.forEach(l=>vo(l.en,l.vo))}
   for(const id in E.SX){pk('y'+id.slice(1));E.SX[id].S.forEach(s=>{line(s.en);if(s.ch)s.ch.forEach(c=>add(c.replace(/[.?!]$/,'')))})}
+  // 第九程：每站說人話（原句、平常版、每處換字）、有冇講、剪重點一包
+  for(const id in E.JX){pk('y'+id.slice(1));E.JX[id].S.forEach(s=>{line(s.en);line(s.ez);s.pt.forEach(p=>p.h&&(add(p.e),add(p.h)))})}
+  for(const id in E.QX){pk('y'+id.slice(1));E.QX[id].L.forEach(l=>line(l.en));E.QX[id].S.forEach(s=>line(s.en))}
+  for(const id in E.UX){pk('y'+id.slice(1));E.UX[id].L.forEach(l=>line(l.en));E.UX[id].sum.forEach(x=>line(x[0]))}
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句

@@ -767,7 +767,7 @@ window.ENG_DATA = {
           ['By 1960,~到了 1960 年|most families~大部分家庭|had left~已經離開|the village~村子', 'MSVO', '到了 1960 年，大部分家庭已經離開村子。', '0:Until 1960;,In by 1960;', 'Until 1960, most families had left the village.', '到了那時已經：by。', 'home arrow'],
           ['After the war ended,~打完仗之後|people~人們|rebuilt~重建|the city~那個城市', 'MSVO', '打完仗之後，大家重建城市。', '2:rebuild,had rebuild', 'After the war ended, people rebuild the city.', 'rebuild 過去是 rebuilt。', 'building plus'],
           ['She~她|had never seen~從來沒見過|snow~雪|before that winter~那個冬天之前', 'SVOM', '那個冬天之前，她從來沒見過雪。', '1:had never saw,has never see', 'She had never saw snow before that winter.', 'had 後面用 seen，不是 saw。', 'woman snow'],
-          ['The letter~那封信|had been lost~弄丟了|for fifty years~五十年', 'SVM', '那封信不見了五十年。', '1:had lost been,had been lose', 'The letter had been lose for fifty years.', '不見了：been lost。', 'letter clock']
+          ['The letter~那封信|had been lost~不見了|for fifty years~五十年', 'SVM', '那封信不見了五十年。', '1:had lost been,had been lose', 'The letter had been lose for fifty years.', '不見了：been lost。', 'letter clock']
         ] },
         { name: '句頭說背景', s: [
           ['Built in 1905,~建於 1905 年的|the station~那個車站|is still used~還在使用', 'MSV', '那個建於 1905 年的車站，現在還在使用。', '0:Build in 1905;,Building in 1905;', 'Building in 1905, the station is still used.', '車站是「被人建」的，用 built。', 'train building'],
@@ -1475,6 +1475,175 @@ window.ENG_DATA = {
           ['What I enjoy most~我最享受|is~是|meeting new people~認識新朋友', 'SVN', '我最喜歡認識新朋友。', '2:meet new people,met new people', 'What I enjoy most is meet new people.', 'enjoy 做的事加 ing：meeting。', 'people smile'],
           ['I~我|am hoping~希望|to open my own cafe~開自己的咖啡店', 'SVN', '我希望開自己的咖啡店。', '2:open my own cafe,opening my own cafe', 'I am hoping open my own cafe.', 'hope to ＋原形。', 'cup shop'],
           ['My English~我的英文|has got~變得|much better~好得多', 'SVC', '我的英文好了很多。', '2:much good,more better', 'My English has got more better.', 'better 前面用 much，不用 more。', 'graph star']
+        ] }
+      ]
+    },
+    /* 第九程「細讀」 */
+    {
+      name: '有權和有責任', shape: 'SVCO', plus: 1, idea: '合約、醫院、商店說「你有權」「你要負責」，都是 be ＋形容詞＋一個小字：entitled to、responsible for、aware of。小字跟着形容詞走，三個字當一塊記。',
+      ex: 0,
+      cmp: [['You are entitle to a refund.', 'You are entitled to a refund.', '有權是形容詞 entitled，尾巴的 d 不可以掉。'], ['Tenants are responsible of repairs.', 'Tenants are responsible for repairs.', '負責什麼，後面的小字是 for。']],
+      lessons: [
+        { name: '你有權', s: [
+          ['You~你|are~（是）|entitled to~有權得到|a refund~退款', 'SVCO', '你有權得到退款。', '2:entitle to,entitled for', 'You are entitle to a refund.', '有權是 entitled to，要有 d。', 'money arrow'],
+          ['She~她|is~（是）|eligible for~有資格得到|a discount~折扣', 'SVCO', '她有資格得到折扣。', '2:eligible to,eligible of', 'She is eligible to a discount.', '有資格得到：eligible for。', 'woman ticket'],
+          ['Is~（問）|the flat~單位|available for~可以用來|viewing~看房子', 'VSCO', '這個單位可以看嗎？', '2:available on,available of', 'Is the flat available on viewing?', '可以用來做什麼：available for。', 'home key'],
+          ['Residents~住客|are~（是）|free~可以隨意|to use the pool~用泳池', 'SVCN', '住客可以隨意使用泳池。', '3:using the pool,use the pool', 'Residents are free use the pool.', '可以隨意做：free to ＋動作。', 'people wave'],
+          ['The offer~優惠|is~（是）|open to~開放給|all members~所有會員', 'SVCO', '這個優惠開放給所有會員。', '2:open by,opened of', 'The offer is open by all members.', '開放給誰：open to。', 'people card']
+        ] },
+        { name: '你要負責', s: [
+          ['Tenants~租客|are~（是）|responsible for~負責|small repairs~小維修', 'SVCO', '租客要負責小維修。', '2:responsible of,responsible to', 'Tenants are responsible of small repairs.', '負責什麼事：responsible for。', 'people door'],
+          ['We~我們|are not~不是|liable for~要負法律責任|lost items~失物', 'SVCO', '我們不會為失物負責。', '2:liable of,liable on', 'We are not liable of lost items.', 'liable 是法律上要負責，後面用 for。', 'bag cross'],
+          ['The sale~這宗買賣|is~（是）|subject to~要看|one condition~一個條件', 'SVCO', '這宗買賣有一個附帶條件。', '2:subject for,subject of', 'The sale is subject for one condition.', '要先符合條件：subject to。', 'home pen'],
+          ['This flat~這個單位|is not~不是|suitable for~適合|large dogs~大狗', 'SVCO', '這個單位不適合大狗。', '2:suit for,suitable of', 'This flat is not suit for large dogs.', 'suit 是動詞；形容詞是 suitable。', 'dog cross'],
+          ['You~你|are~（是）|bound by~受…約束|this contract~這份合約', 'SVCO', '你受這份合約約束。', '2:bind by,bound for', 'You are bind by this contract.', 'bind 變成 bound：被綁着。', 'pen card']
+        ] },
+        { name: '值得和清楚', s: [
+          ['The view~景色|is~（是）|worth~值得|the money~那個價錢', 'SVCO', '這個景色值這個價錢。', '2:worth of,worthy', 'The view is worth of the money.', 'worth 後面直接說，不用 of。', 'window money'],
+          ['I~我|am~（是）|aware of~知道|the risk~風險', 'SVCO', '我知道有風險。', '2:aware,aware for', 'I am aware the risk.', '知道有這件事：aware of。', 'man light'],
+          ['We~我們|are~（是）|committed to~承諾|helping you~幫助你', 'SVCO', '我們承諾會幫助你。', '3:help you,helped you', 'We are committed to help you.', '這個 to 後面的動作要加 ing。', 'people heart'],
+          ['The price~價錢|is~（是）|close to~接近|our limit~我們的上限', 'SVCO', '價錢接近我們的上限。', '2:close of,close from', 'The price is close of our limit.', '接近：close to。', 'money scale'],
+          ['They~他們|are~（是）|familiar with~熟悉|the area~這一區', 'SVCO', '他們熟悉這一區。', '2:familiar of,familiar for', 'They are familiar of the area.', '人熟悉一個地方：familiar with。', 'people map']
+        ] }
+      ]
+    },
+    {
+      name: '那件事是什麼', shape: 'SVCN', plus: 1, idea: '先說一個名詞：risk（風險）、fact（事實）、chance（機會）、idea（想法），再用 that 打開它，說清楚「那件事是什麼」。看見 that，就知道內容來了。',
+      ex: 0,
+      cmp: [['There is a risk which you will lose money.', 'There is a risk that you will lose money.', '說清楚風險「是什麼」，用 that，不用 which。'], ['The fact is he is late, it is not my fault.', 'The fact that he is late is not my fault.', '一整件事做主角：The fact that …，後面才是 is。']],
+      lessons: [
+        { name: '風險和機會', s: [
+          ['There~（有）|is~有|a risk~風險|that you will lose money~你會蝕錢', 'SVCN', '你有可能會蝕錢。', '3:which you will lose money,that you will losing money', 'There is a risk which you will lose money.', '風險是什麼？用 that 說出來。', 'graph drop'],
+          ['There~（有）|is~有|a good chance~很大機會|that prices will fall~價錢會跌', 'SVCN', '價錢很有機會下跌。', '3:that prices will falls,which prices will fall', 'There is a good chance that prices will falls.', 'will 後面用原形：fall。', 'money clock'],
+          ['There~（有）|is~有|no guarantee~保證|that it will work~它行得通', 'SVCN', '沒有人保證行得通。', '2:not guarantee,no guaranteed', 'There is not guarantee that it will work.', '沒有保證：no guarantee。', 'question check'],
+          ['There~（有）|is~有|no doubt~疑問|that he is right~他是對的', 'SVCN', '毫無疑問，他是對的。', '2:not doubt,no doubts of', 'There is not doubt that he is right.', '沒有疑問：no doubt。', 'man check'],
+          ['There~（有）|are~有|signs~跡象|that the market is recovering~市場正在回升', 'SVCN', '有跡象顯示市場正在回升。', '3:that the market recovering,which the market is recovering', 'There are signs that the market recovering.', 'that 後面要是完整一句：is recovering。', 'graph sun']
+        ] },
+        { name: '事實和想法', s: [
+          ['The fact~事實|that it is cheap~它便宜|does not make~不會令|it~它|safe~安全', 'SNVOC', '便宜不等於安全。', '1:which it is cheap,that is cheap it', 'The fact which it is cheap does not make it safe.', '事實是什麼？用 that 說出來。', 'money flask'],
+          ['I~我|like~喜歡|the idea~想法|that anyone can invest~人人都可以投資', 'SVON', '我喜歡「人人都可以投資」這個想法。', '3:that anyone can invests,which anyone can invest', 'I like the idea that anyone can invests.', 'can 後面用原形：invest。', 'people light'],
+          ['He~他|has~有|the feeling~感覺|that something is wrong~有些不對勁', 'SVON', '他感覺有些不對勁。', '3:that something wrong,which something is wrong', 'He has the feeling that something wrong.', 'that 後面要有 is。', 'man question'],
+          ['We~我們|came to~得出|the conclusion~結論|that he was lying~他在說謊', 'SVON', '我們得出結論：他在說謊。', '1:came at,did to', 'We came at the conclusion that he was lying.', '得出結論：come to the conclusion。', 'people scale'],
+          ['The news~消息|that the bank had failed~銀行倒閉|spread~傳開|fast~很快', 'SNVM', '銀行倒閉的消息很快傳開。', '1:which bank had failed,that the bank had fail', 'The news that the bank had fail spread fast.', 'had 後面用第三個樣子：failed。', 'news column']
+        ] },
+        { name: '有沒有保證', s: [
+          ['We~我們|give~給|no promise~承諾|that prices will rise~價錢會升', 'SVON', '我們不保證價錢會升。', '2:not promise,no promised', 'We give not promise that prices will rise.', '不作承諾：give no promise。', 'graph cross'],
+          ['Do~（問）|you~你|have~有|proof~證明|that he paid~他付了錢', 'VSVON', '你有證明他付了錢嗎？', '4:which he paid,that he pay', 'Do you have proof which he paid?', '證明什麼？用 that 說出來。', 'list question'],
+          ['On the condition~條件是|that you pay today,~你今天付錢|we~我們|will hold~會保留|the price~價錢', 'MNSVO', '只要你今天付錢，我們就保留這個價錢。', '0:In the condition,At the condition', 'In the condition that you pay today, we will hold the price.', '條件是：on the condition that。', 'calendar money'],
+          ['The problem~問題|is~是|that nobody reads the fine print~沒有人看小字條款', 'SVN', '問題是沒有人看小字條款。', '2:that nobody read the fine print,which nobody reads the fine print', 'The problem is that nobody read the fine print.', 'nobody 當一個人：reads。', 'lens list'],
+          ['My advice~我的建議|is~是|that you wait a week~你等一個星期', 'SVN', '我的建議是等一個星期。', '0:My advices,My advise', 'My advices is that you wait a week.', 'advice 數不到，不加 s。', 'man calendar']
+        ] }
+      ]
+    },
+    {
+      name: '讓誰去做', shape: 'SVON', plus: 1, idea: '叫人做、讓人做、不讓人做，分三隊：let、make、help ＋原形；allow、advise、enable ＋ to；stop、prevent ＋ from ＋ ing。先看前面那個字，就知道後面用哪個樣子。',
+      ex: 0,
+      cmp: [['The nurse let him to walk.', 'The nurse let him walk.', 'let 後面用原形，不用 to。'], ['Ice stops it to swell.', 'Ice stops it from swelling.', '不讓它發生：stop … from ＋ ing。']],
+      lessons: [
+        { name: 'let 那一隊', s: [
+          ['The nurse~護士|let~讓|him~他|walk a little~走幾步', 'SVON', '護士讓他走幾步。', '3:to walk a little,walking a little', 'The nurse let him to walk a little.', 'let 後面用原形，不用 to。', 'woman shoe'],
+          ['The pills~藥丸|made~令|her~她|feel sleepy~覺得想睡', 'SVON', '那些藥令她很想睡。', '3:to feel sleepy,felt sleepy', 'The pills made her to feel sleepy.', 'made 後面用原形：feel。', 'woman zzz'],
+          ['This cream~這種藥膏|helps~幫助|the skin~皮膚|heal~癒合', 'SVON', '這種藥膏幫助皮膚癒合。', '3:healing,healed', 'This cream helps the skin healing.', 'help 後面用原形：heal。', 'bowl plus'],
+          ['Please~請|let~讓|me~我|know~知道|if it hurts~如果痛', 'MVONM', '如果痛，請告訴我。', '3:to know,knowing', 'Please let me to know if it hurts.', '告訴我：let me know，不用 to。', 'speech bell'],
+          ['Do not let~不要讓|the wound~傷口|get wet~弄濕', 'VON', '不要弄濕傷口。', '2:to get wet,getting wet', 'Do not let the wound to get wet.', 'let 後面用原形：get。', 'drop cross']
+        ] },
+        { name: 'allow 那一隊', s: [
+          ['The doctor~醫生|allowed~准許|me~我|to go home~回家', 'SVON', '醫生准許我回家。', '3:go home,going home', 'The doctor allowed me go home.', 'allow 後面要有 to。', 'home plus'],
+          ['We~我們|advise~建議|you~你|to rest for a week~休息一星期', 'SVON', '我們建議你休息一星期。', '3:rest for a week,resting for a week', 'We advise you rest for a week.', 'advise 後面要有 to。', 'bed calendar'],
+          ['The new knee~新膝蓋|enabled~令到|him~他|to climb stairs~上樓梯', 'SVON', '新膝蓋令他可以上樓梯。', '3:climb stairs,climbing stairs', 'The new knee enabled him climb stairs.', 'enable 後面要有 to。', 'man arrow'],
+          ['They~他們|encouraged~鼓勵|her~她|to talk about it~說出來', 'SVON', '他們鼓勵她說出來。', '3:talk about it,talking about it', 'They encouraged her talk about it.', 'encourage 後面要有 to。', 'woman speech'],
+          ['The nurse~護士|reminded~提醒|him~他|to take his pills~吃藥', 'SVON', '護士提醒他吃藥。', '3:take his pills,taking his pills', 'The nurse reminded him take his pills.', 'remind 後面要有 to。', 'clock man']
+        ] },
+        { name: '不讓它發生', s: [
+          ['Ice~冰|stops~阻止|the knee~膝蓋|from swelling~腫起來', 'SVON', '冰敷可以防止膝蓋腫起來。', '3:to swell,from swell', 'Ice stops the knee to swell.', '不讓它發生：from ＋ ing。', 'snow check'],
+          ['The noise~噪音|kept~令|me~我|from sleeping~睡不着', 'SVON', '噪音令我睡不着。', '3:to sleep,from sleep', 'The noise kept me from sleep.', 'keep … from 後面加 ing。', 'sound bed'],
+          ['Gloves~手套|prevent~防止|germs~細菌|from spreading~傳開', 'SVON', '手套可以防止細菌傳開。', '3:to spread,from spread', 'Gloves prevent germs to spread.', '防止：prevent … from ＋ ing。', 'people cross'],
+          ['Nothing~沒有東西|will stop~會阻止|her~她|from walking again~再走路', 'SVON', '沒有什麼可以阻止她再走路。', '3:to walk again,from walk again', 'Nothing will stop her to walk again.', '阻止她做：from walking。', 'woman star'],
+          ['What~什麼|makes~令|you~你|think so~這樣想', 'SVON', '你為什麼這樣想？', '3:to think so,thinking so', 'What makes you to think so?', 'make 後面用原形：think。', 'question speech']
+        ] }
+      ]
+    },
+    {
+      name: '不用 if 的如果', shape: 'MSVO', plus: 1, idea: '合約和正式信很少寫 if。Should you …、In the event of …、Provided that …，全部都是「如果」。看見它們，就當 if 來讀。',
+      ex: 0,
+      cmp: [['Should you will need help, call us.', 'Should you need help, call us.', 'Should 已經是「如果」，後面用原形。'], ['In the event of it rains, we will stop.', 'In the event of rain, we will stop.', 'of 後面放一樣東西：rain，不是一整句。']],
+      lessons: [
+        { name: 'Should 開頭', s: [
+          ['Should you need~如果你需要|help,~幫助|call~打電話給|us~我們', 'MMVO', '如果你需要幫助，請打電話給我們。', '0:Should you needing,Should you needed', 'Should you needed help, call us.', 'Should 開頭，後面用原形：need。', 'phone question'],
+          ['Should~如果|the item~貨品|be faulty,~有毛病|we~我們|will replace~會更換|it~它', 'MMMSVO', '如果貨品有毛病，我們會更換。', '2:is faulty;,was faulty;', 'Should the item is faulty, we will replace it.', 'Should 後面用原形：be。', 'box cross'],
+          ['Should~如果|you~你|change your mind,~改變主意|tell~告訴|us~我們|by Friday~最遲星期五', 'MMMVOM', '如果你改變主意，請在星期五之前告訴我們。', '2:changed your mind;,changes your mind;', 'Should you changed your mind, tell us by Friday.', '用原形：change。', 'calendar speech'],
+          ['Should~如果|anyone~任何人|ask,~問起|say~說|nothing~什麼也不', 'MMMVO', '如果有人問起，什麼也不要說。', '2:asks;,asked;', 'Should anyone asks, say nothing.', '不用加 s：ask。', 'speech cross'],
+          ['Were~假如|the court~法庭|to agree,~同意|you~你|would win~就會贏', 'MMMSV', '假如法庭同意，你就會贏。', '0:Was,Is', 'Was the court to agree, you would win.', '假設的事，用 Were 開頭。', 'vote trophy']
+        ] },
+        { name: '萬一發生', s: [
+          ['In the event of fire,~如果發生火警|use~用|the stairs~樓梯', 'MVO', '如遇火警，請用樓梯。', '0:In the event of there is fire;,In the event fire;', 'In the event of there is fire, use the stairs.', 'of 後面放一樣東西：fire。', 'fire arrow'],
+          ['In case of rain,~如果下雨|the trial~審訊|will go on~會繼續', 'MSV', '如果下雨，審訊仍然繼續。', '0:In case of it rains;,In case for rain;', 'In case of it rains, the trial will go on.', 'in case of 後面放一樣東西：rain。', 'rain column'],
+          ['Without a ticket,~沒有票|you~你|cannot enter~不可以進去', 'MSV', '沒有票，不可以進去。', '0:Without ticket;,Without have a ticket;', 'Without have a ticket, you cannot enter.', 'without 後面放一樣東西。', 'ticket cross'],
+          ['But for your help,~要不是你幫忙|we~我們|would have lost~早就輸了', 'MSV', '要不是你幫忙，我們早就輸了。', '0:But of your help;,But your help;', 'But of your help, we would have lost.', 'but for：要不是有……。', 'people heart'],
+          ['Failing that,~不行的話|write~寫信|to the manager~給經理', 'MVA', '不行的話，就寫信給經理。', '0:Failed that;,Fail that;', 'Failed that, write to the manager.', '「不行的話」：failing that。', 'letter boss']
+        ] },
+        { name: '有條件的', s: [
+          ['You~你|can stay~可以留下|provided that~只要|you~你|pay~付錢', 'SVMMM', '只要你付錢，就可以留下。', '2:provide that,providing of', 'You can stay provide that you pay.', '只要：provided that，要有 d。', 'home money'],
+          ['He~他|will sign~會簽|on condition that~條件是|we~我們|finish~完成|by May~五月之前', 'SVMMMM', '他會簽，條件是我們五月之前完成。', '2:in condition that,on condition of', 'He will sign in condition that we finish by May.', '條件是：on condition that。', 'pen calendar'],
+          ['You~你|may use~可以用|it~它|so long as~只要|you~你|return~歸還|it~它', 'SVOMMMM', '只要你歸還，就可以用。', '3:so long that,such long as', 'You may use it so long that you return it.', '只要：so long as。', 'box arrow'],
+          ['The deal~交易|is off~取消|unless~除非|both sides~雙方|sign today~今天簽名', 'SVMMM', '除非雙方今天簽名，否則交易取消。', '2:without,except', 'The deal is off without both sides sign today.', '後面有一整句，用 unless。', 'pen cross'],
+          ['Whether or not~不論會不會|you~你|win,~贏|you~你|must pay~都要付|the fee~費用', 'MMMSVO', '不論輸贏，你都要付費用。', '0:Whether not,Either or not', 'Whether not you win, you must pay the fee.', '不論是不是：whether or not。', 'scale money']
+        ] }
+      ]
+    },
+    {
+      name: '名字旁邊的介紹', shape: 'SDVC', plus: 1, idea: '百科很喜歡在名字後面放一個逗號，再補一句「它是什麼」。兩個逗號之間是介紹，可以先跳過，直接看後面的動詞。',
+      ex: 0,
+      cmp: [['Baikal, is a lake in Russia, is very deep.', 'Baikal, a lake in Russia, is very deep.', '介紹只是一塊名詞，裏面不用 is。'], ['The town is known like Little Rome.', 'The town is known as Little Rome.', '「又叫做」是 known as。']],
+      lessons: [
+        { name: '逗號之間', s: [
+          ['Baikal,~貝加爾湖|a lake in Russia,~俄羅斯的一個湖|is~是|very deep~很深', 'SDVC', '貝加爾湖是俄羅斯的一個湖，非常深。', '1:is a lake in Russia;,it a lake in Russia;', 'Baikal, is a lake in Russia, is very deep.', '介紹裏面不用 is。', 'wave map'],
+          ['My uncle,~我舅舅|a retired pilot,~退休機師|builds~製作|kites~風箏', 'SDVO', '我舅舅是退休機師，他會做風箏。', '1:a retire pilot;,is a retired pilot;', 'My uncle, a retire pilot, builds kites.', '退休了的：retired。', 'man plane'],
+          ['The owl,~貓頭鷹|a night hunter,~夜間獵手|sees~看|well~清楚|in the dark~在黑暗中', 'SDVMA', '貓頭鷹是夜間獵手，黑暗中也看得清楚。', '2:see,seeing', 'The owl, a night hunter, see well in the dark.', '主角是 the owl，一隻：sees。', 'moon tree'],
+          ['Her first book,~她第一本書|a story about bees,~一個蜜蜂故事|won~贏了|a prize~一個獎', 'SDVO', '她第一本書是個蜜蜂故事，還得了獎。', '2:it won,winning', 'Her first book, a story about bees, it won a prize.', '主角已經有了，不用再加 it。', 'book trophy'],
+          ['The city,~城市|once a fishing village,~以前是漁村|now has~現在有|six million people~六百萬人', 'SDVO', '那個城市以前是漁村，現在有六百萬人。', '1:one a fishing village;,was once fishing village;', 'The city, was once fishing village, now has six million people.', 'once 是「以前是」，前面不用 was。', 'building fish']
+        ] },
+        { name: '又叫做什麼', s: [
+          ['The town~小鎮|is known as~被稱為|Little Rome~小羅馬', 'SVC', '那個小鎮又叫做小羅馬。', '1:is known like,is knowing as', 'The town is known like Little Rome.', '「又叫做」是 known as。', 'column map'],
+          ['The plant,~植物|also called moon weed,~又叫月亮草|grows~生長|near rivers~在河邊', 'SDVA', '那種植物又叫月亮草，長在河邊。', '1:also calling moon weed;,also call moon weed;', 'The plant, also call moon weed, grows near rivers.', '「被叫做」：called。', 'leaf moon'],
+          ['He~他|is best known for~最出名的是|his maps~他的地圖', 'SVO', '他以地圖最出名。', '1:is best known of,is most known by', 'He is best known of his maps.', '因為什麼出名：known for。', 'map star'],
+          ['The word~這個字|comes from~來自|Greek~希臘文', 'SVA', '這個字來自希臘文。', '1:is come from,coming from', 'The word is come from Greek.', 'come from 前面不用 is。', 'pen globe'],
+          ['The bridge~大橋|was named after~以…命名|its builder~它的建造者', 'SVO', '大橋以建造者的名字命名。', '1:was named by,named after', 'The bridge was named by its builder.', '用誰的名字：named after。', 'bridge man']
+        ] },
+        { name: '分成幾種', s: [
+          ['There~（有）|are~有|two kinds of camel:~兩種駱駝|one~一種|has~有|two humps~兩個駝峯', 'SVCSVO', '駱駝有兩種，一種有兩個駝峯。', '2:two kind of camel:,two kinds camel:', 'There are two kind of camel: one has two humps.', '兩種：kinds 要有 s。', 'mountain sun'],
+          ['One wing~一邊翅膀|is~是|red;~紅色|the other~另一邊|is~是|black~黑色', 'SVCSVC', '一邊翅膀是紅色，另一邊是黑色。', '3:another,the others', 'One wing is red; another is black.', '只有兩邊，剩下那邊是 the other。', 'paint pplane'],
+          ['Some~有些|sleep~睡覺|by day;~白天|others~另一些|hunt~打獵|at noon~中午', 'SVMSVM', '有些白天睡覺，另一些中午獵食。', '3:other,the another', 'Some sleep by day; other hunt at noon.', '另一些（不止一個）：others。', 'sun moon'],
+          ['The group~這一類|includes~包括|frogs, toads and newts~青蛙、蟾蜍和蠑螈', 'SVO', '這一類包括青蛙、蟾蜍和蠑螈。', '1:is include,including', 'The group is include frogs, toads and newts.', 'include 自己是動詞，不用 is。', 'leaf drop'],
+          ['The book~這本書|is divided into~分成|four parts~四部分', 'SVA', '這本書分成四部分。', '1:is divided to,divides in', 'The book is divided to four parts.', '分成：divided into。', 'book list']
+        ] }
+      ]
+    },
+    {
+      name: '一個 as，很多用法', shape: 'MSVO', plus: 1, idea: 'as 在長文章裏到處都是：As a child（小時候）、As the sun set（當……的時候）、As you know（正如……）、as well as（還有）。先看 as 後面跟着什麼，就分得出來。',
+      ex: 0,
+      cmp: [['As child, I lived by the sea.', 'As a child, I lived by the sea.', '「小時候」要有 a：as a child。'], ['He talked as if he knows me.', 'He talked as if he knew me.', '「好像」是假的，用過去的樣子：knew。']],
+      lessons: [
+        { name: '身分和時間', s: [
+          ['As a child,~小時候|I~我|lived~住|by the sea~在海邊', 'MSVA', '小時候，我住在海邊。', '0:As child;,Like child;', 'As child, I lived by the sea.', '要有 a：as a child。', 'kid wave'],
+          ['As the sun set,~太陽下山時|the birds~雀鳥|fell~變得|silent~安靜', 'MSVC', '太陽下山時，雀鳥都靜了。', '3:silently,silence', 'As the sun set, the birds fell silently.', '變成什麼樣子，用形容詞：silent。', 'sun tree'],
+          ['As he grew older,~他越老|he~他|spoke~說話|less~越少', 'MSVM', '他越老，話越少。', '0:As he grow older;,As he grew more old;', 'As he grew more old, he spoke less.', 'old 變 older，不用 more。', 'man clock'],
+          ['She~她|works~工作|as a guide~做導遊|in summer~夏天', 'SVMM', '她夏天做導遊。', '2:as guide,like guide', 'She works as guide in summer.', '職業前面要有 a。', 'woman flag'],
+          ['Just as I sat down,~我剛坐下|the bell~鈴|rang~響了', 'MSV', '我剛坐下，鈴就響了。', '0:Just as I sit down;,Just than I sat down;', 'Just as I sit down, the bell rang.', '過去的事：sat、rang 一起變。', 'chair bell']
+        ] },
+        { name: '正如和好像', s: [
+          ['As you know,~正如你所知|the shop~店鋪|is closing~快要關門', 'MSV', '正如你所知，店鋪快要關門了。', '0:As you known;,Like you knowing;', 'As you known, the shop is closing.', '正如你知道：as you know。', 'shop clock'],
+          ['As shown above,~如上圖所示|sales~銷售額|doubled~多了一倍', 'MSV', '如上所示，銷售額多了一倍。', '0:As show above;,As showing above;', 'As show above, sales doubled.', '「被展示的」：shown。', 'graph arrow'],
+          ['He~他|talked~說話|as if he knew me~好像認識我', 'SVM', '他說話的樣子，好像認識我。', '2:as if he know me,as he knew if me', 'He talked as if he know me.', '「好像」是假的：knew。', 'man speech'],
+          ['It~（天）|looks~看來|as though it will snow~好像快下雪', 'SVM', '看來快要下雪了。', '2:as through it will snow,as thought it will snow', 'It looks as thought it will snow.', 'though 不是 thought：as though。', 'snow window'],
+          ['Do~做|as I say,~照我說的|not~不要|as I do~照我做的', 'VMMM', '照我說的做，不要學我做的。', '1:like I saying;,as I saying;', 'Do as I saying, not as I do.', '照……的樣子：as ＋一句。', 'speech scale']
+        ] },
+        { name: '還有、例如、至於', s: [
+          ['She~她|writes~寫|poems~詩|as well as novels~還有小說', 'SVOM', '她寫小說，也寫詩。', '3:as good as novels,as well novels', 'She writes poems as well novels.', '「還有」：as well as。', 'pen book'],
+          ['I~我|love~喜愛|quiet jobs~安靜的工作|such as gardening~例如園藝', 'SVOM', '我喜歡安靜的工作，例如園藝。', '3:such like gardening,as such gardening', 'I love quiet jobs such like gardening.', '例如：such as。', 'leaf heart'],
+          ['As for the ending,~至於結局|I~我|cried~哭了', 'MSV', '至於結局，我哭了。', '0:As of the ending;,As the ending for;', 'As of the ending, I cried.', '至於：as for。', 'book sad'],
+          ['As soon as~一…就|I~我|finished,~看完|I~我|started~開始|again~再看', 'MMMSVM', '我一看完，就從頭再看。', '0:As soon,So soon as', 'As soon I finished, I started again.', '一……就……：as soon as。', 'book arrow'],
+          ['The work~工作|is~是|as good as done~差不多完成', 'SVC', '工作差不多完成了。', '2:as good than done,so good as done', 'The work is as good than done.', '差不多等於：as good as。', 'list check']
         ] }
       ]
     }

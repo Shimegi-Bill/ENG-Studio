@@ -1,4 +1,4 @@
-/* ENG Studio 書架：68 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：84 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -1477,5 +1477,145 @@ But other angry letters to the same trader were found in the same house.=不過�
 Perhaps he kept them all.=可能佢全部收埋晒。`, `
 Empires have fallen since then. Languages have died.=之後，帝國倒咗，語言死咗。
 But one bad seller is still famous, because one customer wrote it down.=但一個衰賣家到今日仲好出名，因為有個客寫低咗。`],
-    q: [['封信投訴乜？', '啲銅好差', '間屋太貴', '泥板爛咗'], ['封信寫喺乜上面？', '泥板', '紙', '銅'], ['點解話 Ea-nasir 唔只得罪一個人？', '佢間屋仲有其他嬲信', '佢寫信道歉', '佢搬咗去倫敦']] }
+    q: [['封信投訴乜？', '啲銅好差', '間屋太貴', '泥板爛咗'], ['封信寫喺乜上面？', '泥板', '紙', '銅'], ['點解話 Ea-nasir 唔只得罪一個人？', '佢間屋仲有其他嬲信', '佢寫信道歉', '佢搬咗去倫敦']] },
+
+  /* ───── 第十三版：第九程「細讀」嘅書 ───── */
+  { id: 'b25', lv: 1, en: 'The Key Under the Frog', zh: '青蛙下面嘅鎖匙', c: 'green', em: 'frog', p: [`
+Leo is going to feed his neighbour's cat.=Leo 要去餵鄰居嘅貓。
+The neighbour is on holiday for a week.=鄰居去咗旅行一星期。
+"The key is under the frog," she wrote.=佢寫住：「鎖匙喺青蛙下面。」`, `
+Leo goes into the garden with a bag of cat food.=Leo 攞住一袋貓糧行入花園。
+There is a green frog by the door. He lifts it. No key.=門口有一隻綠色嘅青蛙。佢攞起嚟，冇鎖匙。
+Then he sees another frog. And another. And another.=跟住佢見到另一隻，又一隻，再一隻。`, `
+There are four frogs in the garden, all made of stone.=花園入面有四隻青蛙，全部係石頭做嘅。
+The second frog is very heavy. No key.=第二隻好重，冇鎖匙。
+The third frog is full of rain. No key.=第三隻裝滿咗雨水，冇鎖匙。`, `
+Only one frog is left. It sits by the little pond.=淨返一隻，坐喺細水池隔籬。
+Leo puts out his hand. The frog looks at him.=Leo 伸出手，嗰隻青蛙望住佢。
+It jumps into the water.=佢跳入咗水入面。`, `
+There, on the wet stone, is the key.=鎖匙就喺嗰塊濕石頭上。
+Leo laughs until the cat comes to the window.=Leo 笑個不停，連貓都行到窗邊睇。
+"Thank you," he says to the pond.=「多謝。」佢對住水池講。`],
+    q: [['Leo 去鄰居屋企做乜嘢？', '餵貓', '買青蛙', '種花'], ['花園入面有幾隻石頭青蛙？', '三隻，第四隻係真嘅', '四隻都係石頭', '一隻'], ['鎖匙喺邊度？', '真青蛙坐住嘅石頭上', '門口嗰隻下面', '喺貓嘅牀上']] },
+
+  { id: 'b26', lv: 1, en: "My Father's List", zh: '爸爸嘅清單', c: 'ochre', em: 'todo', p: [`
+My father writes a list every morning.=爸爸每日朝早都寫一張清單。
+Fix the door. Buy eggs. Call the bank.=修門。買雞蛋。打電話俾銀行。
+At night he draws a line through each one.=夜晚佢逐項劃走。`, `
+When he was sixty-eight, he went into hospital.=佢六十八歲嗰年入咗醫院。
+"Bring me a pen," he said.=「俾我一枝筆。」佢話。
+He wrote a list in bed.=佢喺牀上寫清單。`, `
+Drink water. Walk to the window. Be nice to the nurse.=飲水。行到窗邊。對護士好少少。
+Each day the list got a little longer.=每日清單長咗少少。
+Walk to the door. Walk to the lift.=行到門口。行到𨋢。`, `
+Last week he came home.=上星期佢返屋企咗。
+This morning I found his list on the kitchen table.=今日朝早，我喺廚房枱上見到佢嘅清單。
+There was only one word on it.=上面得一個字。`, `
+"Rest."=「休息。」
+He was asleep in his chair, in the sun.=佢喺陽光入面，坐喺櫈上瞓着咗。
+I took the pen and drew a line through it for him.=我攞起筆，替佢劃走咗。`],
+    q: [['爸爸每日朝早做乜嘢？', '寫清單', '跑步', '打電話俾我'], ['喺醫院，佢嘅清單有乜嘢變化？', '每日長少少', '每日短少少', '冇清單'], ['最後一張清單寫乜嘢？', '休息', '買雞蛋', '去銀行']] },
+
+  { id: 'u1', lv: 2, ch: 1, sr: 'house', en: 'Number 9', zh: '九號屋', c: 'wine', em: 'hou', p: [`
+Clara Reed bought the cheapest house on Ferry Lane.=Clara Reed 買咗渡船巷最平嘅屋。
+"It has good bones," said the estate agent. He did not say anything about the roof.=「佢骨架好。」地產經紀講。佢冇提屋頂。
+She was responsible for everything now: the leaks, the loan and the mice.=而家一切都由佢負責：漏水、貸款，仲有老鼠。`, `
+She measured the rooms, because the plan in the contract looked strange.=合約入面嘅平面圖有啲奇怪，所以佢量度咗每間房。
+Outside, the house was eleven metres long. Inside, it was only nine.=出面睇，屋長十一米；入面得九米。
+Two metres were missing.=唔見咗兩米。`, `
+She knocked on the wall at the back of the bedroom.=佢敲咗敲瞓房後面嘅牆。
+It did not sound like stone. It sounded like a drum.=聲唔好似石頭，好似一個鼓。
+Under the old paint she found the shape of a door.=喺舊油漆下面，佢搵到一道門嘅形狀。`, `
+It took her all afternoon to open it.=佢用咗成個下晝先打開。
+The room behind it was small and completely black.=後面嘅房好細，完全漆黑。
+A red lamp hung from the ceiling. There was a sink, a clock and a line with wooden pegs.=天花板掛住一盞紅燈，有一個洗手盆、一個鐘，仲有一條夾住木夾嘅繩。
+On the line, one photograph was still hanging.=繩上仲掛住一張照片。`],
+    q: [['Clara 點樣發現有間密室？', '入面比出面短兩米', '經紀話俾佢知', '老鼠帶佢去'], ['牆嘅聲好似乜嘢？', '鼓', '石頭', '鐘'], ['嗰個黑色嘅房以前好可能用嚟做乜嘢？', '沖曬照片', '養老鼠', '煮飯']] },
+
+  { id: 'u2', lv: 2, ch: 2, sr: 'house', en: 'The Woman in the Mirror', zh: '鏡子入面嘅女人', c: 'wine', em: 'hou', p: [`
+The photograph showed the ferry in a storm, with twenty frightened faces.=照片入面係暴風雨中嘅渡輪，仲有二十張驚慌嘅面。
+It was the best picture Clara had ever seen.=嗰個係 Clara 見過最好嘅照片。
+In the corner there was a mirror, and in the mirror, a woman with a camera.=角落有一面鏡子，鏡入面有一個攞住相機嘅女人。`, `
+In a box under the sink there were six hundred more.=洗手盆下面嘅箱入面，仲有六百張。
+Fishermen, weddings, children with no shoes. On the back, always the same two letters: E.V.=漁夫、婚禮、冇鞋嘅細路。背面成日同樣嘅兩個字母：E.V.。`, `
+Clara asked at the library. She asked at the church.=Clara 去問圖書館，又去問教堂。
+"Photographs?" said the oldest man in town. "That was Mr Voss. He had a shop."=「照片？」鎮上最老嘅人話，「嗰個係 Voss 先生，佢開過一間舖頭。」
+"Did he have a wife?" asked Clara.=「佢有太太嗎？」Clara 問。`, `
+"A sister," he said. "Edith. She swept the floor."=「有個妹妹，」佢話，「叫 Edith，佢負責掃地。」
+Clara looked at the woman in the mirror again.=Clara 又睇咗睇鏡中嘅女人。
+She was not holding a broom.=佢手上攞住嘅唔係掃帚。`],
+    q: [['照片入面嘅鏡子照到乜嘢？', '攞住相機嘅女人', '一隻貓', 'Voss 先生'], ['老人家話 Edith 做乜嘢？', '掃地', '拍照', '開渡輪'], ['Clara 點解唔相信？', '鏡入面嘅人攞住相機', 'Edith 唔會寫字', '老人家唔記得咗名字']] },
+
+  { id: 'u3', lv: 2, ch: 3, sr: 'house', en: 'Who Owns a Picture?', zh: '照片係邊個嘅？', c: 'wine', em: 'hou', p: [`
+The local paper printed the picture of the storm.=地區報紙刊登咗暴風雨嗰張照片。
+Two days later, a letter came from a lawyer.=兩日後，一封律師信嚟咗。
+"The photographs belong to the family of Mr Voss," it said. "Please return them forthwith."=封信話：「照片屬於 Voss 先生嘅屋企人，請即刻還返。」`, `
+Clara read her contract again, slowly, with a dictionary.=Clara 攞住字典，慢慢再睇一次合約。
+"The house and everything therein," it said.=上面寫住：「屋同入面嘅一切。」
+So the paper was hers. But a picture is more than paper.=所以紙係佢嘅。不過照片唔止係一張紙。`, `
+"Whoever made them has the right to her name," said Clara.=「拍照嘅人，有權留低自己嘅名字。」 Clara 話。
+"Can you prove who made them?" asked the lawyer.=「你可以證明係邊個拍嘅嗎？」律師問。
+She could not. Not yet.=佢唔可以，暫時唔可以。`, `
+That night the telephone rang.=嗰日夜晚，電話響咗。
+"I am a nurse at Hill House," said a voice. "One of our patients saw the newspaper."=「我係山屋醫院嘅護士，」一個聲話，「我哋有個病人見到報紙。」
+"She is ninety-six. She says the horizon is not straight, and it still makes her angry."=「佢九十六歲。佢話嗰條地平線拍歪咗，到而家仲喺嬲。」`],
+    q: [['律師信要求乜嘢？', '還返照片', '買下屋', '道歉'], ['合約話 Clara 買咗乜嘢？', '屋同入面嘅一切', '得屋', '得照片'], ['電話入面講嘅病人好可能係邊個？', '拍照嘅人，Edith', '律師嘅媽媽', '地產經紀']] },
+
+  { id: 'u4', lv: 2, ch: 4, sr: 'house', en: 'Six Lines', zh: '六行字', c: 'wine', em: 'hou', p: [`
+Edith Voss was very small, and her eyes were very bright.=Edith Voss 個子好細，眼好亮。
+"My brother sold them as his own," she said. "People did not buy pictures from girls."=「哥哥當係自己嘅作品嚟賣，」佢話，「嗰陣冇人會買女仔拍嘅照片。」
+"So I built a room, and I kept the good ones."=「所以我做咗一間房，好嘅都留低嚟。」`, `
+Clara gave her the picture of the storm.=Clara 將暴風雨嗰張照片交俾佢。
+Edith turned it over and signed it, in the same thin letters.=Edith 將照片翻過嚟簽名，定係嗰樣幼細嘅字母。
+The lawyer looked at the two signatures for a long time. Then he closed his bag.=律師望住兩個簽名，睇咗好耐，跟住合上公文包。`, `
+In spring the town opened a small museum at Number 9.=春天，小鎮喺九號屋開咗一間細博物館。
+Edith came in a wheelchair, wearing her best hat.=Edith 坐住輪椅嚟，戴住佢最好嘅帽。
+She stopped in front of every photograph. "Too dark," she said. "Too dark. That one is not bad."=佢喺每張照片前面都停低：「太暗。太暗。呢張唔錯。」`, `
+Today, if you look her up, you will find six lines.=今日，如果你查佢嘅名字，會搵到六行字。
+"Edith Voss, a photographer from Ferry Lane, is best known for her pictures of the sea."=「Edith Voss，渡船巷嘅攝影師，以大海照片最出名。」
+Clara wrote them herself. She counted every word.=嗰個係 Clara 親自寫嘅，每個字都數過。`],
+    q: [['哥哥做咗乜嘢？', '將妹妹嘅照片當成自己嘅嚟賣', '燒掉照片', '教佢拍照'], ['律師點解合上公文包？', '簽名一樣，證明係佢拍嘅', '佢趕時間', '佢唔鍾意照片'], ['最後嗰六行字係乜嘢？', '百科入面嘅介紹', '一首詩', '合約']] },
+
+  { id: 'd25', lv: 3, en: 'The Flower That Cost a House', zh: '一朵花，一間屋', c: 'plum', em: 'tulip', p: [`
+In the 1630s, the Dutch fell in love with a flower.=1630 年代，荷蘭人愛上咗一種花。
+The tulip was new in Europe, and no other flower had such strong colours.=鬱金香喺歐洲係新事物，冇其他花嘅顏色咁鮮豔。
+The most wanted ones had stripes like flames. Nobody knew that a virus painted them.=最多人想要嘅，花瓣有火焰似嘅條紋。冇人知，嗰個係病毒「畫」出嚟嘅。`, `
+A tulip grows from a bulb, and for most of the year the bulb is under the ground.=鬱金香由球莖長出嚟，而球莖一年大部分時間都喺泥土入面。
+So people began to buy and sell promises: pay now, get your flower in summer.=所以啲人開始買賣承諾：而家應承價錢，夏天先攞花。
+They met in taverns, and prices rose from week to week.=佢哋喺酒館見面，價錢一星期比一星期高。`, `
+By the winter of 1636, some single bulbs cost more than a good house.=到咗 1636 年冬天，有啲球莖一個就貴過一間好屋。
+Then, in February 1637, buyers suddenly stopped coming.=跟住喺 1637 年 2 月，買家突然唔嚟咗。
+Within days, the promises were worth almost nothing.=幾日之內，嗰啲承諾差唔多一文唔值。`, `
+You may have heard the rest: ruined families, and people jumping into canals.=之後嘅故事你可能聽過：家庭破產，有人跳入運河。
+It is a wonderful story. It is also mostly untrue.=故事好精彩，不過大部分唔係真嘅。
+The historian Anne Goldgar spent years reading the old papers.=歷史學家 Anne Goldgar 用咗多年睇舊文件。
+She found only thirty-seven people who had paid more than 300 guilders for a bulb.=佢只搵到三十七個人，曾經用超過三百荷蘭盾買一個球莖。
+She could not find one person who went bankrupt because of tulips.=佢搵唔到一個人係因為鬱金香而破產。`, `
+Where did the story come from? In part, from jokes and songs that laughed at the buyers.=故事由邊度嚟？有一部分嚟自取笑買家嘅笑話同歌曲。
+Two hundred years later, a popular book repeated them as facts.=二百年後，一本暢銷書將佢哋當成事實再講一次。
+So the tulip teaches us two lessons.=所以鬱金香教我哋兩件事。
+Do not pay a house for a flower. And do not believe a story only because it is good.=唔好用一間屋去買一朵花。都唔好因為故事好聽就相信佢。`],
+    q: [['啲人喺酒館買賣乜嘢？', '夏天先攞到花嘅承諾', '新鮮嘅花', '屋'], ['歷史學家搵到乜嘢？', '冇人因鬱金香破產嘅紀錄', '好多人跳入運河', '一種新嘅鬱金香'], ['作者想提醒你乜嘢？', '故事好聽，唔等於係真嘅', '應該買鬱金香', '唔好去荷蘭']] },
+
+  { id: 'd26', lv: 3, en: 'Please Wash Your Hands', zh: '請洗手', c: 'teal', em: 'basin', p: [`
+In 1846, women in Vienna were afraid of one door.=1846 年，維都納嘅女人好驚一道門。
+The big hospital had two clinics where babies were born.=嗰間大醫院有兩個產科病房。
+In the first, about one mother in ten died of a fever. In the second, far fewer did.=喺第一個，大約每十個媽媽就有一個死於發燒；喺第二個，少得多。`, `
+Everyone in the city knew it. Some women begged on their knees to be sent to the second.=全城都知。有啲女人跪落嚟，哀求去第二個。
+A young doctor, Ignaz Semmelweis, could not sleep.=後生醫生 Ignaz Semmelweis 瞓唔着。
+The food was the same. The beds were the same. What was different?=食物一樣，牀都一樣，有乜嘢唔同？`, `
+In the second clinic there were only midwives. In the first there were doctors and students.=第二個得助產士；第一個有醫生同學生。
+Every morning, the students cut open dead bodies to learn. Then they went to the mothers.=學生每日朝早解剖屍體嚟學習，跟住就去睇產婦。
+In 1847 a friend of his was cut by a student's knife during that work, and died of the same kind of fever.=1847 年，佢一個朋友喺解剖時俾學生嘅刀割傷，都死於同一類發燒。
+Now Semmelweis understood. The doctors were carrying death on their own hands.=Semmelweis 明白咗：係醫生自己嘅雙手帶嚟死亡。`, `
+He put a bowl by the door and gave one order: wash your hands in this.=佢喺門口放咗一個盆，下咗一個命令：用呢個洗手。
+It smelled terrible, and it hurt the skin. But within months, deaths fell to about two in a hundred.=水嘅氣味好難聞，仲傷皮膚。不過幾個月之內，死亡人數跌到大約一百人入面兩個。`, `
+You would think that everyone thanked him. They did not.=你會以為人人都感謝佢。冇。
+Nobody had heard of germs yet, and he could not explain why it worked.=嗰陣冇人聽過細菌，佢都解釋唔到點解有效。
+Many doctors were insulted. A gentleman's hands, they said, are clean.=好多醫生覺得受辱。佢哋話，紳士嘅手係乾淨嘅。
+He lost his job, and he died in 1865, almost forgotten.=佢唔見咗工作，1865 年過身，差唔多俾人遺忘。`, `
+A few years later, science caught up with him.=幾年之後，科學終於追上咗佢。
+Today his order hangs on the wall of every hospital in the world.=今日，佢嘅命令掛喺全世界每間醫院嘅牆上。
+It is only four words long.=得四個英文字。`],
+    q: [['第一個病房點解多人死？', '醫生嘅手帶嚟病菌', '食物唔好', '牀太少'], ['Semmelweis 叫醫生做乜嘢？', '洗手', '返屋企休息', '買新刀'], ['點解好多醫生唔聽佢嘅？', '佢解釋唔到原因，佢哋又覺得受辱', '冇水', '佢太老咗']] }
 ];

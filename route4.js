@@ -412,7 +412,7 @@ S It|V can change|O colour|M in less than a second|M to hide from sharks.=牠不
 M Sadly,|S this clever *creature*|V lives|M for only a year or two.=可惜，這隻聰明的生物只能活一兩年。
 S A mother|V guards|O her eggs|M for months,|V eats|O nothing,|- and|V dies|M when they *hatch*.=章魚媽媽守着蛋幾個月，什麼也不吃，孵出來的時候就死了。
 S She|V never teaches|O her babies.|S Each octopus|V has to learn|O everything|M again.=她沒有機會教孩子。每隻章魚都要從頭學起。`,
-        w: [['squeeze', 22, ['擠過去', '跳過去', '看穿'], 'no bones, so', '沒有骨頭，結果身體軟得可以擠過小洞。'], ['twisted', 23, ['扭開', '吃了', '畫花'], 'a closed jar|took its dinner', '之前蓋好，之後拿到食物：中間就是扭開蓋子。'], ['independently', 24, ['各自，不依靠其他', '一起', '很慢'], 'each one', 'in（不）＋ depend（依靠）＋ ently。還說每一隻都可以：各自行動。'], ['creature', 20, ['生物，即是章魚', '科學家', '鯊魚'], 'An octopus', 'this clever creature 指整篇在說的章魚。'], ['hatch', 23, ['孵出來', '弄丟了', '變色'], 'eggs for months', '守着蛋幾個月，接着的一步：孵出來。']],
+        w: [['squeeze', 22, ['擠過去', '跳過去', '看穿'], 'no bones, so', '沒有骨頭，結果身體軟得可以擠過小洞。'], ['twisted', 23, ['扭開', '吃了', '畫花'], 'a closed jar|took its dinner', '之前蓋好，之後拿到食物：中間就是扭開蓋子。'], ['independently', 24, ['各自，不依靠其他', '一起', '很慢'], 'each one', 'in（不）＋ depend（依靠）＋ ently。還說每一隻都可以：各自行動。'], ['creature', 20, ['生物，即是章魚', '科學家', '鯊魚'], 'An octopus', 'this clever creature 指整篇在說的章魚。'], ['hatch', 23, ['孵出來', '不見了', '變色'], 'eggs for months', '守着蛋幾個月，接着的一步：孵出來。']],
         q: [['作者覺得更驚人的是什麼？', '懂得解決問題', '有三個心臟', '懂得變色', 2], ['牠的手為什麼可以自己行動？', '大部分腦細胞在手臂裏', '有八隻那麼多', '沒有骨頭', 4], ['為什麼每隻章魚都要從頭學？', '媽媽死了，不能教', '記性差', '住得遠', 8]] }
     ],
     /* 23 歷史 */
@@ -428,7 +428,7 @@ M Every hour|S its bell|V *chimed*,|- and|S workers|V knew|N it was time to go h
 M During the war,|S the bell|V was *buried*|A in a garden|M so that nobody could steal it.=戰時有人把鐘埋在花園裏，那麼就沒有人偷得到。
 M When the pier was pulled down,|S people|V *campaigned*|N to save the tower.=拆碼頭的時候，市民發起行動爭取保留鐘樓。
 S It|V is|C all that *remains* of the old pier.=它是舊碼頭唯一留下的東西。`,
-        w: [['chimed', 19, ['敲響', '停了', '跌下'], 'clock tower|its bell', '說鐘樓，bell 每個小時做的事：敲響。'], ['buried', 22, ['埋在地下', '賣了', '敲響'], 'so that nobody could steal it', '想沒有人偷得到，所以埋在花園裏。'], ['campaigned', 22, ['發起行動爭取', '踢足球', '睡覺'], 'to save the tower', '目的是保住鐘樓，所以一起行動。'], ['remains', 23, ['剩下', '付款', '弄丟了'], 'was pulled down', '碼頭拆了之後，還在的就是剩下的。']],
+        w: [['chimed', 19, ['敲響', '停了', '跌下'], 'clock tower|its bell', '說鐘樓，bell 每個小時做的事：敲響。'], ['buried', 22, ['埋在地下', '賣了', '敲響'], 'so that nobody could steal it', '想沒有人偷得到，所以埋在花園裏。'], ['campaigned', 22, ['發起行動爭取', '踢足球', '睡覺'], 'to save the tower', '目的是保住鐘樓，所以一起行動。'], ['remains', 23, ['剩下', '付款', '不見了'], 'was pulled down', '碼頭拆了之後，還在的就是剩下的。']],
         q: [['今天還看見什麼？', '鐘樓', '碼頭', '渡輪', 8], ['戰時大鐘去了哪裏？', '埋在花園裏', '被人偷了', '扔進大海', 6], ['大鐘什麼時候再走？', '1946 年', '1941 年', '1978 年', 3]] },
       { k: 'note', t: '一封戰時家書', from: '1943', b: `
 - My dear Rose,=親愛的 Rose：
@@ -540,7 +540,7 @@ S A camera|V also showed|O him|A at his daughter's school concert|M at the time.
 S "The *case* against him|V is|C empty,"|V said|S Judge Ho.|S "I|V find|O him|C not guilty."=「控告他的理據是空的，」何法官說：「我判他無罪。」
 A Outside the court,|S Mr Lau|V gave|O free bread|A to the reporters.=在法庭外面，劉先生派免費麵包給記者。
 S The police|V are still looking|A for the real *thief*.=警方還在找真正的賊人。`,
-        w: [['cleared', 24, ['判無罪', '清潔了', '捉到了'], 'A court|not guilty', '兩條線索：做的是法庭，後面又說 not guilty。'], ['disappeared', 2, ['弄丟了', '烤好了', '減了價'], 'stealing', 'dis（不）＋ appeared（出現）＝不見了。'], ['witness', 5, ['證人，親眼看見的人', '法官', '小偷'], 'she saw a tall man', '後面就是她看見的東西：親眼看見的人。'], ['case', 8, ['控告的理據', '行李箱', '電話套'], 'said Judge Ho', 'case 可以是「箱子」。法官說，就是案件。'], ['thief', 22, ['賊', '證人', '記者'], 'stealing 300 loaves', '麵包被人偷了，警察在找做的那個人：賊人。']],
+        w: [['cleared', 24, ['判無罪', '清潔了', '捉到了'], 'A court|not guilty', '兩條線索：做的是法庭，後面又說 not guilty。'], ['disappeared', 2, ['消失了', '烤好了', '減了價'], 'stealing', 'dis（不）＋ appeared（出現）＝不見了。'], ['witness', 5, ['證人，親眼看見的人', '法官', '小偷'], 'she saw a tall man', '後面就是她看見的東西：親眼看見的人。'], ['case', 8, ['控告的理據', '行李箱', '電話套'], 'said Judge Ho', 'case 可以是「箱子」。法官說，就是案件。'], ['thief', 22, ['賊', '證人', '記者'], 'stealing 300 loaves', '麵包被人偷了，警察在找做的那個人：賊人。']],
         q: [['最後怎樣判？', '無罪', '罰錢', '坐牢', 5], ['怎樣證明不是他？', '當時在學校音樂會', '他沒有貨車', '他病了', 4], ['警察現在做什麼？', '找真正的賊人', '找回麵包', '吃麵包', 7]] },
       { k: 'news', t: '那座橋應不應該建', head: 'Bridge Vote Divides Town', pic: 'vote wave', b: `
 M On Sunday,|S the people of Green Bay|V will vote|M on a new bridge.=星期日，綠灣居民會投票決定建不建新橋。
