@@ -1345,5 +1345,137 @@ Today, OK can mean "yes", "I see", "not bad", or "let's move on".=今日，OK �
 It depends on how you say it.=睇你點講。
 A quick "OK!" is happy. A long, slow "OKaaay" usually isn't.=快快一聲「OK！」係開心；拖長嘅「OKaaay」通常就唔係。
 Not bad for a bad joke, is it?=一個爛笑話做到咁，都算唔錯啦，係咪？`],
-    q: [['OK 最初點嚟？', '故意串錯字嘅笑話', '一個人名', '一隻船'], ['Van Buren 點樣幫到 OK？', '佢花名都係 OK', '佢發明呢個字', '佢贏咗選舉'], ['拖長嘅「OKaaay」通常代表咩？', '唔係咁開心', '好興奮', '聽唔到']] }
+    q: [['OK 最初點嚟？', '故意串錯字嘅笑話', '一個人名', '一隻船'], ['Van Buren 點樣幫到 OK？', '佢花名都係 OK', '佢發明呢個字', '佢贏咗選舉'], ['拖長嘅「OKaaay」通常代表咩？', '唔係咁開心', '好興奮', '聽唔到']] },
+
+  /* ── 第十一版：覆訊息、多謝、投訴、寫信 ── */
+  { id: 'b23', lv: 1, en: 'The Wrong Group', zh: '發錯群組', c: 'teal', em: 'grpb', p: [`
+Raymond is on the bus. He takes out his phone.=Raymond 喺巴士上，佢拎電話出嚟。
+He types a message to his wife.=佢打個訊息俾老婆。
+"Hi, my little dumpling. I miss you. Please buy milk."=「喂，我嘅小餃子。掛住你呀。麻煩買奶。」`, `
+He presses "send". Then he looks again.=佢撳咗「傳送」，跟住再望一望。
+Oh no. It is not his wife.=弊，唔係佢老婆。
+It is the office group. There are forty people in it.=係公司群組，入面有四十個人。`, `
+His face is red. The phone goes ping, ping, ping.=佢塊面紅晒。電話叮、叮、叮咁響。
+"What kind of milk?" writes Grace.=Grace 寫：「邊隻奶？」
+"I miss you too," writes his boss.=佢老細寫：「我都掛住你。」`, `
+Raymond walks into the office. Everyone is quiet.=Raymond 行入公司，個個都好靜。
+There are nine boxes of milk on his desk.=佢張枱有九盒奶。
+A small card says: "From your dumplings."=有張細咭寫住：「你啲餃子敬上。」`, `
+That night, he tells his wife. She laughs for ten minutes.=嗰晚佢話俾老婆聽，佢笑咗十分鐘。
+Then she asks, "So where is the milk?"=跟住佢問：「咁啲奶呢？」`],
+    q: [['Raymond 做錯咗乜？', '訊息發錯去公司群組', '唔記得買奶', '搭錯巴士'], ['同事點樣同佢玩？', '放九盒奶喺佢張枱', '唔同佢講嘢', '叫佢煮餃子'], ['最後佢老婆問乜？', '啲奶喺邊', '邊個係 Grace', '幾點返屋企']] },
+
+  { id: 'b24', lv: 1, en: 'One Card a Day', zh: '一日一張咭', c: 'wine', em: 'tycard', p: [`
+Mrs Yuen is seventy. She has a box of old cards.=阮太七十歲，佢有一盒舊咭。
+The cards say "Thank You". There are thirty of them.=啲咭寫住「多謝」，一共三十張。
+"I will write one a day," she says.=佢話：「我一日寫一張。」`, `
+On the first day, she writes to the bus driver.=第一日，佢寫俾巴士司機。
+"Thank you for waiting when I walk slowly."=「多謝你喺我行得慢嗰陣等我。」
+He puts the card in the front window.=佢將張咭放喺車頭玻璃。`, `
+She writes to the baker, the nurse and the boy next door.=佢寫俾麵包師傅、護士同隔籬個男仔。
+She writes to a teacher from fifty years ago.=佢寫俾五十年前嘅老師。
+Some people call her. Some people cry.=有啲人打電話俾佢，有啲人喊。`, `
+On the last day, there is one card left.=最後一日，得返一張咭。
+She does not know who to write to.=佢唔知寫俾邊個好。
+Then she hears something fall through the door.=跟住佢聽到有嘢由門口跌入嚟。`, `
+It is a card. It says, "Thank you for your card."=係一張咭，寫住：「多謝你張咭。」
+There are twenty-nine names inside.=入面有二十九個名。`],
+    q: [['阮太每日做乜？', '寫一張多謝咭', '搭巴士', '買一張咭'], ['佢多謝巴士司機乜？', '佢行得慢，司機等佢', '司機送咭俾佢', '車費平咗'], ['最後邊個寫咭俾佢？', '收過咭嗰啲人', '佢個仔', '郵差']] },
+
+  { id: 'j1', lv: 2, en: 'The Letter Writer 1: The Table by the Stairs', zh: '寫信檔 一：樓梯口張枱', c: 'ochre', em: 'quill', p: [`
+There is a small table by the stairs of the old market.=舊街市樓梯口有張細枱。
+On it there is a lamp, a pen and a sign: "Letters written here."=上面有盞燈、一枝筆同一個牌：「代寫書信」。
+Behind it sits Mr Pang. He is eighty-one.=枱後面坐住彭先生，佢八十一歲。`, `
+Nina finds him on a rainy Tuesday. She has lost her job, and she needs a letter to get a new one.=Nina 喺一個落雨嘅星期二搵到佢。佢冇咗份工，需要一封求職信。
+"Can you write that I am the best?" she asks.=佢問：「你可唔可以寫我係最好嗰個？」
+"No," says Mr Pang. "Everyone writes that. Tell me one true thing you did."=彭先生話：「唔得，個個都咁寫。講一件你真係做過嘅事俾我聽。」`, `
+Nina thinks. "One night the lift broke, and I carried an old man's shopping up nine floors."=Nina 諗咗諗：「有一晚升降機壞咗，我幫一個伯伯抬啲嘢上九樓。」
+Mr Pang smiles and starts to write.=彭先生笑一笑，開始寫。
+The letter is only six lines long.=封信得六行。`, `
+A week later, Nina comes back with oranges.=一個星期後，Nina 帶咗橙返嚟。
+"I got the job," she says. "It starts next month. Until then, can I sit here and learn?"=佢話：「我搵到工喇，下個月先開始。咁之前，我可唔可以坐喺度學嘢？」
+Mr Pang moves his chair a little to the left.=彭先生將張櫈向左移咗少少。`],
+    q: [['彭先生做咩工？', '幫人寫信', '賣生果', '修理升降機'], ['佢點解唔肯寫「最好」？', '個個都咁寫，要寫真事', '佢唔識寫', 'Nina 唔夠錢'], ['Nina 返嚟想做乜？', '跟佢學寫信', '攞返錢', '賣橙']] },
+
+  { id: 'j2', lv: 2, en: 'The Letter Writer 2: The Angry Letter', zh: '寫信檔 二：嬲爆嘅信', c: 'ochre', em: 'quill', p: [`
+A man runs up to the table. Water is falling from his hat.=一個男人跑到枱前，帽上面仲滴緊水。
+"My landlord will not fix my roof," he shouts. "Write this: You are a thief and a pig!"=佢大叫：「我個業主唔肯整屋頂！你咁樣寫：你係賊，係豬！」
+Nina picks up the pen. Mr Pang puts his hand on the paper.=Nina 拎起枝筆。彭先生將隻手放喺張紙上面。`, `
+"We can write that," he says. "It will cost ten dollars, and it will feel very good.=佢話：「咁寫都得，收你十蚊，你會好爽。
+But what do you want? A good feeling or a dry bed?"=不過你想要乜？爽一陣，定係一張乾嘅床？」
+The man sits down. "A dry bed," he says quietly.=個男人坐低，細細聲話：「乾嘅床。」`, `
+So they write about the date, the rain and the three buckets on the floor.=於是佢哋寫日期、場雨，同埋地下嗰三個水桶。
+They write: "Please send someone before Friday."=佢哋寫：「請星期五之前派人嚟。」
+There are no pigs in the letter.=封信入面冇豬。`, `
+On Saturday, the man comes past with a big smile and dry shoes.=星期六，個男人行過，笑到見牙，對鞋乾爽晒。
+"Now can we write about the pig?" he asks.=佢問：「而家可唔可以寫返隻豬呀？」
+"Of course," says Mr Pang. "But we will not send it."=彭先生話：「當然得，不過我哋唔會寄。」`],
+    q: [['個男人想要乜？', '業主整好屋頂', '養豬', '一頂新帽'], ['封信點解有用？', '寫清楚事實同日期', '鬧得夠狠', '寫得好長'], ['最後彭先生肯寫乜？', '鬧人嗰封，但唔寄', '多謝信', '求職信']] },
+
+  { id: 'j3', lv: 2, en: 'The Letter Writer 3: Two Sisters', zh: '寫信檔 三：兩姊妹', c: 'ochre', em: 'quill', p: [`
+Now Nina writes the short letters, and Mr Pang drinks his tea.=而家短信由 Nina 寫，彭先生飲茶。
+One morning, an old woman in a green coat sits down.=有日朝早，一個著綠色褸嘅婆婆坐低。
+"I want to say sorry to my sister," she says. "We have not talked for twenty years."=佢話：「我想同我妹妹講對唔住，我哋二十年冇講過嘢。」`, `
+"What happened?" asks Nina.=Nina 問：「發生咩事？」
+"I sold our mother's ring. I never told her why. I needed to pay the hospital."=「我賣咗阿媽隻戒指，但從來冇同佢講點解。我要俾醫院嘅錢。」
+Nina writes it down, just like that. She does not add any beautiful words.=Nina 照樣寫低，冇加任何靚字眼。`, `
+At four o'clock, another old woman comes. Her coat is blue, but her eyes are the same.=四點鐘，另一個婆婆嚟。佢件褸係藍色，但對眼一樣。
+"I want to write to my sister," she says. "I said terrible things about a ring."=佢話：「我想寫信俾我家姐，我以前為咗隻戒指講咗好難聽嘅說話。」
+Nina looks at Mr Pang. Mr Pang looks at his tea.=Nina 望住彭先生，彭先生望住杯茶。`, `
+"We are not allowed to talk about other people's letters," he says slowly.=佢慢慢講：「我哋唔可以講人哋封信。」
+"But the noodle shop upstairs is very good. A lady in a green coat eats there every day at five."=「不過樓上間麵舖好好食，有位著綠色褸嘅女士日日五點喺度食。」`],
+    q: [['綠色褸婆婆想做乜？', '同妹妹道歉', '買返隻戒指', '去醫院'], ['點解話佢哋係兩姊妹？', '講緊同一隻戒指，對眼又一樣', '著同一件褸', 'Nina 識佢哋'], ['彭先生點樣幫佢哋？', '暗示佢去麵舖', '將封信俾佢睇', '叫佢走']] },
+
+  { id: 'j4', lv: 2, en: 'The Letter Writer 4: The Last Letter', zh: '寫信檔 四：最後一封', c: 'ochre', em: 'quill', p: [`
+The market is going to close. A new one will open across the road, with lights and lifts.=個街市就嚟閂門，對面會開個新嘅，有燈有升降機。
+"There is no place for a table by the stairs," says Mr Pang. "They have no stairs."=彭先生話：「樓梯口張枱冇位擺喇，佢哋冇樓梯。」`, `
+On the last day, nobody comes. Nina turns off the lamp.=最後一日，冇人嚟。Nina 熄咗盞燈。
+"One more," says Mr Pang. "I want to write a letter, and my hands are tired. Will you do it?"=彭先生話：「仲有一封。我想寫封信，但對手攰喇。你幫我寫好嗎？」
+Nina turns the lamp on again.=Nina 開返盞燈。`, `
+"Dear friend," he says. "I sat here for fifty-two years, and I wrote for people who could not find the words.=佢話：「親愛嘅朋友：我喺度坐咗五十二年，幫搵唔到字眼嘅人寫信。
+Then someone sat next to me, and I could not find mine. So here they are: thank you."=之後有個人坐喺我隔籬，輪到我自己搵唔到字眼。而家搵到喇：多謝你。」`, `
+"Who is it for?" asks Nina. Her pen has stopped.=Nina 問：「寫俾邊個？」佢枝筆停咗。
+"I don't know her address," says Mr Pang. "You had better keep it."=彭先生話：「我唔知佢地址，你收住佢好啲。」`, `
+In the new market there is a small table by the lift.=新街市嘅升降機旁邊，有張細枱。
+On it there is a lamp, a pen and a sign: "Letters written here, after 6 p.m."=上面有盞燈、一枝筆同一個牌：「代寫書信，下午六點後」。`],
+    q: [['彭先生最後封信寫俾邊個？', 'Nina', '佢太太', '街市經理'], ['封信最想講乜？', '多謝', '對唔住', '我要加價'], ['故事最尾，邊個喺度寫信？', 'Nina，收工之後', '一部機', '兩姊妹']] },
+
+  { id: 'd23', lv: 3, en: 'Merry Christmas, by Phone', zh: '第一個短訊', c: 'red', em: 'sms1', p: [`
+Today, people send billions of messages every day.=今日，人類每日傳幾十億個訊息。
+The first text message had only two words.=第一個手機短訊得兩個字。
+It was sent on 3 December 1992, and it said "Merry Christmas".=佢喺 1992 年 12 月 3 日傳出，寫住「聖誕快樂」。`, `
+The sender was Neil Papworth, a young engineer in England.=傳訊息嘅係英國一個年輕工程師 Neil Papworth。
+He did not type it on a phone. Phones could not do that yet.=佢唔係喺電話度打，嗰陣嘅電話仲未做到。
+He typed it on a computer and sent it to a man at a Christmas party.=佢喺電腦度打，傳俾一個喺聖誕派對嘅人。`, `
+The man could read the message, but his phone could not send one.=對方睇到訊息，但佢部電話傳唔到。
+If he wanted to say thank you, he had to call.=想講多謝，都要打電話。
+So the first text message in history got no message back.=所以歷史上第一個短訊，冇短訊覆返佢。`, `
+Why were text messages so short? The limit was 160 letters, and it came from a man with a typewriter.=點解短訊咁短？上限係 160 個字母，嚟自一個有部打字機嘅人。
+In the 1980s, a German engineer, Friedhelm Hillebrand, sat at a typewriter and typed questions and sentences.=1980 年代，德國工程師 Friedhelm Hillebrand 坐喺打字機前面，打咗好多問題同句子。
+He counted every letter and space. Almost all of them were shorter than 160.=佢數晒每個字母同空格，差唔多全部都短過 160。
+That was enough, he thought.=佢諗：夠晒喇。`, `
+Because messages were short, people invented a new way of writing: "c u l8r", "thx", "pls".=因為訊息短，啲人發明咗新寫法：「c u l8r」「thx」「pls」。
+Some teachers were afraid that English would die.=有啲老師驚英文會死。
+It did not. It only learned to travel light.=冇死到，佢只係學識咗輕裝上路。`],
+    q: [['第一個短訊寫乜？', '聖誕快樂', '生日快樂', '你好'], ['點解冇短訊覆返？', '佢部電話傳唔到訊息', '佢冇睇到', '佢好嬲'], ['160 個字母嘅上限點嚟？', '有人數過，多數句子都夠用', '電話芒太細', '老師定嘅']] },
+
+  { id: 'd24', lv: 3, en: 'The Oldest Complaint in the World', zh: '世界最舊嘅投訴信', c: 'plum', em: 'clay', p: [`
+You buy something. It is not what they promised. You write an angry letter.=你買咗樣嘢，同佢哋講嘅唔一樣，你寫封嬲爆嘅信。
+People have been doing this for almost four thousand years.=人類做呢件事，做咗差唔多四千年。`, `
+The British Museum has a very old piece of clay.=大英博物館藏有一嚿好舊嘅泥板。
+It is small enough to hold in your hand, and it is covered with tiny marks.=佢細到可以揸喺手，上面佈滿細細嘅刻痕。
+It is a letter from about 1750 BC, from a city called Ur, in what is now Iraq.=係一封大約公元前 1750 年嘅信，嚟自烏爾城，即係今日嘅伊拉克。`, `
+The writer was called Nanni. He was a customer, and he was not happy.=寫信嘅人叫 Nanni，佢係個客，而且好唔滿意。
+He had sent money to a trader called Ea-nasir for good copper.=佢俾咗錢一個叫 Ea-nasir 嘅商人，買靚銅。
+But the copper they showed his man was bad.=但佢哋俾佢個手下睇嘅銅好差。`, `
+Nanni's letter sounds very modern.=Nanni 封信聽落好現代。
+You promised me good copper, he says. You did not keep your promise.=佢話：你應承俾靚銅我，你冇守諾言。
+You were rude to the man I sent. Who do you think I am?=你對我派去嘅人好冇禮貌。你當我係乜人？
+From now on, I will choose the copper myself, in my own yard.=由而家開始，我會喺自己個院度親自揀。`, `
+Did he get his money back? Nobody knows.=佢有冇攞返啲錢？冇人知。
+But other angry letters to the same trader were found in the same house.=不過同一間屋，仲搵到其他人寫俾同一個商人嘅嬲信。
+Perhaps he kept them all.=可能佢全部收埋晒。`, `
+Empires have fallen since then. Languages have died.=之後，帝國倒咗，語言死咗。
+But one bad seller is still famous, because one customer wrote it down.=但一個衰賣家到今日仲好出名，因為有個客寫低咗。`],
+    q: [['封信投訴乜？', '啲銅好差', '間屋太貴', '泥板爛咗'], ['封信寫喺乜上面？', '泥板', '紙', '銅'], ['點解話 Ea-nasir 唔只得罪一個人？', '佢間屋仲有其他嬲信', '佢寫信道歉', '佢搬咗去倫敦']] }
 ];

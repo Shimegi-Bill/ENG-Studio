@@ -33,8 +33,9 @@ class Ear:
 if __name__=='__main__':
     HARD=os.environ.get('HARD');L=json.load(open(sys.argv[1]));C,W,out=sys.argv[2:5];i,n=int(sys.argv[5]),int(sys.argv[6]);lim=float(sys.argv[7]) if len(sys.argv)>7 else 1e9
     R=json.load(open(out)) if os.path.exists(out) else {};g=say.make();gb=say.make(True);E=Ear(W,g);V=None;T0=time.time();A=[]
-    for x,tp in [(x,gen.tempo(p['n'],x)) for p in L for x in p['t']][i::n]:
+    for x,tp in [(x,gen.tempo(p['n'],x)) for p in L for x in p['t']]:
         v,t=gen.who(x['t']);ps,at=say.phon(gb if v=='b' else g,t,x.get('at'),v=='b');k=gen.path(ps,at,tp,v)
+        if int(k[:6],16)%n!=i:continue          # 跟檔名分工：清單加長咗，舊段仲係同一份聽，唔使重聽
         if (k not in R or HARD and R[k][0]>0) and os.path.exists(f'{C}/{k}.json'):A.append((k,x['t'],ps,at,tp,snd(f'{C}/{k}.mp3')))
     print(f'第 {i} 份：要聽 {len(A)} 段',flush=True);z=np.zeros(9600,np.float32)
     while A and time.time()-T0<lim:

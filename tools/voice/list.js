@@ -20,8 +20,14 @@ const collect=()=>{
   for(const id in E.PE){pk('g'+id.replace(/[^0-9]/g,''));for(const s of E.PE[id].S){line(s.en);s.c.forEach(c=>add(c.en));add(s.c.filter(c=>c.b).map(c=>c.en).join(' '))}}
   for(const id in E.EA){pk(id);for(const x of E.EA[id].S){vo(x.sy[1].t,x.sy[1].vo,.95);vo(x.sy[0].t,x.sy[0].vo,x.sy[0].us?.95:0);vo(x.en)}}
   texts(E.HE);texts(E.MO);
+  // 第八程：每站執錯、回信、自己寫一包（磁石一塊塊都要讀）
+  for(const id in E.KX){pk('y'+id.slice(1));E.KX[id].S.forEach(s=>line(s.en))}
+  for(const id in E.PX){pk('y'+id.slice(1));E.PX[id].L.forEach(l=>vo(l.en,l.vo))}
+  for(const id in E.SX){pk('y'+id.slice(1));E.SX[id].S.forEach(s=>{line(s.en);if(s.ch)s.ch.forEach(c=>add(c.replace(/[.?!]$/,'')))})}
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
+  // 句型開頭頁：錯句變啱句，讀啱嗰句
+  D.stages.forEach(s=>s.cmp.forEach(c=>add(c[1])));
   for(const id in E.WD){pk('x');add(E.WD[id].en);if(E.WD[id].ex)add(E.WD[id].ex)}
   // 撳字會讀嘅單字同片語
   const ph=new Set();for(const t of[...seen.values()].map(x=>x.t.replace(/^[mgnb]\|/,''))){const w=[...t.matchAll(W)].map(m=>m[0]);for(let i=0;i<w.length;i++){const r=window.ENG_DICT.phrase(t,i);if(r)ph.add(r.at.map(i=>w[i]).join(' '))}}
@@ -33,6 +39,6 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),htt
 const srv=http.createServer((q,r)=>fs.readFile(path.join(R,q.url.split('?')[0].replace(/\/$/,'/index.html')),(e,b)=>{r.writeHead(e?404:200,{'Content-Type':/\.js/.test(q.url)?'text/javascript':'text/html'});r.end(e?'':b)}));
 await new Promise(r=>srv.listen(0,'127.0.0.1',r));const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('❌',e.message));await p.goto(`http://127.0.0.1:${srv.address().port}/`);
 const L=await p.evaluate(collect);
-const O='swctxqrgvbfkehm';L.sort((a,b)=>O.indexOf(a.n[0])-O.indexOf(b.n[0]));
+const O='swctxqrgvbfkehmy';L.sort((a,b)=>O.indexOf(a.n[0])-O.indexOf(b.n[0]));
 const n=L.reduce((a,x)=>a+x.t.length,0),c=L.reduce((a,x)=>a+x.t.reduce((b,y)=>b+y.t.length,0),0);console.log(L.length,'包',n,'段',c,'字母');const g={};L.forEach(x=>{const k=x.n.replace(/[-0-9AB].*/,'')||x.n;g[k]=g[k]||[0,0,0];g[k][0]++;g[k][1]+=x.t.length;g[k][2]+=x.t.reduce((b,y)=>b+y.t.length,0)});console.log(g);
 fs.writeFileSync(process.argv[2],JSON.stringify(L));await b.close();srv.close()})();

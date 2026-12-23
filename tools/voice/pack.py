@@ -14,10 +14,13 @@ def h(t,s):
 def code(t):
     x=h(t,2166136261);return A[x&63]+A[x>>6&63]+A[x>>12&63]+A[x>>18&63]+A[x>>24&63]
 def grp(n):
-    """太細嘅包合埋（預覽頁一個版本最多 512 個檔）：每站五課估字 → 兩個檔；第七程每站「重音」跟「聽熟」；「平時讀」每站一個；測試 A、B 一個"""
+    """太細嘅包合埋（預覽頁一個版本最多 512 個檔）：每站五課估字 → 兩個檔；招式兩站一個；第七程每站重音、人傾、聽熟一個；「平時讀」每站一個；連載書兩集一個；散字 64 份 → 32；測試 A、B 一個"""
     m=re.match(r'r(\d+)-(\d)$',n)
     if m:return f"r{m[1]}{'a' if int(m[2])<3 else 'b'}"
-    return re.sub(r'^rt[AB]$','rt',re.sub(r'^(x\d+)-\d$',r'\1',re.sub(r'^e(\d+)$',r'm\1',n)))
+    m=re.match(r'(t|q|k-[a-z])(\d+)$',n)
+    if m and (m[1]!='k-b' and m[1]!='k-d'):
+        k=int(m[2]);return f"q{k%32}" if m[1]=='q' else f"{m[1]}{(k-1)//2*2+1}{'' if m[1]=='t' else 'a'}"
+    return re.sub(r'^rt[AB]$','rt',re.sub(r'^(x\d+)-\d$',r'\1',re.sub(r'^[eh](\d+)$',r'm\1',n)))
 def main():
     L=json.load(open(sys.argv[1]));C=sys.argv[2];ver=sys.argv[3];os.makedirs(R+'/audio',exist_ok=True)
     g=say.make();gb=say.make(True)

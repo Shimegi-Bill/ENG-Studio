@@ -1309,6 +1309,174 @@ window.ENG_DATA = {
           ['If you ask me,~我覺得|it~（件事）|is~係|a waste of time~嘥時間', 'MSVC', '照我睇，嘥時間。', '0:If you asking me;,If ask you me;', 'If you asking me, it is a waste of time.', 'if 後面要真動詞：you ask。', 'clock cross']
         ] }
       ]
+    },
+    {
+      name: '寧願', shape: 'VVA', plus: 1, idea: "覆人約會唔係淨係 yes 同 no。I'd love to（好想）、I'd rather（寧願）、I'd prefer（想要多啲）。rather 後面用原形，love、prefer 後面要 to。",
+      ex: 0,
+      cmp: [['I very want to come.', "I'd love to come.", "「好想」：I'd love to。very 唔可以貼住動詞。"], ["I'd rather to stay home.", "I'd rather stay home.", 'rather 後面用原形，唔使 to。']],
+      lessons: [
+        { name: '好想去', s: [
+          ["I'd love~我好想|to come~嚟|on Saturday~星期六", 'VNM', '我星期六好想嚟。', '1:come,for come', 'I very want to come on Saturday.', "「好想」：I'd love to。very 唔可以貼住動詞。", 'heart calendar'],
+          ['That~（嗰樣）|sounds~聽落|like fun~好好玩', 'SVC', '聽落好好玩。', '1:sound,is sounds', 'That sound like fun.', 'that 係一樣嘢，動詞加 s：sounds。', 'smile speech'],
+          ['I~我|would be~會|happy to help~好樂意幫手', 'SVC', '我好樂意幫手。', '2:happy help,happy to helping', 'I would be happy to helping.', 'happy to 後面用原形：help。', 'heart people'],
+          ['What time~幾點|should~應該|I~我|be~到|there~嗰度', 'MVSVA', '我應該幾點到？', '3:am,being', 'What time should I am there?', 'should 後面用原形：be。', 'clock pin'],
+          ['Let~話|me~我|know~知|if I can bring anything~使唔使帶啲乜', 'VOVN', '使唔使帶啲乜，話我知。', '2:to know,knowing', 'Let me to know if I can bring anything.', 'let me 後面唔使 to：know。', 'bag question']
+        ] },
+        { name: '寧願', s: [
+          ["I'd rather~我寧願|stay~留|at home~喺屋企", 'VVA', '我寧願留喺屋企。', '1:to stay,staying', "I'd rather to stay at home.", 'rather 後面用原形，唔使 to。', 'home moon'],
+          ["I'd prefer~我想|to meet~見面|somewhere quiet~喺靜啲嘅地方", 'VVA', '我想喺靜啲嘅地方見面。', '2:quiet somewhere,some quiet', "I'd prefer to meet quiet somewhere.", 'somewhere 行先，個樣跟尾：somewhere quiet。', 'cup smile'],
+          ['Would~（問）|you~你|rather~寧願|walk or take a taxi~行路定搭的士', 'VSMV', '你想行路，定係搭的士？', '3:to walk or take a taxi,walking or take a taxi', 'Would you rather to walk or take a taxi?', 'would rather 後面用原形：walk。', 'shoe car'],
+          ['I~我|would rather not~寧願唔|talk about it~講呢件事', 'SVV', '我唔係好想講呢件事。', '1:would not rather,rather would not', 'I would not rather talk about it.', 'not 放喺 rather 後面：would rather not。', 'speech cross'],
+          ["Seven o'clock~七點|suits~啱|me~我|better~多啲", 'SVOM', '七點啱我多啲。', '1:suit,is suit', "Seven o'clock is suit me better.", 'suits 自己就係動詞，唔使 is。', 'clock check']
+        ] },
+        { name: '去唔到', s: [
+          ["I'm afraid~唔好意思|I~我|can't make it~嚟唔到", 'MSV', '唔好意思，我嚟唔到。', "2:can't make,don't make it", "I'm afraid I can't make.", "「嚟唔到」成嚿：can't make it，唔好漏 it。", 'calendar cross'],
+          ['Something~有啲事|has come up~突然發生|at work~喺公司', 'SVA', '公司突然有啲事。', '1:have come up,is come up', 'Something have come up at work.', 'something 當一樣嘢：has。', 'building bell'],
+          ["I'm running~我會|ten minutes~十分鐘|late~遲", 'VMC', '我會遲十分鐘。', '1:ten minute,for ten minutes', "I'm running ten minute late.", '多過一分鐘要加 s：minutes。', 'clock shoe'],
+          ['Can~可唔可以|we~我哋|do~做|it~佢|another day~第二日', 'VSVOM', '可唔可以第二日先？', '4:other day,another days', 'Can we do it other day?', '「第二日」：another day。', 'calendar arrow'],
+          ['Please~請|start~開始|without me~唔好等我', 'MVM', '你哋開始先，唔使等我。', '2:without I,not me', 'Please start without I.', 'without 後面用 me。', 'plate people']
+        ] }
+      ]
+    },
+    {
+      name: '多謝做咗', shape: 'VIM', plus: 1, idea: '多謝、道歉、恭喜，都要講埋為咗乜。thank you for、sorry for、congratulations on，後面跟件事；如果係個動作，就加 ing。',
+      ex: 0,
+      cmp: [['Thank you for help me.', 'Thank you for helping me.', 'for 後面個動作加 ing。'], ["I'm sorry for late.", "I'm sorry for being late.", 'late 唔係動作，要有 being。']],
+      lessons: [
+        { name: '多謝', s: [
+          ['Thank~多謝|you~你|for helping me~幫我|yesterday~琴日', 'VIMM', '多謝你琴日幫我。', '2:for help me,to help me', 'Thank you for help me yesterday.', 'for 後面個動作加 ing：helping。', 'heart gift'],
+          ['Thank you~多謝你|for being~咁|so patient~有耐性', 'VMC', '多謝你咁有耐性。', '1:for be,for are', 'Thank you for be so patient.', 'be 都要加 ing：being。', 'clock smile'],
+          ["I~我|can't thank you enough~多謝唔晒|for your kindness~你咁好人", 'SVM', '你咁好人，我多謝唔晒。', '2:for your kind,for you kindness', "I can't thank you enough for your kind.", 'kind 係形容詞，呢度要名詞：kindness。', 'heart star'],
+          ['It~（件事）|was~係|so kind~好好人|of you~你|to drive me home~車我返屋企', 'SVCDN', '你車我返屋企，真係好好人。', '3:for you,from you', 'It was so kind for you to drive me home.', '讚人好人：kind of you。', 'car home'],
+          ['We~我哋|really~好|appreciate~感激|you coming all this way~你山長水遠嚟到', 'SMVN', '好多謝你山長水遠嚟到。', '3:you come all this way,you came all this way', 'We really appreciate you came all this way.', 'appreciate 後面個動作加 ing：coming。', 'plane heart']
+        ] },
+        { name: '對唔住', s: [
+          ["I'm sorry~對唔住|for being late~遲到|this morning~今朝", 'VMM', '今朝遲到，對唔住。', '1:for late,for be late', "I'm sorry for late this morning.", 'late 唔係動作，要有 being。', 'clock sad'],
+          ["I'm sorry~對唔住|I~我|didn't call~冇打電話|you~你|back~返", 'VSVOM', '對唔住，我冇覆你電話。', "2:didn't called,not call", "I'm sorry I didn't called you back.", "didn't 後面用原形：call。", 'phone sad'],
+          ["I~我|didn't mean~唔係有心|to hurt your feelings~傷你心", 'SVN', '我唔係有心傷你心。', '2:hurting your feelings,hurt your feeling', "I didn't mean hurting your feelings.", 'mean to ＝有心，後面用原形：to hurt。', 'heart cross'],
+          ["I~我|promise~應承|it~（件事）|won't happen~唔會發生|again~再", 'SVSVM', '我應承唔會再有下次。', "3:don't happen,not happen", 'I promise it not happen again.', "講將來唔會：won't ＋原形。", 'check clock'],
+          ['Let~俾|me~我|make it up~補償|to you~你', 'VOVI', '俾我補償返你。', '3:for you,with you', 'Let me make it up for you.', '補償俾人：make it up to you。', 'gift people']
+        ] },
+        { name: '恭喜同慰問', s: [
+          ['We~我哋|are~都|so happy~好開心|for you~替你', 'SVCM', '我哋好替你開心。', '3:to you,with you', 'We are so happy to you.', '替人開心：happy for you。', 'smile star'],
+          ['I~我|was~（好）|so sorry~好難過|to hear about your father~聽到你爸爸嘅事', 'SVCN', '聽到你爸爸嘅事，我好難過。', '3:hear about your father,for hear about your father', 'I was so sorry for hear about your father.', 'sorry to ＋原形：to hear。', 'heart rain'],
+          ['Please~請|let~話|me~我|know~知|if there is anything I can do~如果有咩幫到手', 'MVOVN', '有咩幫到手，請話我知。', '4:if there has anything I can do,if have anything I can do', 'Please let me know if there has anything I can do.', '「有」：there is，唔係 there has。', 'people heart'],
+          ['Get~（變）|well~好返|soon~快啲|and take care~同埋保重', 'VCMV', '快啲好返，保重呀。', '1:good,better well', 'Get good soon and take care.', '病好返：get well，唔係 get good。', 'bed sun'],
+          ['You~你|should be~應該|proud~自豪|of yourself~為自己', 'SVCM', '你應該為自己自豪。', '3:for yourself,of you', 'You should be proud for yourself.', '固定一對：proud of。', 'trophy smile']
+        ] }
+      ]
+    },
+    {
+      name: '等到', shape: 'SVM', plus: 1, idea: '改期同交帶，成日要講「去到邊個時候」：until（一直到）、by（最遲）、once 同 as soon as（一……就）。後面講將來，都用而家式，唔使 will。',
+      ex: 1,
+      cmp: [['I will call you when I will arrive.', 'I will call you when I arrive.', 'when、once、until 後面唔使 will。'], ['Please finish it until Friday.', 'Please finish it by Friday.', '「最遲星期五」：by。until 係「一直做到星期五」。']],
+      lessons: [
+        { name: '一直到、最遲', s: [
+          ['I~我|am~（係）|away~唔喺度|until Monday~直到星期一', 'SVCM', '我星期一先返嚟。', '3:by Monday,till to Monday', 'I am away by Monday.', 'until ＝一直到；by ＝最遲。', 'plane calendar'],
+          ['Could~可唔可以|you~你|let~話|me~我|know~知|by Friday~最遲星期五', 'VSVOVM', '可唔可以最遲星期五話我知？', '5:until Friday,to Friday', 'Could you let me know until Friday?', '「最遲」：by。', 'calendar bell'],
+          ["We~我哋|can't decide~決定唔到|until everyone replies~直到個個都覆咗", 'SVM', '要等個個覆咗，先決定到。', '2:until everyone will reply,until everyone reply', "We can't decide until everyone will reply.", 'until 後面唔使 will；everyone 當一個人：replies。', 'people question'],
+          ["Let's move~不如改|it~佢|to next Thursday~去下星期四", 'VOA', '不如改去下星期四。', '2:to the next Thursday,until next Thursday', "Let's move it until next Thursday.", '改去邊一日：move … to。', 'calendar arrow'],
+          ['Any time~幾時|before Friday~星期五之前|is~係|fine~都得', 'SDVC', '星期五之前，幾時都得。', '0:Every time,Any times', 'Every time before Friday is fine.', '「幾時都得」：any time。every time 係「每一次」。', 'calendar check']
+        ] },
+        { name: '一……就', s: [
+          ['I~我|will call~會打俾|you~你|as soon as I land~一落機', 'SVOM', '我一落機就打俾你。', '3:as soon as I will land,as soon I land', 'I will call you as soon as I will land.', 'as soon as 後面唔使 will。', 'plane phone'],
+          ['Once I finish this,~我搞掂呢樣|I~我|will help~會幫|you~你', 'MSVO', '我搞掂呢樣就幫你。', '0:Once I will finish this;,Once I finishing this;', 'Once I will finish this, I will help you.', 'once 後面唔使 will。', 'list people'],
+          ['The shop~間舖|will send~會寄|a message~個訊息|once your order is ready~貨一到', 'SVOM', '貨一到，間舖就會通知你。', '3:once your order ready,once your order will ready', 'The shop will send a message once your order ready.', 'ready 前面要有 is。', 'bag phone'],
+          ['Let~等|me~我|check~睇|my diary~我個行事曆|first~先', 'VOVOM', '等我睇吓行事曆先。', '2:to check,checking', 'Let me to check my diary first.', 'let me 後面用原形：check。', 'calendar lens'],
+          ['By the time you read this,~你睇到呢封信嗰陣|I~我|will be~會|on the train~喺火車上', 'MSVA', '你睇到呢封信嗰陣，我已經喺火車上。', '0:By the time you will read this;,Until you read this;', 'By the time you will read this, I will be on the train.', 'by the time 後面唔使 will。', 'letter train']
+        ] },
+        { name: '推得有禮', s: [
+          ['Unfortunately,~可惜|we~我哋|are~係|fully booked~爆滿|that night~嗰晚', 'MSVCM', '可惜嗰晚爆滿。', '3:full booked,fully book', 'Unfortunately, we are full booked that night.', '形容「訂滿」：fully booked。', 'chair cross'],
+          ["I~我|won't be able~唔會可以|to join you~同你哋一齊|this time~今次", 'SVNM', '今次我參加唔到。', '2:join you,joining you', "I won't be able join you this time.", 'be able to ＋原形。', 'people cross'],
+          ['I~我|have~有|a lot on my plate~好多嘢做|at the moment~而家', 'SVOM', '我而家手頭上好多嘢做。', '2:many on my plate,a lots on my plate', 'I have many on my plate at the moment.', '成嚿講法：a lot on my plate，同食飯冇關。', 'plate list'],
+          ['Would~（問）|another day~第二日|work~啱|for you~你', 'VSVI', '第二日你得唔得？', '2:works,working', 'Would another day works for you?', 'would 後面用原形：work。', 'calendar people'],
+          ["Thanks for asking,~多謝你問|but~不過|it's~（件事）係|not for me~唔啱我", 'MMVC', '多謝你問，不過唔啱我。', '3:not to me,no for me', "Thanks for asking, but it's no for me.", '句子入面講「唔」：not。', 'gift cross']
+        ] }
+      ]
+    },
+    {
+      name: '搵人整', shape: 'SVOC', plus: 1, idea: '唔係自己郁手，係搵人做：have 或者 get ＋件嘢＋做咗。I had my phone repaired ＝搵人整好我部電話。投訴同要求，成日用呢個樣。',
+      ex: 0,
+      cmp: [['I cut my hair yesterday.', 'I had my hair cut yesterday.', '自己剪先係 I cut。去剪頭髮：had ＋ my hair ＋ cut。'], ['I want my money return.', 'I want my money returned.', '錢係「俾人退返」：returned。']],
+      lessons: [
+        { name: '搵人做咗', s: [
+          ['I~我|had~搵人|my phone~我部電話|repaired~整好|last week~上星期', 'SVOCM', '我上星期搵人整咗部電話。', '3:repair,repairing', 'I had my phone repair last week.', '部電話係「俾人整」：repaired。', 'phone check'],
+          ['She~佢|gets~會搵人|her nails~佢啲指甲|done~整|every month~每個月', 'SVOCM', '佢每個月都去整指甲。', '3:do,did', 'She gets her nails do every month.', 'do 嘅第三個樣：done。', 'woman star'],
+          ['We~我哋|need to get~要搵人|the air con~部冷氣|cleaned~洗', 'SVOC', '我哋要搵人洗冷氣。', '3:to clean,cleaning', 'We need to get the air con to clean.', '部冷氣係「俾人洗」：cleaned。', 'snow people'],
+          ['Where~邊度|did~（問）|you~你|get~搵人|your photo~你張相|taken~影', 'AVSVOC', '你張相喺邊度影？', '5:took,take', 'Where did you get your photo took?', 'take 嘅第三個樣：taken。', 'photo question'],
+          ['I~我|had~俾人|my wallet~我個銀包|stolen~偷咗|on the bus~喺巴士上', 'SVOCA', '我個銀包喺巴士俾人偷咗。', '3:stole,steal', 'I was stolen my wallet on the bus.', '俾人偷嘅係銀包，唔係「我」。', 'bus money']
+        ] },
+        { name: '我要咩結果', s: [
+          ["I'd like~我想|this~呢件|replaced,~換過|please~唔該", 'VOCM', '唔該，我想換過呢件。', '2:replace;,replacing;', "I'd like this replace, please.", '件嘢係「俾人換」：replaced。', 'box arrow'],
+          ['I~我|want~要|my money~我啲錢|back~返', 'SVOM', '我要退錢。', '3:return,again', 'I want back to my money.', '「攞返」：want … back。', 'money arrow'],
+          ['Could~可唔可以|you~你|have~安排|it~佢|delivered~送|to my office~去我公司', 'VSVOCA', '可唔可以安排送去我公司？', '4:deliver,delivering', 'Could you have it deliver to my office?', '件貨係「俾人送」：delivered。', 'box building'],
+          ['I~我|expect~預咗|this~呢件事|to be fixed~整好|by tomorrow~最遲聽日', 'SVOCM', '我希望最遲聽日整好。', '3:to fix,be fixed', 'I expect this to fix by tomorrow.', '件事係「俾人整」：to be fixed。', 'clock check'],
+          ['Please~請|keep~令|me~我|updated~知道最新消息', 'MVOC', '有最新消息，請話我知。', '3:update,updating', 'Please keep me update.', '我係「俾人通知」：updated。', 'bell phone']
+        ] },
+        { name: '講清楚有乜問題', s: [
+          ['The box~個盒|arrived~到|with a hole in it~穿咗個窿', 'SVM', '個盒寄到嗰陣穿咗個窿。', '1:was arrived,arrive', 'The box was arrived with a hole in it.', 'arrive 自己做，唔使 was。', 'box cross'],
+          ['The screen~個芒|keeps~不停|going black~變黑', 'SVC', '個芒成日變黑。', '2:go black,to go black', 'The screen keeps go black.', 'keep ＋ ing ＝不停咁。', 'phone moon'],
+          ['Nobody~冇人|has replied~覆過|to my email~我封電郵', 'SVO', '冇人覆過我封電郵。', '1:has not replied,have replied', 'Nobody has not replied to my email.', 'nobody 已經係「冇人」，唔使再加 not。', 'mail sad'],
+          ['I~我|was charged~俾人收錢|twice~兩次|for the same meal~同一餐', 'SVMM', '同一餐收咗我兩次錢。', '1:charged,was charge', 'I charged twice for the same meal.', '「俾人收錢」：was charged。', 'plate money'],
+          ['This~呢個|is not~唔係|what I ordered~我叫嘅嘢', 'SVN', '呢個唔係我叫嘅。', '2:what did I order,that I ordered', 'This is not what did I order.', '入面唔使倒轉：what I ordered。', 'plate cross']
+        ] }
+      ]
+    },
+    {
+      name: '為咗', shape: 'SVM', plus: 1, idea: '工作 email 要講清楚點解：to（為咗）、so that（等……可以）、in case（萬一）。先講目的，人哋先知點樣幫你。',
+      ex: 0,
+      cmp: [['I am writing for ask about the job.', 'I am writing to ask about the job.', '講目的：to ＋原形，唔係 for。'], ['Speak slowly so that can I follow.', 'Speak slowly so that I can follow.', 'so that 後面照平時次序：主角行先。']],
+      lessons: [
+        { name: '寫呢封信係', s: [
+          ['I~我|am writing~寫信|to follow up on my order~跟進我張單', 'SVM', '我寫信係想跟進我張單。', '2:for follow up on my order,follow up on my order', 'I am writing for follow up on my order.', '講目的：to ＋原形。', 'mail box'],
+          ['Just a quick note~短短一句|to say~講聲|thank you~多謝', 'MVO', '寫短短一句，講聲多謝。', '1:say,for saying', 'Just a quick note for saying thank you.', '講目的：to say。', 'pen heart'],
+          ['I~我|have attached~附上|the file~個檔案|for you to check~俾你睇', 'SVOM', '附上檔案，請你睇吓。', '3:for you check,to you check', 'I have attached the file for you check.', 'for 人 ＋ to ＋原形。', 'mail list'],
+          ['This~呢封|is~係|a reminder~提醒|to pay by Friday~星期五前俾錢', 'SVCD', '提提你，最遲星期五俾錢。', '3:pay by Friday,paying by Friday', 'This is a reminder pay by Friday.', '提醒做乜：a reminder to ＋原形。', 'bell money'],
+          ['I~我|am~係|happy~樂意|to answer any questions~答任何問題', 'SVCN', '有問題隨便問我。', '3:answer any questions,to answering any questions', 'I am happy to answering any questions.', 'happy to 後面用原形：answer。', 'smile question']
+        ] },
+        { name: '等……可以', s: [
+          ['Please~請|reply~覆|by noon~最遲中午|so that we can book~等我哋可以訂', 'MVMM', '請最遲中午覆，等我哋可以訂。', '3:so that can we book,so that we book can', 'Please reply by noon so that can we book.', 'so that 後面主角行先：we can。', 'clock calendar'],
+          ['I~我|wrote it down~寫低咗|so I would not forget~等我唔會唔記得', 'SVM', '我寫低咗，費事唔記得。', '2:so I would not forgot,so would not I forget', 'I wrote it down so I would not forgot.', 'would not 後面用原形：forget。', 'pen list'],
+          ['Speak~講|slowly~慢啲|so that everyone can follow~等個個都跟得上', 'VMM', '講慢啲，等個個都跟得上。', '1:slow,slowing', 'Speak slow so that everyone can follow.', '形容點樣講，要有 ly：slowly。', 'speech people'],
+          ['We~我哋|left early~早走|in order to catch the last train~為咗趕尾班車', 'SVM', '我哋早走，為咗趕尾班車。', '2:in order catch the last train,for catch the last train', 'We left early for catch the last train.', '講目的：in order to ＋原形。', 'train clock'],
+          ['Save~儲|a copy~一份副本|in case you lose it~萬一唔見咗', 'VOM', '儲多份副本，費事唔見咗。', '2:in case you will lose it,in the case you lose it', 'Save a copy in case you will lose it.', 'in case 後面唔使 will。', 'letter pack']
+        ] },
+        { name: '跟進同交帶', s: [
+          ['I~我|just~淨係|wanted to check~想問吓|how it is going~進度點', 'SMVN', '想問吓進度點。', '3:how is it going,how it going', 'I just wanted to check how is it going.', '入面唔使倒轉：how it is going。', 'graph question'],
+          ['Have~有冇|you~你|had a chance~有時間|to look at my email~睇我封電郵', 'VSVN', '你有冇時間睇我封電郵？', '3:look at my email,looking at my email', 'Have you had a chance look at my email?', 'a chance to ＋原形。', 'mail glasses'],
+          ['Sorry to chase,~唔好意思又催你|but~不過|we~我哋|need~需要|your answer~你個答覆|today~今日', 'MMSVOM', '唔好意思又催你，不過我哋今日要你答覆。', '0:Sorry to chasing;,Sorry for chase;', 'Sorry for chase, but we need your answer today.', 'sorry to ＋原形：chase。', 'clock mail'],
+          ['I~我|will be~會|out of the office~唔喺公司|next week~下星期', 'SVAM', '我下星期唔喺公司。', '2:outside of office,out the office', 'I will be out the office next week.', '成嚿：out of the office。', 'building plane'],
+          ['Kelly~Kelly|will cover~會頂替|for me~我|while I am away~我唔喺度嗰陣', 'SVOM', '我唔喺度嗰陣，Kelly 會頂我。', '3:while I away,during I am away', 'Kelly will cover for me during I am away.', 'during 後面淨係放名詞；有主角同動詞用 while。', 'woman chair']
+        ] }
+      ]
+    },
+    {
+      name: '一路到而家', shape: 'SVM', plus: 1, idea: '以前開始、而家仲係：have been ＋ ing。for 後面放「幾耐」，since 後面放「由幾時開始」。介紹自己最用得著。',
+      ex: 0,
+      cmp: [['I work here since 2019.', 'I have worked here since 2019.', '由以前到而家，要用 have。'], ['I have lived here since ten years.', 'I have lived here for ten years.', '「幾耐」用 for，「由幾時」用 since。']],
+      lessons: [
+        { name: '做咗幾耐', s: [
+          ['I~我|have been learning~一直學|English~英文|for two years~兩年', 'SVOM', '我學咗英文兩年。', '1:am learning,have learning', 'I am learning English for two years.', '以前到而家仲做緊：have been learning。', 'book clock'],
+          ['She~佢|has worked~做咗|here~呢度|since 2019~由 2019 年', 'SVAM', '佢由 2019 年做到而家。', '3:for 2019,from 2019', 'She has worked here for 2019.', '「由幾時開始」：since。', 'woman building'],
+          ['How long~幾耐|have~（問）|you~你|known~識|each other~對方', 'MVSVO', '你哋識咗幾耐？', '3:know,knew', 'How long do you know each other?', '由以前到而家：have you known。', 'people question'],
+          ['We~我哋|have been~一直係|friends~朋友|since school~由讀書嗰陣', 'SVCM', '我哋由讀書嗰陣做朋友到而家。', '1:are,have being', 'We are friends since school.', '由以前到而家，要用 have been。', 'people heart'],
+          ['It~（天）|has been raining~一路落雨|all week~成個星期', 'SVM', '落咗成個星期雨。', '1:is raining,has been rain', 'It has been rain all week.', 'been 後面加 ing：raining。', 'rain calendar']
+        ] },
+        { name: '講自己', s: [
+          ['I~我|am~係|originally~本來|from Hong Kong~香港人', 'SVMA', '我本身係香港人。', '2:original,origin', 'I am original from Hong Kong.', '要有 ly：originally。', 'pin man'],
+          ['I~我|grew up~長大|in a small village~喺條細村', 'SVA', '我喺條細村長大。', '1:was grown up,grow up', 'I was grown up in a small village.', 'grow up 自己做，唔使 was。', 'home tree'],
+          ['I~我|work~做|as a nurse~護士', 'SVM', '我做護士。', '2:as nurse,like nurse', 'I work as nurse.', '份工前面要 a：as a nurse。', 'woman plus'],
+          ['I~我|am~係|really into~好鍾意|cooking~煮嘢食', 'SVCO', '我好鍾意煮嘢食。', '3:cook,to cook', 'I am really into cook.', 'into 後面個動作加 ing。', 'bowl heart'],
+          ['In my free time,~得閒嗰陣|I~我|like~鍾意|to go hiking~行山', 'MSVN', '得閒嗰陣，我鍾意行山。', '3:go to hiking,to go to hiking', 'In my free time, I like to go to hiking.', 'go ＋ ing，中間唔使 to：go hiking。', 'mountain shoe']
+        ] },
+        { name: '經歷同目標', s: [
+          ['I~我|have never lived~未試過住|abroad~喺外國', 'SVA', '我未試過喺外國住。', '1:never have live,have never live', 'I have never live abroad.', 'have never 後面用第三個樣：lived。', 'plane home'],
+          ['I~我|used to be~以前係|shy,~怕醜|but~不過|not any more~而家唔係', 'SVCMM', '我以前好怕醜，而家唔係喇。', '4:no any more,not more any', 'I used to be shy, but no any more.', '「唔再」：not any more。', 'kid mic'],
+          ['What I enjoy most~我最享受|is~係|meeting new people~識新朋友', 'SVN', '我最鍾意識新朋友。', '2:meet new people,met new people', 'What I enjoy most is meet new people.', 'enjoy 嘅嘢加 ing：meeting。', 'people smile'],
+          ['I~我|am hoping~希望|to open my own cafe~開自己間咖啡店', 'SVN', '我希望開自己間咖啡店。', '2:open my own cafe,opening my own cafe', 'I am hoping open my own cafe.', 'hope to ＋原形。', 'cup shop'],
+          ['My English~我啲英文|has got~變到|much better~好好多', 'SVC', '我啲英文好咗好多。', '2:much good,more better', 'My English has got more better.', 'better 前面用 much，唔用 more。', 'graph star']
+        ] }
+      ]
     }
   ],
 
