@@ -67,12 +67,13 @@ def norm(t,at=()):
 FIX={'Ms':'mˈɪz','Ea-nasir':'ˌAə nɑsˈɪɹ',"Ea-nasir's":'ˌAə nɑsˈɪɹz','Nanni':'nˈɑni',"Nanni's":'nˈɑniz','Ng':'ˈɪŋ','Wong':'wˈɔŋ','Hong':'hˈɔŋ','Kong':'kˈɔŋ','Fong':'fˈɔŋ',"Fong's":'fˈɔŋz','Cheung':'ʧˈʌŋ','Au':'ˈW','Siu':'sjˈu','Lok':'lˈɑk','Mak':'mˈɑk','Pak':'pˈɑk',"Pak's":'pˈɑks',
  'Behrman':'bˈɛɹmən','Chekhov':'ʧˈɛkɔf','Ebbinghaus':'ˈɛbɪŋhˌWs','Haldane':'hˈɔldAn','Itaru':'ɪtˈɑɹu','Karin':'kˈɑɹɪn','Kamikatsu':'kˌɑmikˈɑtsu','Mathilde':'mətˈɪld','Maupassant':'mˌOpəsˈɑnt','Momofuku':'mˌOmOfˈuku',
  'Otsuchi':'ˈOtsuʧˌi','Sasaki':'səsˈɑki','Velmara':'vɛlmˈɑɹə','Frisch':'fɹˈɪʃ','Fok':'fˈOk','WiFi':'wˈIfˌI','wifi':'wˈIfˌI','ke-tsiap':'kˈA ʧˈɑp','kintsugi':'kɪntsˈuɡi','komorebi':'kˌOmOɹˈAbi','yuenyeung':'jˌuɛnjˈʌŋ','gursha':'ɡˈʊɹʃə','Payeng':'pˈIɛŋ','Gomera':'ɡOmˈɛɹə','Yeung':'jˈʌŋ','Buren':'bjˈʊɹən','Karen':'kˈɛɹən','Lena':'lˈinə','Riverton':'ɹˈɪvəɹtᵊn','detail':'dˈitˌAl','details':'dˈitˌAlz',
+ 'Chaika':'ʧˈIkə','Sagan':'sˈAɡən','Hokusai':'hˈOkʊsˌI','Osei':'ˌOsˈA',
  'Semmelweis':'sˈɛməlvˌIs','Barbier':'bɑɹbjˈA','Boateng':'bwˈɑtɛŋ','Ellory':'ˈɛləɹi'}
 # 口語黐埋一齊讀嘅字
 RED={'bi':'bˈi','da':'dˈɑ','dontcha':'dˈOnʧə','aww':'ˈɔ','brr':'bˈɜɹ','shh':'ʃˈʃ','ugh':'ˈʌɡ','hmm':'hˈʌm','okaaay':'ˌOkˈA','bidakupadotigolabubidaku':'bidˈɑkupɑdˈOtiɡOlˈɑbubidˈɑku','oll':'ˈɔl','korrect':'kəɹˈɛkt'}
 # 同形字：(邊啲句, 邊個字, 音標)
 HOM=[
- (r'^(The more you read|Others follow what you read|who argue that|Those who argue|I read (one|at|my)|When you read)','read','ɹˈid'),
+ (r'^(The more you read|By the time you read this|["“]?I never read polls|Others follow what you read|who argue that|Those who argue|I read (one|at|my)|When you read)','read','ɹˈid'),
  (r'\b(used to (be|wash)$|^used to$)','used','jˈust'),
  (r'\bgot used to|get used to','used','jˈust'),(r'10,000 used to|ten thousand used to','used','jˈust'),
  (r'^present$','present','pɹˈɛzᵊnt'),(r'^excuse$','excuse','ɪkskjˈus'),(r'^refund$','refund','ɹˈifˌʌnd'),

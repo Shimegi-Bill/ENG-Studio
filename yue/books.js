@@ -1,4 +1,4 @@
-/* ENG Studio 書架：84 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：92 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -1617,5 +1617,145 @@ He lost his job, and he died in 1865, almost forgotten.=佢唔見咗工作，186
 A few years later, science caught up with him.=幾年之後，科學終於追上咗佢。
 Today his order hangs on the wall of every hospital in the world.=今日，佢嘅命令掛喺全世界每間醫院嘅牆上。
 It is only four words long.=得四個英文字。`],
-    q: [['第一個病房點解多人死？', '醫生嘅手帶嚟病菌', '食物唔好', '牀太少'], ['Semmelweis 叫醫生做乜嘢？', '洗手', '返屋企休息', '買新刀'], ['點解好多醫生唔聽佢嘅？', '佢解釋唔到原因，佢哋又覺得受辱', '冇水', '佢太老咗']] }
+    q: [['第一個病房點解多人死？', '醫生嘅手帶嚟病菌', '食物唔好', '牀太少'], ['Semmelweis 叫醫生做乜嘢？', '洗手', '返屋企休息', '買新刀'], ['點解好多醫生唔聽佢嘅？', '佢解釋唔到原因，佢哋又覺得受辱', '冇水', '佢太老咗']] },
+
+  /* ───── 第十四版：第十程「各行各業」嘅書 ───── */
+  { id: 'b27', lv: 1, en: 'The Night Guard', zh: '夜更保安員', c: 'wine', em: 'sleeper', p: [`
+Otto is a night guard at the art museum.=Otto 係藝術館嘅夜更保安員。
+He walks from room to room with a small light.=佢攞住細電筒，行過一個又一間房。
+It is a long job, and his feet hurt.=呢份工作好長，佢嘅腳好痛。`, `
+In Room 7 there is a beautiful old chair.=七號房有一張靚嘅舊櫈。
+There is a rope around it. A sign says: Do not sit.=櫈四周有圍繩。牌子寫住：請勿坐低。
+Otto looks left. He looks right. Nobody.=Otto 睇吓左邊，睇吓右邊。冇人。`, `
+"Only one minute," he says.=「只坐一分鐘。」佢話。
+The chair is very soft.=櫈好軟。
+When he opens his eyes, the sun is up.=佢張開眼時，太陽已經出嚟喇。`, `
+There are twenty people in the room, and they are all looking at him.=房入面有二十個人，全部望住佢。
+"Look at the hands!" says a woman. "They look so real."=「睇嗰雙手！」一個女人話，「睇嚟真係一樣。」
+Otto does not move. He does not even breathe.=Otto 一動都唔動，連呼吸都停咗。`, `
+At noon the room is empty, and he runs.=到咗中午，房冇人，佢拔腳就跑。
+The next day there is a letter from the director.=第二日，館長寄嚟一封信。
+"Everyone loved the sleeping man," it says. "Where did he go?"=信上寫住：「大家都好鍾意嗰個瞓着嘅男人。佢去咗邊度？」`],
+    q: [['Otto 點解坐低？', '腳好痛', '想畫畫', '等人'], ['朝早嘅客人以為 Otto 係乜嘢？', '一件藝術品', '館長', '賊仔'], ['館長知嗰個男人係 Otto 嗎？', '唔知', '知，好嬲', '知，仲影咗相']] },
+
+  { id: 'b28', lv: 1, en: 'The Smallest Rocket', zh: '最細嘅火箭', c: 'blue', em: 'brocket', p: [`
+Mia made a rocket from an old bottle.=Mia 用一個舊樽做咗一枚火箭。
+She put in water. She pushed in air.=佢倒入水，再打入空氣。
+"Three, two, one," said Grandpa.=「三、二、一。」公公講。`, `
+It went up with a loud noise. It went over the tree.=佢呼一聲升上去，飛過咗嗰棵樹。
+Then it went the wrong way.=跟住佢飛錯咗方向。
+It came down in Mr Hale's garden.=佢落咗喺 Hale 先生嘅花園入面。`, `
+Mr Hale never smiled. He never gave back footballs.=Hale 先生從來唔笑，都從來唔將足球還俾人。
+"I will make another one," said Mia.=「我再做一個啦。」 Mia 話。
+But that night she could not sleep.=不過嗰晚佢瞓唔着。`, `
+In the morning there was a box at the door.=朝早，門口有一個盒。
+The rocket was inside. It had three new wings.=火箭喺入面，多咗三隻新翅膀。
+There was a card, too, with a drawing and a lot of numbers.=仲有一張卡，上面有一幅圖同好多數字。`, `
+"It needs less water," said the card. "I built big ones for thirty years."=卡上寫住：「水要少啲。大嘅嗰種，我造咗三十年。」
+Mia looked over the wall. Mr Hale was looking at the sky.=Mia 望過圍牆。Hale 先生正望住天空。
+"Three," he said. "Two."=「三，」佢話，「二。」`],
+    q: [['火箭落咗喺邊度？', 'Hale 先生嘅花園', '樹上', '公公嘅車上'], ['盒入面嘅火箭有乜嘢唔同？', '多咗三隻新翅膀', '變成紅色', '冇咗水'], ['Hale 先生以前做乜嘢？', '造真火箭', '賣樽', '踢足球']] },
+
+  { id: 'g1', lv: 2, ch: 1, sr: 'signal', en: 'Night Shift', zh: '夜更', c: 'navy', em: 'dish', p: [`
+Iris Cole worked at the big telescope on Harrow Hill, from ten at night until six.=Iris Cole 喺哈羅山嘅大望遠鏡工作，由夜晚十點到朝早六點。
+It did not take pictures. It listened.=佢唔係用嚟拍照，係用嚟聽嘅。
+In nine years, it had never heard anything that surprised her.=九年嚟，佢從來冇聽到令佢意外嘅嘢。`, `
+Stars make noise, but they never repeat themselves.=星星會發出聲，但係從來唔重複。
+At 3.12 on a cold Tuesday, a line jumped on her screen.=一個凍嘅星期二，凌晨三點十二分，屏幕上嘅線跳咗一下。
+Three long, two short. Three long, two short.=三長，兩短。三長，兩短。`, `
+Then it stopped.=跟住就停咗。
+Iris checked the cables. She checked the clock. She checked her coffee.=Iris 檢查電線，檢查時鐘，連咖啡都檢查咗。
+"It must have been a plane," she said to the empty room.=「一定係飛機。」佢對住空房講。`, `
+The next night she sat with a pen in her hand.=第二晚，佢手入面攞住筆坐住等。
+At 3.12 the line jumped again.=三點十二分，嗰條線又跳咗。
+Three long, two short. Three long, two short.=三長，兩短。三長，兩短。`],
+    q: [['嗰個望遠鏡用嚟做乜嘢？', '聽太空嘅聲', '影星星嘅相', '睇天氣'], ['嗰個訊號點解唔好似星星？', '佢會重複', '佢太亮', '佢好大聲'], ['第二晚發生咗乜嘢事？', '同一時間，訊號又嚟咗', '訊號消失咗', '電線壞咗']] },
+
+  { id: 'g2', lv: 2, ch: 2, sr: 'signal', en: 'Tell Nobody', zh: '唔好講出去', c: 'navy', em: 'dish', p: [`
+Dr Finn, the director, read her notes twice.=館長 Finn 博士將佢嘅筆記睇咗兩次。
+"Tell nobody," he said. "Not your mother. Not your cat."=「唔好話俾任何人，」佢話，「媽媽唔行，貓都唔行。」
+By Friday, eleven people knew.=到咗星期五，已經有十一個人知。`, `
+They made a list of everything it could be.=佢哋將所有可能都列出嚟。
+It was not a plane, because no plane is that regular.=唔係飛機，因為冇飛機咁準時。
+It was not a satellite, because satellites move. It was not the kitchen oven. They checked.=唔係衛星，因為衛星會移動。都唔係廚房嘅焗爐，佢哋查過咗。`, `
+"So it might really be..." said the youngest one. He pointed at the ceiling.=「咁可能真係係……」最後生嘅嗰個講，手指住天花板。
+Nobody laughed.=冇人笑。`, `
+On Saturday night, Iris did one simple thing.=星期六夜晚，Iris 做咗一件簡單嘅事。
+She turned the telescope away, to an empty part of the sky.=佢將望遠鏡轉開，對住天空中空無一物嘅一角。
+At 3.12 the signal came again, just as strong.=三點十二分，訊號又嚟咗，一樣強。
+It was not coming from the stars. It was coming from the valley.=佢唔係嚟自星星，係嚟自山谷。`],
+    q: [['點解唔係衛星？', '衛星會移動', '衛星太貴', '衛星只喺日頭出現'], ['Iris 做咗乜嘢嚟測試？', '將望遠鏡轉開', '熄咗電源', '打電話俾警察'], ['佢發現咗乜嘢？', '訊號嚟自山谷', '訊號嚟自月球', '訊號係假嘅']] },
+
+  { id: 'g3', lv: 2, ch: 3, sr: 'signal', en: 'Two Numbers', zh: '兩個數字', c: 'navy', em: 'dish', p: [`
+"Three long, two short," Iris said to the old man in the library. "What does it mean?"=「三長兩短，」Iris 問圖書館嘅老人家，「係乜嘢意思？」
+"In Morse code, that is the number eight," he said.=「喺摩斯密碼入面，嗰個係數字八。」佢話。
+"So somebody is sending eight, eight."=「即係有人喺發八、八。」`, `
+He took down a thin book from the days of ship radio.=佢攞下一本薄薄嘅書，係船用無線電時代嘅。
+Operators were in a hurry, so they used numbers for things they said often.=發報員趕時間，常講嘅話就用數字代替。
+Seventy-three meant "best wishes".=七十三係「祝好」。`, `
+Iris put her finger on the next line.=Iris 嘅手指落咗喺下一行。
+Eighty-eight meant "love and kisses".=八十八係「愛你，吻你」。
+She read it three times.=佢睇咗三次。`, `
+There was only one house in the valley with a wire on the roof.=山谷入面得一間屋，屋頂拉住一條電線。
+It belonged to a Mr Aldous, who was eighty-four and lived alone.=屋主係 Aldous 先生，八十四歲，一個人住。
+His light was on. It was ten past three in the morning.=佢嘅燈亮住。嗰陣係凌晨三點十分。`],
+    q: [['三長兩短喺摩斯密碼係乜嘢？', '數字八', '字母 S', '求救'], ['「88」係乜嘢意思？', '愛你，吻你', '祝好', '快啲返屋企'], ['邊個好可能喺發訊號？', 'Aldous 先生', '圖書館嘅老人家', 'Finn 博士']] },
+
+  { id: 'g4', lv: 2, ch: 4, sr: 'signal', en: 'The Answer', zh: '回覆', c: 'navy', em: 'dish', p: [`
+He was not surprised to see her. He made tea for two.=佢見到佢並唔意外，仲泡咗兩杯茶。
+"My wife worked on the ships," he said. "I worked on the land."=「我太太喺船上做發報員，」佢話，「我喺陸上。」
+"Every night, at the end of her shift, I sent her that. She always sent it back."=「每晚佢收工時，我就發呢個俾佢。佢成日發返俾我。」`, `
+"When did she stop?" asked Iris.=「佢幾時停嘅？」Iris 問。
+"In April," he said.=「四月。」佢話。
+The clock on the wall said 3.12. He put his hand on the key.=牆上嘅鐘指住三點十二分。佢手柄放喺電鍵上。`, `
+There was a rule: no radios near the telescope. Iris had signed it herself.=有一條規定：望遠鏡附近唔准用無線電。Iris 親手簽過名。
+"You will have to stop," she said. "But I have an idea."=「你一定要停，」佢話，「不過我有個主意。」
+The big dish could only listen. The small one beside it could speak.=大嘅嗰個只可以聽，隔籬細嘅嗰個可以講嘢。`, `
+On Sunday they let him sit in Dr Finn's chair.=星期日，佢哋俾佢坐喺 Finn 博士嘅櫈上。
+Three long, two short. Three long, two short.=三長，兩短。三長，兩短。
+"How far will it go?" he asked.=「佢會去到幾遠？」佢問。
+"It passed the moon before you finished asking," said Iris. "It will never stop."=「你仲未問完，佢已經過咗月球，」Iris 話，「佢永遠唔會停。」`],
+    q: [['Aldous 先生每晚發訊號俾邊個？', '太太', '女', 'Iris'], ['太太點解唔再回覆？', '佢四月過身咗', '佢上咗船', '電鍵壞咗'], ['最後 Iris 點樣幫佢？', '將訊息發到太空', '買新嘅無線電', '叫佢忘記']] },
+
+  { id: 'd27', lv: 3, en: 'The Net', zh: '嗰張網', c: 'red', em: 'ggb', p: [`
+In the 1930s, everybody knew the rule about bridges.=1930 年代，人人都知造橋嘅規矩。
+For every million dollars you spend, one man will die.=每花一百萬元，就會死一個人。
+The Golden Gate Bridge in San Francisco was going to cost thirty-five million.=三藩市嘅金門大橋，預算係三千五百萬。`, `
+The chief engineer, Joseph Strauss, did not like the rule.=總工程師 Joseph Strauss 唔鍾意呢條規矩。
+He made the men wear hard hats, which was new.=佢要求工人戴安全帽，呢樣喺當時係新事。
+Then he bought something most builders had never seen on a bridge: an enormous net.=跟住佢買咗一樣大部分工人都冇喺橋上見過嘅嘢：一張巨大嘅網。`, `
+It hung under the road, from one side to the other, like a net under a circus.=佢掛喺橋面下，由一端到另一端，好似馬戲團嘅安全網。
+It cost about 130,000 dollars. Some people said it was a waste.=佢用咗大約十三萬元。有啲人話係浪費。
+Then a man fell. The net caught him.=跟住有一個人跌落去，網接住咗佢。`, `
+It caught another, and another. In the end it caught nineteen.=佢又接住一個，再接住一個。最後，佢接住咗十九個人。
+The nineteen started a club. They called it the Halfway to Hell Club.=嗰十九個人組成咗一個會，叫「半路下地獄會」。`, `
+But the net was not magic.=不過，嗰張網並唔係魔法。
+On 17 February 1937, a platform broke loose with twelve men on it. It was far too heavy.=1937 年 2 月 17 日，一個工作平台鬆脫，上面有十二個人。佢實在太重喇。
+It tore through the net. Ten of them died.=佢撕破咗網，其中十人死咗。`, `
+Three months later, the bridge opened, and people walked across it all day.=三個月後，大橋通車，啲人成日喺上面走嚟走去。
+Eleven men had died, not thirty-five.=死咗十一個人，唔係三十五個。
+Today, workers all over the world hang nets, and nobody calls them a waste.=今日，全世界嘅工地都會掛網，再冇人話係浪費。
+Look up the next time you pass one.=下次經過工地，擔高頭望一望。`],
+    q: [['「規矩」話嘅係乜嘢？', '每花一百萬，就會死一個人', '工人要戴帽', '橋要漆成紅色'], ['網一共救咗幾多人？', '十九個', '十一個', '三十五個'], ['作者想講乜嘢？', '保護人命，從來唔係浪費', '網冇用', '橋太貴喇']] },
+
+  { id: 'd28', lv: 3, en: 'Seagull', zh: '海鷗', c: 'teal', em: 'gull', p: [`
+Valentina Tereshkova worked in a textile factory in Russia.=Valentina Tereshkova 喺俄羅斯一間紡織廠工作。
+At the weekend she jumped out of planes.=到咗週末，佢就由飛機跳落嚟。
+It was only a hobby, and she did not tell her family about it.=嗰個只係興趣，佢冇話俾屋企人。`, `
+In 1962, the Soviet space programme was looking for women who could use a parachute.=1962 年，蘇聯嘅太空計劃正喺度搵識得跳遮嘅女性。
+Early spacecraft did not land softly. You had to jump out before they hit the ground.=早期嘅太空船唔會輕輕着陸，着地之前，你要自己跳出嚟。
+The factory worker was chosen.=嗰個工廠女工俾揀中咗。`, `
+On 16 June 1963, she sat alone on top of a rocket. She was twenty-six.=1963 年 6 月 16 日，佢獨自坐喺火箭頂上。佢二十六歲。
+"Hey, sky! Take off your hat," she is said to have shouted. "I'm coming!"=聽講佢大叫：「喂，天空！脫帽啦，我嚟咗！」
+Her name on the radio was Chaika, which means seagull.=佢喺無線電上嘅代號叫 Chaika，意思係「海鷗」。`, `
+She was the first woman in space. She soon noticed that something was wrong.=佢係第一個上太空嘅女性。好快，佢發現有啲唔妥。
+The ship was set to climb higher, not to come home.=太空船嘅程式設定係越升越高，唔係返屋企。
+She reported it, and new numbers were sent up.=佢報告咗，地面送上新嘅數據。
+She was asked to keep it a secret. She kept it for more than thirty years.=佢哋要求佢保密。佢守咗三十多年。`, `
+She flew around the Earth 48 times in almost three days.=佢喺差唔多三日入面，繞咗地球四十八圈。
+They had packed her toothpaste, but no toothbrush.=佢哋替佢帶咗牙膏，卻唔記得咗牙刷。`, `
+Then she fell out of the sky under a parachute, and nearly landed in a lake.=跟住佢掛住降落遮由天上落下，差啲跌入湖入面。
+People ran to her from the fields. They invited her to dinner, and she said yes.=田入面嘅人跑過嚟，請佢食晚飯，佢應承咗。
+She had a purple nose, and she had just flown farther than anyone in the village could imagine.=佢嘅鼻撞得發紫，而佢啱啱飛過嘅距離，村入面冇人想像得到。`],
+    q: [['佢點解俾揀中？', '佢識得跳遮', '佢係機師', '佢住喺火箭隔籬'], ['太空船有乜嘢問題？', '會越升越高，返唔到屋企', '冇食物', '太重'], ['「海鷗」係乜嘢？', '佢喺無線電上嘅代號', '火箭嘅名字', '佢養嘅雀']] }
 ];

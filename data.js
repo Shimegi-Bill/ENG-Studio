@@ -1646,6 +1646,175 @@ window.ENG_DATA = {
           ['The work~工作|is~是|as good as done~差不多完成', 'SVC', '工作差不多完成了。', '2:as good than done,so good as done', 'The work is as good than done.', '差不多等於：as good as。', 'list check']
         ] }
       ]
+    },
+    /* 第十程「各行各業」 */
+    {
+      name: '正在、需要、規定', shape: 'SVM', plus: 1, idea: '一樣東西「正在被人做」：is being ＋過去分詞。「需要人做」：need ＋ ing。「規定要這樣做」：is to be ＋過去分詞。工地的告示最愛用這三個。',
+      ex: 0,
+      cmp: [['The lift is repairing.', 'The lift is being repaired.', '升降機不會自己維修，是正在「被」人維修。'], ['The wall needs to paint.', 'The wall needs painting.', '牆不會自己上油漆：need 後面用 ing。']],
+      lessons: [
+        { name: '正在被人做', s: [
+          ['The lift~升降機|is being repaired~正在維修|this morning~今天早上', 'SVM', '升降機今天早上正在維修。', '1:is repairing,is been repaired', 'The lift is repairing this morning.', '升降機不會自己維修：is being repaired。', 'building clock'],
+          ['A new school~一所新學校|is being built~正在興建|behind the park~在公園後面', 'SVA', '公園後面正在興建一所新學校。', '1:is building,is being build', 'A new school is being build behind the park.', 'being 後面用過去分詞：built。', 'building tree'],
+          ['Two roads~兩條路|are being widened~正在擴闊|near the station~在車站附近', 'SVA', '車站附近有兩條路正在擴闊。', '1:is being widened,are widening', 'Two roads is being widened near the station.', '兩條路用 are：are being widened。', 'car sign'],
+          ['Your bags~你的行李|are being checked~正在檢查|right now~現在', 'SVM', '你的行李現在正在檢查。', '1:are being check,are checking', 'Your bags are checking right now.', '行李是給人檢查：are being checked。', 'bag check'],
+          ['The old bridge~那條舊橋|was being painted~當時正在上油漆|when it rained~下雨的時候', 'SVM', '下雨的時候，那條舊橋正在上油漆。', '1:was painting,was been painted', 'The old bridge was painting when it rained.', '橋不會自己油漆：was being painted。', 'bridge rain']
+        ] },
+        { name: '需要人做', s: [
+          ['This wall~這面牆|needs~需要|painting~上油漆|this year~今年', 'SVOM', '這面牆今年要上油漆。', '2:to paint,painted', 'This wall needs to paint this year.', '牆不會自己做：needs painting。', 'paint home'],
+          ['My shoes~我的鞋|need~需要|cleaning~清潔|before the party~派對之前', 'SVOM', '派對之前，我的鞋要清潔一下。', '2:to clean,cleaned', 'My shoes need to clean before the party.', '鞋需要人清潔：need cleaning。', 'shoe star'],
+          ['The brakes~剎車|need~需要|checking~檢查|every month~每個月', 'SVOM', '剎車每個月都要檢查。', '2:to check,checked', 'The brakes need to check every month.', '剎車需要人檢查：need checking。', 'car check'],
+          ['Nothing~沒有東西|needs~需要|fixing~修理|today~今天', 'SVOM', '今天沒有東西要修理。', '1:need,is needing', 'Nothing need fixing today.', 'nothing 當一樣東西：needs。', 'check sun'],
+          ['The report~那份報告|is~（是）|worth reading~值得看|twice~兩次', 'SVCM', '那份報告值得看兩次。', '2:worth to read,worth read', 'The report is worth to read twice.', 'worth 後面也用 ing：worth reading。', 'book star']
+        ] },
+        { name: '規定要這樣', s: [
+          ['Hard hats~安全帽|are to be worn~規定要戴|at all times~任何時候', 'SVM', '任何時候都要戴安全帽。', '1:are to wear,are to be wear', 'Hard hats are to wear at all times.', '帽是給人戴：are to be worn。', 'helmet check'],
+          ['This door~這道門|is not to be opened~不准打開|during the test~測試期間', 'SVM', '測試期間不准打開這道門。', '1:is not to open,is not be opened', 'This door is not be opened during the test.', 'not 後面不要漏了 to：is not to be opened。', 'door cross'],
+          ['Visitors~訪客|are to sign~必須簽名|at the gate~在大門', 'SVA', '訪客必須在大門簽名。', '1:are sign,are to signing', 'Visitors are to signing at the gate.', 'to 後面用原形：sign。', 'pen door'],
+          ['The key~鑰匙|is to be kept~規定要放|in the office~在辦公室', 'SVA', '鑰匙規定要放在辦公室。', '1:is to keep,is to be keep', 'The key is to keep in the office.', '鑰匙是給人放：is to be kept。', 'key building'],
+          ['Nobody~沒有人|is to go~可以走|past this line~越過這條線', 'SVA', '任何人都不准越過這條線。', '1:are to go,is to going', 'Nobody are to go past this line.', 'nobody 當一個人：is。', 'cross shoe']
+        ] }
+      ]
+    },
+    {
+      name: '看起來怎樣', shape: 'SVC', plus: 1, idea: '用眼、耳、鼻、手去感覺，後面直接放形容詞：looks calm。像一樣東西：looks like ＋名詞。像一整件事：looks as if ＋一句。不太肯定：seems to。',
+      ex: 0,
+      cmp: [['The sea looks calmly.', 'The sea looks calm.', '是說海的樣子，不是說它怎樣看，用形容詞。'], ['It looks as a dog.', 'It looks like a dog.', '像一樣東西：looks like ＋名詞。']],
+      lessons: [
+        { name: '看、聽、摸、聞', s: [
+          ['The sea~大海|looks~看起來|calm~平靜|in this picture~在這幅畫裏', 'SVCA', '這幅畫裏的大海看起來很平靜。', '2:calmly,calmness', 'The sea looks calmly in this picture.', '說海的樣子，用形容詞：calm。', 'wave frame'],
+          ['Her voice~她的聲音|sounds~聽起來|tired~疲倦|on the phone~在電話裏', 'SVCA', '她在電話裏的聲音聽起來很累。', '1:sound,is sound', 'Her voice sound tired on the phone.', 'her voice 是一樣東西：sounds。', 'phone sad'],
+          ['This cloth~這塊布|feels~摸起來|soft and warm~又軟又暖', 'SVC', '這塊布摸起來又軟又暖。', '2:softly and warmly,soft and warmly', 'This cloth feels softly and warmly.', '說布的質感，用形容詞：soft、warm。', 'shirt heart'],
+          ['The soup~那碗湯|smells~聞起來|wonderful~香極了', 'SVC', '那碗湯香極了。', '2:wonderfully,wonder', 'The soup smells wonderfully.', '說湯的氣味，用形容詞：wonderful。', 'bowl star'],
+          ['Your plan~你的計劃|does not sound~聽起來不|cheap~便宜|to me~對我來說', 'SVCM', '你的計劃聽起來不便宜。', '1:is not sound,does not sounds', 'Your plan is not sound cheap to me.', 'sound 是動詞，用 does not。', 'money question']
+        ] },
+        { name: '好像一樣東西', s: [
+          ['That cloud~那朵雲|looks like~看起來像|a sleeping dog~一隻睡着的狗', 'SVC', '那朵雲像一隻睡着的狗。', '1:looks,looks as', 'That cloud looks a sleeping dog.', '像一樣東西，不要漏了 like。', 'sun dog'],
+          ['The statue~那座雕像|looks~看起來|as if it is breathing~好像在呼吸', 'SVC', '那座雕像好像在呼吸。', '2:as if it breathing,as it is breathing', 'The statue looks as if it breathing.', 'as if 後面要完整一句：it is breathing。', 'man star'],
+          ['The room~房間|smells like~聞起來像|fresh bread~剛出爐的麪包', 'SVC', '房間裏有剛出爐的麪包香。', '1:smells,smells as', 'The room smells fresh bread.', '像什麼氣味：smells like。', 'home bowl'],
+          ['You~你|look~看起來|as though you need a holiday~好像需要放假', 'SVC', '你看起來需要放個假。', '2:as you need a holiday,as though you needing a holiday', 'You look as though you needing a holiday.', 'as though 後面也是完整一句。', 'sad plane'],
+          ['Today~今天|feels like~感覺像|the first day of spring~春天的第一天', 'SVC', '今天感覺像春天的第一天。', '1:feels,feel like', 'Today feel like the first day of spring.', 'today 當一樣東西：feels。', 'leaf sun']
+        ] },
+        { name: '似乎是', s: [
+          ['The colours~那些顏色|seem to move~似乎在動|at night~晚上', 'SVM', '那些顏色到了晚上好像會動。', '1:seems to move,seem moving', 'The colours seem moving at night.', 'seem 後面用 to ＋原形：seem to move。', 'paint moon'],
+          ['The artist~那位畫家|seems to be~似乎是|angry about something~為某件事生氣', 'SVC', '那位畫家似乎在生什麼氣。', '1:seems be,seem to be', 'The artist seems be angry about something.', 'seem 和 be 中間要有 to。', 'paint angry'],
+          ['There~（有）|seems to be~似乎有|a mistake in the title~標題有錯字', 'SVC', '標題似乎有個錯處。', '1:seems be,seem to be', 'There seems be a mistake in the title.', '似乎有：there seems to be。', 'question book'],
+          ['The painting~那幅畫|appears to be~看來是|a copy~複製品', 'SVC', '那幅畫看來是複製品。', '1:appears be,is appear to be', 'The painting is appear to be a copy.', 'appear 自己就是動詞，前面不用 is。', 'frame question'],
+          ['Nobody~沒有人|seems to know~似乎知道|who painted it~是誰畫的', 'SVN', '似乎沒有人知道是誰畫的。', '1:seem to know,seems know', 'Nobody seem to know who painted it.', 'nobody 當一個人：seems。', 'people question']
+        ] }
+      ]
+    },
+    {
+      name: '前因後果', shape: 'SVO', plus: 1, idea: '課本解釋一件事，常用「動詞＋小字」做箭嘴。向前：leads to、results in。向後：is caused by、comes from。拆開看：is made up of。要看它：depends on。',
+      ex: 0,
+      cmp: [['The rain resulted the flood.', 'The rain resulted in the flood.', '帶來什麼，不要漏了小字 in。'], ['The answer depends of the time.', 'The answer depends on the time.', '要看什麼：depends on。']],
+      lessons: [
+        { name: '箭嘴向前、向後', s: [
+          ['Heat~熱力|turns~令…變|ice~冰|into water~成水', 'SVOA', '熱力令冰變成水。', '3:to water,in water', 'Heat turns ice in water.', '變成什麼：turn … into。', 'sun drop'],
+          ['Smoking~吸煙|can lead to~可以導致|serious illness~嚴重的病', 'SVO', '吸煙可以導致嚴重的病。', '1:can lead,can leads to', 'Smoking can leads to serious illness.', 'can 後面用原形：lead to。', 'smoke bed'],
+          ['The accident~那次意外|resulted in~帶來了|three small changes~三個小改變', 'SVO', '那次意外帶來了三個小改變。', '1:resulted,resulted from', 'The accident resulted three small changes.', '帶來什麼：resulted in。', 'car list'],
+          ['His pain~他的痛|comes from~來自|sitting too long~坐得太久', 'SVO', '他的痛是因為坐得太久。', '2:sit too long,to sit too long', 'His pain comes from sit too long.', 'from 後面的動詞加 ing：sitting。', 'chair clock'],
+          ['Most floods here~這裏大部分水災|are caused by~是由…引起|heavy rain~大雨', 'SVO', '這裏的水災大多由大雨引起。', '1:are cause by,caused by', 'Most floods here are cause by heavy rain.', '被引起：are caused by，要有 d。', 'rain home']
+        ] },
+        { name: '拆開來看', s: [
+          ['Water~水|is made up of~由…組成|two gases~兩種氣體', 'SVO', '水由兩種氣體組成。', '1:is make up of,made up of', 'Water is make up of two gases.', '由什麼組成：is made up of。', 'drop flask'],
+          ['The year~一年|is divided into~分成|four seasons~四個季節', 'SVO', '一年分成四個季節。', '1:is divided to,is divide into', 'The year is divide into four seasons.', '被分成：is divided into。', 'calendar leaf'],
+          ['This group~這一類|includes~包括|cats, lions and tigers~貓、獅子和老虎', 'SVO', '這一類包括貓、獅子和老虎。', '1:is include,include', 'This group is include cats, lions and tigers.', 'include 自己就是動詞，前面不用 is。', 'list dog'],
+          ['Every cell~每個細胞|contains~含有|a tiny map of you~一張你的小地圖', 'SVO', '每個細胞裏都有一張你的小地圖。', '1:is contain,contain', 'Every cell contain a tiny map of you.', 'every 後面當一個：contains。', 'lens map'],
+          ['The skin~皮膚|is known as~被稱為|the largest organ~最大的器官', 'SVO', '皮膚被稱為最大的器官。', '1:is know as,known as', 'The skin is know as the largest organ.', '被稱為：is known as。', 'man heart']
+        ] },
+        { name: '要看什麼', s: [
+          ['The answer~答案|depends on~要看|the temperature~溫度', 'SVO', '答案要看溫度。', '1:depends of,is depend on', 'The answer is depend on the temperature.', 'depend 自己就是動詞：depends on。', 'question sun'],
+          ['The story~那個故事|is based on~是根據|real events~真實事件', 'SVO', '那個故事是根據真實事件寫的。', '1:is based in,is base on', 'The story is base on real events.', '根據什麼：is based on。', 'book globe'],
+          ['This theory~這個理論|explains~解釋|why the sky is blue~天空為什麼是藍色', 'SVN', '這個理論解釋天空為什麼是藍色。', '2:why is the sky blue,why the sky blue', 'This theory explains why is the sky blue.', '不是問題，is 不用調前。', 'sun book'],
+          ['Plants~植物|rely on~依靠|sunlight~陽光|for energy~取得能量', 'SVOM', '植物依靠陽光取得能量。', '1:rely in,are rely on', 'Plants are rely on sunlight for energy.', 'rely 自己就是動詞：rely on。', 'leaf sun'],
+          ['The result~結果|has nothing to do with~和…無關|luck~運氣', 'SVO', '結果和運氣無關。', '1:has nothing to do,is nothing to do with', 'The result has nothing to do luck.', '和什麼無關，最後要有 with。', 'cross star']
+        ] }
+      ]
+    },
+    {
+      name: '答應和否認', shape: 'SVO', plus: 1, idea: '說話的動詞，後面跟什麼有習慣。未做的事多數用 to：promise to、refuse to。做過的事多數用 ing：deny doing、admit doing。怪人、叫人，再看小字。',
+      ex: 0,
+      cmp: [['She promised cutting taxes.', 'She promised to cut taxes.', '答應的事還未做，用 to。'], ['He denied to take the money.', 'He denied taking the money.', '否認一件已經發生的事，用 ing。']],
+      lessons: [
+        { name: '未做的：to', s: [
+          ['She~她|promised to cut~答應減|taxes~稅', 'SVO', '她答應減稅。', '1:promised cutting,promised cut', 'She promised cutting taxes.', '還未做的事：promise to。', 'woman money'],
+          ['The mayor~市長|refused to answer~拒絕回答|the question~那個問題', 'SVO', '市長拒絕回答那個問題。', '1:refused answering,refused answer', 'The mayor refused answering the question.', '拒絕去做：refuse to。', 'man mic'],
+          ['Both sides~雙方|agreed to meet~同意見面|next week~下星期', 'SVM', '雙方同意下星期見面。', '1:agreed meeting,agreed to meeting', 'Both sides agreed to meeting next week.', 'to 後面用原形：meet。', 'people calendar'],
+          ['He~他|threatened to leave~威脅要離開|the party~那個政黨', 'SVO', '他威脅要退出那個政黨。', '1:threatened leaving,threatened leave', 'He threatened leaving the party.', '威脅要做，還未做：threaten to。', 'angry door'],
+          ['They~他們|failed to win~未能贏得|a single seat~一個議席', 'SVO', '他們一個議席也贏不到。', '1:failed winning,failed win', 'They failed winning a single seat.', '未能做到：fail to。', 'sad chair']
+        ] },
+        { name: '做過的：ing', s: [
+          ['He~他|denied taking~否認拿了|the money~那筆錢', 'SVO', '他否認拿了那筆錢。', '1:denied to take,denied take', 'He denied to take the money.', '否認做過的事：deny ＋ ing。', 'man money'],
+          ['She~她|admitted making~承認犯了|a mistake~一個錯', 'SVO', '她承認犯了一個錯。', '1:admitted to make,admitted make', 'She admitted to make a mistake.', '承認做過的事：admit ＋ ing。', 'woman cross'],
+          ['The team~那隊人|considered changing~考慮過改|its name~它的名字', 'SVO', '那隊人考慮過改名。', '1:considered to change,considered change', 'The team considered to change its name.', '考慮做不做：consider ＋ ing。', 'people pen'],
+          ['You~你|cannot avoid paying~避免不了交|tax~稅', 'SVO', '你避免不了交稅。', '1:cannot avoid to pay,cannot avoid pay', 'You cannot avoid to pay tax.', '避免做一件事：avoid ＋ ing。', 'money card'],
+          ['We~我們|suggest voting~建議投票|early in the morning~一大早', 'SVM', '我們建議一大早去投票。', '1:suggest to vote,suggest vote', 'We suggest to vote early in the morning.', '建議做一件事：suggest ＋ ing。', 'vote clock']
+        ] },
+        { name: '叫人做、怪人', s: [
+          ['She~她|urged~力勸|people~大家|to vote~去投票', 'SVON', '她力勸大家去投票。', '3:voting,vote', 'She urged people voting.', '勸人去做：urge someone to。', 'woman vote'],
+          ['They~他們|accused~指控|him~他|of lying~說謊', 'SVOM', '他們指控他說謊。', '3:to lie,for lying', 'They accused him to lie.', '指控人做過什麼：accuse … of ＋ ing。', 'people angry'],
+          ['The poll~民調|persuaded~說服了|him~他|to try again~再試一次', 'SVON', '民調說服了他再試一次。', '3:trying again,try again', 'The poll persuaded him trying again.', '說服人去做：persuade someone to。', 'graph man'],
+          ['They~他們|blamed~歸咎於|the rain~大雨|for the low turnout~投票率低', 'SVOM', '他們把投票率低歸咎於大雨。', '3:of the low turnout,to the low turnout', 'They blamed the rain of the low turnout.', '怪誰＋為了什麼：blame … for。', 'rain vote'],
+          ['Reporters~記者|warned~警告|us~我們|not to trust the numbers~不要相信那些數字', 'SVON', '記者警告我們不要相信那些數字。', "3:to not trusting the numbers,don't trust the numbers", "Reporters warned us don't trust the numbers.", '叫人不要做：not to ＋動詞。', 'news graph']
+        ] }
+      ]
+    },
+    {
+      name: '到那時', shape: 'MSV', plus: 1, idea: '站在將來往回看。到那時已經做好：will have ＋過去分詞。到那時正在做：will be ＋ ing。先找「到什麼時候」：by 2050、this time tomorrow、by the time。',
+      ex: 0,
+      cmp: [['By 2050, the ice will melt already.', 'By 2050, the ice will have melted.', '到那時「已經」做完：will have ＋過去分詞。'], ['By the time you will arrive, we will be ready.', 'By the time you arrive, we will be ready.', 'by the time 後面，不用 will。']],
+      lessons: [
+        { name: '到那時已經', s: [
+          ['By 2050,~到 2050 年|the ice~那些冰|will have melted~將會已經融化', 'MSV', '到 2050 年，那些冰會已經融化。', '2:will have melt,will has melted', 'By 2050, the ice will have melt.', 'have 後面用過去分詞：melted。', 'sun snow'],
+          ['By Friday,~到星期五|we~我們|will have planted~將會已經種了|a hundred trees~一百棵樹', 'MSVO', '到星期五，我們會已經種了一百棵樹。', '2:will have plant,will been planted', 'By Friday, we will have plant a hundred trees.', 'have 後面用過去分詞：planted。', 'tree calendar'],
+          ['The rain~那場雨|will have stopped~將會已經停了|by noon~到中午', 'SVM', '到中午，雨應該已經停了。', '1:will have stop,will has stopped', 'The rain will has stopped by noon.', 'will 後面用原形：have。', 'rain clock'],
+          ['By then,~到那時|half the town~半個鎮的人|will have left~將會已經離開', 'MSV', '到那時，半個鎮的人會已經離開。', '2:will have leave,will had left', 'By then, half the town will have leave.', 'leave 的過去分詞是 left。', 'people car'],
+          ['She~她|will not have finished~將會還未做完|by tomorrow~到明天', 'SVM', '到明天，她還是做不完。', '1:will not have finish,will not had finished', 'She will not have finish by tomorrow.', 'have 後面用過去分詞：finished。', 'woman clock']
+        ] },
+        { name: '到那時正在', s: [
+          ['This time tomorrow,~明天這個時候|we~我們|will be flying~會正在飛|over the sea~在海上', 'MSVA', '明天這個時候，我們正在海上飛。', '2:will flying,will be fly', 'This time tomorrow, we will flying over the sea.', '到那時正在做：will be flying。', 'plane wave'],
+          ['In ten years,~十年之後|most cars~大部分車|will be running~會正在行走|on batteries~靠電池', 'MSVM', '十年之後，大部分車會用電池行走。', '2:will running,will be run', 'In ten years, most cars will be run on batteries.', 'be 後面加 ing：running。', 'car clock'],
+          ['I~我|will be sleeping~會正在睡覺|when you arrive~你到的時候', 'SVM', '你到的時候，我會在睡覺。', '1:will sleeping,will be sleep', 'I will sleeping when you arrive.', '中間不要漏了 be。', 'bed door'],
+          ['The farmers~農夫|will be praying~會祈求|for rain~下雨', 'SVM', '農夫會祈求下雨。', '1:will be pray,will praying', 'The farmers will be pray for rain.', 'be 後面加 ing：praying。', 'man rain'],
+          ['Who~誰|will be watching~會看着|the children~孩子', 'SVO', '誰會看着孩子？', '1:will watching,will be watch', 'Who will watching the children?', '中間不要漏了 be。', 'baby question']
+        ] },
+        { name: '等到那時', s: [
+          ['By the time you get home,~等到你回到家|dinner~晚飯|will be~會是|ready~準備好', 'MSVC', '等到你回到家，晚飯就準備好了。', '0:By the time you will get home;,By the time you getting home;', 'By the time you will get home, dinner will be ready.', 'by the time 後面，不用 will。', 'home bowl'],
+          ['By the time the boat came,~等到船來了|the island~那個島|had disappeared~已經消失了', 'MSV', '等到船來了，那個島已經消失了。', '2:had disappear,has disappeared', 'By the time the boat came, the island had disappear.', 'had 後面用過去分詞：disappeared。', 'boat wave'],
+          ['The trees~那些樹|will be~會是|taller than the house~比房子高|by the time I retire~等到我退休', 'SVCM', '等到我退休，那些樹會比房子還高。', '3:by the time I will retire,by the time I retiring', 'The trees will be taller than the house by the time I will retire.', 'by the time 後面，不用 will。', 'tree home'],
+          ['Once it starts,~一旦開始|nobody~沒有人|can stop~可以停止|it~它', 'MSVO', '一旦開始，就沒有人可以停止它。', '0:Once it will start;,Once it starting;', 'Once it will start, nobody can stop it.', 'once 後面，也不用 will。', 'wave cross'],
+          ['Until the storm ends,~直到風暴結束|the gates~水閘|will stay~會保持|open~打開', 'MSVC', '風暴結束之前，水閘會一直打開。', '0:Until the storm will end;,Until the storm ending;', 'Until the storm will end, the gates will stay open.', 'until 後面，也不用 will。', 'rain door']
+        ] }
+      ]
+    },
+    {
+      name: '推測以前', shape: 'SVA', plus: 1, idea: '事情已經發生，你沒看見，只可以推測。must have：一定是。may have、might have：可能是。cannot have：不可能。should have：應該已經。後面一定是過去分詞。',
+      ex: 0,
+      cmp: [['The signal must come from a ship last night.', 'The signal must have come from a ship.', '推測以前的事：must have ＋過去分詞。'], ['They should land by now.', 'They should have landed by now.', '到現在應該已經做了：should have ＋過去分詞。']],
+      lessons: [
+        { name: '一定是、不可能', s: [
+          ['The signal~那個信號|must have come~一定是來自|from a ship~一艘船', 'SVA', '那個信號一定是來自一艘船。', '1:must have came,must has come', 'The signal must have came from a ship.', 'come 的過去分詞仍是 come。', 'wifi boat'],
+          ['Someone~有人|must have left~一定是留下了|the light on~亮着的燈', 'SVO', '一定是有人忘了關燈。', '1:must have leave,must had left', 'Someone must have leave the light on.', 'leave 的過去分詞是 left。', 'light question'],
+          ['They~他們|cannot have known~不可能知道|about the crack~那條裂縫', 'SVM', '他們不可能知道那條裂縫。', '1:cannot have knew,cannot has known', 'They cannot have knew about the crack.', 'know 的過去分詞是 known。', 'people question'],
+          ['It~（天氣）|must have been~一定是|very cold~很冷|out there~在外面', 'SVCA', '外面當時一定很冷。', '1:must have be,must has been', 'It must have be very cold out there.', 'be 的過去分詞是 been。', 'snow star'],
+          ['She~她|cannot have seen~不可能看見|the sign~那個告示', 'SVO', '她不可能看見了那個告示。', '1:cannot have saw,cannot has seen', 'She cannot have saw the sign.', 'see 的過去分詞是 seen。', 'woman sign']
+        ] },
+        { name: '可能是', s: [
+          ['A small rock~一塊小石|may have hit~可能撞到|the window~那扇窗', 'SVO', '可能有一塊小石撞到那扇窗。', '1:may have hitted,may has hit', 'A small rock may has hit the window.', 'may 後面用原形：have。', 'window star'],
+          ['The crew~船員|might have lost~說不定丟失了|the map~地圖', 'SVO', '船員說不定丟失了地圖。', '1:might have lose,might had lost', 'The crew might have lose the map.', 'lose 的過去分詞是 lost。', 'people map'],
+          ['Water~水|may have flowed~可能流過|here~這裏|long ago~很久以前', 'SVAM', '很久以前，這裏可能有水流過。', '1:may have flow,may has flowed', 'Water may have flow here long ago.', 'have 後面用過去分詞：flowed。', 'drop clock'],
+          ['He~他|could have pressed~可能按了|the wrong button~錯的按鈕', 'SVO', '他可能按錯了按鈕。', '1:could have press,could has pressed', 'He could have press the wrong button.', 'have 後面用過去分詞：pressed。', 'man question'],
+          ['You~你|may have heard~可能聽過|this story~這個故事|before~以前', 'SVOM', '這個故事你可能聽過。', '1:may have hear,may had heard', 'You may have hear this story before.', 'hear 的過去分詞是 heard。', 'ear book']
+        ] },
+        { name: '應該已經、本來會', s: [
+          ['They~他們|should have landed~應該已經降落|by now~到現在', 'SVM', '他們現在應該已經降落了。', '1:should have land,should has landed', 'They should have land by now.', 'have 後面用過去分詞：landed。', 'plane clock'],
+          ['The letter~那封信|should have arrived~應該已經到了|yesterday~昨天', 'SVM', '那封信昨天就應該到了。', '1:should have arrive,should arrived', 'The letter should arrived yesterday.', '中間不要漏了 have。', 'letter calendar'],
+          ['It~（事情）|could have been~本來可以是|much worse~糟得多', 'SVC', '本來可能更糟。', '1:could have be,could has been', 'It could have be much worse.', 'be 的過去分詞是 been。', 'sad check'],
+          ['Without the net,~如果沒有那張網|nineteen men~十九個人|would have died~本來會死', 'MSV', '如果沒有那張網，十九個人早已喪命。', '2:would have die,would had died', 'Without the net, nineteen men would had died.', 'would 後面用原形：have。', 'bridge man'],
+          ['Nobody~沒有人|could have done~本來可以做|it~這件事|better~更好', 'SVOM', '沒有人可以做得更好。', '1:could have did,could has done', 'Nobody could have did it better.', 'do 的過去分詞是 done。', 'trophy star']
+        ] }
+      ]
     }
   ],
 

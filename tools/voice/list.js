@@ -28,6 +28,10 @@ const collect=()=>{
   for(const id in E.JX){pk('y'+id.slice(1));E.JX[id].S.forEach(s=>{line(s.en);line(s.ez);s.pt.forEach(p=>p.h&&(add(p.e),add(p.h)))})}
   for(const id in E.QX){pk('y'+id.slice(1));E.QX[id].L.forEach(l=>line(l.en));E.QX[id].S.forEach(s=>line(s.en))}
   for(const id in E.UX){pk('y'+id.slice(1));E.UX[id].L.forEach(l=>line(l.en));E.UX[id].sum.forEach(x=>line(x[0]))}
+  // 第十程：每站看圖貼名（句子、部分名）、圖表說話、有多肯定一包
+  for(const id in E.LX){pk('y'+id.slice(1));E.LX[id].S.forEach(s=>{line(s.en);add(s.w)})}
+  for(const id in E.AX){pk('y'+id.slice(1));E.AX[id].S.forEach(s=>line(s.en))}
+  for(const id in E.IX){pk('y'+id.slice(1));E.IX[id].S.forEach(s=>line(s.en))}
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句
