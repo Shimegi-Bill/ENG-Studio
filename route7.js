@@ -335,7 +335,7 @@ A>- Ha ha!|S You|V 'll be|A back,|M then.=哈哈！那麼你一定會再來。
 B>- *You bet*.=一定吧。`,
         w: [['Where to', 11, ['去哪裏啊', '去過哪裏', '誰去'], 'The airport', '省了 Where do you want to go to。'], ['a shame', 29, ['可惜', '幸好', '很棒'], 'Just my hotel and a lot of meetings', '只看見酒店和會議：是可惜。'], ['You bet', 17, ['一定吧', '你賭錢', '你輸了'], "You'll be back", '有把握得可以下注：即是「一定」。']],
         q: [['她來這個城市做什麼？', '工作', '旅行', '探親', 3], ['為什麼說行李箱很重？', '開玩笑，吃了很多餃子', '買了很多東西', '帶了很多文件', 7], ['她會再來嗎？', '會', '不會', '她沒有說', 9]] },
-      { k: 'forum', t: '不會閒聊怎麼辦', head: 'What do you say after "nice weather"?', heads: ['QuietTom', 'Sam_Talks', 'Mrs_Bee'], pic: 'speech question', b: `
+      { k: 'forum', t: '不會閒聊怎麼辦', head: 'What do you say after "nice weather"?', from: 'SMALL TALK CLUB', heads: [['QuietTom', '6 h', 38], ['Sam_Talks', '5 h', 74], ['Mrs_Bee', '2 h', 126]], pic: 'speech question', b: `
 S I|V hate|O small talk.|V What do|S you|V say|M after "nice weather"?=我很討厭閒聊。說完「天氣很好」之後說什麼？
 S My mind|V goes|C *blank*|- and|S I|V look at|O my shoes.=我的腦袋一片空白，只會望着自己的鞋子。
 
@@ -598,7 +598,7 @@ B>V Tell|O him|N I'm smiling.=跟他說我在笑。
 A>S He|V says|N he can hear that you're not.=他說聽得出你沒有笑。`,
         w: [['freak out', 41, ['非常激動', '走出去', '睡着'], 'the kitchen is fine', '有壞消息要說，先叫媽媽不要這麼激動。'], ['put it out', 25, ['弄熄它', '放它出去', '拿出來'], 'a tiny fire|with the soup', 'out 是沒有了：把火弄得沒有了。'], ['Hiding', 26, ['躲起來', '洗澡', '在唱歌'], "come out when you're smiling", '要等媽媽笑才肯出來：即是躲起來。']],
         q: [['廚房發生了什麼事？', '着火了', '進了水', '有賊', 2], ['爺爺怎樣弄熄火？', '倒湯下去', '用水', '打電話叫人', 4], ['爺爺為什麼不出來？', '怕媽媽生氣', '在洗澡', '肚子餓', 8]] },
-      { k: 'op', t: '一集看兩次', head: 'I Watch Everything Twice', who: 'Nadia Frost', pic: 'film', b: `
+      { k: 'op', t: '一集看兩次', from: 'SCREEN TIME', head: 'I Watch Everything Twice', who: 'Nadia Frost', pic: 'film', b: `
 S My children|V think|N I'm mad.=我的子女覺得我瘋了。
 S I|V watch|O every episode|M two times:|M once for the story, and once for my ears.=每集我看兩次：一次看故事，一次練耳。
 

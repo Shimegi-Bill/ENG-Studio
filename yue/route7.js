@@ -335,7 +335,7 @@ A>- Ha ha!|S You|V 'll be|A back,|M then.=哈哈！咁你一定會再嚟。
 B>- *You bet*.=一定啦。`,
         w: [['Where to', 11, ['去邊呀', '去過邊', '邊個去'], 'The airport', '慳咗 Where do you want to go to。'], ['a shame', 29, ['可惜', '好彩', '好正'], 'Just my hotel and a lot of meetings', '淨係見到酒店同會議：係可惜。'], ['You bet', 17, ['一定啦', '你賭錢', '你輸咗'], "You'll be back", '有把握到可以落注：即係「一定」。']],
         q: [['佢嚟呢個城市做乜？', '做嘢', '旅行', '探親', 3], ['點解話個喼好重？', '講笑，食咗好多餃子', '買咗好多嘢', '帶咗好多文件', 7], ['佢會唔會再嚟？', '會', '唔會', '佢冇講', 9]] },
-      { k: 'forum', t: '唔識閒聊點算', head: 'What do you say after "nice weather"?', heads: ['QuietTom', 'Sam_Talks', 'Mrs_Bee'], pic: 'speech question', b: `
+      { k: 'forum', t: '唔識閒聊點算', head: 'What do you say after "nice weather"?', from: 'SMALL TALK CLUB', heads: [['QuietTom', '6 h', 38], ['Sam_Talks', '5 h', 74], ['Mrs_Bee', '2 h', 126]], pic: 'speech question', b: `
 S I|V hate|O small talk.|V What do|S you|V say|M after "nice weather"?=我好憎閒聊。講完「天氣好好」之後講乜？
 S My mind|V goes|C *blank*|- and|S I|V look at|O my shoes.=我個腦一片空白，淨係識望住對鞋。
 
@@ -598,7 +598,7 @@ B>V Tell|O him|N I'm smiling.=同佢講我笑緊。
 A>S He|V says|N he can hear that you're not.=佢話聽得出你冇笑。`,
         w: [['freak out', 41, ['發癲咁激動', '行出去', '瞓著'], 'the kitchen is fine', '有衰嘢要講，先叫阿媽唔好咁激動。'], ['put it out', 25, ['整熄佢', '擺佢出去', '攞出嚟'], 'a tiny fire|with the soup', 'out 係冇咗：將場火整到冇咗。'], ['Hiding', 26, ['匿埋', '沖涼', '唱緊歌'], "come out when you're smiling", '要等阿媽笑先肯出嚟：即係匿埋。']],
         q: [['廚房發生咩事？', '著咗火', '入咗水', '有賊', 2], ['阿爺點樣整熄場火？', '倒湯落去', '用水', '打電話叫人', 4], ['阿爺點解唔出嚟？', '怕阿媽嬲', '沖緊涼', '肚餓', 8]] },
-      { k: 'op', t: '一集睇兩次', head: 'I Watch Everything Twice', who: 'Nadia Frost', pic: 'film', b: `
+      { k: 'op', t: '一集睇兩次', from: 'SCREEN TIME', head: 'I Watch Everything Twice', who: 'Nadia Frost', pic: 'film', b: `
 S My children|V think|N I'm mad.=我啲仔女覺得我癲咗。
 S I|V watch|O every episode|M two times:|M once for the story, and once for my ears.=每集我睇兩次：一次睇故事，一次練耳。
 

@@ -1691,7 +1691,7 @@ window.ENG_DATA = {
         { name: '好像一樣東西', s: [
           ['That cloud~那朵雲|looks like~看起來像|a sleeping dog~一隻睡着的狗', 'SVC', '那朵雲像一隻睡着的狗。', '1:looks,looks as', 'That cloud looks a sleeping dog.', '像一樣東西，不要漏了 like。', 'sun dog'],
           ['The statue~那座雕像|looks~看起來|as if it is breathing~好像在呼吸', 'SVC', '那座雕像好像在呼吸。', '2:as if it breathing,as it is breathing', 'The statue looks as if it breathing.', 'as if 後面要完整一句：it is breathing。', 'man star'],
-          ['The room~房間|smells like~聞起來像|fresh bread~剛出爐的麪包', 'SVC', '房間裏有剛出爐的麪包香。', '1:smells,smells as', 'The room smells fresh bread.', '像什麼氣味：smells like。', 'home bowl'],
+          ['The room~房間|smells like~聞起來像|fresh bread~剛出爐的麵包', 'SVC', '房間裏有剛出爐的麵包香。', '1:smells,smells as', 'The room smells fresh bread.', '像什麼氣味：smells like。', 'home bowl'],
           ['You~你|look~看起來|as though you need a holiday~好像需要放假', 'SVC', '你看起來需要放個假。', '2:as you need a holiday,as though you needing a holiday', 'You look as though you needing a holiday.', 'as though 後面也是完整一句。', 'sad plane'],
           ['Today~今天|feels like~感覺像|the first day of spring~春天的第一天', 'SVC', '今天感覺像春天的第一天。', '1:feels,feel like', 'Today feel like the first day of spring.', 'today 當一樣東西：feels。', 'leaf sun']
         ] },
@@ -1813,6 +1813,175 @@ window.ENG_DATA = {
           ['It~（事情）|could have been~本來可以是|much worse~糟得多', 'SVC', '本來可能更糟。', '1:could have be,could has been', 'It could have be much worse.', 'be 的過去分詞是 been。', 'sad check'],
           ['Without the net,~如果沒有那張網|nineteen men~十九個人|would have died~本來會死', 'MSV', '如果沒有那張網，十九個人早已喪命。', '2:would have die,would had died', 'Without the net, nineteen men would had died.', 'would 後面用原形：have。', 'bridge man'],
           ['Nobody~沒有人|could have done~本來可以做|it~這件事|better~更好', 'SVOM', '沒有人可以做得更好。', '1:could have did,could has done', 'Nobody could have did it better.', 'do 的過去分詞是 done。', 'trophy star']
+        ] }
+      ]
+    },
+    /* 第十一程「看穿」 */
+    {
+      name: '夠、太、多至', shape: 'SVCM', plus: 1, idea: '夠大，可以裝下：big enough to。太熱，不能喝：too hot to，意思已經是「不能」，不用再加 not。看價錢還要看數字前面的小字：up to 是最多，from 是最少。',
+      ex: 0,
+      cmp: [['The bag is enough big.', 'The bag is big enough.', '「夠」跟在形容詞後面：big enough。'], ['The tea is too hot to not drink.', 'The tea is too hot to drink.', 'too…to 本身已經是「太…不能」。']],
+      lessons: [
+        { name: '夠…可以', s: [
+          ['This bag~這個袋|is~（是）|light enough~夠輕|to carry all day~可以拿一整天', 'SVCM', '這個袋夠輕，可以拿一整天。', '2:enough light,light too', 'This bag is enough light to carry all day.', 'enough 放在形容詞後面：light enough。', 'bag check'],
+          ['The box~那個盒子|is~（是）|big enough~夠大|for three cakes~放三個蛋糕', 'SVCM', '那個盒子夠大，放得下三個蛋糕。', '2:enough big,big too', 'The box is enough big for three cakes.', '先說大，再說夠：big enough。', 'gift star'],
+          ['We~我們|do not have~沒有|enough time~足夠時間|to cook~煮飯', 'SVOM', '我們沒有足夠時間煮飯。', '2:time too,enough times', 'We do not have enough times to cook.', '名詞相反：enough 放前面，enough time。', 'clock bowl'],
+          ['Her son~她的兒子|is~（是）|old enough~年紀夠大|to vote~可以投票', 'SVCM', '她的兒子夠年齡投票了。', '2:enough old,old too', 'Her son is enough old to vote.', '形容詞在前：old enough。', 'man vote'],
+          ['The steps~那些步驟|were~（是）|clear enough~夠清楚|for a child to follow~連小孩也跟得上', 'SVCM', '那些步驟夠清楚，連小孩也跟得上。', '3:for a child follow,a child to follow', 'The steps were clear enough for a child follow.', '誰做，用 for ＋人，再用 to ＋動詞。', 'list kid']
+        ] },
+        { name: '太…不能', s: [
+          ['The coffee~那杯咖啡|is~（是）|too hot~太熱|to drink~不能喝', 'SVCM', '那杯咖啡太熱，不能喝。', '3:to not drink,not to drink', 'The coffee is too hot to not drink.', 'too…to 已經有「不能」，不用加 not。', 'cup fire'],
+          ['It~（這件事）|is~（是）|never too late~永遠不會太遲|to learn~去學', 'SVCM', '學習永遠不會太遲。', '3:learn,learning', 'It is never too late learn.', 'too late 後面用 to ＋動詞。', 'clock book'],
+          ['This sofa~這張沙發|is~（是）|too wide~太闊|to go through the door~穿過那道門', 'SVCM', '這張沙發太闊，過不了門。', '2:enough wide,very wide', 'This sofa is very wide to go through the door.', '「太…不能」用 too，very 只是「很」。', 'chair door'],
+          ['He~他|spoke~說話|too fast~太快|for me to understand~我聽不明白', 'SVMM', '他說得太快，我聽不明白。', '3:for me understand,me to understand', 'He spoke too fast for me understand.', '誰不明白，用 for me，再用 to。', 'man question'],
+          ['This price~這個價錢|is~（是）|too good~太好|to be true~不像是真的', 'SVCM', '這個價錢好得不像真的。', '3:to true,be true', 'This price is too good to true.', 'true 是形容詞，前面要有 be。', 'money question']
+        ] },
+        { name: '多至、低至', s: [
+          ['You~你|can save~可以省|up to half~最多一半|this week~這個星期', 'SVOM', '這個星期最多可以省一半。', '2:up half,at least half', 'You can save up half this week.', '「最多」是 up to，可能少很多。', 'money calendar'],
+          ['Tickets~票價|start~由…開始|from as low as nine dollars~低至九元', 'SVM', '票價低至九元起。', '2:from as low nine dollars,from low as nine dollars', 'Tickets start from as low nine dollars.', '低至：as low as，前後都有 as。', 'ticket money'],
+          ['The app~那個應用程式|costs~要|no more than a cup of tea~不過一杯茶的錢', 'SVO', '那個應用程式的價錢不過一杯茶。', '2:not more a cup of tea,no more that a cup of tea', 'The app costs no more that a cup of tea.', '不超過：no more than。', 'phone cup'],
+          ['At least two hundred people~最少二百人|waited~等候|outside the shop~在店外', 'SVA', '最少二百人在店外等候。', '0:At less two hundred people,At last two hundred people', 'At last two hundred people waited outside the shop.', '最少：at least。at last 是「終於」。', 'people shop'],
+          ['Delivery~送貨|takes~需要|at most three days~最多三天', 'SVM', '送貨最多需要三天。', '2:at more three days,most three days', 'Delivery takes at more three days.', '最多：at most。', 'box calendar']
+        ] }
+      ]
+    },
+    {
+      name: '真的還是假的', shape: 'SVO', plus: 1, idea: '還未知道是不是真的：whether。查完，結果是這樣：turn out to be，或者 It turns out that。沒有根據：there is no evidence that。跟大家想的相反：contrary to。',
+      ex: 0,
+      cmp: [['Nobody knows that the story is true.', 'Nobody knows whether the story is true.', '還未知道是真是假，用 whether。'], ['The photo turned out be fake.', 'The photo turned out to be fake.', '「原來是」要整塊記：turned out to be。']],
+      lessons: [
+        { name: '是不是真的', s: [
+          ['Nobody~沒有人|knows~知道|whether the story is true~那個故事是不是真的', 'SVO', '沒有人知道那個故事是不是真的。', '2:that the story is true,whether is the story true', 'Nobody knows whether is the story true.', 'whether 後面先說主角：the story is。', 'people question'],
+          ['I~我|asked~問了|whether the photo was real~那張照片是不是真的', 'SVO', '我問了那張照片是不是真的。', '2:was the photo real,that the photo was real', 'I asked was the photo real.', '句子裏面問，用 whether，次序不倒轉。', 'photo question'],
+          ['It~（這件事）|is not clear~不清楚|whether he said this~他有沒有說過這句話', 'SVO', '他有沒有說過這句話，並不清楚。', '2:that did he say this,whether did he say this', 'It is not clear whether did he say this.', 'whether 後面不用 did：he said。', 'speech question'],
+          ['Check~核對|whether the date is right~日期對不對|before you share it~在你分享之前', 'VOM', '分享之前，先核對日期對不對。', '1:what the date is right,is the date right', 'Check is the date right before you share it.', '對或不對，兩個可能：whether。', 'calendar check'],
+          ['Whether it is true~是真是假|does not matter~不重要|to them~對他們來說', 'SVM', '是真是假，他們並不在乎。', '0:That is it true,Whether is it true', 'Whether is it true does not matter to them.', '整件事做主角：Whether it is true。', 'people money']
+        ] },
+        { name: '原來是', s: [
+          ['The photo~那張照片|turned out~原來|to be fake~是假的', 'SVC', '那張照片原來是假的。', '2:be fake,to fake', 'The photo turned out be fake.', 'turn out 後面用 to be。', 'photo cross'],
+          ['It~（結果）|turned out~原來|that the letter was a joke~那封信是開玩笑', 'SVO', '原來那封信只是開玩笑。', '1:turned,was turned out', 'It was turned out that the letter was a joke.', '「原來」用主動：It turned out that。', 'letter smile'],
+          ['The doctor on the poster~海報上的醫生|turned out~原來|to be an actor~是一個演員', 'SVC', '海報上的醫生原來是演員。', '1:turned,turned up', 'The doctor on the poster turned up to be an actor.', 'turn up 是「出現」，turn out 才是「原來」。', 'man film'],
+          ['The strange news~那個奇怪的消息|turned out~原來|to be true~是真的|after all~終究', 'SVCM', '那個奇怪的消息，原來是真的。', '2:be true,being true', 'The strange news turned out being true after all.', '原來是：turned out to be。', 'news check'],
+          ['It~（結果）|turns out~原來|that fish can hear~魚聽得見聲音', 'SVO', '原來魚是聽得見聲音的。', '2:fish that can hear,that can fish hear', 'It turns out that can fish hear.', 'that 後面照平常的次序：fish can hear。', 'fish ear']
+        ] },
+        { name: '有沒有證據', s: [
+          ['There~（有）|is no evidence~沒有證據|that this tea burns fat~證明這種茶會減脂肪', 'SVO', '沒有證據證明這種茶會減脂肪。', '1:is not evidence,are no evidences', 'There is not evidence that this tea burns fat.', '沒有證據：no evidence。', 'cup cross'],
+          ['Contrary to popular belief,~跟大家想的相反|bats~蝙蝠|are not~不是|blind~瞎的', 'MSVC', '跟大家想的相反，蝙蝠並不是瞎的。', '0:Contrary popular belief;,Contrary from popular belief;', 'Contrary popular belief, bats are not blind.', '相反：contrary to，不要漏了 to。', 'moon ear'],
+          ['According to the museum,~根據博物館所說|the painting~那幅畫|is~是|a copy~複製品', 'MSVC', '博物館說，那幅畫是複製品。', '0:According the museum;,Accord to the museum;', 'According the museum, the painting is a copy.', '誰說的：according to ＋人或機構。', 'frame building'],
+          ['We~我們|found~找到|little proof~很少證據|that he was there~證明他在場', 'SVON', '我們找不到什麼證據證明他在場。', '2:a little proof,few proof', 'We found few proof that he was there.', 'proof 不能逐個數：little proof，差不多沒有。', 'lens cross'],
+          ['The whole claim~整個說法|is based~建基|on one old photo~在一張舊照片上', 'SVA', '整個說法只靠一張舊照片。', '1:bases,is basing', 'The whole claim is basing on one old photo.', '「建基於」是被動：is based on。', 'photo lens']
+        ] }
+      ]
+    },
+    {
+      name: '無論怎樣', shape: 'MSV', plus: 1, idea: '無論多努力：no matter how hard。無論什麼、誰、哪裏：whatever、whoever、wherever。辯論時先讓一步：It is true that…，後面的 but 才是真正想說的話。',
+      ex: 0,
+      cmp: [['No matter how I try hard, it fails.', 'No matter how hard I try, it fails.', 'how 後面要緊貼「多努力」：how hard。'], ['Even it rains, the match will go ahead.', 'Even if it rains, the match will go ahead.', '「就算」要兩個字一起：even if。']],
+      lessons: [
+        { name: '無論多…', s: [
+          ['No matter how hard I push,~無論我多用力推|the door~那道門|will not open~不會開', 'MSV', '無論我多用力推，那道門都不開。', '0:No matter how I push hard;,No matter hard I push;', 'No matter how I push hard, the door will not open.', 'how 和 hard 要黏在一起：how hard。', 'door cross'],
+          ['No matter what you say,~無論你說什麼|he~他|will not listen~不會聽', 'MSV', '無論你說什麼，他都不會聽。', '0:No matter you say what;,No matter what do you say;', 'No matter what do you say, he will not listen.', 'what 後面不倒轉：what you say。', 'speech cross'],
+          ['Never give~不要給|the code~密碼|to anyone~給任何人|no matter who calls~無論誰打來', 'VONM', '無論誰打來，都不要說出密碼。', '3:no matter calls who,no matter who is call', 'Never give the code to anyone no matter calls who.', '先說誰，再說做什麼：who calls。', 'phone key'],
+          ['She~她|smiles~微笑|no matter how tired she is~無論她多累', 'SVM', '無論多累，她都面帶笑容。', '2:no matter how is she tired,no matter how she is tired', 'She smiles no matter how is she tired.', 'how 緊貼形容詞：how tired she is。', 'smile zzz'],
+          ['No matter where you live,~無論你住在哪裏|rent~租金|is going up~正在上升', 'MSV', '無論住在哪裏，租金都在上升。', '0:No matter where do you live;,No matter you live where;', 'No matter you live where, rent is going up.', '先說哪裏：where you live。', 'home graph']
+        ] },
+        { name: 'ever 家族', s: [
+          ['Whatever you decide,~無論你決定什麼|I~我|will help~會幫忙|you~你', 'MSVO', '無論你決定怎樣，我都會幫你。', '0:What you decide;,Whatever do you decide;', 'Whatever do you decide, I will help you.', 'whatever 後面不倒轉：you decide。', 'hand check'],
+          ['However small the room is,~無論房間多小|it~它|needs~需要|a window~一扇窗', 'MSVO', '無論房間多小，都要有窗。', '0:However the room is small;,However small is the room;', 'However the room is small, it needs a window.', 'however 緊貼形容詞：however small。', 'home sun'],
+          ['Whoever wins,~無論誰勝出|prices~物價|will rise~都會升', 'MSV', '無論誰勝出，物價都會升。', '0:Who wins;,Whoever win;', 'Whoever win, prices will rise.', 'whoever 當一個人：wins。', 'vote graph'],
+          ['You~你|can sit~可以坐|wherever you like~你喜歡的任何地方', 'SVA', '你喜歡坐哪裏都可以。', '2:where you ever like,wherever do you like', 'You can sit wherever do you like.', 'wherever 後面不用 do。', 'chair smile'],
+          ['Call~打給|me~我|whenever you need help~每當你需要幫忙', 'VOM', '需要幫忙，隨時打給我。', '2:whenever do you need help,when ever need you help', 'Call me whenever do you need help.', 'whenever 後面照平常次序：you need。', 'phone heart']
+        ] },
+        { name: '先讓一步', s: [
+          ['It is true~沒錯|that cars are fast,~汽車很快|but they fill our streets~但是它們塞滿街道', 'MMM', '沒錯，汽車很快，但是它們塞滿了街道。', '2:so they fill our streets,because they fill our streets', 'It is true that cars are fast, because they fill our streets.', '先讓一步，再用 but 轉彎。', 'car people'],
+          ['Of course it costs money,~當然，這要花錢|but doing nothing~但是什麼都不做|costs~花費|more~更多', 'MSVO', '當然要花錢，但是什麼都不做會花更多。', '1:but do nothing,but to doing nothing', 'Of course it costs money, but do nothing costs more.', '「什麼都不做」當主角：doing nothing。', 'money scale'],
+          ['Even if it rains,~就算下雨|the match~比賽|will go ahead~照樣舉行', 'MSV', '就算下雨，比賽也照樣舉行。', '0:Even it rains;,Even if it will rain;', 'Even it rains, the match will go ahead.', '「就算」是 even if，兩個字都要。', 'rain ball'],
+          ['He~他|may be~也許是|young,~年輕|but he knows the job~但是他懂這份工作', 'SVCM', '他也許年輕，但是他懂得做。', '1:may to be,may is', 'He may is young, but he knows the job.', 'may 後面用原形：may be。', 'man star'],
+          ['I~我|still disagree,~還是不同意|although you have a point~雖然你說得有道理', 'SVM', '你說得有道理，不過我還是不同意。', '2:although but you have a point,despite you have a point', 'I still disagree, despite you have a point.', 'although 後面是完整一句，不用再加 but。', 'speech cross']
+        ] }
+      ]
+    },
+    {
+      name: '這個人的一生', shape: 'MSVO', plus: 1, idea: '寫人物愛把先發生的事放最前：Having lost his job。爭先後：the first woman to fly。說到將來的事，但那個將來已經過去：would later become。後來更進一步：went on to。',
+      ex: 0,
+      cmp: [['Having lose his job, he opened a cafe.', 'Having lost his job, he opened a cafe.', 'having 後面用過去分詞：lost。'], ['She was the first woman flying there.', 'She was the first woman to fly there.', '第一個做這件事的：the first … to。']],
+      lessons: [
+        { name: '做完這件，再做那件', s: [
+          ['Having lost his job,~失去工作之後|he~他|opened~開了|a tiny cafe~一家小咖啡店', 'MSVO', '失去工作之後，他開了一家小咖啡店。', '0:Having lose his job;,Have lost his job;', 'Having lose his job, he opened a tiny cafe.', 'having 後面用過去分詞：lost。', 'cup door'],
+          ['Having read the letter,~讀完那封信|she~她|sat down~坐了下來', 'MSV', '讀完那封信，她坐了下來。', '0:Having reading the letter;,Had read the letter;', 'Having reading the letter, she sat down.', 'having ＋ 過去分詞：read。', 'letter chair'],
+          ['Having no money,~因為沒有錢|they~他們|walked~走路|home~回家', 'MSVA', '他們沒有錢，只好走路回家。', '0:Having not money;,Have no money;', 'Having not money, they walked home.', '沒有錢：having no money。', 'money shoe'],
+          ['Born in a village,~在村莊出生|she~她|dreamed~夢想|of the sea~大海', 'MSVO', '她在村莊出生，一直夢想着大海。', '0:Bearing in a village;,Was born in a village;', 'Was born in a village, she dreamed of the sea.', '放在最前時只用 Born，不用 was。', 'home wave'],
+          ['Having never seen snow,~從來沒有見過雪|the children~孩子們|ran outside~跑到外面', 'MSV', '孩子們從來沒有見過雪，馬上跑到外面。', '0:Having never saw snow;,Never having see snow;', 'Having never saw snow, the children ran outside.', '見過：seen，不是 saw。', 'snow kid']
+        ] },
+        { name: '第一個、最後一個', s: [
+          ['She~她|was~是|the first woman~第一個女人|to fly there~飛到那裏', 'SVCN', '她是第一個飛到那裏的女人。', '3:flying there,who fly there', 'She was the first woman flying there.', '第一個做的：the first … to fly。', 'woman plane'],
+          ['He~他|was~是|the last person~最後一個人|to leave the office~離開辦公室', 'SVCN', '他是最後一個離開辦公室的人。', '3:left the office,leave the office', 'He was the last person leave the office.', 'the last 後面也用 to：to leave。', 'man door'],
+          ['They~他們|were~是|the only team~唯一的隊伍|to finish~完成', 'SVCN', '他們是唯一完成的隊伍。', '3:finish,who finishing', 'They were the only team who finishing.', 'the only 也一樣：the only team to finish。', 'people trophy'],
+          ['She~她|became~成為|the youngest player~最年輕的球員|to win the cup~奪得獎盃', 'SVCN', '她成為奪得獎盃的最年輕球員。', '2:the most young player,the younger player', 'She became the most young player to win the cup.', 'young 是短字：the youngest。', 'woman trophy'],
+          ['Who~誰|was~是|the first~第一個|to arrive~到達', 'SVCN', '誰是第一個到的？', '3:arriving,arrive', 'Who was the first arrive?', 'the first 可以單獨用，後面一樣加 to。', 'question flag']
+        ] },
+        { name: '後來成為', s: [
+          ['He~他|would later become~後來成為|mayor~市長|of the town~那個鎮的', 'SVCN', '他後來成為那個鎮的市長。', '1:would later became,would later becoming', 'He would later became mayor of the town.', 'would 後面用原形：become。', 'man building'],
+          ['She~她|went on~繼續前進|to write ten books~寫了十本書', 'SVO', '她後來寫了十本書。', '2:writing ten books,write ten books', 'She went on write ten books.', '後來更進一步：went on to ＋動詞。', 'pen book'],
+          ['They~他們|would never meet~以後再沒有見面|again~再', 'SVM', '他們以後再也沒有見面。', '1:would never met,will never met', 'They would never met again.', 'would never 後面用原形：meet。', 'people train'],
+          ['The shy boy~那個害羞的男孩|grew up~長大|to be a famous singer~成為著名歌手', 'SVC', '那個害羞的男孩，長大後成為著名歌手。', '2:being a famous singer,be a famous singer', 'The shy boy grew up be a famous singer.', '長大後成為：grew up to be。', 'kid mic'],
+          ['He~他|ended up~結果|teaching in Peru~在秘魯教書', 'SVO', '他結果去了秘魯教書。', '2:to teach in Peru,teach in Peru', 'He ended up to teach in Peru.', '結果變成：ended up ＋ ing。', 'man globe']
+        ] }
+      ]
+    },
+    {
+      name: '笑話的機關', shape: 'SVO', plus: 1, idea: '忍不住：can’t help ＋ ing。nothing but 是「只有」，anything but 是「一點也不」，差一個字，意思相反。the last thing I need 不是「最後」，是「最不想要」。',
+      ex: 0,
+      cmp: [['I cannot help to laugh.', 'I cannot help laughing.', '忍不住：help 後面用 ing，這裏不是「幫忙」。'], ['The test was nothing but easy.', 'The test was anything but easy.', '「一點也不容易」是 anything but。']],
+      lessons: [
+        { name: '忍不住', s: [
+          ['I~我|cannot help~忍不住|laughing at his hat~笑他的帽子', 'SVO', '我忍不住笑他的帽子。', '2:to laugh at his hat,laugh at his hat', 'I cannot help to laugh at his hat.', 'cannot help 後面用 ing。', 'hat smile'],
+          ['He~他|could not stop~停不了|talking about his cat~說他的貓', 'SVO', '他不停說他的貓。', '2:to talk about his cat,talk about his cat', 'He could not stop to talk about his cat.', '停不了：could not stop ＋ ing。', 'cat speech'],
+          ['Nobody~沒有人|could keep~可以保持|a straight face~一張正經的臉', 'SVO', '沒有人忍得住不笑。', '2:a straight head,a strong face', 'Nobody could keep a straight head.', '忍住不笑：keep a straight face。', 'people smile'],
+          ['The whole class~全班|burst out~突然|laughing~大笑', 'SVO', '全班突然大笑起來。', '2:to laugh,laugh', 'The whole class burst out to laugh.', '突然大笑：burst out laughing。', 'people bell'],
+          ['She~她|could not help~忍不住|smiling~微笑|at the mistake~看到那個錯處', 'SVOM', '看到那個錯處，她忍不住笑了。', '2:to smile,smile', 'She could not help smile at the mistake.', 'help 後面用 ing：smiling。', 'smile pen']
+        ] },
+        { name: '只有、一點也不', s: [
+          ['He~他|drinks~喝|nothing but tea~只有茶', 'SVO', '他只喝茶，其他都不喝。', '2:anything but tea,nothing tea', 'He drinks nothing tea.', '只有：nothing but。', 'cup man'],
+          ['The test~那個測驗|was~（是）|anything but easy~一點也不容易', 'SVC', '那個測驗一點也不容易。', '2:nothing but easy,anything easy', 'The test was nothing but easy.', '一點也不：anything but。', 'list sad'],
+          ['It~它|was~是|nothing but a joke~只不過是個玩笑', 'SVC', '那只不過是個玩笑。', '2:anything but a joke,nothing a joke', 'It was nothing a joke.', '只不過是：nothing but。', 'smile star'],
+          ['His short walk~他的「短途散步」|was~（是）|anything but short~一點也不短', 'SVC', '他的「短途散步」一點也不短。', '2:nothing but short,anything than short', 'His short walk was nothing but short.', 'anything but short：其實很長。', 'shoe mountain'],
+          ['All he does~他所做的一切|is~就是|complain~抱怨', 'SVC', '他整天只會抱怨。', '2:complains,he complain', 'All he does is complains.', 'All he does is 後面用原形。', 'man angry']
+        ] },
+        { name: '難怪、最不想', s: [
+          ['No wonder~難怪|he~他|is~（是）|so tired~這麼累', 'MSVC', '難怪他這麼累。', '0:Not wonder,No wonderful', 'No wonderful he is so tired.', '難怪：no wonder。', 'zzz clock'],
+          ['The last thing I need~我最不想要的|is~就是|another cat~多一隻貓', 'SVC', '我最不想要的，就是多一隻貓。', '0:The last thing I needing,The late thing I need', 'The late thing I need is another cat.', '排到最後才想要：the last thing I need。', 'cat cross'],
+          ['No wonder~難怪|the shop~那家店|is~（是）|empty~沒有人', 'MSVC', '難怪那家店沒有客人。', '0:No wonders,None wonder', 'No wonders the shop is empty.', '「難怪」是固定的：no wonder。', 'shop question'],
+          ['He~他|is~是|the last person I would ask~我最不會問的人', 'SVC', '我最不會問的人就是他。', '2:the last person I would asking,last the person I would ask', 'He is last the person I would ask.', '最不會找的人：the last person I would。', 'man question'],
+          ['The last thing she expected~她最意想不到的|was~是|a party~派對', 'SVC', '她最意想不到的，就是有派對。', '0:The last thing she expecting,The least she thing expected', 'The last thing she expecting was a party.', 'she expected 是完整的「她預料」。', 'gift star']
+        ] }
+      ]
+    },
+    {
+      name: '先看地方，再看人', shape: 'AVS', plus: 1, idea: '說故事的人愛像鏡頭一樣：先看地方，再看動作，最後主角才出場：On the hill stood a castle。讀到地方在最前面，先等動詞，主角在後面。',
+      ex: 0,
+      cmp: [['On the hill a castle stood there.', 'On the hill stood an old castle.', '地方先行時，動詞可以走到主角前面。'], ['Here the bus comes!', 'Here comes the bus!', 'Here 在前面，動詞跟着走：comes。']],
+      lessons: [
+        { name: '鏡頭先看地方', s: [
+          ['On the hill~山上|stood~矗立着|an old castle~一座古堡', 'AVS', '山上矗立着一座古堡。', '1:stand,was stood', 'On the hill was stood an old castle.', '直接說 stood，不用 was。', 'mountain building'],
+          ['Under the table~桌子下面|slept~睡着|a black cat~一隻黑貓', 'AVS', '桌子下面睡着一隻黑貓。', '1:sleeped,was slept', 'Under the table sleeped a black cat.', 'sleep 的過去是 slept。', 'cat table'],
+          ['In the corner~角落裏|sat~坐着|a little old man~一個矮小的老人', 'AVS', '角落裏坐着一個矮小的老人。', '1:sitted,did sit', 'In the corner sitted a little old man.', 'sit 的過去是 sat。', 'chair man'],
+          ['Behind the door~門後面|were~有|three hungry bears~三隻肚餓的熊', 'AVS', '門後面有三隻肚餓的熊。', '1:was,there', 'Behind the door was three hungry bears.', '主角是三隻熊，用 were。', 'door angry'],
+          ['Down the street~沿着街道|came~來了|a brass band~一隊銅管樂隊', 'AVS', '街上走來一隊銅管樂隊。', '1:did come,come', 'Down the street did come a brass band.', '不用 did，直接用 came。', 'people mic']
+        ] },
+        { name: 'Here 和 There', s: [
+          ['Here~這裏|comes~來了|the bus~巴士', 'AVS', '巴士來了！', '1:come,is come', 'Here come the bus.', '主角是一輛巴士：comes。', 'bus star'],
+          ['Once there~從前（有）|lived~住着|a king with no friends~一個沒有朋友的國王', 'AVS', '從前有一個沒有朋友的國王。', '1:lives,living', 'Once there lives a king with no friends.', '從前的事用過去式：lived。', 'crown sad'],
+          ['There~那裏|goes~走了|my last coin~我最後一個硬幣', 'AVS', '我最後一個硬幣就這樣沒了。', '1:go,is go', 'There go my last coin.', '主角是一個硬幣：goes。', 'money sad'],
+          ['Out~向外|jumped~跳了|a green frog~一隻綠色的青蛙', 'AVS', '一隻綠色的青蛙跳了出來。', '1:jump,was jumped', 'Out was jumped a green frog.', '青蛙自己跳，不用 was。', 'frog star'],
+          ['Away~遠遠地|flew~飛走了|the little bird~那隻小鳥', 'AVS', '小鳥遠遠地飛走了。', '1:flied,fly', 'Away flied the little bird.', 'fly 的過去是 flew。', 'bird sun']
+        ] },
+        { name: '說故事的口吻', s: [
+          ['What a strange animal~多奇怪的動物|it~牠|was~是', 'CSV', '那是多麼奇怪的動物！', '0:What strange animal,How a strange animal', 'What strange animal it was.', '感歎一樣東西：What a ＋名詞。', 'dog question'],
+          ['How cold~多冷|the water~水|is~是', 'CSV', '水真冷啊！', '0:What cold,How a cold', 'What cold the water is.', '感歎樣子：How ＋形容詞。', 'wave drop'],
+          ['Come in,~進來|said~說|the voice~那把聲音', 'OVS', '「進來。」那把聲音說。', '1:did say,say', 'Come in, say the voice.', '故事裏，said 常常走到說話的人前面。', 'door speech'],
+          ['Who are you,~你是誰|asked~問|the old man~那個老人', 'OVS', '「你是誰？」老人問。', '0:Who you are;,Who is you;', 'Who you are, asked the old man.', '對白裏的問題照樣倒轉：Who are you。', 'man question'],
+          ['How kind you are,~你真好|cried~喊道|the little girl~小女孩', 'OVS', '「你真好！」小女孩喊道。', '1:did cry,cryed', 'How kind you are, cryed the little girl.', 'cry 變 cried。這裏是「喊道」，不是哭。', 'heart kid']
         ] }
       ]
     }

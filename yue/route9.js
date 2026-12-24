@@ -85,7 +85,7 @@ B>- What if|S I|V lose|O my job?=如果我冇咗工作呢？
 A>V Talk|A to us|M early.|S You|V can stop|O paying|M for up to three months.=早啲話俾我哋知，最多可以停供三個月。
 B>- And if|S we|V want|N to pay it all back|M sooner?=如果我哋想早啲還清呢？
 A>S You|V are|C free to do that,|- but|S there|V is|C a small fee|M in the first three years.=可以，不過頭三年要俾少少手續費。`,
-        w: [['mortgage', 24, ['買屋嘅貸款', '存款', '管理費'], 'borrow|The flat costs', '兩條線索：要借錢，又係為咗單位。'], ['spread', 8, ['分開還', '搽喺麪包上', '傳開去'], 'over 25 years', 'spread 平時係搽牛油。一筆錢都可以「搽開」，分好多年還。'], ['fixed', 8, ['固定唔變', '整返好咗', '壞咗'], 'After that, it can go up or down', 'fix 平時係整返。後面講之後先會升跌，即係頭三年唔變。']],
+        w: [['mortgage', 24, ['買屋嘅貸款', '存款', '管理費'], 'borrow|The flat costs', '兩條線索：要借錢，又係為咗單位。'], ['spread', 8, ['分開還', '搽喺麵包上', '傳開去'], 'over 25 years', 'spread 平時係搽牛油。一筆錢都可以「搽開」，分好多年還。'], ['fixed', 8, ['固定唔變', '整返好咗', '壞咗'], 'After that, it can go up or down', 'fix 平時係整返。後面講之後先會升跌，即係頭三年唔變。']],
         q: [['佢哋喺傾乜嘢？', '借錢買單位', '搵工作', '開一間舖頭', 2], ['三年之後，利率會點樣？', '可能升，可能跌', '一定會跌', '唔使再俾', 5], ['冇咗工作，可以點樣？', '最多停供三個月', '唔使再還錢', '即刻賣咗單位', 7]] },
       { k: 'letter', t: '按揭批核信', from: 'HARBOUR BANK', sub: 'Your mortgage has been approved', pic: 'column', b: `
 - Dear Mr and Mrs Tse,=謝先生、謝太太：
@@ -208,7 +208,7 @@ S It|V is|C sitting *still*.=最難嘅係坐住唔動。`,
       { k: 'letter', t: '寫俾股東嘅信', from: 'BRIGHT OVEN BAKERIES', sub: 'A letter to our shareholders', pic: 'graph', b: `
 - Dear shareholders,=各位股東：
 S This|V was|C a hard year,|- and|S I|V will not *sugar-coat*|O it.=呢年好艱難，我唔會講得好聽少少。
-S Profit|V fell|M by 12%,|M mainly because|S flour|V cost|O almost a third more.=利潤跌咗 12%，主要因為麪粉貴咗接近三分之一。
+S Profit|V fell|M by 12%,|M mainly because|S flour|V cost|O almost a third more.=利潤跌咗 12%，主要因為麵粉貴咗接近三分之一。
 S We|V also opened|O two shops|M too early,|- and|S that|V was|C my mistake.=我哋都太早開咗兩間分店，嗰個係我嘅錯。
 
 S There|V is|C good news|M too.=都有好消息。
@@ -218,7 +218,7 @@ S We|V would rather keep|O the money|- and|V repair|O our ovens|M than borrow ag
 S I|V understand|N if you are disappointed.=如果你失望，我明白。
 S I|V own|O shares|M too.|- Yours,|- Helena Marsh=我都有股票。Helena Marsh 敬上`,
         w: [['sugar-coat', 28, ['講得好聽少少', '加糖', '寫得更加長'], 'a hard year|my mistake', '苦嘅嘢包一層糖：將壞事講得好聽。'], ['doubled', 21, ['多咗一倍', '少咗一半', '取消咗'], 'good news', '呢段係好消息；double 係兩倍。'], ['dividend', 5, ['分俾股東嘅錢', '新股票', '罰款'], 'pay|four cents a share', '每一股派四仙：分俾股東嘅錢。']],
-        q: [['Helena 寫信嚟做乜嘢？', '老實交代呢年', '請人嚟返工', '宣佈公司閂門', 1], ['利潤點解跌？', '麪粉貴咗好多', '冇人喺網上買', '焗爐俾偷咗', 2], ['點解股息少咗？', '想留錢整返焗爐', '要開更多舖頭', '股東太多', 7]] },
+        q: [['Helena 寫信嚟做乜嘢？', '老實交代呢年', '請人嚟返工', '宣佈公司閂門', 1], ['利潤點解跌？', '麵粉貴咗好多', '冇人喺網上買', '焗爐俾偷咗', 2], ['點解股息少咗？', '想留錢整返焗爐', '要開更多舖頭', '股東太多', 7]] },
       { k: 'gov', t: '投資之前先睇', from: 'MONEY SAFETY OFFICE', head: 'Read This Before You Invest', b: `
 S Any investment|V can lose|O money.|- If anyone tells you something else,|V walk|A away.=任何投資都可能蝕錢。如果有人話唔會，請離開。
 M First,|V pay off|O your credit cards.|S Few investments|V earn|O more than a card costs.=第一，先還清信用卡。好少投資賺得比卡數利息多。
@@ -459,19 +459,19 @@ S Failing to come without a reason|V may cost|I you|O $1,000.=冇理由唔嚟，
         w: [['at random', 25, ['隨機', '好小心', '按年紀'], 'chosen', '由一長串名字中抽出嚟，冇原因：隨機。'], ['knowledge', 14, ['知識', '衫', '錢'], 'ordinary people|decide', 'know 係知，加 ledge 就係知嘅嘢。'], ['fares', 13, ['車費', '罰款', '工資'], 'and lunch', '同午飯錢排喺一齊，去法庭要俾嘅：車費。']],
         q: [['呢封信叫你做乜嘢？', '去法庭當陪審員', '去投票', '搵律師', 1], ['老細唔俾你去，可以嗎？', '唔可以，佢一定要俾你去', '可以', '要俾佢錢', 5], ['認識案中嘅人，要點樣？', '即刻話俾書記', '唔講出嚟', '同佢傾案件', 7]] },
       { k: 'news', t: '細舖告大公司', from: 'THE HARBOUR POST', head: 'Baker Beats Big Oven Maker in Court', pic: 'vote plate', b: `
-S A baker with one small shop|V has won|O $4,800|A from an oven company.=一個得一間細舖嘅麪包師，由焗爐公司贏返 $4,800。
+S A baker with one small shop|V has won|O $4,800|A from an oven company.=一個得一間細舖嘅麵包師，由焗爐公司贏返 $4,800。
 S Pedro Lima|V bought|O the oven|M in January.|S It|V *broke down*|M nine times in two months.=Pedro Lima 一月買咗焗爐，兩個月壞咗九次。
 S The company|V refused|N to take it back.=公司拒絕退貨。
 
 M Without a lawyer,|S Mr Lima|V went|A to the small claims court.=Lima 先生冇請律師，自己去細額錢債法庭。
-S He|V brought|O photos, receipts|- and|O a very flat loaf.=佢帶咗相片、單，仲有一個扁塌塌嘅麪包。
+S He|V brought|O photos, receipts|- and|O a very flat loaf.=佢帶咗相片、單，仲有一個扁塌塌嘅麵包。
 S The company's *lawyer*|V argued|N that he had used it too much.=公司嘅律師話，係佢用得太多。
-O "It is an oven in a bakery,"|S the judge|V *replied*.|- "What|V was|S he|V meant|N to do with it?"=法官答：「呢個係麪包舖頭嘅焗爐，佢應該攞嚟做乜嘢？」
+O "It is an oven in a bakery,"|S the judge|V *replied*.|- "What|V was|S he|V meant|N to do with it?"=法官答：「呢個係麵包舖頭嘅焗爐，佢應該攞嚟做乜嘢？」
 
 S The company|V has|O 28 days|N to pay.=公司要喺二十八日內俾錢。
 S Mr Lima|V says|N he will spend the money on an oven, but not on theirs.=Lima 先生話會用呢筆錢買焗爐，但唔會再買佢哋嘅。`,
         w: [['broke down', 7, ['壞咗', '跌落嚟', '喊咗'], 'refused to take it back|oven', '機器 break down，就係壞咗。'], ['lawyer', 14, ['律師', '廚師', '司機'], 'argued|court', 'law 係法律，er 係做呢行嘅人。'], ['replied', 24, ['答', '喊咗', '離開'], 'argued that', '律師話完，法官就……：答。']],
-        q: [['邊個贏咗官司？', '麪包舖頭老細', '焗爐公司', '律師', 0], ['公司點樣解釋？', '話佢用得太多', '講冇賣過俾佢', '講焗爐係偷嚟嘅', 5], ['法官覺得點樣？', '麪包舖頭梗係會常用焗爐', '佢應該少用', '佢應該買兩個', 6]] },
+        q: [['邊個贏咗官司？', '麵包舖頭老細', '焗爐公司', '律師', 0], ['公司點樣解釋？', '話佢用得太多', '講冇賣過俾佢', '講焗爐係偷嚟嘅', 5], ['法官覺得點樣？', '麵包舖頭梗係會常用焗爐', '佢應該少用', '佢應該買兩個', 6]] },
       { k: 'lease', t: '接工作嘅合約', from: 'STUDIO LARK', head: 'Agreement for Freelance Work', cells: ['Mia Chan', '1 June', '$3,600'], sign: ['Mia Chan', 'Studio Lark'], b: `
 S This agreement|V is|C between Studio Lark ("we") and Mia Chan ("you").=本合約由 Studio Lark（「我哋」）同 Mia Chan（「你」）訂立。
 S You|V will draw|O twelve pictures for a children's book|M by 31 August.=你會喺八月三十一日前，為一本兒童書畫十二幅圖。
@@ -715,7 +715,7 @@ S His first real student,|S a girl of nineteen,|V starts|M on Monday.=佢第一�
 S My phone|V died|M in Lisbon,|- and|S I|V have never been|C so grateful.=我嘅電話喺里斯本冇電咗，我從來冇咁感激過。
 M As long as the little blue dot moved,|S I|V had seen|O nothing but the dot.=只要嗰個藍點仲郁緊，我眼入面就得嗰個點。
 - Now|S I|V had|O streets.=而家，我有咗街道。
-S I|V asked|O a man|A for the station.|S He|V *insisted* on|N walking me there,|M by way of his sister's bakery.=我問一個男人車站喺邊度，佢堅持陪我走，仲經過佢妹妹嘅麪包舖頭。
+S I|V asked|O a man|A for the station.|S He|V *insisted* on|N walking me there,|M by way of his sister's bakery.=我問一個男人車站喺邊度，佢堅持陪我走，仲經過佢妹妹嘅麵包舖頭。
 S I|V missed|O my train.|S I|V gained|O a friend, a cake recipe and a story.=我錯過咗火車，卻得到一個朋友、一個蛋糕食譜，仲有一個故事。
 
 - Of course,|S maps|V are|C useful.|S I|V would not want|O a *surgeon*|N to get lost.=梗係，地圖好有用，我都唔想外科醫生迷路。

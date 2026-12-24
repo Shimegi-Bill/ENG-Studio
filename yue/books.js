@@ -1,4 +1,4 @@
-/* ENG Studio 書架：92 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：100 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -1757,5 +1757,136 @@ They had packed her toothpaste, but no toothbrush.=佢哋替佢帶咗牙膏，�
 Then she fell out of the sky under a parachute, and nearly landed in a lake.=跟住佢掛住降落遮由天上落下，差啲跌入湖入面。
 People ran to her from the fields. They invited her to dinner, and she said yes.=田入面嘅人跑過嚟，請佢食晚飯，佢應承咗。
 She had a purple nose, and she had just flown farther than anyone in the village could imagine.=佢嘅鼻撞得發紫，而佢啱啱飛過嘅距離，村入面冇人想像得到。`],
-    q: [['佢點解俾揀中？', '佢識得跳遮', '佢係機師', '佢住喺火箭隔籬'], ['太空船有乜嘢問題？', '會越升越高，返唔到屋企', '冇食物', '太重'], ['「海鷗」係乜嘢？', '佢喺無線電上嘅代號', '火箭嘅名字', '佢養嘅雀']] }
+    q: [['佢點解俾揀中？', '佢識得跳遮', '佢係機師', '佢住喺火箭隔籬'], ['太空船有乜嘢問題？', '會越升越高，返唔到屋企', '冇食物', '太重'], ['「海鷗」係乜嘢？', '佢喺無線電上嘅代號', '火箭嘅名字', '佢養嘅雀']] },
+
+  /* ───── 第十五版：第十一程「看穿」嘅書 ───── */
+  { id: 'b29', lv: 1, en: "The Emperor's New Clothes", zh: '國王嘅新衣', c: 'plum', em: 'robe', p: [`
+An emperor loved clothes more than anything.=有一個皇帝，最愛嘅就係衫。
+One day two men came to his door.=有一日，兩個男人嚟到佢門前。
+"We make magic cloth," they said. "Stupid people cannot see it."=「我哋會織魔法布，」佢哋話，「愚蠢嘅人睇唔到佢。」`, `
+They sat at a table with nothing on it.=佢哋坐喺一張空枱前。
+They cut the air. They sewed the air.=佢哋剪空氣，縫空氣。
+The emperor looked. He saw nothing.=皇帝睇咗睇，乜嘢都睇唔到。`, `
+"Oh no," he thought. "Am I stupid?"=「弊咗，」佢想，「我係咪好蠢？」
+So he smiled and said, "It is beautiful!"=於是佢微笑住講：「真靚！」
+Everyone in the palace said the same thing.=皇宮入面人人都咁樣講。`, `
+Then he walked down the street in his new clothes.=跟住，佢着住新衣行到街上。
+Nobody said a word. Nobody wanted to look stupid.=冇人講嘢。冇人想睇嚟好蠢。`, `
+A little boy laughed. "But he has nothing on!"=一個細男仔笑咗。「但係佢乜嘢都冇着！」
+One person said it again. Then ten. Then all of them.=一個人跟住講，跟住十個人，跟住所有人。
+The emperor was cold. But he kept walking, with his nose in the air.=皇帝好凍，不過佢繼續走，昂住頭行。`],
+    q: [['枱上有乜嘢？', '乜嘢都冇', '魔法布', '新衫'], ['皇帝點解講「真靚」？', '驚人哋話佢蠢', '真係好鍾意', '想買更多'], ['邊個講出真相？', '一個細男仔', '皇帝', '嗰兩個男人']] },
+
+  { id: 'b30', lv: 1, en: "Grandpa's Only Joke", zh: '爺爺唯一嘅笑話', c: 'ochre', em: 'balloon', p: [`
+Grandpa knows one joke.=爺爺只識一個笑話。
+He tells it every Sunday.=佢每個星期日都講。
+"What goes up and never comes down?" he asks.=「乜嘢只升唔跌？」佢問。`, `
+"Your age," we all say.=「你嘅年紀。」我哋一齊答。
+He laughs and laughs. We do not.=佢笑個不停。我哋冇笑。
+"It is still good," he says.=「都係好好笑。」佢話。`, `
+In March, Grandpa was ill. He was in hospital for two weeks.=三月，爺爺病咗，喺醫院住咗兩星期。
+On Sunday the house was very quiet.=星期日，屋企好靜。
+Nobody asked the question.=冇人問嗰條問題。`, `
+I went to see him. He looked small in the big bed.=我去睇佢。佢喺大牀上，睇嚟好細。
+"Grandpa," I said, "what goes up and never comes down?"=「爺爺，」我話，「乜嘢只升唔跌？」
+He opened one eye. "I do not know," he said. "What?"=佢張開一隻眼。「我唔知，」佢話，「係乜嘢？」`, `
+"Your age!"=「你嘅年紀！」
+The man in the next bed laughed. The nurse laughed, too.=隔籬牀嘅男人笑咗，護士都笑咗。
+Grandpa smiled at me. "See?" he said. "It is still good."=爺爺對我微笑。「係咪？」佢話，「都係好好笑。」`],
+    q: [['笑話嘅答案係乜嘢？', '你嘅年紀', '氣球', '飛機'], ['屋企點解好靜？', '爺爺喺醫院', '大家都瞓咗', '電視壞咗'], ['爺爺真係唔知答案嗎？', '佢知，係裝作唔知', '佢真係唔記得咗', '佢冇聽到']] },
+
+  { id: 'v1', lv: 2, ch: 1, sr: 'stars', en: 'Perfect', zh: '完美', c: 'navy', em: 'fivestar', p: [`
+Tess read hotel reviews all day. It was her job to find the fake ones.=Tess 成日讀酒店評語。佢嘅工作，就係搵出假嘅。
+Most of them were easy to spot.=大部分都好容易認出嚟。
+Real people complain about pillows.=真係客人會投訴枕頭。`, `
+Then she found the Hotel Miramar, 14 Palm Street.=跟住佢搵到棕櫚街十四號嘅 Miramar 酒店。
+It had 312 reviews, and every one had five stars.=佢有三百一十二則評語，每一則都係五星。
+"Simply wonderful!" said the first. "Simply wonderful!" said the ninth.=「簡直太棒喇！」第一則講。「簡直太棒喇！」第九則講。`, `
+Nobody mentioned the breakfast. Nobody mentioned the stairs.=冇人提過早餐，冇人提過樓梯。
+No hotel is that perfect.=冇一間酒店咁完美。`, `
+Tess kept reading until her tea was cold.=Tess 一直讀，讀到茶都涼咗。
+At the very bottom there was one more review, with only one star.=喺最底，仲有一則評語，得一顆星。
+It said: "There is no hotel."=上面寫住：「根本冇酒店。」`],
+    q: [['Tess 嘅工作係乜嘢？', '搵出假評語', '清潔酒店', '訂機票'], ['點解佢覺得嗰間酒店可疑？', '每則評語都一樣好', '價錢太貴', '冇人評過'], ['一星評語講乜嘢？', '根本冇酒店', '早餐太凍', '樓梯太多']] },
+
+  { id: 'v2', lv: 2, ch: 2, sr: 'stars', en: '14 Palm Street', zh: '棕櫚街十四號', c: 'navy', em: 'suitcase', p: [`
+On Saturday Tess took a bus to Palm Street.=星期六，Tess 搭巴士去棕櫚街。
+Number 12 was a shoe shop. Number 16 was a bank.=十二號係鞋舖頭，十六號係銀行。
+Number 14 turned out to be a laundry.=十四號原來係一家洗衣舖頭。`, `
+Behind the counter stood a tiny old woman with white hair.=櫃枱後面企住一個矮細嘅白髮老婆婆。
+"Let me guess," she said. "You are looking for the hotel."=「等我估吓，」佢話，「你搵緊嗰間酒店。」
+"Do many people ask?"=「好多人嚟問嗎？」`, `
+"Two or three a week. They come with suitcases and tired children.=「一星期兩三個。佢哋拖住行李箱，帶住攰嘅細路。
+They have already paid. I make them soup. What else can I do?"=佢哋一早就俾咗錢。我俾佢哋煮湯。我仲可以做乜嘢？」`, `
+She pointed at a photo on Tess's phone, the hotel with the blue sea behind it.=佢指住 Tess 電話上嘅照片，酒店後面係藍色嘅海。
+"We are forty kilometres from the sea," she said.=「我哋離海有四十公里。」佢話。`],
+    q: [['十四號其實係乜嘢？', '洗衣舖頭', '酒店', '銀行'], ['嚟搵酒店嘅人有乜嘢麻煩？', '已經俾咗錢', '行李唔見咗', '走錯咗城市'], ['照片有乜嘢唔啱？', '嗰度根本冇海', '海係綠色嘅', '酒店太細']] },
+
+  { id: 'v3', lv: 2, ch: 3, sr: 'stars', en: 'Two Dollars Each', zh: '每則兩元', c: 'navy', em: 'laptop', p: [`
+All 312 reviews came from the same place: a small internet cafe near the station.=三百一十二則評語都嚟自同一個地方：車站附近嘅細網吧。
+In the corner sat a boy of about nineteen, typing very fast.=角落入面坐住一個十九歲左右嘅男仔，打字好快。
+On his screen were the words "Simply wonderful!"=佢嘅屏幕上有幾個字：「簡直太棒喇！」`, `
+"How much do they pay you?" asked Tess.=「佢哋俾你幾多錢？」Tess 問。
+He went red. "Two dollars each. It's only words."=佢面紅咗。「每則兩元。只係幾個字啫。」
+"Have you ever seen the hotel?"=「你見過嗰間酒店嗎？」`, `
+"No. A man sends me the names. I have never met him."=「冇。有個男人將名字傳俾我，我從來冇見過佢。」
+Tess put her phone on the table. It was a photo of a family in a laundry, eating soup.=Tess 將電話放喺枱上。照片入面，一家人喺洗衣舖頭入面飲湯。
+The youngest child was asleep on a suitcase.=最細嘅細路喺行李箱上瞓着咗。`, `
+The boy looked at it for a long time.=男仔睇咗好耐。
+"What do you need?" he said.=「你需要乜嘢？」佢話。`],
+    q: [['男仔嘅工作係乜嘢？', '寫假評語', '管理酒店', '整返電腦'], ['照片入面嘅人係邊個？', '俾人呃嘅客人', '男仔嘅屋企人', '酒店老細'], ['男仔最後點樣？', '願意幫手', '跑走咗', '繼續打字']] },
+
+  { id: 'v4', lv: 2, ch: 4, sr: 'stars', en: 'Four Stars', zh: '四顆星', c: 'navy', em: 'soup', p: [`
+The boy gave Tess every message the man had ever sent.=男仔將嗰個人傳過嘅訊息，全部交俾 Tess。
+Having read them all, the police knocked on a door in another city.=警察讀完之後，敲響咗另一個城市嘅一道門。
+By Friday the Hotel Miramar had disappeared from every website.=到咗星期五，Miramar 酒店喺所有網站上消失咗。`, `
+But people had already paid, and they still came.=但係有人一早就俾咗錢，佢哋都係嚟咗。
+So the old woman opened the two rooms above the laundry.=於是老婆婆打開洗衣舖頭樓上嘅兩個房。
+The boy painted the walls. He would not take any money for it.=男仔替佢油牆，一分錢都唔肯收。`, `
+In June a new hotel appeared on Tess's screen: The Laundry Rooms, 14 Palm Street.=六月，Tess 嘅屏幕上出現咗一間新酒店：棕櫚街十四號，「洗衣舖頭客房」。
+It had one review. She could not help smiling.=佢有一則評語。佢忍唔住笑咗。`, `
+"The bed is hard. The stairs are steep. The soup is wonderful, and so is the owner.=「牀好硬，樓梯好斜。湯好棒，老闆娘都好棒。
+Everything in the photos is really there.=照片入面嘅一切，都真係喺嗰度。
+Four stars."=四顆星。」`],
+    q: [['老婆婆做咗乜嘢？', '將樓上變成客房', '閂咗洗衣舖頭', '搬去海邊'], ['男仔點樣補償？', '免費替佢油牆', '寫更多評語', '還錢俾客人'], ['Tess 點解相信呢則評語？', '好壞都有寫', '佢有五顆星', '係男仔寫嘅']] },
+
+  { id: 'd29', lv: 3, en: 'Seventy-Two Days', zh: '七十二日', c: 'forest', em: 'globebag', p: [`
+In 1873 a French writer sent a man around the world in eighty days, on paper.=1873 年，一位法國作家俾一個男人喺八十日內環遊世界，只係喺紙上。
+Sixteen years later, a New York reporter called Nellie Bly wondered whether it could be done faster.=十六年後，紐約記者 Nellie Bly 想知，可唔可以更加快。
+Her newspaper thought that a man should go. A woman, they said, would need too many bags.=佢嘅報館覺得應該派男人去。佢哋話，女人要帶太多行李。`, `
+On 14 November 1889, she got on a ship with one small bag and the dress she was wearing.=1889 年 11 月 14 日，佢帶住一個細袋、着住一條裙，上咗船。
+In France she made time for tea with Jules Verne, the writer who had started it all.=喺法國，佢抽空拜訪咗 Jules Verne，一切就由呢位作家開始。`, `
+She crossed Italy, Egypt and Ceylon by train and by ship.=佢搭火車、搭船，經過意大利、埃及同錫蘭。
+In Singapore she bought a monkey, which had to travel home with her.=喺新加坡，佢買咗一隻猴子，唯有帶住佢一齊返屋企。
+Only in Hong Kong did she learn that she was in a race.=到咗香港，佢先知自己比緊賽。`, `
+Another magazine had sent another woman, Elizabeth Bisland, the opposite way round the world.=另一本雜誌派咗另一個女人 Elizabeth Bisland，由相反方向環遊世界。
+"I would not race," said Bly. And she went on as fast as she could.=「我唔會跟人比賽。」Bly 講。跟住佢繼續走，要多快有多快。`, `
+Storms on the Pacific cost her two days.=太平洋嘅風暴，令佢慢咗兩日。
+In San Francisco a special train was waiting, with nothing but one passenger to carry.=喺三藩市，一列專車等緊佢，全車只載佢一個搭客。
+Crowds came to the stations just to see it go by.=一羣羣人行到車站，只為睇佢駛過。`, `
+She stepped off in New Jersey on 25 January 1890.=1890 年 1 月 25 日，佢喺新澤西落車。
+Seventy-two days, six hours and eleven minutes. The man on paper had lost.=七十二日六個鐘十一分鐘。紙上嘅嗰個男人輸咗。
+Bisland came home four and a half days later, and also beat the book.=Bisland 遲咗四日半到屋企，同樣打敗咗嗰本書。`],
+    q: [['報館點解唔想派佢去？', '以為女人行李太多', '佢唔會寫文章', '佢驚搭船'], ['佢喺香港知咗乜嘢？', '有另一個女人同佢比賽', '火車壞咗', '猴子走失咗'], ['「紙上嘅男人輸咗」係乜嘢意思？', '佢比小說主角更加快', '作家好嬲', '報紙寫錯咗']] },
+
+  { id: 'd30', lv: 3, en: 'The Open Window', zh: '打開嘅窗', c: 'wine', em: 'frwindow', p: [`
+Mr Nuttel had come to the country to rest his nerves.=Nuttel 先生到鄉下，係為咗休養神經。
+He knew nobody, so his sister had given him letters to some of her neighbours.=佢邊個都唔認識，所以姐姐俾佢寫咗幾封介紹信。
+"My aunt will be down soon," said a girl of fifteen. "Until then, you must put up with me."=「我姑媽快落嚟咗，」一個十五歲嘅女仔話，「喺佢落嚟之前，你要忍耐一下我。」`, `
+"Do you know anything about my aunt?" asked the girl.=「你認識我姑媽嗎？」女仔問。
+"Only her name," he said.=「只知佢嘅名字。」佢話。
+She looked at the tall window. It was wide open, although it was October.=佢望住嗰扇高窗。雖然已經十月，佢都係大大打開住。`, `
+"Three years ago today, her husband and her two brothers went out through that window to shoot birds.=「三年前嘅今日，佢老公同兩個弟弟由嗰扇窗走出去打雀。
+They never came back. The wet ground took them, and the little brown dog.=佢哋再冇返嚟。沼澤將佢哋吞掉，仲有嗰隻啡色狗仔。
+Poor aunt thinks they will walk in again one day. That is why the window is open."=可憐嘅姑媽以為佢哋有一日會再行入嚟。所以嗰扇窗一直打開住。」`, `
+The aunt came in, smiling.=姑媽微笑住行入嚟。
+"I hope you don't mind the window," she said. "My husband and brothers will be home soon."=「希望你唔介意嗰扇窗，」佢話，「我老公同弟弟快返嚟咗。」
+Mr Nuttel turned cold.=Nuttel 先生全身發冷。`, `
+"Here they are at last!" she cried.=「佢哋終於返嚟咗！」佢大叫。
+Across the grass came three figures with guns, and a tired brown dog behind them.=三個攞住槍嘅人影行過草地，後面跟住一隻攰嘅啡色狗仔。
+Mr Nuttel took his hat and ran. He did not stop at the gate.=Nuttel 先生執起頂帽就跑，到咗大門都冇停。`, `
+"What a strange man," said the aunt. "He left without a word."=「真奇怪嘅人，」姑媽話，「一句話都冇講就走咗。」
+"I expect it was the dog," said the girl calmly. "He told me he was once chased by wild dogs, and spent a night in a new grave."=「我想係因為嗰隻狗，」女仔平靜地話，「佢講過曾經俾野狗追趕，喺一個新掘嘅墓穴入面過咗一夜。」
+She was very good at stories.=佢非常識講故事。`],
+    q: [['嗰三個男人真係死咗嗎？', '冇，係女仔編嘅', '死咗，係鬼魂', '死咗三年'], ['Nuttel 先生點解逃走？', '以為見到鬼', '驚狗', '趕火車'], ['最後一句想講乜嘢？', '女仔又講緊大話', '女仔想當作家', '女仔講咗真話']] }
 ];

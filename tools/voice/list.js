@@ -32,6 +32,9 @@ const collect=()=>{
   for(const id in E.LX){pk('y'+id.slice(1));E.LX[id].S.forEach(s=>{line(s.en);add(s.w)})}
   for(const id in E.AX){pk('y'+id.slice(1));E.AX[id].S.forEach(s=>line(s.en))}
   for(const id in E.IX){pk('y'+id.slice(1));E.IX[id].S.forEach(s=>line(s.en))}
+  // 第十一程：每站字的一家（句子、成員）、事實還是看法、論點圖一包
+  for(const id in E.NX){pk('y'+id.slice(1));E.NX[id].S.forEach(s=>{line(s.en);s.m.forEach(m=>add(m[0]))})}
+  for(const o of[E.OX,E.YX])for(const id in o){pk('y'+id.slice(1));o[id].S.forEach(s=>line(s.en))}
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句

@@ -287,7 +287,7 @@ S Each eruption|V adds|O a new *layer* of ash and rock,|- so|S the mountain|V gr
 S Not every volcano|V erupts|M with a bang.=唔係每座火山爆發時都轟然巨響。
 S Some|V leak|O lava|M quietly|M for years.=有啲多年嚟只靜靜滲出熔岩。
 - Check yourself:|C what|V is|S the difference between magma and lava?=考考自己：岩漿同熔岩有乜嘢分別？`,
-        w: [['crust', 8, ['最出面嘅硬殼', '最深處', '大海'], 'an opening in the', 'crust 平時係麪包皮。地球出面都有一層硬皮。'], ['chamber', 5, ['大空間', '一個人', '石頭'], 'full of magma', '可以「裝滿」岩漿：係一個空間。'], ['layer', 28, ['一層', '一個洞', '一種動物'], 'Each eruption adds a new', '每次加少少，一次疊一次：就係一層。']],
+        w: [['crust', 8, ['最出面嘅硬殼', '最深處', '大海'], 'an opening in the', 'crust 平時係麵包皮。地球出面都有一層硬皮。'], ['chamber', 5, ['大空間', '一個人', '石頭'], 'full of magma', '可以「裝滿」岩漿：係一個空間。'], ['layer', 28, ['一層', '一個洞', '一種動物'], 'Each eruption adds a new', '每次加少少，一次疊一次：就係一層。']],
         q: [['呢頁想解釋乜嘢？', '火山入面係點樣嘅', '點樣爬火山', '石頭嘅價錢', 0], ['岩漿到咗地面，叫乜嘢？', 'lava', 'vent', 'ash', 3], ['火山點解越嚟越高？', '每次爆發加一層灰同石', '地面一直升高', '樹越種越多', 4]] },
       { k: 'talk', t: '摺斷咗嘅飲管', av: 'staff', pic: 'flask question', vo: 'fm', b: `
 A>- Right, everyone.|- Why|V does|S a straw|V look|C broken|A in water?=好，各位。點解飲管放喺水入面，睇嚟好似斷咗？
@@ -400,7 +400,7 @@ Humans cannot have met them: we came much later.=人類冇可能見過佢哋，�
           ['*Feminism* asks for equal pay and equal rights for women.', '女權主義爭取女性有同等嘅工資同權利。', ['女權主義', '女裝', '女子運動會'], 'equal rights for women', 'femin（女性）＋ ism（主張）。']] }] },
     tx: [
       { k: 'vote', t: '候選人單張', from: 'CITY COUNCIL ELECTION', head: 'Nora Vance', slogan: 'Small Streets First', fa: 'f1', heads: ['Who I am', 'If elected', 'Ask him'], b: `
-S I|V have run|O the bakery on Elm Street|M for nineteen years.=我喺榆樹街經營麪包舖頭十九年。
+S I|V have run|O the bakery on Elm Street|M for nineteen years.=我喺榆樹街經營麵包舖頭十九年。
 S I|V know|O our streets|M because I walk them at four every morning.=我熟悉我哋嘅街道，因為每日清早四點我都喺度行。
 
 S I|V will fix|O every broken street light|M within 100 days.=我會喺一百天內，整返好每盞壞咗嘅街燈。
@@ -410,7 +410,7 @@ S I|V will *oppose*|O the new car park on the playground.=我會反對喺遊樂�
 S My *opponent*|V has promised|O a stadium.|V Ask|I him|N who will pay.=我嘅對手承諾建體育館。問問佢，邊個嚟俾錢。
 V Vote|M on Thursday 4 May.|S Every vote|V *counts*.=五月四日星期四投票，每一票都重要。`,
         w: [['oppose', 22, ['反對', '提供', '打開'], 'the new car park on the playground', '喺遊樂場上建停車場，佢唔會支持。'], ['opponent', 48, ['對手', '拍檔', '選民'], 'Ask him who will pay', 'oppose（反對）＋ ent（人）：企喺對面嘅人。'], ['counts', 8, ['有分量', '數數目', '停低'], 'Every vote', 'count 平時係數。一票「算數」，就係有分量、重要。']],
-        q: [['Nora 想讀者做乜嘢？', '星期四投票俾佢', '買麪包', '捐錢', 6], ['佢反對乜嘢？', '喺遊樂場建停車場', '圖書館', '街燈', 4], ['佢點樣批評對手？', '冇講清楚邊個俾錢', '唔會做麪包', '太後生', 5]] },
+        q: [['Nora 想讀者做乜嘢？', '星期四投票俾佢', '買麵包', '捐錢', 6], ['佢反對乜嘢？', '喺遊樂場建停車場', '圖書館', '街燈', 4], ['佢點樣批評對手？', '冇講清楚邊個俾錢', '唔會做麵包', '太後生', 5]] },
       { k: 'talk', t: '電視辯論', av: 'staff', pic: 'mic vote', vo: 'fm', b: `
 A>- Mr Dray,|S you|V promised|O a stadium.|S Who|V pays?=Dray 先生，你承諾建體育館。邊個俾錢？
 B>S That|V is|C a great question.=呢個係個好問題。
@@ -510,7 +510,7 @@ There is no way the count will end before midnight.=點票絕冇可能喺午夜�
           ['The storm will *worsen* tonight, so stay indoors.', '風暴今晚會變得更加壞，留喺室內。', ['變壞', '停低', '變細'], 'so stay indoors', 'worse（更加壞）加 en：變得更加壞。'],
           ['Add a wall to *strengthen* the dam before the heavy rain comes.', '大雨嚟之前，加一道牆令水壩更加堅固。', ['令佢更加堅固', '令佢更加靚', '拆咗佢'], 'before the heavy rain comes', 'strength（力量）加 en：俾佢力量。'],
           ['The new tunnel will *shorten* the trip from an hour to ten minutes.', '新隧道會將車程由一個鐘縮短到十分鐘。', ['縮短', '延長', '取消'], 'from an hour to ten minutes', 'short（短）加 en：變短。'],
-          ['Put the bread in water to *soften* it; it is as hard as a rock.', '將麪包放入水入面整軟，佢硬得好似石頭。', ['令佢變軟', '令佢變黑', '令佢變熱'], 'as hard as a rock', 'soft（軟）加 en：變軟。'],
+          ['Put the bread in water to *soften* it; it is as hard as a rock.', '將麵包放入水入面整軟，佢硬得好似石頭。', ['令佢變軟', '令佢變黑', '令佢變熱'], 'as hard as a rock', 'soft（軟）加 en：變軟。'],
           ['The jokes helped to *lighten* the mood after a sad day.', '唔開心咗一日，嗰啲笑話令氣氛輕鬆咗少少。', ['令佢輕鬆', '令佢更加沉重', '令佢靜'], 'The jokes|after a sad day', 'light（輕）加 en：變輕，心情都一樣。'],
           ['His face began to *redden* when everyone laughed at him.', '人人都笑佢，佢塊面開始變紅。', ['變紅', '變白', '變乾'], 'everyone laughed at him', 'red（紅）加 en：變紅。']] },
         { n: 'en- 同 -ify：令佢…', s: [
