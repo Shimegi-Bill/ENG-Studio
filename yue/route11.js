@@ -85,7 +85,7 @@ S A nine|V seems to whisper|O "*good value*",|- even when|S it|V is|C not.=「9�
 - So|M the next time you see $39,|V say|O "forty"|- and|V ask|O yourself|M again.=所以下次見到 $39，就話「四十」，再問自己一次。`,
         w: [['field studies', 32, ['實地研究', '田野散步', '農場報告'], 'two researchers|results', '唔係喺實驗室，係行到真實嘅舖頭去試。'], ['stronger', 27, ['更加強', '更加奇怪', '更加平'], 'It seemed weaker when', '下一句啱啱好相反：weaker 係更加弱，呢度就係更加強。'], ['good value', 29, ['好划算', '質素好差', '好有名'], 'sold more', '見到就想買：覺得值得。']],
         q: [['研究發現乜嘢？', '9 字尾賣得更多', '9 字尾賣得更加少', '價錢冇影響', 3], ['邊一種貨品效果最強？', '新貨', '舊貨', '已經減價嘅貨', 4], ['作者建議你點樣做？', '將 39 當作 40', '唔好再買衫', '只買減價貨', 7]] },
-      { k: 'gov', t: '過閂：廣告裁決', from: 'ADVERTISING WATCH', head: 'Ruling: BrightSmile Toothpaste', b: `
+      { k: 'gov', t: '過關：廣告裁決', from: 'ADVERTISING WATCH', head: 'Ruling: BrightSmile Toothpaste', b: `
 S A TV advert|V claimed|O that nine out of ten dentists recommend BrightSmile.=一個電視廣告聲稱，十個牙醫有九個推薦 BrightSmile。
 S Three *viewers*|V complained|O that this was *misleading*.=三位觀眾投訴，話呢句話誤導人哋。
 
@@ -208,7 +208,7 @@ S The fairies|V were|C paper *cut-outs*,|V held up|M by hatpins.=嗰啲仙女係
 S Frances|V said|O that she had never thought of it as a lie, only a bit of fun.=Frances 講，佢從來冇覺得呢個係講大話，只係玩吓。`,
         w: [['creator', 48, ['創作者', '讀者', '敵人'], 'of Sherlock Holmes', 'create（創作）＋ or（人）。'], ['owned up', 25, ['承認咗', '擁有咗', '嬲咗'], 'The fairies were paper', 'own 係擁有。own up：承認呢件事係自己做嘅。'], ['cut-outs', 24, ['剪出嚟嘅圖', '玩具車', '真係昆蟲'], 'paper|held up by hatpins', 'cut ＋ out：由紙上剪出嚟。']],
         q: [['照片入面嘅仙女其實係乜嘢？', '剪紙', '真係仙女', '細路扮嘅', 7], ['邊個令照片出名？', '柯南道爾', 'Elsie 嘅爸爸', 'Frances', 5], ['佢哋幾時先承認？', '1983 年', '1917 年', '1920 年', 6]] },
-      { k: 'fact', t: '過閂：養貓嘅人趕唔到車', from: 'FACT DESK', head: 'Cat owners are twice as likely to miss the bus.', vd: 'm', pic: 'catbus', heads: ['The claim', 'What we found', 'Before you share'], b: `
+      { k: 'fact', t: '過關：養貓嘅人趕唔到車', from: 'FACT DESK', head: 'Cat owners are twice as likely to miss the bus.', vd: 'm', pic: 'catbus', heads: ['The claim', 'What we found', 'Before you share'], b: `
 S The headline|V comes|A from a survey of 2,000 bus passengers.=標題嚟自一項訪問二千名巴士搭客嘅調查。
 S It|V has been shared|M more than 40,000 times.=佢已經俾分享超過四萬次。
 
@@ -335,7 +335,7 @@ S It|V is|C *soil*.|S Things|V grow|A in it.=佢係泥土，會長出嘢嚟。
 M By dinner,|S mine|V had built|O a ship,|V lost|O a war|- and|V forgotten|O that I existed.=到咗晚飯時間，佢已經造咗一艘船、打輸咗一場仗，連我嘅存在都唔記得咗。`,
         w: [['plug', 35, ['堵住', '插上電', '掘開'], 'a hole', 'plug 平時係插頭。對住一個洞，就係塞住佢。'], ['soil', 28, ['泥土', '石油', '玩具'], 'Things grow in it', '比喻：沉悶好似泥土，可以長出創意。'], ['within reach', 7, ['做得到', '伸出手', '非常遙遠'], 'of most of us', '伸手碰得到：大部分人都辦得到。']],
         q: [['作者主要想講乜嘢？', '俾細路有空閒時間', '多報興趣班', '多買玩具', 4], ['作者喺邊度俾咗一步？', '有啲細路需要陪伴', '佢買咗一個花園', '仔講好悶', 6], ['晚飯時，仔點樣？', '玩得好投入', '都係好悶', '嬲媽媽', 8]] },
-      { k: 'duo', t: '過閂：動物園，開定係閂？', from: 'DEBATE PAGE', head: 'Is it time to close our zoos?', who: ['Ivy Stone, wildlife writer', 'Dr Omar Reyes, zoo vet'], fa: ['f2', 'doc'], vt: ['YES', 'NO'], b: `
+      { k: 'duo', t: '過關：動物園，開定係閂？', from: 'DEBATE PAGE', head: 'Is it time to close our zoos?', who: ['Ivy Stone, wildlife writer', 'Dr Omar Reyes, zoo vet'], fa: ['f2', 'doc'], vt: ['YES', 'NO'], b: `
 S A lion|V walks|O thirty steps,|V turns|- and|V walks|O them|M again.=一頭獅子走三十步，轉身，再走三十步。
 S That|V is not|C education.|S It|V is|C a life *sentence*.=嗰啲唔係教育，嗰個係終身監禁。
 S Supporters|V claim|O that children learn from zoos.=支持者聲稱，細路可以由動物園學到嘢。
@@ -451,7 +451,7 @@ S She|V said|O 'Be afraid, and kick.'"=佢話：『驚就驚啦，腳要踢。�
 S She|V *is survived by*|O two sons, five grandchildren and a village of swimmers.=佢留低兩個仔、五個孫兒，仲有一條識游水嘅村。`,
         w: [['passed away', 47, ['離世咗', '行過咗', '考試合格'], 'taught four thousand people|peacefully', '唔想直接講「死」，就用呢個溫和嘅講法。'], ['drowned', 5, ['遇溺', '長大', '迷路'], 'taught in the river|with a rope', '點解要教人游水、仲要綁繩？'], ['is survived by', 7, ['留低（親人）', '救起咗', '打敗咗'], 'two sons, five grandchildren', '訃聞嘅固定講法：仲喺世嘅親人。']],
         q: [['佢點解教人游水？', '自己細個嗰陣差啲遇溺', '想參加比賽', '河水好清', 1], ['佢點樣鼓勵學生？', '驚都要踢腳', '叫佢哋唔好驚', '叫佢哋上岸', 5], ['「a village of swimmers」係乜嘢意思？', '全村人都識游水', '佢住喺水入面', '村俾水淹咗', 6]] },
-      { k: 'feat', t: '過閂：停唔到嘅筆', from: 'PEOPLE', head: 'The Man Who Kept Writing', sub: 'In 1940, a signature could save a life.', by: 'Hana Weiss', pic: 'visa', pull: 'The answer was no. He decided to write them anyway.', b: `
+      { k: 'feat', t: '過關：停唔到嘅筆', from: 'PEOPLE', head: 'The Man Who Kept Writing', sub: 'In 1940, a signature could save a life.', by: 'Hana Weiss', pic: 'visa', pull: 'The answer was no. He decided to write them anyway.', b: `
 M In the summer of 1940,|S a crowd|V stood|A outside a small office in Lithuania.=1940 年夏天，一群人企喺立陶宛一個細辦事處出面。
 S They|V were|C Jewish *refugees*,|- and|S they|V needed|O papers|N to get out of Europe.=佢哋係猶太難民，需要文件先可以離開歐洲。
 S Chiune Sugihara, the Japanese diplomat inside,|V asked|O his government|M for permission.=入面嘅日本外交官杉原千畝，向政府請求批准。
@@ -580,7 +580,7 @@ S Coffee|V will be served|M until hope runs out.=咖啡供應至希望耗盡為�
 - Kind regards, Gordon=Gordon 敬上`,
         w: [['look back on', 25, ['回顧', '望返後面', '期待'], 'On Wednesday', '星期三講星期二：望返過去嘅事。'], ['set aside', 7, ['預留', '放到隔籬', '取消'], 'for anyone who', '特別留俾某啲人嘅時間。'], ['remarks', 20, ['發言', '外套', '分數'], 'keep your|short', '開會時可長可短嘅嘢：講嘢。']],
         q: [['呢封信好笑喺邊度？', '用更多會議解決會議太多', '會議全部取消', '咖啡太難飲', 2], ['星期四嘅會議俾邊個？', '瞓着咗嘅人', '新同事', '老細', 5], ['Gordon 嘅發言會點樣？', '好長', '好短', '唔發言', 6]] },
-      { k: 'news', t: '過閂：做完清單嘅男人', head: 'Man Finishes To-Do List, Does Not Know What to Do', pic: 'list man', b: `
+      { k: 'news', t: '過關：做完清單嘅男人', head: 'Man Finishes To-Do List, Does Not Know What to Do', pic: 'list man', b: `
 S Local man Derek Pym, 44,|V completed|O every item on his to-do list|M at 3.15 p.m. on Thursday.=本地男子 Derek Pym（44 歲）星期四下晝三時十五分，做完待辦清單上每一項。
 S Doctors|V are watching|O him|M closely.=醫生正密切觀察佢。
 S "I|V had never seen|O the bottom of the page,"|V said|S a *shaken* Mr Pym.=「我從來冇見過嗰張紙嘅最底。」驚魂未定嘅 Pym 先生話。
@@ -696,7 +696,7 @@ S Even the grass|V was|C not green,|- for|S the sun|V had burned|O the tops of t
 - Once|S the house|V had been painted,|- but|S the sun|V blistered|O the paint|- and|S the rains|V washed|O it|A away,|- and now|S the house|V was|C as *dull* and gray as everything else.=屋以前上過油漆，但係太陽將油漆曬到起泡，雨水將佢沖走，而家間屋同其他一切同樣暗淡灰沉。`,
         w: [['prairie', 5, ['大草原', '大海', '城市'], 'flat country|grass', '四面都係平地同草。'], ['baked', 28, ['曬硬咗', '焗咗麵包', '淋濕咗'], 'The sun|little cracks', 'bake 平時係焗麵包。太陽好似焗爐，將地焗硬。'], ['dull', 24, ['暗淡嘅', '全新嘅', '嘈嘅'], 'gray as everything else', '同 gray（灰）放喺一齊：冇光彩。']],
         q: [['桃樂絲喺門口見到乜嘢？', '得灰色嘅草原', '好多樹同屋', '綠色嘅草地', 1], ['草點解唔係綠色？', '俾太陽曬焦', '啱啱下過雪', '俾人油咗漆', 4], ['呢段俾人乜嘢感覺？', '單調、荒涼', '熱鬧、歡樂', '緊張、驚險', 5]] },
-      { k: 'page', t: '過閂：最著名嘅第一句', from: 'Pride and Prejudice', by: 'Jane Austen, 1813', head: 'Chapter I.', pic: 'ppride', b: `
+      { k: 'page', t: '過關：最著名嘅第一句', from: 'Pride and Prejudice', by: 'Jane Austen, 1813', head: 'Chapter I.', pic: 'ppride', b: `
 S It|V is|C a truth universally acknowledged,|- that|S a single man in possession of a good *fortune*|V must be|C in want of a wife.=有一個舉世公認嘅真理：有錢嘅單身漢，一定需要一位太太。
 
 - "My dear Mr. Bennet,"|V said|S his lady|A to him|M one day,|V "have|S you|V heard|O that Netherfield Park is *let* at last?"=「親愛嘅 Bennet 先生，」一日，太太對佢話，「你聽講咗未？Netherfield 莊園終於租出去咗。」

@@ -1984,6 +1984,175 @@ window.ENG_DATA = {
           ['How kind you are,~你真好|cried~喊道|the little girl~小女孩', 'OVS', '「你真好！」小女孩喊道。', '1:did cry,cryed', 'How kind you are, cryed the little girl.', 'cry 變 cried。這裏是「喊道」，不是哭。', 'heart kid']
         ] }
       ]
+    },
+    /* 第十二程「走出去」 */
+    {
+      name: '怎樣煮、配什麼', shape: 'SVM', plus: 1, idea: '菜是被煮、被端上來的，所以用被動：served with 是「配」，made from 是「用…做」。換一樣用 instead of，除了這樣用 apart from。想吃什麼：feel like，後面用食物或者 -ing。',
+      ex: 0,
+      cmp: [['The fish serves with rice.', 'The fish is served with rice.', '魚不會自己上菜：is served。'], ['I feel like eat noodles.', 'I feel like eating noodles.', 'feel like 後面的動作要加 -ing。']],
+      lessons: [
+        { name: '配什麼、用什麼做', s: [
+          ['The fish~那條魚|is served~端上來|with rice and lemon~配飯和檸檬', 'SVM', '那條魚配飯和檸檬。', '1:serves,is serving', 'The fish serves with rice and lemon.', '菜是被端上來的：is served。', 'fish bowl'],
+          ['This soup~這碗湯|is made~是…做的|from old bread~用舊麵包', 'SVM', '這碗湯是用舊麵包做的。', '2:by old bread,of from old bread', 'This soup is made by old bread.', '材料用 from；by 是「由誰做」。', 'bowl fire'],
+          ['The cake~那個蛋糕|is topped~上面放|with fresh fruit~新鮮水果', 'SVM', '那個蛋糕上面放滿新鮮水果。', '1:tops,is top', 'The cake tops with fresh fruit.', '水果是被放上去的：is topped。', 'cake leaf'],
+          ['All main courses~所有主菜|come~附|with a side dish~一碟配菜', 'SVM', '所有主菜都附一碟配菜。', '1:comes,are come', 'All main courses comes with a side dish.', '主菜多過一道，用 come，不加 s。', 'plate bowl'],
+          ['The lamb~那塊羊肉|cooked for six hours~煮了六小時|falls~掉下來|off the bone~離開骨頭', 'SDVA', '煮了六小時的羊肉，一碰就離骨。', '1:cooking for six hours,cooks for six hours', 'The lamb cooking for six hours falls off the bone.', '羊肉是被煮的：cooked。', 'steak clock']
+        ] },
+        { name: '換一樣、除了', s: [
+          ['I~我|would like~想要|rice~飯|instead of chips~代替薯條', 'SVOM', '我想把薯條換成飯。', '3:instead chips,instead to chips', 'I would like rice instead chips.', '兩個字一起用：instead of。', 'bowl redo'],
+          ['Nothing on this page~這一頁上沒有東西|is~（是）|vegan~純素的|apart from the salad~除了沙律', 'SVCM', '這一頁除了沙律，沒有一樣是純素的。', '3:apart the salad,part from the salad', 'Nothing on this page is vegan apart the salad.', '「除了」是 apart from，不要漏了 from。', 'leaf cross'],
+          ['He~他|eats~吃|everything~所有東西|other than onions~除了洋蔥', 'SVOM', '除了洋蔥，他什麼都吃。', '3:other onions,other that onions', 'He eats everything other that onions.', '「…以外」：other than。', 'man cross'],
+          ['The cook~廚師|uses~用|honey~蜜糖|rather than sugar~而不是糖', 'SVOM', '廚師用蜜糖，不用糖。', '3:rather that sugar,rather from sugar', 'The cook uses honey rather that sugar.', 'rather than：要前面，不要後面。', 'bee cross'],
+          ['As well as soup,~除了湯|we~我們|get~有|free bread~免費麵包', 'MSVO', '除了湯，還有免費麵包。', '0:As well soup;,As good as soup;', 'As well soup, we get free bread.', '「還有」要三個字：as well as。', 'bowl gift']
+        ] },
+        { name: '想吃什麼', s: [
+          ['I~我|feel like~想吃|noodles~麵|tonight~今晚', 'SVOM', '我今晚想吃麵。', '1:feel to,am feel like', 'I feel to noodles tonight.', '「想吃」：feel like 加食物。', 'bowl moon'],
+          ['Nobody~沒有人|feels like~想|cooking~煮飯|on a Friday~在星期五', 'SVOM', '星期五沒有人想煮飯。', '2:cook,to cook', 'Nobody feels like cook on a Friday.', 'feel like 後面的動作加 -ing。', 'fire cross'],
+          ['I~我|would rather have~寧願要|the soup~湯|than the salad~而不要沙律', 'SVOM', '我寧願要湯，不要沙律。', '1:would rather to have,would rather having', 'I would rather to have the soup than the salad.', 'would rather 後面不用 to。', 'bowl heart'],
+          ['She~她|likes~喜歡|her steak~她的牛排|cooked all the way through~全熟', 'SVOC', '她的牛排要全熟。', '3:cook all the way through,cooking all the way through', 'She likes her steak cook all the way through.', '牛排是被煮的：cooked。', 'steak fire'],
+          ['I~我|cannot decide~決定不了|between the pie and the cake~批還是蛋糕', 'SVM', '批還是蛋糕，我決定不了。', '2:between the pie or the cake,from the pie and the cake', 'I cannot decide between the pie or the cake.', 'between A and B：兩樣之間用 and。', 'question cake']
+        ] }
+      ]
+    },
+    {
+      name: '警告和一剎那', shape: 'VOM', plus: 1, idea: '路牌先叫你做，再說不做會怎樣：Slow down, or…。最強的「絕對不可以」是 Under no circumstances，後面次序要倒轉。一剎那用 The moment 或者 just as。',
+      ex: 0,
+      cmp: [['Under no circumstances you should drive.', 'Under no circumstances should you drive.', '「絕不」放最前，後面要倒轉：should you。'], ['The moment the light will turn green, go.', 'The moment the light turns green, go.', '說將來那一刻，用現在式：turns。']],
+      lessons: [
+        { name: '不然就…', s: [
+          ['Slow down,~慢下來|or you~不然你|will miss~會錯過|the turn~那個路口', 'VSVO', '慢一點，不然會錯過路口。', '1:and you,so you', 'Slow down, and you will miss the turn.', '不做，就有壞結果：or。', 'arrow road'],
+          ['Lock~鎖上|your car,~你的車|or else it~不然它|may disappear~可能會不見', 'VOSV', '鎖好你的車，不然可能會不見。', '2:else or it,and else it', 'Lock your car, and else it may disappear.', '「不然」：or else。', 'car key'],
+          ['Keep~保持|your hands~你的手|inside the bus~在巴士裏面|at all times~任何時候', 'VOAM', '任何時候，都要把手留在巴士裏。', '3:at all time,in all times', 'Keep your hands inside the bus at all time.', '固定說法：at all times，有 s。', 'bus hand'],
+          ['One wrong turn~轉錯一個彎|and you~你就|are~（是）|in another country~在另一個國家', 'SSVA', '轉錯一個彎，你就到了另一個國家。', '3:at another country,in other country', 'One wrong turn and you are in other country.', '「另一個」：another，一個字。', 'map plane'],
+          ['Do not park~不要停車|here~這裏|unless you live~除非你住|in this street~在這條街', 'VAMA', '除非你住在這條街，否則不要在這裏停車。', '2:unless you do not live,if not live', 'Do not park here unless you do not live in this street.', 'unless 已經有「不」，不用再加 not。', 'car home']
+        ] },
+        { name: '絕對不可以', s: [
+          ['Under no circumstances~無論任何情況|should you open~你都不應該打開|this door~這道門', 'MVO', '無論任何情況，都不要打開這道門。', '1:you should open,should open you', 'Under no circumstances you should open this door.', '「絕不」放最前，後面要倒轉。', 'door cross'],
+          ['Driving on the left~靠左駕駛|is by no means~絕對不是|hard~困難的', 'SVC', '靠左駕駛一點也不難。', '1:is by no mean,is no by means', 'Driving on the left is by no mean hard.', '「絕對不」：by no means，有 s。', 'car arrow'],
+          ['In no way~怎樣也不|was~（是）|the driver~那位司機|to blame~有錯', 'MVSC', '那位司機完全沒有錯。', '0:In no ways,On no way', 'In no ways was the driver to blame.', 'In no way 放最前，was 也要走前。', 'car check'],
+          ['There~（有）|is no excuse~沒有藉口|for driving~駕駛|after drinking~喝酒之後', 'SVNM', '酒後駕駛，沒有任何藉口。', '2:for drive,to driving', 'There is no excuse for drive after drinking.', 'for 後面的動作要加 -ing。', 'beer car'],
+          ['Nobody~沒有人|is allowed~准許|to stop~停車|on the bridge~在橋上', 'SVNA', '任何人都不可以在橋上停車。', '1:allows,is allow', 'Nobody allows to stop on the bridge.', '「獲准」是被動：is allowed。', 'bridge cross']
+        ] },
+        { name: '就在那一刻', s: [
+          ['The moment the light turns green,~一轉綠燈|everyone~每個人|starts~開始|moving~移動', 'MSVO', '一轉綠燈，大家就開車。', '0:The moment the light will turn green;,In the moment the light turns green;', 'The moment the light will turn green, everyone starts moving.', 'The moment 後面用現在式。', 'light arrow'],
+          ['The car~那輛車|broke down~壞了|just as we reached the border~我們剛到邊境', 'SVM', '我們剛到邊境，車就壞了。', '2:just as we reach the border,as just we reached the border', 'The car broke down just as we reach the border.', '兩件事都在以前：reached。', 'car smoke'],
+          ['The rain~雨|stopped~停了|the second I found my umbrella~我一找到傘', 'SVM', '我一找到傘，雨就停了。', '2:the second I find my umbrella,second I found my umbrella', 'The rain stopped second I found my umbrella.', '「一…就」：the second，要有 the。', 'umbrella sun'],
+          ['By the time help came,~救援來到的時候|we~我們|had fixed~已經修好|it~它', 'MSVO', '救援來到時，我們已經修好了。', '2:have fixed,fix', 'By the time help came, we have fixed it.', '比 came 更早做完：had fixed。', 'mpfix clock'],
+          ['As far as I know,~據我所知|this road~這條路|goes~通往|to the sea~大海', 'MSVA', '據我所知，這條路通往大海。', '0:As far I know;,So far as I am know;', 'As far I know, this road goes to the sea.', '「據我所知」：As far as I know。', 'map boat']
+        ] }
+      ]
+    },
+    {
+      name: '辦手續', shape: 'SVOC', plus: 1, idea: '請別人替你做：have ＋東西＋做好（have my photo taken）。做一件事是為了什麼：so as to；怕什麼發生：so as not to、for fear of。',
+      ex: 0,
+      cmp: [['I had my photo take.', 'I had my photo taken.', '照片是「被拍」的：taken。'], ['Come early for not miss it.', 'Come early so as not to miss it.', '「以免」要用 so as not to 加動詞。']],
+      lessons: [
+        { name: '請人替你做', s: [
+          ['I~我|had~請人|my photo~我的照片|taken~拍好|for the visa~為了簽證', 'SVOCM', '我為了申請簽證，去拍了照片。', '3:take,taking', 'I had my photo take for the visa.', '照片是被拍的：taken。', 'photo check'],
+          ['You~你|must have~必須請人|this form~這份表格|signed~簽好|by a doctor~由醫生', 'SVOCM', '這份表格必須由醫生簽名。', '3:sign,to sign', 'You must have this form sign by a doctor.', '表格是被簽的：signed。', 'pen plus'],
+          ['We~我們|are having~正在請人|our papers~我們的文件|translated~翻譯好', 'SVOC', '我們正請人翻譯文件。', '3:translate,translating', 'We are having our papers translate.', '文件是被翻譯的：translated。', 'letter speech'],
+          ['She~她|got~弄到|her passport~她的護照|stamped~蓋了印|at the border~在邊境', 'SVOCA', '她在邊境給護照蓋了印。', '3:stamp,stamping', 'She got her passport stamp at the border.', 'got 也可以這樣用；護照被蓋印。', 'pport stamp'],
+          ['He~他|had~被人|his bag~他的袋|stolen~偷了|on the first day~在第一天', 'SVOCM', '他第一天就被人偷了袋子。', '3:stole,stealing', 'He had his bag stole on the first day.', '壞事也用這個句式：had … stolen。', 'bag sad']
+        ] },
+        { name: '為了、以免', s: [
+          ['We~我們|came~來到|early~很早|so as to get a good place~為了有個好位置', 'SVMM', '我們早來，為了找個好位置。', '3:so to get a good place,so as get a good place', 'We came early so to get a good place.', '「為了」：so as to，三個字。', 'clock people'],
+          ['He~他|spoke~說話|slowly~慢慢|so as not to be misunderstood~以免被人誤會', 'SVMM', '他說得很慢，以免被人誤會。', '3:so as to not misunderstood,so not as to be misunderstood', 'He spoke slowly so not as to be misunderstood.', 'not 放在 to 前面：so as not to。', 'speech road'],
+          ['She~她|kept~保存|a copy~一份副本|for fear of losing it~因為怕遺失', 'SVOM', '她怕遺失，所以留了一份副本。', '3:for fear of lose it,in fear for losing it', 'She kept a copy for fear of lose it.', 'of 後面的動作加 -ing。', 'cards lens'],
+          ['In order to work here,~要在這裏工作|you~你|need~需要|a permit~許可證', 'MSVO', '要在這裏工作，你需要許可證。', '0:In order work here;,For order to work here;', 'In order work here, you need a permit.', '「為了」：in order to，不要漏了 to。', 'card building'],
+          ['Write~寫下|your name~你的名字|clearly~清楚|to avoid delays~以免延誤', 'VOMM', '清楚寫上姓名，以免延誤。', '3:to avoid to delay,for avoid delays', 'Write your name clearly for avoid delays.', '「以免」：to avoid 加名詞。', 'pen clock']
+        ] },
+        { name: '說到、至於', s: [
+          ['As far as tax is concerned,~說到稅務|nothing~沒有東西|will change~會改變', 'MSV', '稅務方面，不會有改變。', '0:As far tax is concerned;,As far as tax concerns;', 'As far as tax concerns, nothing will change.', '「說到…」：as far as … is concerned。', 'money check'],
+          ['As for the school,~至於學校|we~我們|have not chosen~還未選|one~一間', 'MSVO', '至於學校，我們還未選好。', '0:As the school;,As to for the school;', 'As the school, we have not chosen one.', '「至於」：as for。', 'cap question'],
+          ['When it comes to forms,~說到填表|my sister~我姐姐|is~（是）|an expert~專家', 'MSVC', '說到填表，我姐姐是專家。', '0:When it comes forms;,When it come to forms;', 'When it comes forms, my sister is an expert.', '「說到」：when it comes to。', 'pen star'],
+          ['Regarding your visa,~關於你的簽證|we~我們|need~需要|one more photo~多一張照片', 'MSVO', '關於你的簽證，我們還要多一張照片。', '0:Regard your visa;,Regarding to your visa;', 'Regarding to your visa, we need one more photo.', 'regarding 後面不用 to。', 'mail photo'],
+          ['The office~辦事處|closes~關門|at noon,~在中午|that is, at twelve~即是十二點', 'SVMM', '辦事處中午關門，即是十二點。', '3:that it at twelve,this is at twelve', 'The office closes at noon, this is at twelve.', '「即是」：that is，用來再說清楚。', 'building clock']
+        ] }
+      ]
+    },
+    {
+      name: '更不用說、沒有用', shape: 'SVM', plus: 1, idea: '連小事都做不到，大事更不用說：let alone。做了也沒有用：It is no use ＋ -ing、There is no point in ＋ -ing。令人遠離：keep … from ＋ -ing。',
+      ex: 0,
+      cmp: [['It is no use to cry.', 'It is no use crying.', '「沒有用」後面用 -ing。'], ['She can walk, let alone run.', 'She cannot walk, let alone run.', 'let alone 前面一定是「不能」。']],
+      lessons: [
+        { name: '更不用說', s: [
+          ['The baby~寶寶|cannot sit up,~還不會坐|let alone walk~更不用說走路', 'SVM', '寶寶還不會坐，更不用說走路。', '2:let alone to walks,leave alone walk', 'The baby cannot sit up, let alone to walks.', 'let alone 後面跟回前面的形式：walk。', 'baby shoe'],
+          ['I~我|have no time~沒有時間|to eat,~吃飯|let alone to cook~更不用說煮飯', 'SVNM', '我連吃飯也沒時間，更不用說煮。', '3:let alone cooked,alone let to cook', 'I have no time to eat, let alone cooked.', '前面是 to eat，後面也用 to cook。', 'clock bowl'],
+          ['He~他|has never held~從沒抱過|a cat,~貓|let alone a baby~更不用說嬰兒', 'SVOM', '他連貓也沒抱過，更不用說嬰兒。', '3:let alone with baby,let a baby alone', 'He has never held a cat, let a baby alone.', '兩個字黏着：let alone。', 'cat baby'],
+          ['Not even the dog~連那隻狗也不|would eat~肯吃|my soup~我的湯', 'SVO', '連狗也不肯吃我煮的湯。', '0:Even not the dog,Not the even dog', 'Even not the dog would eat my soup.', '「連…也不」：not even。', 'dog bowl'],
+          ['She~她|barely slept~幾乎沒有睡|for the first three months~頭三個月', 'SVM', '頭三個月，她幾乎沒有睡過。', '1:did not barely sleep,bare slept', 'She did not barely sleep for the first three months.', 'barely 已經是「幾乎沒有」，不用再加 not。', 'zzz cross']
+        ] },
+        { name: '沒有用', s: [
+          ['It~（這件事）|is no use~沒有用|crying over spilt milk~為打翻的牛奶哭', 'SVN', '牛奶打翻了，哭也沒有用。', '2:cry over spilt milk,to crying over spilt milk', 'It is no use cry over spilt milk.', 'no use 後面用 -ing。', 'cup sad'],
+          ['There~（有）|is no point~沒有意義|in shouting at a baby~對嬰兒大叫', 'SVN', '對嬰兒大叫是沒有意義的。', '2:in shout at a baby,to shouting at a baby', 'There is no point in shout at a baby.', 'no point in 後面用 -ing。', 'baby angry'],
+          ['I~我|could not help~忍不住|laughing~笑', 'SVO', '我忍不住笑了。', '2:laugh,to laugh', 'I could not help to laugh.', '「忍不住」：cannot help 加 -ing。', 'smile speech'],
+          ['This book~這本書|is~（是）|well worth reading~很值得讀', 'SVC', '這本書很值得讀。', '2:well worth to read,good worth reading', 'This book is well worth to read.', '「值得」：worth 加 -ing。', 'book star'],
+          ['We~我們|had trouble~有困難|finding a vet~找獸醫|on Sunday~在星期日', 'SVNM', '星期日，我們很難找到獸醫。', '2:to find a vet,find a vet', 'We had trouble find a vet on Sunday.', '「有困難」：have trouble 加 -ing。', 'dog calendar']
+        ] },
+        { name: '不讓他做', s: [
+          ['Keep~令|the cat~那隻貓|from eating the fish~不能吃魚', 'VOM', '不要讓那隻貓吃到魚。', '2:to eating the fish,from eat the fish', 'Keep the cat from eat the fish.', '「不讓」：keep … from 加 -ing。', 'cat fish'],
+          ['The gate~那道閘|stops~阻止|children~小孩|from falling down the stairs~跌下樓梯', 'SVOM', '那道閘防止小孩跌下樓梯。', '3:to falling down the stairs,from fall down the stairs', 'The gate stops children to falling down the stairs.', '「阻止」：stop … from 加 -ing。', 'baby home'],
+          ['Teach~教|your dog~你的狗|not to jump on people~不要撲向人', 'VOM', '教你的狗不要撲向人。', '2:to not jumping on people,not jump on people', 'Teach your dog not jump on people.', '「不要做」：not to 加動詞。', 'dog cross'],
+          ['Do not let~不要讓|a kitten~小貓|play~玩|with string~繩', 'VOVM', '不要讓小貓玩繩子。', '2:to play,playing', 'Do not let a kitten to play with string.', 'let 後面的動作不用 to。', 'cat cross'],
+          ['The music~那段音樂|sent~令|the twins~那對雙胞胎|to sleep~睡着', 'SVOM', '那段音樂令雙胞胎睡着了。', '3:to sleeping,sleep', 'The music sent the twins to sleeping.', '「令人入睡」：send … to sleep。', 'baby hphone zzz']
+        ] }
+      ]
+    },
+    {
+      name: '叫法和比較', shape: 'SVO', plus: 1, idea: '說一個字代表什麼：stand for、be short for。說兩樣東西：the former 是前面那個，the latter 是後面那個。What the British call…，是「英國人叫做…的東西」。',
+      ex: 0,
+      cmp: [['What do the British call a lift is an elevator.', 'What the British call a lift is an elevator.', '不是問句，不用 do。'], ['BBQ is short of barbecue.', 'BBQ is short for barbecue.', '「是…的縮寫」：short for。']],
+      lessons: [
+        { name: '代表什麼', s: [
+          ['The letters UK~UK 兩個字母|stand for~代表|United Kingdom~聯合王國', 'SVO', 'UK 代表聯合王國（英國）。', '1:stand of,are stand for', 'The letters UK stand of United Kingdom.', '「代表」：stand for。', 'flag speech'],
+          ['Uni~Uni 這個字|is short for~是…的縮寫|university~大學', 'SVO', 'Uni 是 university 的縮寫。', '1:is short of,shorts for', 'Uni is short of university.', '「縮寫」：short for。short of 是「不夠」。', 'cap book'],
+          ['This plant~這種植物|is also known as~又叫做|mother of thousands~千之母', 'SVO', '這種植物又叫做「千之母」。', '1:is also know as,also knows as', 'This plant is also know as mother of thousands.', '被人稱為：is known as。', 'leaf question'],
+          ['The word~那個字|comes~來自|from Malay,~馬來語|namely from "amok"~即是 amok', 'SVAM', '那個字來自馬來語，即是 amok。', '3:name from "amok",namely it from "amok"', 'The word comes from Malay, name from "amok".', '「即是」：namely，後面說清楚。', 'book globe'],
+          ['By "chips"~說 chips 的時候|he~他|means~意思是|the thin cold ones~薄的、冷的那種', 'MSVO', '他說的 chips，是指薄而冷的那種。', '0:With "chips",From "chips"', 'With "chips" he means the thin cold ones.', '「用這個字來指」：by … mean。', 'speech bag']
+        ] },
+        { name: '前者、後者', s: [
+          ['I~我|speak~會說|Thai and Malay,~泰語和馬來語|the latter badly~後者說得很差', 'SVOM', '我會說泰語和馬來語，後者很差。', '3:the later badly,latter the badly', 'I speak Thai and Malay, the later badly.', '「後者」：latter，兩個 t。later 是「遲些」。', 'speech speech'],
+          ['Of the two words,~那兩個字之中|the former~前者|is~（是）|older~較舊', 'MSVC', '那兩個字，前者比較舊。', '1:the first of,the formerly', 'Of the two words, the formerly is older.', '「前者」：the former。', 'book clock'],
+          ['Ana and Ben~Ana 和 Ben|speak~說|Greek and Irish~希臘語和愛爾蘭語|respectively~分別', 'SVOM', 'Ana 說希臘語，Ben 說愛爾蘭語。', '3:respectfully,respective', 'Ana and Ben speak Greek and Irish respectfully.', '「分別」：respectively。respectfully 是「恭敬地」。', 'people speech'],
+          ['One brother~一個弟弟|lives~住|in York,~約克|the other in New York~另一個在紐約', 'SVAM', '一個弟弟住約克，另一個住紐約。', '3:other in New York,the another in New York', 'One brother lives in York, the another in New York.', '兩個之中：one … the other。', 'home home'],
+          ['The two accents~那兩種口音|are nothing like~完全不像|each other~對方', 'SVO', '那兩種口音完全不同。', '1:are not like nothing,are nothing alike to', 'The two accents are nothing alike to each other.', '「一點也不像」：nothing like。', 'ear cross']
+        ] },
+        { name: '他們叫做…', s: [
+          ['What the British call a lift~英國人叫 lift 的東西|is~是|an elevator~elevator|in America~在美國', 'SVCA', '英國人說的 lift，美國叫 elevator。', '0:What do the British call a lift,What call the British a lift', 'What do the British call a lift is an elevator in America.', '不是問句，不用 do，次序照舊。', 'building arrow'],
+          ['It~它|is not so much a language~與其說是語言|as a hundred languages~不如說是一百種', 'SVM', '與其說它是一種語言，不如說是一百種。', '2:to a hundred languages,than a hundred languages', 'It is not so much a language than a hundred languages.', '「與其…不如」：not so much A as B。', 'globe speech'],
+          ['The more I listen,~我聽得越多|the easier~越容易|it~它|gets~變得', 'MCSV', '聽得越多，就越容易。', '1:the more easy,easier', 'The more I listen, the more easy it gets.', 'easy 的比較是 easier。', 'ear graph'],
+          ['Say~說|it~它|the way the locals do~像當地人那樣', 'VOM', '跟着當地人的說法說。', '2:the way how the locals do,way the locals do', 'Say it the way how the locals do.', 'the way 後面不用 how。', 'people mic'],
+          ['English~英語|belongs~屬於|to whoever speaks it~說它的任何人', 'SVA', '誰說英語，英語就屬於誰。', '2:to whoever speak it,to who speaks', 'English belongs to whoever speak it.', 'whoever 當一個人：speaks。', 'globe heart']
+        ] }
+      ]
+    },
+    {
+      name: '第一次、差一點', shape: 'SVM', plus: 1, idea: '第一次：It was the first time I had …。差一點：nearly、almost、on the verge of ＋ -ing。寫風景，愛把地方放最前，動詞跟着走前：On the hill stood a temple。',
+      ex: 0,
+      cmp: [['It was the first time I see snow.', 'It was the first time I had seen snow.', '那次之前沒有見過：had seen。'], ['On the hill a temple stood it.', 'On the hill stood a temple.', '地方放最前，動詞走前，主角在最後。']],
+      lessons: [
+        { name: '第一次、最…的一次', s: [
+          ['It~那|was the first time~是第一次|I had seen snow~我見到雪', 'SVD', '那是我第一次見到雪。', '2:I see snow,I have saw snow', 'It was the first time I see snow.', '那次之前沒有：had seen。', 'snow smile'],
+          ['This~這|is the best soup~是最好的湯|I have ever tasted~我嚐過的', 'SVD', '這是我喝過最好的湯。', '2:I ever have taste,I had never tasted', 'This is the best soup I ever have taste.', '「一生之中最…」：I have ever 加 -ed。', 'bowl trophy'],
+          ['Never again~再也不|will I travel~我會旅行|with nine bags~帶九個袋', 'MVM', '我以後再也不帶九個袋去旅行。', '1:I will travel,will travel I', 'Never again I will travel with nine bags.', 'Never again 放最前，後面倒轉：will I。', 'bag bag'],
+          ['The journey~那段旅程|was~（是）|longer~較長|than we had expected~比我們預期', 'SVCM', '那段旅程比我們預期的長。', '3:than we have expect,that we had expected', 'The journey was longer that we had expected.', '「比」是 than，不是 that。', 'road clock'],
+          ['Little~一點也不|did I know~我知道|that the bridge was closed~那條橋封了', 'MVO', '我完全不知道那條橋封了。', '1:I knew,did I knew', 'Little I knew that the bridge was closed.', 'Little 放最前，要倒轉：did I know。', 'bridge question']
+        ] },
+        { name: '差一點', s: [
+          ['I~我|nearly missed~差點錯過|the last boat~最後一班船', 'SVO', '我差點趕不上尾班船。', '1:near missed,was nearly miss', 'I near missed the last boat.', '「差點」：nearly，有 -ly。', 'boat clock'],
+          ['We~我們|were on the verge of~差點就要|giving up~放棄', 'SVO', '我們差點就要放棄。', '2:give up,to give up', 'We were on the verge of give up.', 'of 後面的動作加 -ing。', 'mountain sad'],
+          ['She~她|was just about to jump~正要跳下去|when the guide shouted~嚮導大叫的時候', 'SVM', '她正要跳下去，嚮導就大叫。', '1:was just about jump,just about to jump', 'She was just about jump when the guide shouted.', '「正要」：be about to 加動詞。', 'woman speech'],
+          ['Without your map,~沒有你的地圖|we~我們|would have got~就會|lost~迷路', 'MSVC', '沒有你的地圖，我們早就迷路了。', '2:would got,will have got', 'Without your map, we would got lost.', '沒有真的發生：would have got。', 'map cross'],
+          ['The path~那條小路|almost~幾乎|killed~殺死|us,~我們|albeit slowly~雖然是慢慢地', 'SMVOM', '那條路幾乎要了我們的命，雖然很慢。', '4:albeit slow it,all be slowly', 'The path almost killed us, albeit slow it.', '「雖然」：albeit，後面只跟一兩個字。', 'mountain heart']
+        ] },
+        { name: '地方放最前', s: [
+          ['On the hill~山上|stood~站着|a small white temple~一座白色小廟', 'AVS', '山上有一座白色的小廟。', '1:it stood,was stood', 'On the hill it stood a small white temple.', '地方放最前，動詞緊跟，不加 it。', 'mountain building'],
+          ['Beyond the trees~樹林後面|lay~躺着|the sea~大海', 'AVS', '樹林後面，就是大海。', '1:laid it,was lay', 'Beyond the trees laid it the sea.', '「位於」：lie 的過去式是 lay。', 'tree boat'],
+          ['Up~向上|went~飛|a thousand lanterns~一千盞燈籠', 'MVS', '一千盞燈籠升上了天空。', '1:did go,it went', 'Up it went a thousand lanterns.', '方向字放最前，後面直接是動詞。', 'fire moon'],
+          ['Not far from the road~離馬路不遠|was~有|an old well~一口舊井', 'AVS', '離馬路不遠，有一口舊井。', '1:there,had', 'Not far from the road had an old well.', '「有」在這裏用 was，不是 had。', 'road drop'],
+          ['Here~這裏|ends~結束|the map,~地圖|and here begins the walk~步行由這裏開始', 'MVSM', '地圖到此為止，步行由此開始。', '1:end,is ending', 'Here end the map, and here begins the walk.', '主角是 the map，一張：ends。', 'map shoe']
+        ] }
+      ]
     }
   ],
 

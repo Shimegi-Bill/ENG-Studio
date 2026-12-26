@@ -1,4 +1,4 @@
-/* ENG Studio 書架：100 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：108 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -1888,5 +1888,146 @@ Mr Nuttel took his hat and ran. He did not stop at the gate.=Nuttel 先生抓起
 "What a strange man," said the aunt. "He left without a word."=「真奇怪的人，」姑媽說，「一句話也沒說就走了。」
 "I expect it was the dog," said the girl calmly. "He told me he was once chased by wild dogs, and spent a night in a new grave."=「我想是因為那隻狗，」女孩平靜地說，「他說過曾經被野狗追趕，在一個新挖的墓穴裏過了一夜。」
 She was very good at stories.=她非常會說故事。`],
-    q: [['那三個男人真的死了嗎？', '沒有，是女孩編的', '死了，是鬼魂', '死了三年'], ['Nuttel 先生為什麼逃走？', '以為見到鬼', '怕狗', '趕火車'], ['最後一句想說什麼？', '女孩又在說謊', '女孩想當作家', '女孩說了真話']] }
+    q: [['那三個男人真的死了嗎？', '沒有，是女孩編的', '死了，是鬼魂', '死了三年'], ['Nuttel 先生為什麼逃走？', '以為見到鬼', '怕狗', '趕火車'], ['最後一句想說什麼？', '女孩又在說謊', '女孩想當作家', '女孩說了真話']] },
+
+  /* ───── 第十六版：第十二程「走出去」嘅書 ───── */
+  { id: 'b31', lv: 1, en: 'The Red Suitcase', zh: '紅色行李箱', c: 'red', em: 'dressbag', p: [`
+I came home from a trip.=我旅行回來。
+I opened my red suitcase.=我打開我的紅色行李箱。
+There was a wedding dress inside.=裏面有一條婚紗。`, `
+I am sixty-two. I drive a bus.=我六十二歲，是巴士司機。
+It was not my dress. It was not my suitcase.=那不是我的裙，也不是我的行李箱。`, `
+Somewhere, a bride was opening hers.=在某個地方，一個新娘也正在打開她的那個。
+She was looking at my socks.=她看着我的襪子。
+I called the airport. Nobody answered.=我打電話去機場，沒有人接。`, `
+There was a card in the dress.=婚紗裏有一張卡。
+It said: "Lily and Sam, today, two o'clock, St Mary's."=上面寫着：「Lily 和 Sam，今天兩點，聖瑪利教堂。」
+It was one fifteen. So I took the bus. I took my bus.=那時一點十五分。於是我坐巴士去——開我的巴士去。`, `
+Twenty people were on it. Nobody said no.=車上有二十個人，沒有人反對。
+We were there at five to two.=一點五十五分，我們到了。
+Lily got married in white. She was also wearing one of my socks.=Lily 穿着白色婚紗結婚，還穿着我其中一隻襪子。`],
+    q: [['行李箱裏有什麼？', '一條婚紗', '一雙襪子', '一輛巴士'], ['「I」做什麼工作？', '開巴士', '賣婚紗', '在機場工作'], ['為什麼裏面不是自己的東西？', '兩個行李箱拿錯了', '有人偷了', '太太放進去的']] },
+
+  { id: 'b32', lv: 1, en: 'The Dog Who Did Not Listen', zh: '不聽話的狗', c: 'blue', em: 'dogear', p: [`
+We took an old dog home. His name was Bruno.=我們帶了一隻老狗回家，牠叫 Bruno。
+"He is a good dog," they told us. "He knows everything."=「牠是好狗，」他們說，「牠什麼都懂。」`, `
+"Sit," I said. Bruno looked at me.=「坐。」我說。Bruno 看着我。
+"Come here," said my son. Bruno looked at the wall.=「過來。」兒子說。Bruno 看着牆。
+"He cannot hear," said my husband.=「牠聽不見。」丈夫說。`, `
+One morning a woman walked past our gate with bread.=一天早上，一個女人拿着麵包走過我們的閘口。
+Bruno ran to her. She was afraid.=Bruno 跑向她。她很害怕。
+She shouted one word, and Bruno sat down.=她大叫了一個字，Bruno 就坐下了。`, `
+"What did you say?" I asked.=「你說了什麼？」我問。
+"I said 'assis'," she said. "It is French for 'sit'."=「我說 assis，」她說，「是法語的『坐下』。」
+Bruno was looking at her with love.=Bruno 深情地看着她。`, `
+Now there is a list on our fridge. It has ten French words on it.=現在我們的冰箱上有一張清單，寫着十個法文字。
+My son can say them all. So can I.=兒子全部會說，我也會。
+The old dog did not learn a new language. We did.=老狗沒有學新的語言。是我們學了。`],
+    q: [['丈夫以為 Bruno 怎樣？', '聽不見', '很聰明', '肚子餓'], ['Bruno 為什麼不聽話？', '牠只懂法語', '牠太老', '牠不喜歡他們'], ['最後是誰學了新語言？', '這家人', 'Bruno', '賣麵包的人']] },
+
+  { id: 'e1', lv: 2, ch: 1, sr: 'van', en: 'The Van', zh: '那輛貨車', c: 'ochre', em: 'soupvan', p: [`
+Nora's uncle left her three things: a yellow van, a big spoon and a letter.=Nora 的叔叔留給她三樣東西：一輛黃色貨車、一隻大湯匙，和一封信。
+"Take her to the sea at Carrick," the letter said. "Do not use the motorway. Joe."=「把她開到 Carrick 的海邊，」信上說，「不要走公路。Joe。」`, `
+Nora had never driven anything bigger than a small red car.=Nora 只開過小小的紅色車，沒開過更大的。
+The van was older than she was.=這輛貨車比她還老。
+On its side, in white letters, it said SOUP.=車身有白色的字：SOUP（湯）。`, `
+She turned the key. Nothing happened.=她轉動車匙，沒有反應。
+She turned it again, and said a word her mother would not like.=她再轉一次，說了一個媽媽不會喜歡的字。
+The engine woke up. So did the radio, and it was singing.=引擎醒了，收音機也醒了，還在唱歌。`, `
+She had ten days of holiday and no plans.=她有十天假期，沒有計劃。
+"Fine," she told the van. "But I choose the music."=「好吧，」她對貨車說，「不過音樂由我選。」
+They had gone about a hundred metres when somebody in the back sneezed.=他們才開了大約一百米，後面有人打了個噴嚏。`],
+    q: [['信上叫 Nora 怎樣做？', '開車去海邊', '賣掉貨車', '學煮湯'], ['貨車以前用來做什麼？', '賣湯', '搬家', '送信'], ['最後發生什麼事？', '車後面有人打噴嚏', '車壞了', '她撞了車']] },
+
+  { id: 'e2', lv: 2, ch: 2, sr: 'van', en: 'The Third Exit', zh: '第三個出口', c: 'ochre', em: 'soupvan', p: [`
+It was a dog. It was large and grey, and it was lying on a sack of onions.=是一隻狗，又大又灰，躺在一袋洋蔥上。
+The tag on its neck said: "SALT. If found, feed."=頸上的牌寫着：「SALT。如果找到牠，請餵牠。」`, `
+At the first roundabout Nora did not know which way to go.=到了第一個迴旋處，Nora 不知道走哪邊。
+She went round once. She went round twice.=她轉了一圈，又轉了兩圈。
+Each time they passed the third exit, Salt barked.=每次經過第三個出口，Salt 就吠。`, `
+"You are a dog," said Nora. "You cannot read a map."=「你是狗，」Nora 說，「你不會看地圖。」
+On the fifth time round, she took the third exit.=轉到第五圈，她走了第三個出口。`, `
+The road got smaller and smaller, until there was grass in the middle of it.=路越來越窄，最後路中間長了草。
+It ended at a farmhouse. An old man was standing at the gate with an empty bowl.=路的盡頭是一間農舍，一個老人站在閘口，拿着一隻空碗。
+"You are late," he said. "Joe always comes on the first Tuesday."=「你遲到了，」他說，「Joe 總是在第一個星期二來。」`],
+    q: [['打噴嚏的是誰？', '一隻大灰狗', '一個老人', '叔叔 Joe'], ['Nora 怎樣選路？', '聽狗吠', '看地圖', '問警察'], ['老人在等什麼？', '等 Joe 送湯來', '等巴士', '等狗回家']] },
+
+  { id: 'e3', lv: 2, ch: 3, sr: 'van', en: 'The First Tuesday', zh: '第一個星期二', c: 'ochre', em: 'soupvan', p: [`
+There was a list inside the cupboard door of the van.=貨車的櫃門裏面有一張清單。
+It had nine names on it, and next to each name, a few words.=上面有九個名字，每個名字旁邊有幾個字。
+"Mr Fell: no salt. Mrs Dunn: no onions. Tom: no advice."=「Fell 先生：不要鹽。Dunn 太太：不要洋蔥。Tom：不要勸他。」`, `
+For thirty years Joe had driven this road on the first Tuesday of every month.=三十年來，每個月第一個星期二，Joe 都開車走這條路。
+Nine people lived alone along it. He brought them soup, and he stayed until the bowl was empty.=沿路有九個獨居的人。他送湯去，等他們喝完才走。`, `
+"Joe died in March," Nora told the old man.=「Joe 三月離世了。」Nora 告訴老人。
+Mr Fell looked at the van for a long time.=Fell 先生看着貨車，看了很久。
+"I can't cook," said Nora. "I am sorry."=「我不會煮湯，」Nora 說，「對不起。」`, `
+"I can," said Mr Fell. "He taught me, in case."=「我會，」Fell 先生說，「他教過我，以防萬一。」
+He got into the van and picked up the big spoon.=他上了貨車，拿起那隻大湯匙。
+"Chop," he said, and gave her an onion.=「切吧。」他說，遞給她一個洋蔥。`],
+    q: [['清單上是什麼人？', '九個獨居的人', '九個廚師', '九隻狗'], ['Joe 三十年來做什麼？', '每月送湯給他們', '賣洋蔥', '教人開車'], ['誰會煮湯？', 'Fell 先生', 'Nora', 'Tom']] },
+
+  { id: 'e4', lv: 2, ch: 4, sr: 'van', en: 'Carrick', zh: '海邊', c: 'ochre', em: 'soupvan', p: [`
+It took nine days, because nobody wanted to stay behind.=花了九天，因為沒有人想留下。
+Mrs Dunn brought chairs. Tom brought a guitar and, of course, advice.=Dunn 太太帶了椅子，Tom 帶了結他，當然還有一大堆意見。
+On the last evening the yellow van came over the hill, and there was the sea.=最後一個黃昏，黃色貨車越過山頭，大海就在眼前。`, `
+They put one long table on the sand: nine bowls, then two more, then one on the ground for Salt.=他們在沙灘上放了一張長桌：九隻碗，再加兩隻，地上還有一隻給 Salt。
+At the bottom of the pot Nora found a small tin box.=Nora 在鍋底找到一個小鐵盒。`, `
+"If you are reading this, you took the long way," it said. "Good.=「如果你讀到這封信，你就是繞了遠路，」上面寫着，「很好。
+The van is not yours. It is theirs. But somebody has to drive."=貨車不是你的，是他們的。不過，總要有人開車。」`, `
+Nora's phone rang. It was the office. Could she come back a day early?=Nora 的電話響起，是公司打來的：可以早一天回來嗎？
+She looked at the table. Eleven people were arguing about pepper.=她看看那張桌子，十一個人正在爭論胡椒。
+"I am sorry," she said. "I can't do Tuesdays." Salt sneezed.=「對不起，」她說，「星期二我不行。」Salt 打了個噴嚏。`],
+    q: [['為什麼要花九天？', '人人都想一起去', '貨車壞了', '他們迷路'], ['Joe 最後想 Nora 做什麼？', '繼續開車送湯', '賣掉貨車', '回去上班'], ['「I can\'t do Tuesdays」是什麼意思？', '星期二她要送湯', '她不喜歡星期二', '她病了']] },
+
+  { id: 'd31', lv: 3, en: 'The Boy With the Notebook', zh: '帶筆記簿的少年', c: 'forest', em: 'notejp', p: [`
+In the spring of 1878, a very short young man came to a house in Yokohama to ask for a job.=1878 年春天，一個很矮的年輕人來到橫濱一間屋，想找工作。
+He was eighteen. He said that he could cook a little, write English and walk twenty-five miles a day.=他十八歲。他說自己會煮一點菜、會寫英文，一天可以走二十五英里。
+His letters of recommendation, he explained, had been burned in a fire.=他解釋說，他的推薦信在火災中燒掉了。`, `
+The lady at the table did not like him, and she did not quite believe him.=桌子前的女士不喜歡他，也不太相信他。
+But he understood her English, and she understood his. She gave him the job.=但是他聽得懂她的英文，她也聽得懂他的。她請了他。
+Her name was Isabella Bird, and she was planning to ride to the far north of Japan. His name was Ito.=她叫 Isabella Bird，正計劃騎馬去日本最北的地方。他叫 Ito（伊藤）。`, `
+They travelled through rain, mud and houses full of fleas.=他們穿過雨水、泥濘，和滿是跳蚤的房子。
+Every evening, when the day's work was done, Ito took out a notebook.=每天晚上，工作做完，Ito 就拿出一本筆記簿。
+In it he had written every word she had used that day that he did not quite understand.=裏面寫着當天她說過、而他不太懂的每一個字。
+He asked what each one meant and how to spell it, and wrote the Japanese beside it.=他問每個字的意思和串法，然後在旁邊寫上日文。`, `
+He wanted the best words, not just any words.=他要的是最好的字，不是隨便一個。
+One day Bird said, "What a beautiful day this is!"=有一天，Bird 說：「今天天氣真美！」
+Out came the notebook. Most foreigners, he told her, said "a devilish fine day". Which was better?=筆記簿又拿出來了。他說，大部分外國人會說 a devilish fine day（好得要命的一天）。哪個比較好？
+Hers, she said. After that, a great many things were beautiful.=她說的那個比較好。從此以後，很多東西都是 beautiful。`, `
+In the north she saw him beating a tired horse, and she lost her temper.=在北方，她看見他打一匹疲倦的馬，大發脾氣。
+"You are a bully," she shouted, "and, like all bullies, a coward."=「你是惡霸，」她大喊，「像所有惡霸一樣，是懦夫。」
+At the next stop he quietly opened the notebook. What did "bully" mean, please? And "coward"?=到了下一站，他靜靜地打開筆記簿。請問 bully 是什麼意思？coward 呢？
+She told him. She never saw him beat a horse again.=她告訴了他。以後她再沒有看見他打馬。`, `
+When they said goodbye, she wrote, "I miss him already."=分別的時候，她寫道：「我已經開始想念他了。」
+Ito went home with his pay and a full notebook.=Ito 帶着薪水和一本寫滿的筆記簿回家。
+Years later he helped to start the first guides' organisation in Japan, and worked as an interpreter for guests of the state.=多年之後，他有份成立日本第一個導遊組織，還替國賓做傳譯。
+He had picked up his first English from foreigners in Yokohama. For the rest he had a pencil, a long road, and the courage to ask.=他最初的英文，是在橫濱跟外國人學來的。其餘的，靠一枝鉛筆、一條長路，和開口問的勇氣。`],
+    q: [['他每天晚上做什麼？', '寫下新字，逐個問', '去喝酒', '寫信回家'], ['他被罵之後怎樣？', '問那兩個字的意思', '立刻辭職', '罵她'], ['作者覺得他靠什麼學好英文？', '有勇氣開口問', '去好學校', '買貴的字典']] },
+
+  { id: 'd32', lv: 3, en: 'Table for One', zh: '一個人的桌子', c: 'plum', em: 'onetable', p: [`
+The waiter holds up one finger. It is a question.=侍應舉起一隻手指。那是一條問題。
+You hold up one finger. It is an answer.=你舉起一隻手指。那是一個答案。
+That is the whole of your first conversation in a new country.=你在新國家的第一次對話，就是這樣，全部說完。`, `
+He brings a menu without pictures.=他拿來一份沒有圖的餐牌。
+You know the word for "rice". You know the word for "hot".=你認識「飯」這個字，也認識「辣」這個字。
+You point at the longest name on the page, because surely so many words cannot be wrong.=你指着全頁最長的名字，因為這麼多字，總不會錯吧。`, `
+While you wait, there is nothing to do with your hands.=等的時候，雙手不知道放哪裏好。
+At home you would look at your phone, but here it has no signal.=在家裏，你會看電話，但是這裏沒有訊號。
+So you look at the room instead. A couple are not speaking to each other.=於是你看看四周。一對情侶互不說話。
+A child is offering a noodle to a plastic dinosaur. The cook is singing, badly, to a fish.=一個孩子把麵條遞給塑膠恐龍。廚師對着一條魚唱歌，唱得很難聽。`, `
+Then the dish arrives, and it is not what you had in mind. It still has eyes.=然後菜來了，跟你想的不一樣。它還有眼睛。
+You could send it back. You could pay and leave.=你可以退回去，可以付錢離開。
+You pick up the spoon.=你拿起湯匙。`, `
+Somewhere between the second bite and the third, something changes.=在第二口和第三口之間，有些東西改變了。
+You stop asking whether it is as good as the food at home.=你不再問它有沒有家裏的好吃。
+You start asking what it is.=你開始問，它是什麼。`, `
+A new language is much the same.=新的語言，也差不多。
+For years, every word has to be measured against one you already own.=有很多年，每個字都要跟你原有的字比一比。
+Then one evening a word arrives on its own, and you do not translate it. You just taste it.=然後有一個晚上，一個字自己走來，你沒有翻譯它。你只是嚐了一口。`, `
+The waiter comes back. He looks at the clean plate and holds up one finger: one more?=侍應回來了。他看看乾淨的碟子，舉起一隻手指：再來一份？
+"Yes, please," you say, in his language.=「好的，謝謝。」你用他的語言說。
+He asks where you learned to say it so well.=他問你在哪裏學得這麼好。
+"Here," you say.=「在這裏。」你說。`],
+    q: [['「You」為什麼選那道菜？', '名字最長', '圖片很美', '侍應推薦'], ['作者拿吃東西比作什麼？', '學新語言', '交朋友', '旅行花錢'], ['「You just taste it」是說？', '不用翻譯就明白', '把字吃掉', '味道不好']] }
+
 ];
