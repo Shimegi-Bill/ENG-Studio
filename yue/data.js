@@ -2153,6 +2153,175 @@ window.ENG_DATA = {
           ['Here~呢度|ends~完咗|the map,~地圖|and here begins the walk~步行由呢度開始', 'MVSM', '地圖到此為止，步行由此開始。', '1:end,is ending', 'Here end the map, and here begins the walk.', '主角係 the map，一張：ends。', 'map shoe']
         ] }
       ]
+    },
+    /* 第十三程「大家都在說」 */
+    {
+      name: '贏幾多、排第幾', shape: 'SVOM', plus: 1, idea: '講輸贏有三招。差幾多用 by：by two goals。遠遠最好用 by far：by far the best。排第幾，將次序放喺「最」前面：the second-longest。',
+      ex: 0,
+      cmp: [['We won them by two goals.', 'We beat them by two goals.', 'win 後面係比賽或者獎，beat 後面係對手。'], ['It is the two-longest bridge.', 'It is the second-longest bridge.', '第幾，用 second、third，唔用 two、three。']],
+      lessons: [
+        { name: '差幾多', s: [
+          ['We~我哋|beat~贏咗|them~佢哋|by two goals~兩球', 'SVOM', '我哋贏咗佢哋兩球。', '1:won,beated', 'We won them by two goals.', '贏對手用 beat；win 後面係比賽。', 'ball trophy'],
+          ['She~佢|missed~錯過|the train~火車|by ten seconds~差十秒', 'SVOM', '佢只差十秒，就趕到火車喇。', '3:for ten seconds,in ten seconds', 'She missed the train for ten seconds.', '差幾多，一律用 by。', 'train clock'],
+          ['The bus fare~巴士車費|went up~加咗|by a dollar~一元', 'SVM', '巴士車費加咗一元。', '2:with a dollar,for a dollar', 'The bus fare went up with a dollar.', '加咗幾多，都係用 by。', 'bus money'],
+          ['The vote~嗰次投票|was lost~輸咗|by a single hand~只差一隻手', 'SVM', '嗰次投票，只差一票就贏。', '1:was lose,lost was', 'The vote was lose by a single hand.', '投票係俾輸咗嘅：was lost。', 'vote hand'],
+          ['He~佢|won~贏咗|the race~比賽|three years in a row~連續三年', 'SVOM', '佢連續三年贏得比賽。', '3:three years in row,three year in a row', 'He won the race three years in row.', '「連續」：in a row，唔好漏咗 a。', 'trophy calendar']
+        ] },
+        { name: '最好、第幾', s: [
+          ['This~呢個|is~係|by far the best seat~遠遠最好嘅座位|in the stadium~喺球場入面', 'SVCA', '呢個係全場最好嘅座位，冇其他比得上。', '2:far by the best seat,by far best seat', 'This is far by the best seat in the stadium.', '「遠遠最…」：by far the …est。', 'chair star'],
+          ['It~佢|is~係|the second-longest bridge~第二長嘅橋|in the country~喺全國', 'SVCA', '佢係全國第二長嘅橋。', '2:the two-longest bridge,the second-long bridge', 'It is the two-longest bridge in the country.', '次序＋最：second-longest。', 'bridge map'],
+          ['She~佢|was~係|the last but one~倒數第二個|to finish~跑完', 'SVCN', '佢倒數第二個跑完。', '2:the one but last,the last but first', 'She was the one but last to finish.', '由尾數起第二：the last but one。', 'woman clock'],
+          ['No one~冇人|trains~練習|harder than Mina~比 Mina 更加努力', 'SVM', '冇人練得比 Mina 更加努力。', '2:more hard than Mina,hardest than Mina', 'No one trains more hard than Mina.', '短字加 -er：harder。', 'woman star'],
+          ['Of the two teams,~兩隊之中|theirs~佢哋嗰隊|is~係|the younger~較後生嘅', 'MSVC', '兩隊之中，佢哋較後生。', '3:the youngest,the more young', 'Of the two teams, theirs is the youngest.', '得兩個比：-er；三個或者以上先用 -est。', 'people versus']
+        ] },
+        { name: '點知結果…', s: [
+          ['He~佢|ran~跑|the whole way~全程|only to find the gate shut~點知門閂咗', 'SVOM', '佢一路跑嚟，點知度門已經閂咗。', '3:only find the gate shut,only to finding the gate shut', 'He ran the whole way only find the gate shut.', '「點知」：only to 加動詞。', 'man door'],
+          ['We~我哋|ended up~結果|sharing~合坐|one taxi~一架的士', 'SVVO', '結果我哋合坐一架的士。', '2:to share,share', 'We ended up to share one taxi.', 'ended up 後面嘅動作加 -ing。', 'car people'],
+          ['The match~嗰場比賽|turned out~結果|to be a draw~係打成平手', 'SVC', '比賽最後打成平手。', '2:be a draw,to being a draw', 'The match turned out be a draw.', '「結果係」：turned out to be。', 'ball scale'],
+          ['They~佢哋|were leading~一直領先|until the last minute~直到最後一分鐘', 'SVM', '佢哋一直領先，直到最後一分鐘。', '1:were lead,was leading', 'They were lead until the last minute.', '嗰陣一直喺領先：were leading。', 'graph clock'],
+          ['Neither side~兩隊都唔|managed~可以|to score~入球', 'SVN', '兩隊都冇入球。', '2:scoring,score', 'Neither side managed scoring.', 'managed 後面用 to。', 'ball cross']
+        ] }
+      ]
+    },
+    {
+      name: '罪名同判刑', shape: 'SVOM', plus: 1, idea: '講罪名，每個動詞有自己嘅細字：suspect … of、charged with、guilty of、rob … of。人多數係俾人捉、俾人告、俾人判，所以常用被動。判幾耐，用 sentenced to。',
+      ex: 0,
+      cmp: [['He charged with theft.', 'He was charged with theft.', '佢係被控嘅：was charged。'], ['A thief stole the man of his savings.', 'A thief robbed the man of his savings.', 'rob 後面係人，steal 後面係嘢。']],
+      lessons: [
+        { name: '犯咗乜嘢', s: [
+          ['The neighbours~鄰居|suspect~懷疑|him~佢|of lying~講大話', 'SVOM', '鄰居懷疑佢講大話。', '3:to lying,for lie', 'The neighbours suspect him to lying.', '懷疑某人做咗乜嘢：suspect … of。', 'people question'],
+          ['She~佢|was charged~被控|with theft~盜竊', 'SVM', '佢被控盜竊。', '2:of theft,for theft', 'She was charged of theft.', '正式控罪：charged with。', 'cuffs bag'],
+          ['He~佢|was found guilty~俾判有罪|of fraud~詐騙', 'SVM', '佢詐騙罪名成立。', '2:for fraud,with fraud', 'He was found guilty for fraud.', '罪名跟喺 of 後面：guilty of。', 'scale cross'],
+          ['A thief~一個賊|robbed~搶咗|the old man~嗰位老人家|of his savings~佢嘅積蓄', 'SVOM', '賊人搶走咗老人家嘅積蓄。', '1:stole,stealed', 'A thief stole the old man of his savings.', 'rob 後面係人；steal 後面係嘢。', 'money sad'],
+          ['The judge~法官|let~放過|him~佢|off with a warning~只警告一次', 'SVOM', '法官只警告佢，就放佢走。', '3:off of a warning,away with warn', 'The judge let him off of a warning.', '輕輕放過：let … off with。', 'scale hand']
+        ] },
+        { name: '判刑定係清白', s: [
+          ['He~佢|was sentenced~俾判刑|to two years~兩年|in prison~坐監', 'SVMA', '佢俾判監兩年。', '2:for two years,with two years', 'He was sentenced for two years in prison.', '判幾耐用 to。', 'cuffs calendar'],
+          ['The court~法庭|cleared~洗脫|her~佢|of all charges~所有控罪', 'SVOM', '法庭宣判佢所有控罪唔成立。', '3:from all charges,of all charge', 'The court cleared her from all charges.', '仲人清白：clear … of。', 'scale check'],
+          ['Nobody~冇人|has ever been caught~俾人捉到過|for it~為咗呢件事', 'SVM', '從來冇人因為咁俾人捉到。', '1:has ever caught,have ever been caught', 'Nobody has ever caught for it.', '賊係俾人捉嘅：been caught。', 'man question'],
+          ['He~佢|got away with~做咗但冇事|it~呢件事|for years~好多年', 'SVOM', '佢犯咗事，好多年都冇人發現。', '1:got away from,got off of', 'He got away from it for years.', '做壞事冇俾罰：get away with。', 'man clock'],
+          ['In the end,~到最後|crime~犯罪|does not pay~冇好下場', 'MSV', '犯罪到最後都冇好下場。', '2:do not pay,not pays', 'In the end, crime do not pay.', 'crime 係一樣嘢：does not。', 'cuffs money']
+        ] },
+        { name: '警察問話', s: [
+          ["What~乜嘢|were you doing~你嗰陣做緊|at nine o'clock~九點", 'OVM', '九點嗰陣，你做緊乜嘢？', '1:you were doing,did you doing', "What you were doing at nine o'clock?", '問句要倒轉：were you。', 'clock question'],
+          ['I~我|saw~見到|someone~有人|climbing out of the window~爬緊出窗口', 'SVOC', '我見到有人爬緊出窗口。', '3:to climb out of the window,climbed out of the window', 'I saw someone to climb out of the window.', '見到人哋做緊：用 -ing。', 'lens window'],
+          ['He~佢|is believed~相信|to have left~已經離開|the country~呢個國家', 'SVNO', '相信佢已經離開咗呢個國家。', '2:to has left,to leaving', 'He is believed to has left the country.', '之前已經做完：to have left。', 'plane question'],
+          ['The man~嗰個男人|seen near the bank~喺銀行附近俾人見到|wore~戴住|a red cap~一頂紅帽', 'SDVO', '喺銀行附近俾人見到嘅男人，戴住紅帽。', '1:saw near the bank,seeing near the bank', 'The man saw near the bank wore a red cap.', '佢係俾人見到嘅：seen。', 'man cap'],
+          ['Anyone~任何人|with information~有消息嘅|can call~可以打|this number~呢個號碼', 'SDVO', '有消息嘅人，可以打呢個號碼。', '1:with informations,who information', 'Anyone with informations can call this number.', 'information 數唔到，唔加 s。', 'phone speech']
+        ] }
+      ]
+    },
+    {
+      name: '要求同口號', shape: 'SVO', plus: 1, idea: '要求、建議人哋做事：demand、insist、recommend that，後面嘅動詞用原形，唔加 s。唔准做用 ban … from，有權做用 entitle … to。',
+      ex: 0,
+      cmp: [['We demand that he resigns.', 'We demand that he resign.', '要求嘅事用原形：resign，唔加 s。'], ['They banned her to vote.', 'They banned her from voting.', '禁止：from 加 -ing。']],
+      lessons: [
+        { name: '要求乜嘢', s: [
+          ['We~我哋|demand~要求|that the library stay open~圖書館繼續開放', 'SVO', '我哋要求圖書館繼續開放。', '2:that the library stays open,that the library staying open', 'We demand that the library stays open.', '要求嘅事用原形：stay，唔加 s。', 'book banner'],
+          ['She~佢|insisted~堅持|that he be told the truth~要話俾佢知真相', 'SVO', '佢堅持要話俾佢知真相。', '2:that he is told the truth,that he being told the truth', 'She insisted that he is told the truth.', 'be 都係原形：that he be told。', 'speech heart'],
+          ['The doctor~醫生|recommends~建議|that he rest~佢休息|for a week~一個星期', 'SVOM', '醫生建議佢休息一個星期。', '2:that he rests,that he resting', 'The doctor recommends that he rests for a week.', '建議做嘅事都用原形：rest。', 'plus bed'],
+          ['I~我|propose~提議|that we meet again on Friday~我哋星期五再見面', 'SVO', '我提議我哋星期五再見面。', '2:that we to meet again on Friday,that we meeting again on Friday', 'I propose that we to meet again on Friday.', 'that 後面唔使 to。', 'calendar people'],
+          ['It~呢件事|is~係|vital~極重要嘅|that every vote be counted~每一票都要數', 'SVCN', '每一票都要數，呢樣極重要。', '3:that every vote to be counted,that every vote is count', 'It is vital that every vote to be counted.', 'vital 後面一樣用原形：be counted。', 'vote check']
+        ] },
+        { name: '大叫口號', s: [
+          ['Enough~夠喇|is~係|enough~夠喇', 'SVC', '夠就係夠！', '0:Enoughs,The enough', 'Enoughs is enough.', '抗議常用：我哋已經忍夠喇。', 'banner hand'],
+          ['Things~件事|cannot go on~唔可以繼續|like this~咁樣', 'SVM', '唔可以再咁落去喇。', '1:cannot going on,can go not on', 'Things cannot going on like this.', 'cannot 後面用原形。', 'arrow cross'],
+          ['The sooner~越早|we~我哋|act,~行動|the better~越好', 'MSVC', '越早行動越好。', '0:The soonest,More soon', 'The soonest we act, the better.', '越…越…：The sooner … the better。', 'clock arrow'],
+          ['We~我哋|will not be silenced~唔會俾人噤聲|again~再', 'SVM', '我哋唔會再俾人噤聲。', '1:will not silence,will not be silence', 'We will not silence again.', '係「俾」噤聲：be silenced。', 'mega people'],
+          ['One voice~一把聲|is~係|easy~容易|to ignore~唔理會', 'SVCM', '一把聲，好容易俾人忽略。', '3:to be ignore,to ignoring', 'One voice is easy to be ignore.', 'easy 後面直接用 to ignore。', 'ear cross']
+        ] },
+        { name: '唔准做、有權做', s: [
+          ['They~佢哋|were banned~俾禁止|from voting~投票', 'SVM', '佢哋俾人禁止投票。', '2:to vote,from vote', 'They were banned to vote.', '禁止：from 加 -ing。', 'vote cross'],
+          ['The law~法律|entitles~令人有權|you~你|to a free lawyer~得到免費律師', 'SVOM', '法律俾你權利，免費得到律師。', '3:for a free lawyer,of a free lawyer', 'The law entitles you for a free lawyer.', '有權得到：entitle … to。', 'scale man'],
+          ['Nobody~冇人|should have to choose~應該要選擇|between food and heat~食物定係暖氣', 'SVM', '冇人應該要喺食物同暖氣之間選擇。', '1:should has to choose,should have choose', 'Nobody should has to choose between food and heat.', 'should 後面用原形：have to。', 'bowl fire'],
+          ['We~我哋|are standing up~正站出嚟|for those who cannot~為嗰啲唔可以嘅人', 'SVM', '我哋為企唔出嚟嘅人企出嚟。', '2:for them who cannot,for those which cannot', 'We are standing up for them who cannot.', '「嗰啲人」：those who。', 'people banner'],
+          ['Not one of them~佢哋冇一個|went~去|to work~返工|that day~嗰日', 'SVAM', '嗰日，佢哋冇一個返工。', '1:go,gone', 'Not one of them go to work that day.', '講以前嘅一日：went。', 'woman cross']
+        ] }
+      ]
+    },
+    {
+      name: '公文嘅長細字', shape: 'MSV', plus: 1, idea: '協議同公文愛用三個字嘅「長細字」：in response to（回應）、in accordance with（按照）、on behalf of（代表）。將三個字當一個字睇，後面跟住名詞。',
+      ex: 0,
+      cmp: [['In according to the rules, we stopped.', 'In accordance with the rules, we stopped.', '「按照」：in accordance with，三個字一齊記。'], ['On behalf the team, thank you.', 'On behalf of the team, thank you.', '最後嗰個 of 唔可以漏。']],
+      lessons: [
+        { name: '代表、按照', s: [
+          ['I~我|am writing~正寫信|in response to your letter~回覆你嘅信', 'SVM', '我寫呢封信回覆你。', '2:in response of your letter,for response to your letter', 'I am writing in response of your letter.', '「回應」：in response to。', 'letter arrow'],
+          ['On behalf of the team,~代表全隊|I~我|thank~多謝|you~你', 'MSVO', '我代表全隊多謝你。', '0:On behalf the team;,In behalf for the team;', 'On behalf the team, I thank you.', '「代表」：on behalf of。', 'people heart'],
+          ['In accordance with the rules,~按照規則|the game~比賽|was stopped~停止咗', 'MSV', '按照規則，比賽停止咗。', '0:In accordance to the rules;,In according with the rules;', 'In accordance to the rules, the game was stopped.', '「按照」：in accordance with。', 'list hand'],
+          ['In the event of snow,~萬一落雪|we~我哋|will meet~會開會|online~喺網上', 'MSVA', '萬一落雪，我哋改喺網上開會。', '0:In event of snow;,At the event of snow;', 'In event of snow, we will meet online.', '「萬一」：in the event of。', 'snow cam'],
+          ['He~佢|signed~簽咗|it~佢|in the presence of two witnesses~喺兩名證人面前', 'SVOM', '佢當住兩名證人嘅面簽咗名。', '3:in presence two witnesses,at the presence of two witnesses', 'He signed it in presence two witnesses.', '「當住…嘅面」：in the presence of。', 'pen people']
+        ] },
+        { name: '結果、交換、關於', s: [
+          ['As a result of the talks,~談判之後|the border~邊界|reopened~重開咗', 'MSV', '談判之後，邊界重開咗。', '0:As a result from the talks;,As result of the talks;', 'As a result from the talks, the border reopened.', '「因為…而」：as a result of。', 'map door'],
+          ['They~佢哋|offered~提出|fish~魚|in exchange for salt~嚟換鹽', 'SVOM', '佢哋提出用魚換鹽。', '3:in exchange of salt,for exchange to salt', 'They offered fish in exchange of salt.', '攞嚟換乜嘢：in exchange for。', 'fish bag'],
+          ['With regard to the price,~關於價錢|we~我哋|are still talking~仲傾緊', 'MSV', '關於價錢，我哋仲傾緊。', '0:With regard of the price;,On regard to the price;', 'With regard of the price, we are still talking.', '「關於」：with regard to。', 'price speech'],
+          ['In terms of size,~論大細|the island~嗰個島|is~係|nothing special~冇乜嘢特別', 'MSVC', '論大細，嗰個島冇乜嘢特別。', '0:In term of size;,On terms of size;', 'In term of size, the island is nothing special.', '「論…方面」：in terms of，terms 有 s。', 'scale boat'],
+          ['Both sides~雙方|agreed~同意|to leave the island alone~唔再碰嗰個島', 'SVN', '雙方同意唔再碰嗰個島。', '2:leaving the island alone,to left the island alone', 'Both sides agreed leaving the island alone.', 'agreed 後面用 to。', 'shake boat']
+        ] },
+        { name: '協議嘅語氣', s: [
+          ['Each side~每一方|shall pay~須支付|half of the cost~一半費用', 'SVO', '每一方須支付一半費用。', '1:shall pays,shall to pay', 'Each side shall pays half of the cost.', '合約嘅 shall ＝一定要；後面用原形。', 'scale money'],
+          ['Neither party~任何一方都唔|may enter~可以入去|without asking~冇先問', 'SVM', '任何一方都唔可以未問先進。', '1:may not enter,mays enter', 'Neither party may not enter without asking.', 'Neither 已經有「唔」。', 'door cross'],
+          ['This agreement~本協議|comes into force~生效|at midnight~午夜', 'SVM', '本協議午夜生效。', '1:comes to force,come into force', 'This agreement comes to force at midnight.', '開始有效：come into force。', 'pen clock'],
+          ['Subject to approval,~只要得到批准|work~工程|will begin~會開始|in May~喺五月', 'MSVM', '只要得到批准，工程五月開始。', '0:Subject of approval;,Subjected for approval;', 'Subject of approval, work will begin in May.', '「要視乎」：subject to。', 'stamp helmet'],
+          ['The two sides~雙方|have yet to agree~仲未同意|on a date~日期', 'SVM', '雙方仲未傾好日期。', '1:have yet agree,have to yet agree', 'The two sides have yet agree on a date.', '「仲未」：have yet to，唔使 not。', 'calendar question']
+        ] }
+      ]
+    },
+    {
+      name: '傳落嚟同習慣', shape: 'SVM', plus: 1, idea: '講傳統有三招：由幾時開始（date back to）；點樣傳落嚟（be handed down、named after）；人習慣咗（be used to 加 -ing）。小心：used to 係以前，be used to 係習慣。',
+      ex: 0,
+      cmp: [['I am used to sit on the floor.', 'I am used to sitting on the floor.', '「習慣」後面嘅動作加 -ing。'], ['The street is named by a baker.', 'The street is named after a baker.', '用邊個嘅名字：named after。']],
+      lessons: [
+        { name: '由邊度嚟', s: [
+          ['The temple~嗰座廟|dates back~可以追溯|to 1640~到 1640 年', 'SVM', '嗰座廟喺 1640 年建成。', '2:from 1640,in 1640', 'The temple dates back from 1640.', 'dates back 後面用 to。', 'torii clock'],
+          ['This song~呢首歌|has been sung~一直有人唱|for centuries~幾百年', 'SVM', '呢首歌已經唱咗幾百年。', '1:has been sang,has sung', 'This song has been sang for centuries.', 'sing、sang、sung：been 後面用 sung。', 'sax calendar'],
+          ['The street~嗰條街|is named~命名|after a baker~用麵包師嘅名字', 'SVM', '嗰條街用一位麵包師嘅名字命名。', '2:by a baker,of a baker', 'The street is named by a baker.', '用邊個嘅名字：named after。', 'sign cake'],
+          ['Nobody~冇人|knows~知|how the custom began~呢個習俗點樣開始', 'SVO', '冇人知呢個習俗點樣開始。', '2:how did the custom begin,how the custom begun', 'Nobody knows how did the custom begin.', '放喺句子入面嘅問題，唔使倒轉。', 'question globe'],
+          ['The recipe~嗰個食譜|was handed down~傳咗落嚟|from mother to daughter~由媽媽到女', 'SVM', '嗰個食譜由媽媽傳俾女。', '1:was hand down,handed down', 'The recipe was hand down from mother to daughter.', '食譜係俾人傳落嚟嘅：handed。', 'pot woman']
+        ] },
+        { name: '習慣同規矩', s: [
+          ['I~我|am used to~習慣咗|sitting on the floor~坐喺地下', 'SVO', '我習慣咗坐喺地下。', '2:sit on the floor,to sit on the floor', 'I am used to sit on the floor.', '習慣：be used to 後面用 -ing。', 'man home'],
+          ['You~你|will soon get used to~好快會習慣|the bell~嗰鐘聲', 'SVO', '你好快會習慣嗰啲鐘聲。', '1:will soon get use to,will soon used to', 'You will soon get use to the bell.', 'used 嘅 d 唔可以漏。', 'bell ear'],
+          ['It~呢件事|is~係|customary~跟習俗|to take off your shoes~脫鞋', 'SVCM', '跟習俗，要脫鞋。', '3:take off your shoes,to taking off your shoes', 'It is customary take off your shoes.', '後面嘅動作要有 to。', 'shoe door'],
+          ['Guests~客人|are expected~應該|to arrive on time~準時到', 'SVN', '客人應該準時到達。', '1:are expecting,expected', 'Guests are expecting to arrive on time.', '人哋期望你做：are expected to。', 'clock door'],
+          ['Every village~每條村|has~有|its own way~自己嘅方法|of making it~去做佢', 'SVOD', '每條村都有自己嘅做法。', '2:it own way,its way own', 'Every village has it own way of making it.', '「佢嘅」：its，有 s。', 'home bowl']
+        ] },
+        { name: '變咗，定係冇變', s: [
+          ['Fewer and fewer people~越嚟越少人|know~識得|how to do it~點樣做', 'SVO', '越嚟越少人識得點樣做。', '0:Less and less people,Few and few people', 'Less and less people know how to do it.', '數得到嘅人，用 fewer。', 'people hand'],
+          ['The craft~嗰門手藝|is dying out~就快失傳|fast~好快', 'SVM', '嗰門手藝好快就要失傳。', '1:is dead out,is die out', 'The craft is dead out fast.', '慢慢消失：is dying out。', 'hand clock'],
+          ['To this day,~直到今日|no one~冇人|sits~坐|in that chair~喺嗰張櫈', 'MSVA', '直到今日，都冇人坐嗰張櫈。', '0:To these days;,At this day;', 'To these days, no one sits in that chair.', '「直到今日」：to this day。', 'chair calendar'],
+          ['Once every twenty years,~每二十年一次|they~佢哋|build~建|it~佢|again~再', 'MSVOM', '每二十年，佢哋重建一次。', '0:One every twenty years;,Once each twenty year;', 'One every twenty years, they build it again.', '「一次」係 once，唔係 one。', 'torii calendar'],
+          ['Those who forget~唔記得嘅人|have to learn~要學|it all~全部|again~再一次', 'SVOM', '唔記得嘅人，要由頭再學。', '0:Those who forgets,They who forget', 'Those who forgets have to learn it all again.', '「嗰啲人」多過一個：forget 唔加 s。', 'book redo']
+        ] }
+      ]
+    },
+    {
+      name: '祝福同心願', shape: 'SVO', plus: 1, idea: '祝福人哋，將 May 放最前：May you be happy。舉杯講 Here is to …。心入面想、現實唔係咁樣，動詞用過去式：I wish he were here、I would rather you stayed。',
+      ex: 0,
+      cmp: [['I would rather you stay.', 'I would rather you stayed.', '寧願「人哋」做：用過去式。'], ['She is marrying with Tom.', 'She is marrying Tom.', 'marry 後面直接係人，唔使 with。']],
+      lessons: [
+        { name: '舉杯祝福', s: [
+          ['May~願|you both~你哋兩位|be~係|very happy~好幸福嘅', 'VSVC', '祝你哋兩位永遠幸福。', '0:Might,Can', 'Might you both be very happy.', '祝福，將 May 放最前。', 'ring heart'],
+          ["Here's~呢杯敬|to the bride~新娘|and the groom~同新郎", 'VMM', '敬新娘同新郎一杯！', '1:for the bride,at the bride', "Here's for the bride and the groom.", "舉杯敬酒：Here's to。", 'cup ring'],
+          ['We~我哋|wish~祝|you~你哋|a long life together~一齊長長久久', 'SVIO', '祝你哋白頭到老。', '1:hope,wishes', 'We hope you a long life together.', '祝人哋一樣嘢：wish you。', 'heart mptree'],
+          ['Let~俾|us~我哋|raise~舉起|our glasses~我哋嘅酒杯', 'VOVO', '等我哋舉杯。', '2:rise,to raise', 'Let us rise our glasses.', '舉起嘢係 raise；rise 係自己升。', 'cup hand'],
+          ['I~我|could not be~唔可以更加|happier~開心|for you~為你', 'SVCM', '我替你開心到不得了。', '2:happy,more happy', 'I could not be happy for you.', '唔可以再更加開心 ＝ 最開心：happier。', 'smile heart']
+        ] },
+        { name: '心入面咁樣想', s: [
+          ['I~我|wish~但願|your father~你爸爸|were here~喺呢度', 'SVSV', '但願你爸爸喺呢度。', '3:is here,will be here', 'I wish your father is here.', '心願唔係事實，用 were。', 'heart man'],
+          ['I~我|would rather~寧願|you~你|stayed~留低', 'SVSV', '我寧願你留低。', '3:to stay,staying', 'I would rather you to stay.', '寧願人哋做：動詞用過去式。', 'home heart'],
+          ['He~佢|danced~跳舞|as if nobody were watching~好似冇人望住', 'SVM', '佢跳到好似冇人望住咁。', '2:as if nobody are watching,as nobody were watching', 'He danced as if nobody are watching.', '唔係真嘅，用 were。', 'man star'],
+          ['If only~如果|every day~每日|were~係|like this~好似咁樣', 'MSVC', '如果每日都好似咁樣就好喇。', '0:Only if,If just', 'Only if every day were like this.', 'If only 係願望；only if 係「除非」。', 'sun heart'],
+          ['I~我|would not change~唔會改變|a single thing~任何一樣嘢', 'SVO', '我一樣都唔會改。', '2:a single things,the single things', 'I would not change a single things.', 'single 係「單獨一個」，後面唔加 s。', 'heart check']
+        ] },
+        { name: '一家人', s: [
+          ['She~佢|takes after~好似|her grandmother~佢嘅外婆', 'SVO', '佢好似足外婆。', '1:looks after,takes like', 'She looks after her grandmother.', 'take after 係「好似」；look after 係照顧。', 'woman frame'],
+          ['He~佢|is related~係親戚|to half the village~同半條村', 'SVM', '半條村都係佢嘅親戚。', '2:with half the village,of half the village', 'He is related with half the village.', '同邊個係親戚：related to。', 'mptree people'],
+          ['They~佢哋|have been married~結咗婚|for forty years~四十年', 'SVM', '佢哋結咗婚四十年喇。', '1:are married,have been marry', 'They are married for forty years.', '由以前到而家：have been married。', 'ring calendar'],
+          ['The children~細路|get on~合得嚟|with their stepfather~同佢哋嘅繼父', 'SVM', '細路同繼父好合得嚟。', '2:to their stepfather,for their stepfather', 'The children get on to their stepfather.', '合得嚟：get on with。', 'kid man'],
+          ['She~佢|is marrying~要嫁俾|the boy next door~隔籬嘅男仔', 'SVO', '佢要嫁俾隔籬嗰個男仔。', '1:is marrying with,is marry to', 'She is marrying with the boy next door.', 'marry 後面直接係人，唔使 with。', 'ring home']
+        ] }
+      ]
     }
   ],
 

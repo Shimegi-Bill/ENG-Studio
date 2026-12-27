@@ -1,4 +1,4 @@
-/* ENG Studio 書架：108 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：116 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -2029,5 +2029,155 @@ The waiter comes back. He looks at the clean plate and holds up one finger: one 
 He asks where you learned to say it so well.=他問你在哪裏學得這麼好。
 "Here," you say.=「在這裏。」你說。`],
     q: [['「You」為什麼選那道菜？', '名字最長', '圖片很美', '侍應推薦'], ['作者拿吃東西比作什麼？', '學新語言', '交朋友', '旅行花錢'], ['「You just taste it」是說？', '不用翻譯就明白', '把字吃掉', '味道不好']] }
+,
+
+  /* ───── 第十七版：第十三程「大家都在說」嘅書 ───── */
+  { id: 'b33', lv: 1, en: 'The Last Runner', zh: '最後一個跑手', c: 'green', em: 'bib', p: [`
+My town has a race every spring.=我的鎮每年春天都有賽跑。
+This year I ran. I am not a runner.=今年我也跑了。我不是跑手。
+My number was 212. My shoes were new.=我的號碼是 212，鞋是新的。`, `
+After one mile, I was last.=跑了一英里，我排最後。
+Behind me there was only a car.=我後面只有一部車。
+It was very slow. A man in it was eating a sandwich.=它開得很慢，車裏的男人在吃三文治。`, `
+"Do you want to stop?" he asked.=「你想停嗎？」他問。
+"No," I said. "Do you?"=「不想，」我說，「你呢？」
+"I do this every year," he said. "Nobody talks to me."=「我每年都做這件事，」他說，「從來沒有人跟我說話。」`, `
+So we talked. We talked about cheese, his wife and the sea.=於是我們聊天，聊芝士、他太太和大海。
+At mile five, he gave me half of his sandwich.=到第五英里，他分了一半三文治給我。`, `
+At the end, the people were gone. The clock was off.=到了終點，人都走了，時鐘也關了。
+The man got out of his car. He clapped for me.=那個男人下了車，為我拍手。
+Next year I want to be last again.=明年，我還想跑最後。`],
+    q: [['「I」跑第幾？', '最後', '第一', '第二'], ['車裏的男人做什麼工作？', '跟在最後一個後面', '賣三文治', '做醫生'], ['為什麼明年還想跑最後？', '想再和他聊天', '鞋太新', '不喜歡贏']] },
+
+  { id: 'b34', lv: 1, en: 'The Ring in the Soup', zh: '湯裏的戒指', c: 'wine', em: 'soupring', p: [`
+Ben wanted to ask Ida a big question.=Ben 想問 Ida 一條大問題。
+He put a ring in her soup.=他把戒指放進她的湯裏。`, `
+Ida did not want soup that day.=那天 Ida 不想喝湯。
+She gave it to the man at the next table.=她把湯給了鄰桌的男人。
+Ben's face went white.=Ben 的臉變得很白。`, `
+The man was about seventy. His wife was with him.=那個男人大約七十歲，太太和他一起。
+He ate and ate. Then he stopped.=他一直喝，一直喝，然後停了。
+He took the ring out of his mouth.=他由嘴裏拿出那隻戒指。`, `
+He looked at it. He looked at his wife.=他看看戒指，又看看太太。
+"I lost mine at sea in 1990," she said. She began to cry.=「我的戒指，1990 年掉在海裏了。」她說着哭了起來。
+He put it on her hand. It was the right size.=他把戒指戴在她手上，剛剛好。`, `
+Everybody in the room clapped. Ben clapped too.=全場的人都拍手，Ben 也拍手。
+"Was that your ring?" said Ida.=「那是你的戒指嗎？」Ida 說。
+"Yes," he said.=「是。」他說。
+"Then my answer is yes," she said.=「那麼我的答案是：我願意。」她說。`],
+    q: [['Ben 把戒指放在哪裏？', 'Ida 的湯裏', '自己的口袋', '蛋糕裏'], ['老太太為什麼哭？', '以為丈夫送她戒指', '湯太辣', '她不見了錢包'], ['Ida 為什麼說「我願意」？', '看見 Ben 的好心', '戒指很貴', '她很肚餓']] },
+
+  { id: 'c1', lv: 2, ch: 1, sr: 'court', en: 'The Rooster', zh: '公雞', c: 'teal', em: 'cock', p: [`
+Court Room 3 is the smallest court in the country. It has one judge, four chairs and a clock that is wrong.=三號法庭是全國最小的法庭，只有一位法官、四張椅子和一個不準的時鐘。
+Judge Amina Reed hears small cases there: lost bikes, loud music, broken pots.=法官 Amina Reed 在這裏審小案件：不見了單車、音樂太吵、打破花盆。`, `
+On Monday there were two neighbours and a rooster in a box.=星期一來了兩個鄰居，和一隻裝在盒裏的公雞。
+"It sings at four in the morning," said Mr Bruno, the baker.=「牠凌晨四點就唱歌。」麵包師 Bruno 先生說。
+"It sings when it is light," said Mrs Dow. "That is its job."=「天亮了牠才唱，」Dow 太太說，「那是牠的工作。」`, `
+"At four it is dark," said the judge.=「四點天還是黑的。」法官說。
+Nobody had an answer. The rooster looked at the clock.=沒有人答得出。公雞看着時鐘。
+So the next night, at half past three, Judge Reed stood in the street in her coat.=於是第二晚三點半，Reed 法官穿着大衣站在街上。`, `
+At four o'clock, a bright light went on in the bakery window. It fell on Mrs Dow's garden.=四點正，麵包店的窗亮起了燈，照進 Dow 太太的花園。
+And the rooster sang.=公雞就唱歌了。`, `
+"The court finds the rooster not guilty," said the judge on Wednesday.=「本庭裁定：公雞無罪。」法官星期三說。
+"Mr Bruno shall buy a curtain. Mrs Dow shall get one loaf a week."=「Bruno 先生須買一幅窗簾。Dow 太太每星期得到一條麵包。」
+"And the rooster?" they asked.=「那公雞呢？」他們問。
+"The rooster," she said, "may keep the box."=「公雞嘛，」她說，「可以留着那個盒。」`],
+    q: [['Bruno 先生投訴什麼？', '公雞太早唱歌', '麵包不見了', '窗簾太舊'], ['公雞為什麼四點就唱？', '麵包店亮了燈', '牠肚子餓', '時鐘不準'], ['法官怎樣找到答案？', '半夜自己去看', '問別的鄰居', '看書']] },
+
+  { id: 'c2', lv: 2, ch: 2, sr: 'court', en: 'The Fence', zh: '籬笆', c: 'teal', em: 'fencehat', p: [`
+"Every year his fence moves," said Mrs Dow. "Ten centimetres into my garden."=「他的籬笆每年都會動，」Dow 太太說，「移進我的花園十厘米。」
+"Every year her fence moves," said Mr Bruno. "Ten centimetres into mine."=「她的籬笆每年都會動，」Bruno 先生說，「移進我的花園十厘米。」`, `
+Judge Reed asked for a map. The map was from 1911, and a mouse had eaten the border.=Reed 法官要看地圖。地圖是 1911 年的，邊界那一段被老鼠吃掉了。
+She measured both gardens. They were the same size, to the centimetre.=她量度兩個花園，大小一樣，一厘米都不差。`, `
+"When did you last speak to each other?" she asked.=「你們上一次跟對方說話，是什麼時候？」她問。
+"In court," they said together.=「在法庭上。」他們同聲說。
+"And before that?"=「再之前呢？」
+Nobody could remember.=沒有人記得。`, `
+That night, somebody quietly pulled the fence ten centimetres to the left.=那晚，有人靜靜地把籬笆向左拉了十厘米。
+An hour later, somebody quietly pulled it back.=一小時後，有人靜靜地把它拉回去。
+From the street, a woman in a coat watched them both.=街上有個穿大衣的女人，把兩個人都看在眼裏。`, `
+"I have seen the thieves," said the judge the next day. "They work hard. One of them wears slippers."=「我看見那些賊了，」法官第二天說，「他們很勤力，其中一個還穿着拖鞋。」
+Mrs Dow looked at her feet.=Dow 太太看看自己的腳。
+"The fence stays where it is. You two shall paint it. Together."=「籬笆不准再動。你們兩個要替它上油漆，一起上。」`],
+    q: [['兩個人都說對方做了什麼？', '偷偷移動籬笆', '打破地圖', '偷了花'], ['籬笆為什麼每年都「動」？', '兩個人晚上都去拉', '風太大', '老鼠咬斷了'], ['法官為什麼要他們一起油漆？', '想他們多說話', '籬笆太難看', '沒有工人']] },
+
+  { id: 'c3', lv: 2, ch: 3, sr: 'court', en: 'The Petition', zh: '請願書', c: 'teal', em: 'petpaper', p: [`
+The letter came on a Thursday. It was from the capital, and it was very short.=信在星期四來到，是首都寄來的，很短。
+"In accordance with the new budget, Court Room 3 will close at the end of the month."=「按照新的預算，三號法庭將於月底關閉。」`, `
+Judge Reed read it twice. Then she stopped the clock. It had been wrong anyway.=Reed 法官讀了兩次，然後把時鐘停了。反正它一直都不準。
+She did not tell anyone. But the baker saw her carry a box to her car, and in this town the baker is the news.=她沒有告訴任何人。但是麵包師看見她搬了一個箱上車，在這個鎮，麵包師就是新聞。`, `
+On Monday there was a table outside the bakery.=星期一，麵包店外面擺了一張桌子。
+"Sign here," Mrs Dow told everyone. "It is about our judge."=「在這裏簽名，」Dow 太太對每個人說，「是為了我們的法官。」
+Three hundred and forty people live in the town. By Friday there were three hundred and forty-one names.=鎮上有三百四十人。到星期五，名單上有三百四十一個名。`, `
+"One of these," said the man from the capital, "is a footprint."=「其中一個，」首都來的男人說，「是一個腳印。」
+"That is the rooster," said Mr Bruno. "He was here first."=「那是公雞，」Bruno 先生說，「他是第一個案件的主角。」`, `
+The man had come to lock the door. He looked at the four chairs. People were standing between them, and out into the street.=那個男人是來鎖門的。他看看那四張椅子，人們站在椅子之間，一直站到街上。
+"How many cases did you have last year?" he asked.=「你去年審了多少宗案件？」他問。
+"Ninety," said the judge. "Eighty of them are friends now."=「九十宗，」法官說，「其中八十宗，現在是朋友。」
+He put the key back in his pocket.=他把鎖匙放回口袋。`],
+    q: [['信上說什麼？', '法庭要關閉', '法官升職', '麵包加價'], ['為什麼多了一個名？', '公雞也「簽」了', '有人簽兩次', '數錯了'], ['「八十宗現在是朋友」說明什麼？', '小法庭幫到很多人', '案件太少', '法官不認真']] },
+
+  { id: 'c4', lv: 2, ch: 4, sr: 'court', en: 'The Wedding', zh: '婚禮', c: 'teal', em: 'courtring', p: [`
+In June, two people asked for Court Room 3 on a Saturday.=六月，有兩個人想在星期六借用三號法庭。
+"What is the case?" asked Judge Reed.=「是什麼案件？」Reed 法官問。
+"There is no case," said the young woman. "We would like to get married."=「沒有案件，」那個年輕女子說，「我們想結婚。」`, `
+Her name was Rosa Dow. His name was Leo Bruno.=她叫 Rosa Dow，他叫 Leo Bruno。
+"How long has this been going on?" said the judge.=「這件事有多久了？」法官說。
+"Since the fence," said Leo. "Somebody had to hold the paint."=「由籬笆那時開始，」Leo 說，「總要有人拿着油漆。」`, `
+On the day, Mr Bruno brought bread and Mrs Dow brought flowers. They sat side by side, because there were only four chairs.=那天，Bruno 先生帶了麵包，Dow 太太帶了花。他們並排坐，因為只有四張椅子。
+"If anyone knows a reason why these two should not marry," said the judge, "speak now."=「如果有人知道這兩個人不應該結婚的理由，」法官說，「請現在說。」
+Everybody looked at the box by the door. The rooster said nothing.=人人都看着門邊的盒。公雞一聲不響。`, `
+After the party, the two parents walked home. They stopped at the fence. It was very white.=派對之後，兩位家長走路回家，在籬笆前停下來。籬笆很白。
+"It is a good fence," said Mr Bruno.=「真是一道好籬笆。」Bruno 先生說。
+"It is," said Mrs Dow. "Do we need it?"=「是呀，」Dow 太太說，「我們還需要它嗎？」`, `
+In the morning there was one big garden, and a lot of wood for the oven.=第二天早上，只有一個大花園，還有一大堆可以放進烤爐的木。
+At four o'clock, a light went on. And the rooster sang.=四點正，燈亮了，公雞就唱歌。
+Nobody called the judge.=沒有人找法官。`],
+    q: [['結婚的是誰？', '兩個鄰居的孩子', '法官和麵包師', '兩個陌生人'], ['他們怎樣開始？', '一起油漆籬笆', '在婚禮上認識', '在麵包店排隊'], ['籬笆最後怎樣？', '拆了，變成柴', '再油漆一次', '搬去法庭']] },
+
+  { id: 'd33', lv: 3, en: 'The Night the War Stopped', zh: '戰爭停了一晚', c: 'navy', em: 'trenchlight', p: [`
+In December 1914, two armies lay in the mud of Belgium and France, sometimes less than a hundred metres apart.=1914 年 12 月，兩支軍隊躺在比利時和法國的泥濘裏，有些地方相距不到一百米。
+They could hear each other cough. They could smell each other's breakfast.=他們聽得到對方咳嗽，聞得到對方的早餐。
+Everyone had been told that the war would be over by Christmas.=人人都聽說，聖誕節前仗就會打完。`, `
+On Christmas Eve, the British saw small lights on the other side.=平安夜，英軍看見對面有小小的光。
+They were candles. The Germans had put little trees along the top of their trench.=那是蠟燭。德軍在戰壕頂上放了一排小樹。
+Then came a sound that nobody had expected in that place: singing.=接着傳來一種沒有人想過會在那裏聽到的聲音：歌聲。`, `
+The British did not know the words, but they knew the tune, so they answered with a song of their own.=英軍不懂歌詞，但是認得旋律，就用自己的歌來回應。
+Somebody shouted, "Come over!" Somebody else shouted, "You come here!"=有人大叫：「過來吧！」另一個人大叫：「你們過來！」
+In the end, a few men on each side climbed out and walked to the middle.=最後，兩邊各有幾個人爬出戰壕，走到中間。`, `
+They shook hands. They showed each other photographs of their children.=他們握手，互相看孩子的照片。
+They buried the dead who had been lying between the lines.=他們埋葬了一直躺在兩軍之間的死者。
+In some places, according to letters, there was even a football.=據一些信件說，有些地方甚至有足球。`, `
+It was not peace, and it was not everywhere. A few miles away, men were still being killed.=那不是和平，也不是到處都這樣。幾英里外，還有人被殺。
+The generals were furious, and gave orders that it must never happen again.=將軍們大怒，下令以後不准再發生。`, `
+One British captain wrote down how it ended.=一位英軍上尉寫下了它怎樣完結。
+At half past eight in the morning, he fired three shots into the air and put up a flag that said "Merry Christmas".=早上八點半，他向天開了三槍，掛起一面寫着「聖誕快樂」的旗。
+A German captain put up a sheet that said "Thank you".=一位德軍上尉掛起一塊布，寫着「謝謝」。
+The two men bowed to each other and went back down. Then there were two more shots, and the war was on again.=兩個人互相鞠躬，回到戰壕裏。然後再響了兩槍，仗又打起來了。`, `
+It would go on for almost four more years.=這場仗還要打差不多四年。
+But for one night, the men who were told to hate each other had been left alone.=但是有一個晚上，那些被命令要互相憎恨的人，沒有人管他們。
+And that is what they chose to do.=而他們選擇做的，就是這些。`],
+    q: [['小小的光是什麼？', '樹上的蠟燭', '槍火', '車燈'], ['將軍們有什麼反應？', '很生氣，不准再發生', '一起唱歌', '宣布和平'], ['最後兩句想說什麼？', '沒有人逼，人會選擇和平', '士兵很聽話', '打仗很好玩']] },
+
+  { id: 'd34', lv: 3, en: 'The Red-Headed League', zh: '紅髮會', c: 'red', em: 'redhair', p: [`
+This story is told again in simple English. Arthur Conan Doyle first told it in 1891.=這個故事用淺英文重新說一次。原著是柯南．道爾，1891 年寫。
+Mr Wilson had a small shop, a clever new helper and the reddest hair in London.=Wilson 先生有一家小店、一個聰明的新幫手，和全倫敦最紅的頭髮。
+"Mr Holmes," he said, "I have lost the best job in the world."=「福爾摩斯先生，」他說，「我失去了世上最好的工作。」`, `
+"My helper Vincent showed me an advertisement. The Red-Headed League wanted a man with red hair: four pounds a week."=「我的幫手 Vincent 給我看一個廣告：紅髮會要請一個紅頭髮的男人，每星期四鎊。」
+"And the work?" asked Holmes.=「工作是什麼？」福爾摩斯問。
+"To sit in an office from ten to two, and copy out the encyclopaedia. I could not leave the room, not even for a minute."=「由十點到兩點坐在辦公室，抄寫百科全書。我不可以離開房間，一分鐘也不行。」`, `
+"For eight weeks I wrote about Abbots and Archery and Armour. I had almost finished the letter A."=「八個星期以來，我抄了 Abbots、Archery、Armour。A 字部差不多抄完了。」
+"Then this morning there was a card on the door: THE RED-HEADED LEAGUE IS DISSOLVED."=「今天早上，門上貼着一張卡：紅髮會已經解散。」
+Holmes laughed until he had to hold his chair. Then he stopped laughing.=福爾摩斯笑到要扶着椅子。然後他不笑了。`, `
+"This helper of yours. He works for half pay?"=「你這個幫手，只收一半人工？」
+"He says he wants to learn the business. He is always down in the cellar, with his photographs."=「他說想學做生意。他常常在地窖裏弄照片。」
+That afternoon Holmes walked past the shop and hit the ground with his stick. He looked at the helper's knees. Then he walked round the corner, and there was a bank.=那天下午，福爾摩斯走過那家店，用手杖敲敲地面。他看看幫手的膝蓋，然後轉過街角，那裏有一家銀行。`, `
+"Why would anyone pay a man to copy a book?" he asked me.=「為什麼會有人出錢請人抄書？」他問我。
+"To get him out of his own house, four hours a day. And why? Because somebody was digging."=「為了令他每天離開自己的家四小時。為什麼？因為有人在挖地道。」
+"His knees were black with earth. The tunnel is finished, so the League is finished too. They will come tonight."=「他的膝蓋滿是泥土。地道挖好了，所以紅髮會也完了。他們今晚就會來。」`, `
+We waited in the dark under the bank, among boxes of French gold.=我們在銀行地下的黑暗裏，在一箱箱法國金幣之間等着。
+A stone in the floor moved. A light came up, then a white hand, then the clever new helper.=地板上一塊石頭動了。先是一道光，然後是一隻白手，然後是那個聰明的新幫手。
+"It is no use," said Holmes kindly. "You have done very well. Your red-headed idea was new, and it was brilliant."=「沒有用了，」福爾摩斯和氣地說，「你做得很好。紅頭髮這個主意很新，也很出色。」`],
+    q: [['紅髮會真正的目的是什麼？', '令店主離開自己的店', '出版百科全書', '幫助紅頭髮的人'], ['福爾摩斯為什麼看幫手的膝蓋？', '看有沒有泥土', '他受了傷', '褲子很貴'], ['賊人想偷什麼？', '銀行的金幣', '店裏的照片', '百科全書']] }
 
 ];

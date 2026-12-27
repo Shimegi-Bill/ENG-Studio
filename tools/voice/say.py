@@ -70,7 +70,8 @@ FIX={'Ms':'mˈɪz','Ea-nasir':'ˌAə nɑsˈɪɹ',"Ea-nasir's":'ˌAə nɑsˈɪɹz
  'Chiune':'ʧiˈunA','Sugihara':'sˌuɡihˈɑɹə','Nair':'nˈIəɹ','Provine':'pɹOvˈIn','Lol':'ˌɛlˌOˈɛl',
  'Chaika':'ʧˈIkə','Sagan':'sˈAɡən','Hokusai':'hˈOkʊsˌI','Osei':'ˌOsˈA',
  'Semmelweis':'sˈɛməlvˌIs','Barbier':'bɑɹbjˈA','Boateng':'bwˈɑtɛŋ','Ellory':'ˈɛləɹi',
- 'Ito':'ˈitO','Kikunae':'kˌikunˈɑA','Ikeda':'ikˈAdə','taikun':'tˈIkun','Nansen':'nˈɑnsən','Fridtjof':'fɹˈɪtjɔf','Chagall':'ʃəɡˈɑl','Wakayama':'wˌɑkəjˈɑmə','Dagen':'dˈɑɡən','assis':'ɑsˈi','Ivo':'ˈivO','wimmen':'wˈɪmɪn','Fell':'fˈɛl'}
+ 'Ito':'ˈitO','Kikunae':'kˌikunˈɑA','Ikeda':'ikˈAdə','taikun':'tˈIkun','Nansen':'nˈɑnsən','Fridtjof':'fɹˈɪtjɔf','Chagall':'ʃəɡˈɑl','Wakayama':'wˌɑkəjˈɑmə','Dagen':'dˈɑɡən','assis':'ɑsˈi','Ivo':'ˈivO','wimmen':'wˈɪmɪn','Fell':'fˈɛl',
+ 'Shizo':'ʃˈizO','Kanakuri':'kˌɑnəkˈuɹi','Vincenzo':'vɪnʧˈɛnzO','Peruggia':'pəɹˈuʤə','Ise':'ˈisA','Vigdís':'vˈɪɡdis','Finnbogadóttir':'fˈɪnbOɡəˌdɔtɪɹ','Olsen':'ˈOlsən','Westbay':'wˈɛstbA','Tarn':'tˈɑɹn','Haddad':'hədˈæd','Aston':'ˈæstən','Edie':'ˈidi','Libary':'lˈIbəɹi'}
 # 口語黐埋一齊讀嘅字
 RED={'bi':'bˈi','da':'dˈɑ','dontcha':'dˈOnʧə','aww':'ˈɔ','brr':'bˈɜɹ','shh':'ʃˈʃ','ugh':'ˈʌɡ','hmm':'hˈʌm','okaaay':'ˌOkˈA','bidakupadotigolabubidaku':'bidˈɑkupɑdˈOtiɡOlˈɑbubidˈɑku','oll':'ˈɔl','korrect':'kəɹˈɛkt'}
 # 同形字：(邊啲句, 邊個字, 音標)
@@ -78,7 +79,7 @@ HOM=[
  (r'^(The more you read|By the time you read this|["“]?I never read polls|Others follow what you read|who argue that|Those who argue|I read (one|at|my)|When you read)','read','ɹˈid'),
  (r'\b(used to (be|wash)$|^used to$)','used','jˈust'),
  (r'\bgot used to|get used to','used','jˈust'),(r'10,000 used to|ten thousand used to','used','jˈust'),
- (r'present or past','present','pɹˈɛzᵊnt'),(r'^present$','present','pɹˈɛzᵊnt'),(r'^excuse$','excuse','ɪkskjˈus'),(r'^refund$','refund','ɹˈifˌʌnd'),
+ (r'\bam used to','used','jˈust'),(r'^Bow once','bow','bˈW'),(r'sixty years, and read it','read','ɹˈɛd'),(r'present or past','present','pɹˈɛzᵊnt'),(r'^present$','present','pɹˈɛzᵊnt'),(r'^excuse$','excuse','ɪkskjˈus'),(r'^refund$','refund','ɹˈifˌʌnd'),
  (r'^Having read them','read','ɹˈɛd'),
  (r'seen it all their lives','lives','lˈIvz'),
 ]

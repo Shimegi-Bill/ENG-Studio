@@ -38,6 +38,9 @@ const collect=()=>{
   // 第十二程：每站查字典（句子、每個英文解釋）、接線、拼段落（連外人句）一包
   for(const id in E.DX){pk('y'+id.slice(1));E.DX[id].S.forEach(s=>{line(s.en);s.m.forEach(m=>tap(m[2]))})}
   for(const o of[E.WX,E.BX])for(const id in o){pk('y'+id.slice(1));o[id].L.forEach(l=>line(l.en));(o[id].X||[]).forEach(l=>line(l.en))}
+  // 第十三程：每站字的搭檔（句子、三塊字）、斷句、誰先誰後一包
+  for(const id in E.CMX){pk('y'+id.slice(1));E.CMX[id].S.forEach(s=>{line(s.en);s.o.forEach(o=>{add(o[0]);tap(o[0])})})}
+  for(const o of[E.ZBX,E.ODX])for(const id in o){pk('y'+id.slice(1));o[id].L.forEach(l=>line(l.en))}
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句
