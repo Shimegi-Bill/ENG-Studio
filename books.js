@@ -1,4 +1,4 @@
-/* ENG Studio 書架：116 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：124 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -2179,5 +2179,173 @@ We waited in the dark under the bank, among boxes of French gold.=我們在銀�
 A stone in the floor moved. A light came up, then a white hand, then the clever new helper.=地板上一塊石頭動了。先是一道光，然後是一隻白手，然後是那個聰明的新幫手。
 "It is no use," said Holmes kindly. "You have done very well. Your red-headed idea was new, and it was brilliant."=「沒有用了，」福爾摩斯和氣地說，「你做得很好。紅頭髮這個主意很新，也很出色。」`],
     q: [['紅髮會真正的目的是什麼？', '令店主離開自己的店', '出版百科全書', '幫助紅頭髮的人'], ['福爾摩斯為什麼看幫手的膝蓋？', '看有沒有泥土', '他受了傷', '褲子很貴'], ['賊人想偷什麼？', '銀行的金幣', '店裏的照片', '百科全書']] }
+,
 
+  /* ───── 第十八版：第十四程「好奇心」嘅書 ───── */
+  { id: 'b35', lv: 1, en: 'One Move a Day', zh: '一天一步', c: 'green', em: 'parkchess', p: [`
+There is a stone table in the park near my home.=我家附近的公園有一張石桌。
+There is a chess game on it. Nobody is playing.=桌上有一盤棋，但沒有人在下。`, `
+One morning I moved a white horse.=有一天早上，我走了一步白馬。
+The next day, someone had moved a black one.=第二天，有人走了一步黑馬。
+I looked around. I saw only birds.=我四處看，只看見小鳥。`, `
+So I made one move every morning.=於是我每天早上走一步。
+Every evening, someone made one back.=每天傍晚，都有人回我一步。
+In the rain, there was a plastic bag over the board.=下雨時，棋盤上蓋着一個膠袋。`, `
+In April I was sick for a week.=四月，我病了一星期。
+When I came back, the board had not changed.=我回來的時候，棋盤沒有變過。
+There was a small note: "Are you all right?"=上面有一張小字條：「你還好嗎？」`, `
+Yesterday I lost the game.=昨天，我輸了那盤棋。
+Under my king there was another note.=我的國王下面，有另一張字條。
+"Again? I am at the next table. I have tea."=「再來一盤？我就在旁邊那張桌子，有茶。」`],
+    q: [['「我」怎樣和那個人下棋？', '每天各走一步', '用電話', '每晚見面'], ['為什麼棋盤一星期沒有變？', '對方在等「我」', '棋子不見了', '下大雨'], ['最後那個人想做什麼？', '見面再下一盤', '把棋拿走', '賣茶']] },
+
+  { id: 'b36', lv: 1, en: 'The Golden Touch', zh: '點石成金', c: 'ochre', em: 'goldrose', p: [`
+This is an old Greek story.=這是一個古老的希臘故事。
+King Midas had a big house, a garden and a little girl.=Midas 王有一間大屋、一個花園，和一個小女兒。
+But he wanted more gold.=但他想要更多金子。`, `
+One day he helped an old man. The man was a friend of a god.=有一天，他幫了一個老人。老人是神的朋友。
+"You can have one wish," said the god.=「你可以許一個願。」神說。
+"I want everything I touch to turn to gold!"=「我想我碰到的東西都變成金！」`, `
+He touched a chair. Gold! He touched a rose. Gold!=他碰一碰椅子，變金了！碰一碰玫瑰，變金了！
+He laughed and ran round the garden.=他笑着在花園裏跑來跑去。
+Then he was hungry.=後來他餓了。`, `
+He picked up some bread. It was hard and yellow.=他拿起麪包，麪包又硬又黃。
+He picked up a cup. He could not drink the water.=他拿起杯，水不能喝。
+His little girl ran in and put her arms round him.=小女兒跑進來，抱住了他。
+"No!" he cried. It was too late.=「不要！」他大叫。太遲了。`, `
+"Please take it back," he told the god. "I was a fool."=「請你收回吧，」他對神說，「我真蠢。」
+"Then go and wash in the river."=「那就去河裏洗一洗。」
+He washed. He carried water home in his two hands.=他洗了，又用雙手把水捧回家。
+He put it on the rose. Then he put it on her.=他把水灑在玫瑰上，然後灑在她身上。
+She opened her eyes. "Why are you wet?" she said.=她睜開眼睛。「你為什麼濕了？」她說。`],
+    q: [['Midas 許了什麼願？', '碰到的都變成金', '有很多麪包', '永遠不會死'], ['他什麼時候開始後悔？', '想吃東西的時候', '碰玫瑰的時候', '見到神的時候'], ['怎樣令女兒變回來？', '用河水灑在她身上', '再碰她一次', '給神很多金']] },
+
+  { id: 's1', lv: 2, en: 'The Radio', zh: '收音機', c: 'blue', em: 'fixradio', p: [`
+Nadia lost her job at the factory in January. In February she asked the library for a table.=一月，Nadia 失去了工廠的工作。二月，她向圖書館借一張桌子。
+"What for?" asked the librarian, a quiet woman named Eleanor.=「用來做什麼？」圖書館員問。她叫 Eleanor，話不多。
+"To fix things. For free. On Saturdays."=「修東西。免費。逢星期六。」
+Eleanor looked at her for a long time. "Take the one by the back wall," she said.=Eleanor 看了她很久。「用靠後牆那張吧。」她說。`, `
+On the first Saturday, nobody came. Nadia repaired her own glasses.=第一個星期六，沒有人來。Nadia 修好了自己的眼鏡。
+On the second Saturday, a boy put an old brown radio in front of her.=第二個星期六，一個男孩把一部棕色舊收音機放在她面前。
+"It was my great-grandfather's," he said. "It only whispers."=「是我曾祖父的，」他說，「它只會小聲說話。」`, `
+She took out four screws and lifted the back off.=她拆了四粒螺絲，打開後蓋。
+It was dusty, but the work inside was beautiful. Every wire was tied with red thread.=裏面有很多灰塵，但手工很漂亮，每條電線都用紅線綁好。
+Then she saw why it whispered. Something was stuck behind the speaker.=然後她看見它為什麼小聲：喇叭後面卡着一樣東西。`, `
+It was a small iron key, wrapped in paper.=那是一條小鐵鑰匙，用紙包着。
+On the paper, in neat blue letters, someone had written: "For E., when you are ready."=紙上有整齊的藍色字：「給 E，等你準備好的時候。」
+In the corner there was a drawing of an owl.=角落畫了一隻貓頭鷹。`, `
+"Is there an E. in your family?" Nadia asked.=「你家裏有沒有名字是 E 開頭的人？」Nadia 問。
+The boy thought. "Only my cat. And he is not ready for anything."=男孩想了想。「只有我的貓。而牠什麼都未準備好。」
+She turned the radio on. A trumpet jumped out of it, loud and clear.=她打開收音機，小號聲跳了出來，又響又清楚。
+At the desk across the room, Eleanor dropped a whole pile of books.=房間另一邊的櫃枱，Eleanor 把整疊書掉到地上。`],
+    q: [['收音機為什麼只會小聲說話？', '喇叭後面卡着東西', '電池快用完', '有一條線斷了'], ['字條上寫了什麼？', '給 E，等你準備好', '小心觸電', '請修好我'], ['最後 Eleanor 為什麼掉了書？', '她好像知道些什麼', '書太重', '她不喜歡音樂']] },
+
+  { id: 's2', lv: 2, en: 'Ten Past Four', zh: '四時十分', c: 'blue', em: 'fixclock', p: [`
+After the radio, people talked. By March there was a queue.=收音機之後，消息傳開了。到了三月，已經有人排隊。
+Nadia fixed a toaster, two lamps and a doll that said "Mama" in a man's voice.=Nadia 修了一部多士爐、兩盞燈，和一個用男人聲音叫「媽媽」的洋娃娃。`, `
+Then Mrs Achebe brought a kitchen clock.=後來 Achebe 太太拿來一個廚房時鐘。
+"It stops every day at ten past four," she said. "Every day, for thirty years."=「它每天四時十分就停，」她說，「三十年來，天天如此。」
+"And you never had it repaired?"=「你從來沒有拿去修？」
+"I drink my tea at ten past four. It was very useful."=「我四時十分喝茶，它很有用。」`, `
+"So why now?" asked Nadia.=「那為什麼現在要修？」Nadia 問。
+"Last week it stopped at five. My whole day was wrong."=「上星期它五點才停，我整天都亂了。」
+Nadia opened it. Red thread again. A small owl again, cut into the wood.=Nadia 打開它。又是紅線，木頭上又刻着一隻小貓頭鷹。`, `
+Something thin had slipped down between the wheels.=有一片薄薄的東西滑到齒輪中間。
+It was half of a drawing: some shelves, a line of numbers and an arrow.=那是半幅圖：幾個書架、一行數字和一個箭嘴。
+"Who sold you this clock?" she asked.=「這個鐘是誰賣給你的？」她問。
+"Nobody sold it. Mr Brand mended it. He mended everything in this town."=「不是買的，是 Brand 先生修的。鎮上什麼東西都是他修的。」`, `
+"Where is his shop?"=「他的店在哪裏？」
+Mrs Achebe looked surprised. "You are sitting in it, dear. They built the library over it."=Achebe 太太很驚訝。「親愛的，你正坐在裏面。圖書館就建在上面。」
+Nadia looked at the back wall. It was only a wall, with a shelf of maps.=Nadia 看看後牆。只是一面牆，放着一架子地圖。
+She fixed the clock. It still stops at ten past four. Mrs Achebe had asked for that.=她修好了時鐘。它仍然在四時十分停。那是 Achebe 太太要求的。`],
+    q: [['時鐘每天什麼時候停？', '四時十分', '五點', '中午'], ['Brand 先生的店以前在哪裏？', '就在圖書館這個位置', '在廚房隔壁', '在另一個城市'], ['修好之後，時鐘怎樣？', '照樣在四時十分停', '永遠不會停', '不能再用']] },
+
+  { id: 's3', lv: 2, en: 'The Owl', zh: '貓頭鷹', c: 'blue', em: 'fixowl', p: [`
+Now Nadia looked for owls.=從此 Nadia 到處找貓頭鷹。
+She found one under a sewing machine, and one inside the church bell rope box.=她在一部衣車底下找到一隻，在教堂放鐘繩的箱裏又找到一隻。
+A man at the bus station let her look at the ticket machine. There it was, behind the coins.=巴士站的人讓她看看售票機。硬幣後面，果然有一隻。`, `
+The other half of the drawing was in a music box.=另一半的圖，藏在一個音樂盒裏。
+It belonged to the baker. It played nine notes and then coughed.=音樂盒是麪包師傅的，彈完九個音就會咳嗽。
+She put the two halves together on the table. Shelves. Numbers. An arrow.=她把兩半圖在桌上拼好。書架、數字、箭嘴。
+Under the arrow there were two words: "Small door."=箭嘴下面有兩個字：「小門」。`, `
+"Tell me about Mr Brand," she said to Mrs Achebe.=「給我說說 Brand 先生吧。」她對 Achebe 太太說。
+"He had a daughter. She wanted to learn his work. He said it was no job for a girl."=「他有一個女兒，想跟他學手藝。他說那不是女孩做的工作。」
+"What happened?"=「後來呢？」
+"They shouted. She left. He was sorry the same evening, but she was already on a train."=「他們吵了一場，她走了。他當晚就後悔了，但她已經上了火車。」`, `
+"Did he write to her?"=「他有寫信給她嗎？」
+"He did not know where. So he put notes inside the things he fixed. He thought: one day she will open one."=「他不知道寄去哪裏。所以他把字條放進修好的東西裏。他想：總有一天，她會打開其中一件。」
+Nadia could not speak for a moment.=Nadia 一時說不出話來。
+"Did she ever come back?"=「她有沒有回來？」`, `
+"Years later, when he was gone. She asked for a job here, and she never told anyone why."=「很多年後才回來，那時他已經不在。她在這裏找了份工作，從來沒有告訴別人原因。」
+Mrs Achebe finished her tea.=Achebe 太太喝完了茶。
+"You know her," she said. "She gave you this table."=「你認識她的，」她說，「這張桌子就是她給你的。」`],
+    q: [['Brand 先生為什麼和女兒吵架？', '他不讓她學修東西', '她弄壞了收音機', '她想賣掉店'], ['他為什麼把字條放進修好的東西裏？', '希望女兒有一天打開', '怕忘記', '想做廣告'], ['他的女兒是誰？', 'Eleanor', 'Achebe 太太', 'Nadia']] },
+
+  { id: 's4', lv: 2, en: 'The Small Door', zh: '小門', c: 'blue', em: 'fixdoor', p: [`
+Nadia waited until the library closed.=Nadia 等到圖書館關門。
+She put the key and the two halves of the drawing on Eleanor's desk. She did not say anything.=她把鑰匙和兩半張圖放在 Eleanor 的桌上，什麼也沒有說。
+Eleanor touched the red thread. "I heard that radio," she said, "and I knew."=Eleanor 摸摸那條紅線。「我一聽到那部收音機，」她說，「就知道了。」`, `
+"Why did you never look?"=「你為什麼從來沒有找？」
+"I opened nothing for thirty years. I was afraid there would be no note."=「三十年來，我什麼也沒有打開過。我怕裏面沒有字條。」
+"And if there was?"=「如果有呢？」
+"Then I would have to stop being angry."=「那我就不可以再生氣了。」`, `
+They moved the shelf of maps. Behind it there was a small door, no higher than a chair.=她們移開放地圖的架子。後面有一道小門，比椅子高不了多少。
+The key turned as if someone had oiled it yesterday.=鑰匙一轉就開，好像昨天才有人加過油。
+Eleanor had to go in on her knees.=Eleanor 要跪着爬進去。`, `
+Inside there was a workbench, a lamp and forty years of dust.=裏面有一張工作枱、一盞燈，和四十年的灰塵。
+There were two chairs. One was his. The other was new, and lower, and nobody had ever sat on it.=有兩張椅。一張是他的。另一張是新的，矮一點，從來沒有人坐過。
+On it was a box of tools, with a name cut into the lid: ELEANOR.=椅上有一個工具箱，蓋上刻着名字：ELEANOR。`, `
+She opened it. Every tool was the right size for a smaller hand.=她打開它。每件工具的大小，都適合比較小的手。
+There was no letter. There did not need to be one.=裏面沒有信，也不需要有。
+Nadia said quietly, "The baker's music box still coughs. I cannot find out why."=Nadia 輕聲說：「麪包師傅的音樂盒還在咳嗽，我找不到原因。」`, `
+Eleanor sat down on the low chair. She turned on the lamp. It worked.=Eleanor 坐上那張矮椅，打開燈。燈亮了。
+"Pass me the small screwdriver," she said.=「把小的螺絲批遞給我。」她說。
+The sign on the library door is different now: REPAIRS, SATURDAYS AND SUNDAYS. ASK FOR EITHER OF US.=圖書館門上的牌子換了：維修，星期六及星期日，找我們哪一個都可以。`],
+    q: [['Eleanor 為什麼一直不去找字條？', '怕裏面什麼也沒有', '她不知道有小門', '她很忙'], ['第二張椅是給誰的？', '給女兒，一起工作', '給客人坐', '給 Nadia'], ['最後圖書館有什麼改變？', '兩個人一起修東西', '關門了', '收音機不見了']] },
+
+  { id: 'd35', lv: 3, en: 'The Film Star and the Torpedo', zh: '女明星和魚雷', c: 'plum', em: 'hedystar', p: [`
+In 1941, the most beautiful woman in Hollywood spent her evenings at a drawing table.=1941 年，荷里活最美麗的女人，晚上都坐在繪圖桌前。
+Hedy Lamarr was a star. Directors gave her good dresses and very few lines.=Hedy Lamarr 是大明星。導演給她漂亮的裙子，卻很少給她對白。
+She was bored. So, when the filming stopped, she invented things.=她覺得很悶。所以，拍完戲之後，她就去發明東西。`, `
+She had been born in Vienna. Her first husband sold weapons, and he took her to his business dinners.=她在維也納出生。第一任丈夫賣軍火，常常帶她去生意飯局。
+The men talked about ships and guns in front of her. Nobody imagined that she was listening.=男人在她面前談軍艦和槍炮，沒有人想到她在聽。
+She was. One day she packed her bags and ran away, and she took what she had heard with her.=她在聽。有一天她收拾行李逃走，把聽到的一切也帶走了。`, `
+Now there was a war. A torpedo could be guided by radio, but an enemy could find the radio signal and block it.=後來戰爭爆發。魚雷可以用無線電導航，但敵人找到信號，就可以把它截斷。
+Her idea was simple. What if the signal kept jumping from one frequency to another?=她的想法很簡單：如果信號不停由一個頻率跳到另一個呢？
+The enemy could not block what he could not find. But the ship and the torpedo had to jump together, at exactly the same moment.=敵人找不到，就截不斷。但軍艦和魚雷一定要在同一刻一起跳。`, `
+She told her neighbour at dinner, a composer named George Antheil.=吃晚飯時，她把這件事告訴了鄰座的作曲家 George Antheil。
+It was a lucky choice. He had once written music for player pianos, which play by themselves from a roll of paper with holes in it.=她找對了人。他曾經為自動鋼琴寫曲，那種琴靠一卷有洞的紙自己彈奏。
+He knew how to make several of them play in time. Two rolls, one in the ship and one in the torpedo, could change the signal in the same way.=他懂得怎樣令幾部琴同步。兩卷紙，一卷在軍艦，一卷在魚雷，就可以用同樣的方式轉換信號。`, `
+In August 1942 they received a patent. They offered it to the Navy.=1942 年 8 月，他們取得專利，把它交給海軍。
+The Navy said that the machine would be too big to fit in a torpedo, and put the papers away.=海軍說那部機器太大，放不進魚雷，就把文件收起來了。
+People told her that a film star could help the war more by selling war bonds. She sold millions of dollars' worth.=有人對她說，明星去賣戰爭債券，幫助更大。她賣出了幾百萬元。`, `
+Twenty years later, when the patent had run out, the Navy began to use signals that jumped. She was paid nothing.=二十年後，專利已經過期，海軍才開始用會跳的信號。她一分錢也沒有收到。
+Today many wireless machines share crowded air with the help of ideas like hers.=今天，很多無線裝置要在擠迫的空中分享信號，靠的就是這一類想法。
+When an award finally came, she was over eighty and living quietly, far from the cameras.=等到終於有獎頒給她，她已經八十多歲，過着平靜的生活，遠離鏡頭。
+For most of her life the world had looked at her. It had taken fifty years to listen.=她一生大部分時間，全世界都在看她。要到五十多年後，才有人聽她說話。`],
+    q: [['她的主意是什麼？', '令信號不停轉換頻率', '把魚雷做得更小', '用電影騙敵人'], ['作曲家怎樣幫忙？', '用自動鋼琴的紙卷令兩邊同步', '寫了一首軍歌', '認識海軍的人'], ['最後一句想說什麼？', '人人只看外表，很遲才聽她的話', '她的電影太舊', '她說話太小聲']] },
+
+  { id: 'd36', lv: 3, en: 'The Thread', zh: '迷宮裏的線', c: 'navy', em: 'mazethread', p: [`
+This is an old Greek story, told again in simple English.=這是一個古老的希臘故事，用淺英文重新說一次。
+Under the palace of Crete there was a maze. In the middle of the maze lived the Minotaur, half man, half bull.=克里特王宮下面有一座迷宮。迷宮中間住着 Minotaur，一半是人，一半是牛。
+Every nine years, a ship came from Athens with fourteen young people in it. It always went home empty.=每九年，就有一艘船由雅典來，載着十四個年輕人。船總是空着回去。`, `
+"This time I will go," said Theseus, the king's son, "and I will kill it."=「今次我去，」國王的兒子 Theseus 說，「我會殺死牠。」
+His father could not stop him. "The ship has a black sail," the old man said. "If you live, change it for a white one. Then I will know before you land."=父親阻止不了他。「那艘船用黑帆，」老人說，「如果你活着，就換上白帆。那麼你未上岸，我就會知道。」
+Theseus promised.=Theseus 答應了。`, `
+In Crete, the king's daughter saw him walk off the ship. Her name was Ariadne.=在克里特，國王的女兒看着他下船。她叫 Ariadne。
+"You may be strong enough to kill it," she told him that night. "But nobody has ever found the way out."=「你也許夠強壯，可以殺死牠，」那天晚上她對他說，「但從來沒有人找得到出口。」
+She put something small into his hand. It was a ball of thread.=她把一件小東西放在他手裏。那是一個線球。`, `
+He tied one end to the door and walked into the dark.=他把一端綁在門上，走進黑暗。
+Left, right, left again. The passages looked the same. He let the thread run through his fingers.=左，右，再左。通道看起來都一樣。他讓線由指間滑過。
+He smelled the monster before he heard it, and he heard it before he saw it.=他先聞到怪物的氣味，再聽到聲音，最後才看見牠。
+It was a short fight. It was a long way back. But the thread was there, all the way to the door.=打鬥很短，回去的路很長。但那條線一直在，直到門口。`, `
+They sailed that night, all of them, and Ariadne too.=當晚他們全部上船離開，Ariadne 也一起走。
+On the way they stopped at an island. She fell asleep on the beach, and in the morning the ship was gone.=途中他們停在一個小島。她在沙灘上睡着了，到了早上，船已經不見了。
+The old writers do not agree about why. Some say a god wanted her. Some say that he simply forgot.=古時的作家說法不一。有人說有一個神想得到她，也有人說，他只是忘了。`, `
+He forgot something else as well.=他還忘記了另一件事。
+Every day the old king had stood on a high rock, watching the sea.=老國王每天站在高高的岩石上，望着大海。
+At last he saw the ship. The sail was black.=終於，他看見了那艘船。帆是黑色的。
+He did not wait for it to come closer. The sea under that rock still has his name: the Aegean.=他沒有等船靠近。岩石下的那片海，今天仍然用他的名字：愛琴海。
+Theseus had remembered every turn of the maze. It was the easy things that he lost.=迷宮裏每一個彎，Theseus 都記得。他失去的，都是容易記住的東西。`],
+    q: [['Ariadne 給了他什麼？', '一個線球', '一把劍', '一幅地圖'], ['國王看見黑帆，以為怎樣？', '兒子死了', '有敵人來', '船要沉了'], ['最後一句是說什麼？', '他勝過最難的，卻忘了簡單的承諾', '迷宮很容易走', '他記性一直很好']] }
 ];

@@ -2322,6 +2322,175 @@ window.ENG_DATA = {
           ['She~佢|is marrying~要嫁俾|the boy next door~隔籬嘅男仔', 'SVO', '佢要嫁俾隔籬嗰個男仔。', '1:is marrying with,is marry to', 'She is marrying with the boy next door.', 'marry 後面直接係人，唔使 with。', 'ring home']
         ] }
       ]
+    },
+    /* 第十四程「好奇心」 */
+    {
+      name: '輪到邊個、點樣算贏', shape: 'SVCN', plus: 1, idea: '玩遊戲嘅英文有三招。輪到邊個：It is my turn to …。點樣算贏：the first player to …。唔准做乜嘢：stop you from …，from 後面加 ing。',
+      ex: 0,
+      cmp: [['It is my turn washing up.', 'It is my turn to wash up.', '輪到邊個做：turn 後面用 to 加動詞。'], ['The first player reaches home wins.', 'The first player to reach home wins.', '「第一個做到嘅人」：中間加 to。']],
+      lessons: [
+        { name: '輪到邊個', s: [
+          ['It~（呢件事）|is~係|my turn~輪到我|to roll the dice~擲骰子', 'SVCN', '輪到我擲骰子喇。', '3:rolling the dice,roll the dice', 'It is my turn rolling the dice.', '輪到邊個做：turn 後面用 to 加動詞。', 'dice man'],
+          ['We~我哋|take turns~輪流|to drive~揸車', 'SVN', '我哋輪流揸車。', '1:take turn,make turns', 'We take turn to drive.', '「輪流」一定多過一次，所以 turns 有 s。', 'car people'],
+          ['Whose turn~輪到邊個|is~係|it~呢件事|to wash up~洗碗', 'CVSN', '輪到邊個洗碗？', "0:Who turn,Who's turn", 'Who turn is it to wash up?', "「邊個嘅」係 whose；who's 係 who is。", 'plate question'],
+          ['Deal~派俾|each player~每個玩家|five cards~五張牌', 'VIO', '派俾每個玩家五張牌。', '1:each players,every players', 'Deal each players five cards.', 'each 後面淨係講一個，唔加 s。', 'cards people'],
+          ['Please wait~請等|until everyone~到每個人|has had a turn~都玩過一次', 'VSV', '請等到每個人都玩過一次。', '2:have had a turn,has have a turn', 'Please wait until everyone have had a turn.', 'everyone 當作一個人：用 has。', 'people clock']
+        ] },
+        { name: '點樣算贏', s: [
+          ['The first player~第一個玩家|to reach home~到達終點嘅|wins~贏', 'SDV', '最先到終點嘅玩家贏。', '1:reaches home,reach home', 'The first player reaches home wins.', '「第一個做到嘅」：the first … to …。', 'trophy home'],
+          ['The last one~最後一個|to leave~離開嘅|turns off~熄咗|the lights~燈', 'SDVO', '最後離開嘅人要熄燈。', '2:turn off,turning off', 'The last one to leave turn off the lights.', '主角係 the last one，一個人：turns。', 'door light'],
+          ['The player~玩家|with the most points~分數最高嘅|is~係|the winner~贏家', 'SDVC', '分數最高嘅玩家贏。', '1:with the more points,with most the points', 'The player with the more points is the winner.', '三個人以上比較，用 the most。', 'trophy star'],
+          ['You~你|win~贏|by using all your cards~靠用完所有牌', 'SVM', '用完所有牌，你就贏。', '2:by use all your cards,with use all your cards', 'You win by use all your cards.', 'by 後面嘅動詞加 ing。', 'cards trophy'],
+          ['Nobody~冇人|has beaten~打敗過|her record~佢嘅紀錄|yet~仲', 'SVOM', '仲未有人打破佢嘅紀錄。', '1:has beat,have beaten', 'Nobody has beat her record yet.', 'beat、beat、beaten：has 後面用第三個。', 'record cross']
+        ] },
+        { name: '唔准咁樣', s: [
+          ['This rule~呢條規則|stops~阻止|people~啲人|from cheating~出貓', 'SVOM', '呢條規則防止有人出貓。', '3:to cheat,from cheat', 'This rule stops people to cheat.', '阻止人哋做：stop … from 加 ing。', 'cards cross'],
+          ['Nothing~乜嘢都|can keep~唔可以阻止|him~佢|from playing~玩', 'SVOM', '乜嘢都唔可以阻止佢玩。', '3:to play,of playing', 'Nothing can keep him to play.', 'keep … from ing 都係「阻止」。', 'dice heart'],
+          ['Once you let go,~你一放手|you~你|cannot take~唔可以攞|the move~嗰一步|back~返嚟', 'MSVOM', '一放手，就唔可以反悔。', '0:Once you will let go;,Once you letting go;', 'Once you will let go, you cannot take the move back.', 'once 後面講將來，都用現在式。', 'hand cross'],
+          ['You~你|lose~失去|a turn~一次機會|if you land on red~如果行到紅色格', 'SVOM', '行到紅色格，就停一次。', '1:loose,lost', 'You loose a turn if you land on red.', 'lose 係失去；loose 係鬆，多咗一個 o。', 'dice cross'],
+          ['No player~冇玩家|may hold~可以攞住|more than seven cards~多過七張牌', 'SVO', '每個玩家最多攞七張牌。', '2:more than seven card,more seven cards', 'No player may hold more than seven card.', '七張：cards 要加 s。', 'cards hand']
+        ] }
+      ]
+    },
+    {
+      name: '唔肯動、出咗毛病', shape: 'SVM', plus: 1, idea: "嘢壞咗，英文會當佢有脾氣：won't 唔止係「將來唔會」，都係「點樣都唔肯」。想講有毛病，用 something wrong with。",
+      ex: 0,
+      cmp: [["The car doesn't will start.", "The car won't start.", "「唔肯」：won't 後面直接加動詞。"], ['There is wrong something with it.', 'There is something wrong with it.', '形容 something，形容詞放後面。']],
+      lessons: [
+        { name: '佢唔肯', s: [
+          ["The car~車|won't start~發郁唔到|in cold weather~天凍嗰陣", 'SVM', '天一凍，架車就開唔着。', "1:won't to start,doesn't will start", "The car won't to start in cold weather.", "won't 後面直接係動詞，唔使 to。", 'car snow'],
+          ["This stain~呢塊污漬|won't come out~洗唔掉|in the wash~喺洗衣機入面", 'SVM', '呢塊污漬點樣都洗唔掉。', "1:won't go up,don't come out", "This stain won't go up in the wash.", '污漬、牙「離開」：come out。', 'shirt cross'],
+          ['The lid~蓋子|refuses~唔肯|to move~動', 'SVN', '蓋子點樣都唔肯動。', '2:moving,move', 'The lid refuses moving.', 'refuse 後面用 to 加動詞。', 'cup hand'],
+          ['The window~窗|is stuck~卡住咗|halfway~喺一半', 'SVM', '窗卡喺一半，唔上唔下。', '1:is stick,stucks', 'The window is stick halfway.', '卡住咗：stuck，係一個狀態。', 'window cross'],
+          ["However hard I push,~無論我幾大力推|it~佢|won't budge~郁都唔郁", 'MSV', '無論幾大力推，佢郁都唔郁。', '0:However I push hard;,How ever I hard push;', "However I push hard, it won't budge.", 'however 後面緊接形容詞或者副詞。', 'door hand']
+        ] },
+        { name: '邊度唔啱', s: [
+          ['There~（有）|is~有|something wrong~有啲唔啱|with the brakes~煞車掣', 'SVCM', '煞車有啲毛病。', '2:wrong something,something wrongly', 'There is wrong something with the brakes.', 'something 後面先放形容詞。', 'car cross'],
+          ['What~乜嘢|is~係|the matter~毛病|with your phone~你嘅電話', 'CVSM', '你嘅電話有乜嘢毛病？', '3:of your phone,in your phone', 'What is the matter of your phone?', '邊樣嘢有毛病：with。', 'phone question'],
+          ['The heater~暖爐|makes~發出|a funny noise~怪聲|at night~夜晚', 'SVOM', '暖爐夜晚會發出怪聲。', '1:does,says', 'The heater does a funny noise at night.', '發出聲：make a noise。', 'sound moon'],
+          ['It~佢|worked~運作|perfectly~完全正常|until this morning~直到今朝', 'SVMM', '直到今朝，佢仲係好好嘅。', '2:perfect,more perfect', 'It worked perfect until this morning.', '點樣運作：perfectly，加 ly。', 'phone clock'],
+          ['The machine~機器|gave~俾咗|no warning~冇警告|before it broke~壞之前', 'SVOM', '機器壞之前，毫無先兆。', '2:not warning,no warn', 'The machine gave not warning before it broke.', '名詞前面用 no，唔使 not。', 'light cross']
+        ] },
+        { name: '值唔值得修', s: [
+          ['These shoes~呢雙鞋|need~需要|mending~補返', 'SVN', '呢雙鞋要補喇。', '2:to mend,mended', 'These shoes need to mend.', '嘢需要「俾人修」：need 加 ing。', 'shoe redo'],
+          ['It~佢|is not worth~唔值得|repairing~維修', 'SVN', '佢唔值得整返。', '2:to repair,repair', 'It is not worth to repair.', 'worth 後面加 ing。', 'money cross'],
+          ['It~（呢件事）|would be~會係|cheaper~平少少|to buy a new one~買一個新嘅', 'SVCN', '買個新嘅仲平少少。', '2:more cheap,cheapest', 'It would be more cheap to buy a new one.', '短字比較：cheap 加 er。', 'shop money'],
+          ['With a little oil,~加少少油|it~佢|will be~會係|as good as new~好似新嘅一樣', 'MSVC', '加少少油，佢就同新嘅一樣。', '3:as good than new,so good as new', 'With a little oil, it will be as good than new.', '一樣：as … as，兩邊都係 as。', 'drop star'],
+          ['Unplug~拔掉插頭|it~佢|before you touch it~碰佢之前', 'VOM', '碰佢之前，先拔咗插頭。', '2:before you will touch it,before touch it', 'Unplug it before you will touch it.', 'before 後面講將來，都用現在式。', 'light hand']
+        ] }
+      ]
+    },
+    {
+      name: '用嚟做乜嘢、靠乜嘢動', shape: 'SVM', plus: 1, idea: '介紹一件嘢，講三件事就夠。用嚟做乜嘢：is designed to …。靠乜嘢動：runs on …。佢令你可以點樣：allows you to …。',
+      ex: 0,
+      cmp: [["It is designed for fit a child's hand.", "It is designed to fit a child's hand.", '後面係動詞用 to；後面係名詞用 for。'], ['The app lets you to see in the dark.', 'The app lets you see in the dark.', 'let 後面唔使 to；allow 後面要用 to。']],
+      lessons: [
+        { name: '用嚟做乜嘢', s: [
+          ['The handle~手柄|is designed~設計成|to fit a small hand~適合細手', 'SVN', '手柄係為細手設計嘅。', '2:for fit a small hand,fit a small hand', 'The handle is designed for fit a small hand.', '後面係動詞，用 to。', 'hand check'],
+          ['This chair~呢張椅|is designed~設計|for long flights~為長途飛機', 'SVM', '呢張椅係為長途飛機設計嘅。', '2:to long flights,for long flight', 'This chair is designed to long flights.', '後面係名詞，用 for。', 'chair plane'],
+          ['This knife~呢把刀|is used~用嚟|for cutting bread~切麪包', 'SVM', '呢把刀用嚟切麪包。', '2:for cut bread,to cutting bread', 'This knife is used for cut bread.', 'for 後面嘅動詞加 ing。', 'plate check'],
+          ['The small hole~細洞|is~係|there~喺嗰度|to let the steam out~俾蒸氣出嚟', 'SVAN', '嗰個細洞係俾蒸氣出嚟嘅。', '3:let the steam out,to letting the steam out', 'The small hole is there let the steam out.', '講目的，用 to 加動詞。', 'pot drop'],
+          ['What~乜嘢|is~係|this button~呢個掣|for~用嚟做', 'CVSM', '呢個掣係用嚟做乜嘢嘅？', '3:to,use', 'What is this button to?', '問用途：What … for，for 放最尾。', 'question hand']
+        ] },
+        { name: '靠乜嘢動', s: [
+          ['The clock~時鐘|runs on~靠|a single battery~一粒電池', 'SVO', '時鐘靠一粒電池就可以動。', '1:runs with,run on', 'The clock runs with a single battery.', '機器靠乜嘢動：run on。', 'clock light'],
+          ['The lamp~燈|is powered~推動|by the sun~由太陽', 'SVM', '呢盞燈靠太陽能發電。', '1:is power,powered is', 'The lamp is power by the sun.', '「俾」供電：is powered。', 'light sun'],
+          ['The bag~袋|is made~做成|from old tyres~由舊車胎', 'SVM', '呢個袋係用舊車胎做嘅。', '1:is making,is make', 'The bag is making from old tyres.', '「俾」做出嚟：is made。', 'bag redo'],
+          ['It~佢|weighs~重|less than an egg~比雞蛋輕', 'SVM', '佢輕過一隻雞蛋。', '1:weight,is weigh', 'It weight less than an egg.', 'weigh 係動作；weight 係名詞。', 'egg scale'],
+          ['The new model~新款|uses~用|half the energy~一半能量|of the old one~舊款嘅', 'SVOD', '新款嘅耗電量，得舊款一半。', '2:half energy the,the half energy', 'The new model uses the half energy of the old one.', '一半：half 放喺 the 前面。', 'light graph']
+        ] },
+        { name: '令你可以', s: [
+          ['The app~呢個程式|allows~容許|the blind~失明嘅人|to read signs~睇招牌', 'SVON', '呢個程式令失明嘅人都可以睇招牌。', '3:read signs,reading signs', 'The app allows the blind read signs.', 'allow 後面嘅動作要有 to。', 'phone sign'],
+          ['This door~呢道門|lets~俾|the cat~貓|come and go~自由出入', 'SVOV', '呢道細門俾貓自由出入。', '3:to come and go,comes and goes', 'This door lets the cat to come and go.', 'let 後面嘅動作唔使 to。', 'cat door'],
+          ['The ramp~斜道|makes~令|it~（呢件事）|easier~容易|to get in~入去', 'SVOCN', '有咗斜道，入去容易得多。', '3:more easy,easily', 'The ramp makes it more easy to get in.', 'easy 嘅比較係 easier。', 'home arrow'],
+          ['It~佢|saves~節省|me~我|an hour a day~每日一個鐘', 'SVIO', '佢每日幫我慳返一個鐘。', '1:saves for,save', 'It saves for me an hour a day.', 'save 後面直接講邊個，再講幾多。', 'clock heart'],
+          ['Thanks to her invention,~多得佢嘅發明|deaf people~失聰嘅人|can enjoy~可以享受|concerts~音樂會', 'MSVO', '多得佢嘅發明，失聰嘅人都可以享受音樂會。', '0:Thank to her invention;,Thanks for her invention;', 'Thanks for her invention, deaf people can enjoy concerts.', '「多得」：thanks to，後面講原因。', 'mic heart']
+        ] }
+      ]
+    },
+    {
+      name: '變成咗、以乜嘢出名', shape: 'SVOM', plus: 1, idea: '講一個地方嘅過去同將來。變成：turn … into …。以乜嘢出名：is known for …。就快發生：is set to …。',
+      ex: 0,
+      cmp: [['They turned the factory to be a museum.', 'They turned the factory into a museum.', '變成：turn … into 加名詞。'], ['The island is known of its beaches.', 'The island is known for its beaches.', '以乜嘢出名：known for。']],
+      lessons: [
+        { name: '由舊變新', s: [
+          ['They~佢哋|turned~改成|the factory~工廠|into a museum~變成博物館', 'SVOM', '佢哋將工廠改咗做博物館。', '3:to a museum,in a museum', 'They turned the factory to a museum.', '變成另一樣嘢：into。', 'home redo'],
+          ['The church~教堂|was converted~改建|into six flats~成六個單位', 'SVM', '教堂改建成六個單位。', '1:was convert,converted was', 'The church was convert into six flats.', '「俾」改建：was converted。', 'home key'],
+          ['The old prison~舊監獄|is now~而家係|a hotel~酒店', 'SVC', '舊監獄而家係一間酒店。', '1:now is being,are now', 'The old prison are now a hotel.', '一座監獄：is。now 放喺 is 後面。', 'bed key'],
+          ['A car park~停車場|has replaced~取代咗|the market~市場', 'SVO', '停車場取代咗市場。', '1:has replace,have replaced', 'A car park has replace the market.', 'has 後面用 replaced。', 'car shop'],
+          ['What was once a village~以前嘅小村莊|now has~而家有|three million people~三百萬人', 'SVO', '以前嘅小村莊，而家有三百萬人。', '2:three millions people,three million of people', 'What was once a village now has three millions people.', '前面有數字，million 唔加 s。', 'people graph']
+        ] },
+        { name: '出名同四周', s: [
+          ['The city~城市|is~係|home~屋企|to nine million people~九百萬人嘅', 'SVCM', '呢個城市住咗九百萬人。', '3:for nine million people,of nine million people', 'The city is home for nine million people.', '邊個住喺嗰度：home to。', 'home people'],
+          ['The island~嗰個島|is known~出名|for its beaches~因為沙灘', 'SVM', '嗰個島以沙灘出名。', '2:of its beaches,with its beaches', 'The island is known of its beaches.', '以乜嘢出名：known for。', 'wave star'],
+          ['The lake~湖|is surrounded~圍住|by mountains~俾羣山', 'SVM', '湖嘅四面都係山。', '1:is surround,surrounds', 'The lake is surround by mountains.', '「俾」圍住：is surrounded。', 'mountain drop'],
+          ['A river~一條河|divides~分開|the town~小鎮|in two~成兩邊', 'SVOM', '一條河將小鎮分成兩半。', '3:to two,by two', 'A river divides the town to two.', '分成幾多份：in two、in three。', 'wave map'],
+          ['There~（有）|is~有|a bus stop~巴士站|within walking distance~行路就到', 'SVCM', '行路就到嘅地方有巴士站。', '3:within walk distance,in walking a distance', 'There is a bus stop within walk distance.', '步行距離：walking distance。', 'bus shoe']
+        ] },
+        { name: '就快發生', s: [
+          ['The bridge~大橋|is set~預定|to open in May~五月開通', 'SVN', '大橋預定五月開通。', '2:open in May,opening in May', 'The bridge is set opening in May.', '預定會發生：is set to 加動詞。', 'bridge calendar'],
+          ['The old cinema~舊戲院|is to be~將會|pulled down~拆咗', 'SVC', '舊戲院將會俾人拆咗。', '2:pull down,pulling down', 'The old cinema is to be pull down.', 'be 後面係「俾人拆」：pulled。', 'film cross'],
+          ['The new line~新路線|is expected~預計|to cost two billion~花二十億', 'SVN', '新路線預計要花二十億。', '1:expects,is expecting', 'The new line expects to cost two billion.', '係人哋預計佢：is expected。', 'train money'],
+          ['The park~公園|is still~定係|under construction~喺建造中', 'SVC', '公園仲起緊。', '2:in constructing,under constructing', 'The park is still under constructing.', '「建造中」：under construction。', 'tree crane'],
+          ['The plan~計劃|has yet~仲未|to be approved~得到批准', 'SVN', '計劃仲未得到批准。', '1:is yet not,have yet', 'The plan have yet to be approved.', '「仲未」：has yet to，唔使再加 not。', 'stamp cross']
+        ] }
+      ]
+    },
+    {
+      name: '聽到佢唱緊、好似乜嘢', shape: 'SVOV', plus: 1, idea: 'hear、see、watch 後面可以跟「邊個」加「做緊乜嘢」：I heard her singing。令人諗起乜嘢，用 remind … of。',
+      ex: 0,
+      cmp: [['I heard her sang.', 'I heard her singing.', 'heard 已經講咗係以前，後面用 ing。'], ['This song reminds me my school.', 'This song reminds me of my school.', '令你諗起乜嘢，要有 of。']],
+      lessons: [
+        { name: '聽到、見到邊個做緊', s: [
+          ['I~我|heard~聽到|her~佢|singing in the shower~沖涼時唱歌', 'SVOV', '我聽到佢沖涼嗰陣唱緊歌。', '3:sang in the shower,to sing in the shower', 'I heard her sang in the shower.', '聽到邊個「做緊」：加 ing。', 'mic drop'],
+          ['We~我哋|watched~望住|the band~樂隊|set up~搭台', 'SVOV', '我哋望住樂隊搭台。', '3:to set up,sets up', 'We watched the band to set up.', '由頭睇到尾：動詞用原形，唔使 to。', 'mic people'],
+          ['Can~可唔可以|you~你|hear~聽到|the rain~雨|falling~落下', 'VSVOV', '你聽到落雨聲嗎？', '4:to fall,falls', 'Can you hear the rain to fall?', '落緊嘅雨：falling。', 'rain question'],
+          ['He~佢|felt~感覺到|the floor~地板|shaking~喺震動', 'SVOV', '佢感覺到地板震緊。', '1:felt that,fell', 'He fell the floor shaking.', 'feel 嘅過去係 felt；fell 係跌低。', 'man home'],
+          ['I~我|have never heard~由冇聽過|him~佢|complain~抱怨', 'SVOV', '我從來冇聽過佢抱怨。', '3:complains,to complain', 'I have never heard him to complain.', '聽到邊個做：動詞用原形，唔加 s。', 'man cross']
+        ] },
+        { name: '好似乜嘢、令人諗起', s: [
+          ['This song~呢首歌|reminds~令|me~我|of my school days~諗起返學嘅日子', 'SVOM', '呢首歌令我諗起返學嘅日子。', '3:my school days,about my school days', 'This song reminds me my school days.', '令人諗起乜嘢：remind … of。', 'mic book'],
+          ['The flute~長笛|sounds~聽起嚟|like a bird~好似一隻雀', 'SVM', '長笛聽起嚟好似雀叫。', '1:sound,is sound', 'The flute sound like a bird.', '一枝長笛：sounds 加 s。', 'bird sound'],
+          ['It~佢|sounds~聽起嚟|as if someone is crying~好似有人喊緊', 'SVN', '聽起嚟好似有人喊緊。', '2:like if someone is crying,as someone is crying', 'It sounds as someone is crying.', '後面係成件事：as if。', 'sound sad'],
+          ['She~佢|is often compared~常俾比較|to her mother~同佢媽媽', 'SVM', '人哋成日攞佢同媽媽比。', '1:often compares,is often compare', 'She often compares to her mother.', '係人哋比較佢：is compared。', 'woman woman'],
+          ['The two sisters~兩姊妹|sound~聽起嚟|exactly alike~一模一樣', 'SVC', '兩姊妹嘅聲一模一樣。', '2:exactly like,exact alike', 'The two sisters sound exactly like.', '放喺最尾，用 alike。', 'woman phone']
+        ] },
+        { name: '彈同唱', s: [
+          ['He~佢|plays~彈|the guitar~結他|by ear~靠聽', 'SVOM', '佢唔睇譜，聽一次就會彈結他。', '3:by ears,with ear', 'He plays the guitar by ears.', '唔睇譜，靠聽嚟彈：by ear。', 'ear mic'],
+          ['Everyone~每個人|sang along~跟住唱|with the chorus~副歌', 'SVM', '大家跟住副歌一齊唱。', '1:sang long,sing along with', 'Everyone sang long with the chorus.', '「跟住一齊」：along。', 'people mic'],
+          ['I~我|cannot get~整唔行|that tune~嗰首曲|out of my head~離開我嘅腦', 'SVOA', '嗰首曲一直喺我腦入面轉。', '3:out my head,out of head', 'I cannot get that tune out my head.', '離開入面：out of。', 'brain sound'],
+          ['She~佢|practised~練習|until her fingers hurt~直到手指痛', 'SVM', '佢練到手指都痛埋。', '2:until her fingers hurted,until her fingers hurts', 'She practised until her fingers hurts.', 'hurt 嘅過去式都係 hurt。', 'hand clock'],
+          ['The louder they played,~佢哋彈得越大聲|the faster~越快|we~我哋|danced~跳', 'MMSV', '佢哋彈得越大聲，我哋跳得越快。', '1:the more fast,faster', 'The louder they played, faster we danced.', '越…越…：兩邊都要有 the。', 'mic graph']
+        ] }
+      ]
+    },
+    {
+      name: '命中注定、千祈唔好', shape: 'SVN', plus: 1, idea: '故事愛預告結局：were never to 係「注定唔會」。警告用 whatever you do。講「一…就…」，用 as soon as、the instant。',
+      ex: 0,
+      cmp: [['They were never meet again.', 'They were never to meet again.', '注定唔會：were never to 加動詞。'], ['Whatever do you, do not look back.', 'Whatever you do, do not look back.', '唔係問句，you 放喺 do 前面。']],
+      lessons: [
+        { name: '注定嘅', s: [
+          ['They~佢哋|were never~從此冇|to meet again~再見面', 'SVN', '佢哋從此再冇見面。', '2:meet again,meeting again', 'They were never meet again.', '注定唔會發生：were never to。', 'people cross'],
+          ['He~佢|was destined~注定|to be king~做國王', 'SVN', '佢注定要做國王。', '1:destined was,was destiny', 'He was destiny to be king.', 'destiny 係名詞；注定要：was destined。', 'crown star'],
+          ['It~（呢件事）|was only~只係|a matter of time~時間問題', 'SVC', '嗰個只係遲早嘅事。', '2:a matter time,matter of time', 'It was only a matter time.', '「遲早」：a matter of time。', 'clock arrow'],
+          ['Every wish~每個願望|comes~嚟|with a price~帶住代價', 'SVM', '每個願望都有代價。', '1:come,is come', 'Every wish come with a price.', 'every 當作一個：comes。', 'star money'],
+          ['Nobody~冇人|can escape~可以逃避|their fate~自己嘅命運', 'SVO', '冇人逃得過命運。', '1:can escape from the,cannot escape', 'Nobody cannot escape their fate.', 'nobody 已經講咗「冇」，唔使再加 not。', 'people star']
+        ] },
+        { name: '千祈唔好', s: [
+          ['Whatever you do,~無論點樣|do not look~唔好睇|back~回頭', 'MVM', '無論點樣，千祈唔好回頭。', '0:Whatever do you;,What you do;', 'Whatever do you, do not look back.', '唔係問句：you 放喺 do 前面。', 'glasses cross'],
+          ['Be careful~小心|what you wish for~你許嘅願', 'VN', '許願要小心。', '1:what do you wish for,what you wish', 'Be careful what do you wish for.', '唔係問句：you 放喺 wish 前面。', 'star question'],
+          ['Under no circumstances~喺任何情況下都唔可以|must~（一定）|the box~盒|be opened~打開', 'MVSV', '無論如何，盒都唔可以打開。', '3:be open,opened', 'Under no circumstances must the box opened.', '「俾人打開」：be opened，唔好漏咗 be。', 'box cross'],
+          ['If he so much as touches it,~佢只要碰一下|it~佢|turns~變|to gold~金', 'MSVM', '佢只要碰一下，樣嘢就變成金。', '0:If he so much touches it;,If he as much so touches it;', 'If he so much touches it, it turns to gold.', '「只要少少」：so much as。', 'hand crown'],
+          ['You~你|may take~可以帶走|her~佢|on one condition~有一個條件', 'SVOM', '你可以帶佢走，但有一個條件。', '3:in one condition,with a one condition', 'You may take her in one condition.', '有條件：on one condition。', 'woman check']
+        ] },
+        { name: '一…就…', s: [
+          ['As soon as she opened it,~佢一打開|everything~所有嘢|flew out~飛咗出嚟', 'MSV', '佢一打開，所有嘢都飛咗出嚟。', '0:As soon she opened it;,So soon as she opened it;', 'As soon she opened it, everything flew out.', '一…就…：as soon as，兩個 as。', 'box wave'],
+          ['The instant he turned,~佢一轉身|she~佢|was~係|gone~唔見咗', 'MSVC', '佢一轉身，老婆就唔見咗。', '3:went,going', 'The instant he turned, she was went.', '唔見咗：was gone。', 'woman moon'],
+          ['Hardly had he spoken~佢啱啱講完|when the ground~地面就|opened~裂開', 'MSV', '佢啱啱講完，塊地就裂開咗。', '0:Hardly he had spoken,Hardly had spoken he', 'Hardly he had spoken when the ground opened.', 'hardly 放最前，had 要跳到人前面。', 'man mountain'],
+          ['From that day on,~由嗰日起|nobody~冇人|sang~唱歌', 'MSV', '由嗰日起，再冇人唱歌。', '0:From that day off;,Since that day on;', 'Since that day on, nobody sang.', '「由嗰日起」：from that day on。', 'mic cross'],
+          ['Ever since,~從此|spring~春天|has come~嚟|once a year~每年一次', 'MSVM', '從此，春天每年嚟一次。', '2:is come,has came', 'Ever since, spring has came once a year.', 'come、came、come：has 後面用第三個。', 'tree calendar']
+        ] }
+      ]
     }
   ],
 

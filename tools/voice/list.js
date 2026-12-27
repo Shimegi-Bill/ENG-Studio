@@ -41,6 +41,10 @@ const collect=()=>{
   // 第十三程：每站字的搭檔（句子、三塊字）、斷句、誰先誰後一包
   for(const id in E.CMX){pk('y'+id.slice(1));E.CMX[id].S.forEach(s=>{line(s.en);s.o.forEach(o=>{add(o[0]);tap(o[0])})})}
   for(const o of[E.ZBX,E.ODX])for(const id in o){pk('y'+id.slice(1));o[id].L.forEach(l=>line(l.en))}
+  // 第十四程：每站照着做、誰對誰（句子、動作、三個人物）、隱形字（句子、補返之後）一包
+  for(const id in E.ACX){pk('y'+id.slice(1));E.ACX[id].S.forEach(s=>line(s.en))}
+  for(const id in E.WHX){pk('y'+id.slice(1));E.WHX[id].S.forEach(s=>{line(s.en);tap(s.v[0].replace(/…/g,' '));s.f.forEach(f=>tap(f[1]))})}
+  for(const id in E.INX){pk('y'+id.slice(1));E.INX[id].S.forEach(s=>{line(s.en);tap(s.full)})}
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句
