@@ -2491,6 +2491,175 @@ window.ENG_DATA = {
           ['Ever since,~從此|spring~春天|has come~來|once a year~每年一次', 'MSVM', '從此，春天每年來一次。', '2:is come,has came', 'Ever since, spring has came once a year.', 'come、came、come：has 後面用第三個。', 'tree calendar']
         ] }
       ]
+    },
+    /* 第十五程「冒險」 */
+    {
+      name: '離多遠、花多久', shape: 'SVM', plus: 1, idea: '說距離：two miles away。說花了多久：It took us three weeks to …，或者 We spent two days looking for …。一直做下去：kept、carried on、went on，後面全部加 ing。',
+      ex: 0,
+      cmp: [['The island is two miles far.', 'The island is two miles away.', '說了數字，用 away；只說「很遠」才用 far。'], ['We kept to walk.', 'We kept walking.', '不停做：keep 後面的動詞加 ing。']],
+      lessons: [
+        { name: '離多遠', s: [
+          ['The island~那個島|is~是|two miles~兩英里|away from here~離這裏', 'SVCA', '那個島離這裏兩英里。', '3:far from here,away of here', 'The island is two miles far from here.', '說了數字，用 away，不用 far。', 'map wave'],
+          ['How far~多遠|is~是|it~這段路|to the top~到山頂', 'CVSA', '到山頂有多遠？', '0:How long far,How much far', 'How much far is it to the top?', '問距離：how far。', 'mountain question'],
+          ['We~我們|could see~看得到|land~陸地|in the distance~在遠處', 'SVOA', '我們看得見遠處有陸地。', '3:at distance,in a distance of', 'We could see land at distance.', '「在遠處」是固定說法：in the distance。', 'boat glasses'],
+          ["The nearest town~最近的城鎮|is~是|an hour's walk~走一小時的路|from the lighthouse~由燈塔起", 'SVCA', '由燈塔走到最近的城鎮，要一小時。', '2:one hour walk,a walk hour', 'The nearest town is one hour walk from the lighthouse.', "用時間說距離：an hour's walk。", 'home clock'],
+          ['The ship~那艘船|sank~沉沒|a few miles~幾英里|off the coast~離岸', 'SVMA', '那艘船在離岸幾英里處沉沒。', '2:a few mile,few of miles', 'The ship sank a few mile off the coast.', 'a few 是多於一個：miles。', 'boat wave']
+        ] },
+        { name: '花多久', s: [
+          ['It~（這件事）|took~花了|us~我們|three weeks~三個星期|to cross the ocean~橫過大洋', 'SVION', '我們花了三個星期橫過大洋。', '4:crossing the ocean,cross the ocean', 'It took us three weeks crossing the ocean.', 'It took 人 時間，後面用 to 加動詞。', 'boat calendar'],
+          ['We~我們|spent~花了|two days~兩天|looking for~尋找|the dog~那隻狗', 'SVOVO', '我們花了兩天找那隻狗。', '3:to look for,look for', 'We spent two days to look for the dog.', 'spent 加時間，後面的動詞加 ing。', 'dog clock'],
+          ['How long~多久|will~（會）|it~這件事|take~要花|to fix the sail~修好船帆', 'MVSVN', '修好船帆要多久？', '0:How many time,How much long', 'How many time will it take to fix the sail?', '問時間長短：how long。', 'boat wrench'],
+          ['It~（時間）|was~是|not long~不久|before we saw a light~就看見燈光', 'SVCM', '過了不久，我們就看見燈光。', '3:before we see a light,before see a light', 'It was not long before we see a light.', '說以前的事，後面也用 saw。', 'light clock'],
+          ['He~他|lived~生活|alone~獨自|at sea~在海上|for 76 days~七十六天', 'SVMAM', '他獨自在海上過了七十六天。', '3:in sea,on a sea', 'He lived alone in sea for 76 days.', '「在海上」不用 the：at sea。', 'boat man']
+        ] },
+        { name: '一直做下去', s: [
+          ['We~我們|kept rowing~不停划船|all night~整晚', 'SVM', '我們整晚不停划船。', '1:kept to row,keep row', 'We kept to row all night.', 'keep 後面的動詞加 ing。', 'boat moon'],
+          ['She~她|carried on~繼續|swimming~游泳|in the dark~在黑暗中', 'SVOM', '她在黑暗中繼續游。', '2:to swim,swim', 'She carried on to swim in the dark.', 'carry on 後面也是 ing。', 'moon wave'],
+          ['The captain~船長|went on~繼續|talking~說話|as if nothing had happened~好像什麼都沒發生', 'SVOM', '船長繼續說話，好像什麼都沒發生。', '3:like nothing happen,as if nothing has happen', 'The captain went on talking like nothing happen.', '「好像沒發生過」：as if nothing had happened。', 'boss speech'],
+          ['Keep going~繼續走|until you~直到你|reach~到達|the river~那條河', 'VSVO', '一直走，走到河邊為止。', '2:will reach,reached', 'Keep going until you will reach the river.', 'until 後面說將來，也用現在式。', 'arrow wave'],
+          ['It~（天氣）|rained~下雨|for days on end~連續很多天', 'SVM', '雨連續下了很多天。', '2:for days in end,for day on end', 'It rained for days in end.', '「連續不停」：on end。', 'rain calendar']
+        ] }
+      ]
+    },
+    {
+      name: '保持這樣、隔多久一次', shape: 'VOC', plus: 1, idea: '照顧一樣東西，要說兩件事。讓它保持怎樣：keep 或 leave，東西，再加形容詞。隔多久做一次：every three days、twice a week。',
+      ex: 0,
+      cmp: [['Keep the soil wetly.', 'Keep the soil wet.', '說泥土的樣子，用形容詞。'], ['All what you need is water.', 'All you need is water.', '「只需要」：all 後面直接說人。']],
+      lessons: [
+        { name: '保持這樣', s: [
+          ['Keep~保持|the soil~泥土|wet~濕', 'VOC', '讓泥土保持濕潤。', '2:wetly,to wet', 'Keep the soil wetly.', 'keep 東西 加形容詞：wet。', 'rain glyphpot'],
+          ['Please leave~請讓|the gate~閘門|open~開着', 'VOC', '請讓閘門開着。', '2:opening,to open', 'Please leave the gate opening.', '「開着」是狀態：open。', 'door sun'],
+          ['The cold~寒冷|turned~令…變成|the leaves~葉子|red~紅色', 'SVOC', '寒冷令葉子變紅。', '3:redly,the red', 'The cold turned the leaves redly.', '變成什麼顏色：turn 東西 加顏色。', 'leaf snow'],
+          ['This lid~這個蓋|keeps~使|the insects~昆蟲|out~在外面', 'SVOA', '這個蓋令昆蟲進不去。', '3:go out,to outside', 'This lid keeps the insects go out.', '「擋在外面」：keep … out。', 'bee cross'],
+          ['He~他|left~由得|the tap~水龍頭|running~流着水|all night~整晚', 'SVOCM', '他整晚沒有關水龍頭。', '3:run,to run', 'He left the tap run all night.', '讓它一直在流：leave … running。', 'bucketx moon']
+        ] },
+        { name: '隔多久一次', s: [
+          ['Water~澆水|this plant~這棵植物|every three days~每三天一次', 'VOM', '這棵植物每三天澆一次水。', '2:every three day,each three day', 'Water this plant every three day.', '三天多於一天：every three days。', 'calendar rain'],
+          ['I~我|cut~剪|the grass~草|twice a month~一個月兩次', 'SVOM', '我一個月剪兩次草。', '3:two time a month,twice in month', 'I cut the grass two time a month.', '兩次是 twice，一個月是 a month。', 'leaf calendar'],
+          ['This flower~這種花|opens~開|only once~只一次|every ten years~每十年', 'SVMM', '這種花每十年只開一次。', '3:each ten year,in every ten year', 'This flower opens only once each ten year.', '「每十年」：every ten years。', 'rosa calendar'],
+          ['How often~多久一次|should~應該|I~我|change~換|the soil~泥土', 'MVSVO', '我應該多久換一次泥土？', '0:How many often,How long often', 'How many often should I change the soil?', '問多久一次：how often。', 'glyphpot question'],
+          ['The roses~那些玫瑰|need~需要|feeding~施肥|once a week~每週一次', 'SVOM', '那些玫瑰每週要施一次肥。', '2:feed,to feeding', 'The roses need feed once a week.', 'need 加 ing：需要有人替它做。', 'rosa calendar']
+        ] },
+        { name: '種下去之後', s: [
+          ['All you need~你只需要|is~是|sun and water~陽光和水', 'SVC', '你只需要陽光和水。', '0:All what you need,All need you', 'All what you need is sun and water.', '「只需要」：all you need is。', 'sun rain'],
+          ['Once planted,~一種下去|the tree~那棵樹|must not be moved~不可以移動', 'MSV', '一種下去，那棵樹就不可以再移動。', '0:Once planting;,Once plant;', 'Once planting, the tree must not be moved.', '樹是被種的：once planted。', 'tree cross'],
+          ['The best time~最好的時候|to plant~種植|is~是|after the rain~下雨之後', 'SDVC', '雨後是種植的最好時候。', '1:to planting,for plant', 'The best time to planting is after the rain.', '做一件事的好時候：the best time to。', 'rain check'],
+          ['Give~給|the seeds~種子|time~時間|to grow~生長', 'VIOM', '給種子一點時間生長。', '3:growing,to growing', 'Give the seeds time growing.', '給時間去做：time to。', 'hourg leaf'],
+          ['Nothing~沒有東西|will grow~會生長|unless you water it~除非你澆水', 'SVM', '不澆水，什麼都長不出來。', '2:unless you do not water it,if you water it not', 'Nothing will grow unless you do not water it.', 'unless（除非）本身已有「不」的意思。', 'rain cross']
+        ] }
+      ]
+    },
+    {
+      name: '只剩下這個、只好這樣', shape: 'SVOM', plus: 1, idea: '困在山上，說話離不開「只有」。只有雪：nothing but snow。只好回頭：no choice but to turn back。越來越冷：colder and colder，比較級說兩次。',
+      ex: 0,
+      cmp: [['We had no choice but turning back.', 'We had no choice but to turn back.', '只好做：no choice but to 加動詞。'], ['We ate nothing just rice.', 'We ate nothing but rice.', '「只吃飯」：nothing but。']],
+      lessons: [
+        { name: '只有這個', s: [
+          ['We~我們|had~有|nothing but snow~只有雪|to drink~可以喝', 'SVOM', '除了雪，我們沒有東西可以喝。', '2:nothing else snow,nothing just snow', 'We had nothing else snow to drink.', 'nothing but 就是「只有」。', 'snow cup'],
+          ['No one~沒有人|except the guide~除了嚮導|had~有|a map~地圖', 'SDVO', '除了嚮導，沒有人有地圖。', '1:beside the guide,expect the guide', 'No one beside the guide had a map.', '「除了」：except。beside 是在旁邊。', 'map man'],
+          ['The only sound~唯一的聲音|was~是|the wind~風聲', 'SVC', '唯一的聲音是風聲。', '0:An only sound,The sound only', 'An only sound was the wind.', '「唯一的」：the only。', 'ear snow'],
+          ['Nothing~沒有東西|moved~動|except the clouds~除了雲', 'SVM', '除了雲，什麼都沒有動。', '2:except of the clouds,without the clouds', 'Nothing moved except of the clouds.', 'except 後面直接說，不加 of。', 'cloud mountain'],
+          ['There~（有）|was~有|nowhere~沒有地方|left~剩下|to hide~躲', 'SVODM', '已經沒有地方可以躲。', '2:anywhere,no place where', 'There was anywhere left to hide.', '前面沒有 not，就用 nowhere。', 'mountain cross']
+        ] },
+        { name: '沒有別的辦法', s: [
+          ['We~我們|had~有|no choice~沒有選擇|but to turn back~只好回頭', 'SVON', '我們只好回頭。', '3:but turning back,than turn back', 'We had no choice but turning back.', '只好做：no choice but to。', 'mountain arrow'],
+          ['There~（有）|was~有|nothing~沒有事|we could do~我們做得到|about the cold~對這種寒冷', 'SVODM', '對這種寒冷，我們無能為力。', '4:for the cold,with cold', 'There was nothing we could do for the cold.', '拿一件事沒辦法：do … about。', 'snow sad'],
+          ['We~我們|were left with~最後只剩|one dry sock~一隻乾襪子', 'SVO', '我們最後只剩一隻乾襪子。', '1:left with,were left of', 'We left with one dry sock.', '「最後只剩」：be left with。', 'sock sad'],
+          ['They~他們|had to leave~不得不留下|their tent~帳篷|behind~在後面', 'SVOA', '他們不得不把帳篷留下。', '3:after,to behind', 'They had to leave their tent after.', '丟在後面：leave … behind。', 'glyphtent snow'],
+          ['We~我們|made do~將就|with one blanket~用一張毯子', 'SVM', '我們用一張毯子將就。', '1:did make,made to do', 'We made to do with one blanket.', '將就用：make do with。', 'bed snow']
+        ] },
+        { name: '越來越…', s: [
+          ['It~（天氣）|got~變得|colder and colder~越來越冷|after dark~天黑後', 'SVCM', '天黑後越來越冷。', '2:cold and colder,more and more cold', 'It got cold and colder after dark.', '比較級說兩次：colder and colder。', 'snow moon'],
+          ['The path~小路|became~變得|more and more~越來越|dangerous~危險', 'SVMC', '小路變得越來越危險。', '2:more and most,much and more', 'The path became more and most dangerous.', '長的形容詞：more and more。', 'mountain cross'],
+          ['Fewer and fewer people~越來越少人|live~居住|in the village~在村裏', 'SVA', '村裏的人越來越少。', '0:Few and fewer people,Fewer and few people', 'Few and fewer people live in the village.', '兩邊都用比較級：fewer。', 'people home'],
+          ['Step by step,~一步一步|we~我們|got nearer~更接近|to the top~山頂', 'MSVA', '我們一步一步接近山頂。', '0:Step to step;,Step and step;', 'Step to step, we got nearer to the top.', '一步接一步：step by step。', 'stairs mountain'],
+          ['Little by little,~一點一點|the sky~天空|turned~變成|pink~粉紅色', 'MSVC', '天空慢慢變成粉紅色。', '0:Little and little;,A little by little;', 'Little and little, the sky turned pink.', '一點一點：little by little。', 'sun mountain']
+        ] }
+      ]
+    },
+    {
+      name: '還剩多少、用光了', shape: 'SVOD', plus: 1, idea: '看着數字，這幾句最常見。還剩：There is one seat left。還要多久：ten minutes to go。用光了：run out of。最後還有「幸好」luckily 和「不然」otherwise。',
+      ex: 0,
+      cmp: [['We have run out fuel.', 'We have run out of fuel.', '用光什麼，要加 of。'], ['There are two seats leave.', 'There are two seats left.', '「剩下」永遠是 left。']],
+      lessons: [
+        { name: '還剩多少', s: [
+          ['There~（有）|is~有|one seat~一個座位|left~剩下', 'SVOD', '還剩一個座位。', '3:leave,leaving', 'There is one seat leave.', '「剩下」是 left，不會變。', 'chair check'],
+          ['How much fuel~多少燃油|do~（問句）|we~我們|have left~還剩', 'OVSV', '我們還剩多少燃油？', '0:How many fuel,How fuel', 'How many fuel do we have left?', '燃油數不到：how much。', 'pplane question'],
+          ['We~我們|have~有|ten minutes~十分鐘|to go~還要走', 'SVOD', '還有十分鐘就到。', '3:to going,for go', 'We have ten minutes to going.', '「還剩…才到」：… to go。', 'clock pplane'],
+          ['The rest of us~我們其餘的人|stayed~留下|in the plane~在飛機上', 'SVA', '我們其餘的人留在飛機上。', '0:The rest us,Rest of we', 'The rest us stayed in the plane.', '「剩下的人」：the rest of us。', 'pplane people'],
+          ['There~（有）|is~有|no time~沒有時間|to lose~浪費', 'SVOD', '沒有時間可以浪費。', '3:to lost,for lose', 'There is no time to lost.', '要快：no time to lose。', 'clock arrow']
+        ] },
+        { name: '用光了', s: [
+          ['We~我們|have run out of~用光了|coffee~咖啡', 'SVO', '咖啡已經喝光了。', '1:have run out,have ran out of', 'We have run out coffee.', '用光什麼：run out of。', 'cup cross'],
+          ['The plane~飛機|was running short of~快要用光|fuel~燃油', 'SVO', '飛機的燃油快用光了。', '1:was running short,was run short of', 'The plane was running short fuel.', '不夠什麼：short of。', 'pplane sad'],
+          ['The tickets~門票|sold out~賣光|in an hour~一小時內', 'SVM', '門票一小時內賣光了。', '1:were sell out,sold off out', 'The tickets were sell out in an hour.', '「賣光」：sold out。', 'ticket clock'],
+          ['I~我|used up~用光|all my leave~我所有假期|in May~在五月', 'SVOM', '我五月就放光了所有假期。', '1:used off,used to', 'I used off all my leave in May.', '用到一點不剩：use up。', 'calendar sad'],
+          ['There~（有）|was not~沒有|enough room~足夠的空間|to turn~轉身', 'SVOM', '空間不夠，轉不了身。', '2:enough rooms,room enough of', 'There was not enough rooms to turn.', '「空間」的 room 數不到，不加 s。', 'box arrow']
+        ] },
+        { name: '幸好、不然', s: [
+          ['Luckily,~幸好|nobody~沒有人|was hurt~受傷', 'MSV', '幸好沒有人受傷。', '0:Lucky;,In lucky;', 'Lucky, nobody was hurt.', '說整件事很幸運：luckily。', 'people check'],
+          ['Hold on,~抓緊|otherwise~不然|you~你|will fall~會跌倒', 'VMSV', '抓緊，不然你會跌倒。', '1:other ways,or otherwise if', 'Hold on, other ways you will fall.', '「不然」是一個字：otherwise。', 'hand arrow'],
+          ['Without the pilot,~沒有那個機師|we~我們|would all have died~全都會死', 'MSV', '沒有那個機師，我們全都活不了。', '2:would all died,will all die', 'Without the pilot, we would all died.', '沒有發生的事：would have 加 died。', 'pplane heart'],
+          ['If it had not been for you,~要不是你|I~我|would have missed~會錯過|the flight~班機', 'MSVO', '要不是你，我就錯過班機了。', '0:If it was not you for;,If you had not been for;', 'If it was not you for, I would have missed the flight.', '「要不是」整句記：if it had not been for。', 'ticket heart'],
+          ['Everyone~每個人|got off~下機|safely~安全地|in the end~最後', 'SVMM', '最後，每個人都安全下機。', '2:safety,in safe', 'Everyone got off safety in the end.', '形容怎樣下機：safely。', 'pplane check']
+        ] }
+      ]
+    },
+    {
+      name: '有多舊、裏面有什麼', shape: 'SVC', plus: 1, idea: '說一件古物，先說有多舊：It is 300 years old；放在名詞前面，就變成 a 300-year-old pot。再說裏面和表面有什麼：filled with、covered in、surrounded by。',
+      ex: 0,
+      cmp: [['It is a 300-years-old bowl.', 'It is a 300-year-old bowl.', '放在名詞前面，year 不加 s。'], ['The box was filled of gold.', 'The box was filled with gold.', '裝滿：filled with；full 才用 of。']],
+      lessons: [
+        { name: '有多舊', s: [
+          ['This pot~這個罐|is~是|300 years old~三百歲', 'SVC', '這個罐有三百年歷史。', '2:300 year old,old 300 years', 'This pot is 300 year old.', '放在 is 後面，years 有 s。', 'pot hourg'],
+          ['They~他們|found~找到|a 300-year-old pot~一個三百年的罐', 'SVO', '他們找到一個三百年的罐。', '2:a 300-years-old pot,a pot 300 year old', 'They found a 300-years-old pot.', '放在名詞前面，用 - 連起來，year 不加 s。', 'pot spadex'],
+          ['The tomb~那座墳墓|dates back to~追溯到|the year 900~公元 900 年', 'SVO', '那座墳墓是公元 900 年留下來的。', '1:is date back to,dates back', 'The tomb is date back to the year 900.', '由那時留到今天：dates back to。', 'column calendar'],
+          ['The ring~那隻戒指|once~曾經|belonged to~屬於|a queen~一個女王', 'SMVO', '那隻戒指曾經屬於一個女王。', '2:was belonged to,was belong to', 'The ring once was belonged to a queen.', 'belong 前面不用 was。', 'ring crown'],
+          ['No one~沒有人|knows~知道|what it was used for~它用來做什麼', 'SVN', '沒有人知道它用來做什麼。', '2:what was it used for,what it used for', 'No one knows what was it used for.', '夾在句子裏的問題不倒轉：it was。', 'question bowl']
+        ] },
+        { name: '裏面和表面', s: [
+          ['The box~盒子|was filled with~裝滿|old letters~舊信', 'SVO', '盒子裏裝滿舊信。', '1:was filled of,was fill with', 'The box was filled of old letters.', '裝滿：filled with；full 才用 of。', 'box letter'],
+          ['His shoes~他的鞋|were covered in~滿是|mud~泥', 'SVO', '他的鞋滿是泥。', '1:were covered of,were cover in', 'His shoes were covered of mud.', '表面鋪滿：covered in。', 'shoe rain'],
+          ['The castle~城堡|is surrounded by~四周是|water~水', 'SVO', '城堡四周都是水。', '1:is surround by,is surrounded of', 'The castle is surround by water.', '被圍着：is surrounded by。', 'column wave'],
+          ['The walls~那些牆|are decorated with~裝飾着|blue fish~藍色的魚', 'SVO', '牆上裝飾着藍色的魚。', '1:are decorated of,are decorate with', 'The walls are decorated of blue fish.', '用什麼裝飾：decorated with。', 'fish paint'],
+          ['The bag~袋子|contained~裏面有|nothing but sand~只有沙', 'SVO', '袋子裏只有沙。', '1:contained of,was contain', 'The bag contained of nothing but sand.', 'contain 已經是「裏面有」，不加 of。', 'bag hourg']
+        ] },
+        { name: '找到的經過', s: [
+          ['A farmer~一個農民|came across~遇到|the cave~那個山洞|by chance~碰巧', 'SVOM', '一個農民碰巧發現了那個山洞。', '3:in chance,by chances', 'A farmer came across the cave in chance.', '「碰巧」：by chance。', 'man mountain'],
+          ['It~（那東西）|had been lying~一直躺着|there~在那裏|for centuries~幾百年', 'SVAM', '它在那裏躺了幾百年。', '1:had been laying,has being lie', 'It had been laying there for centuries.', '「躺」是 lie、lying；lay 是放下。', 'hourg bowl'],
+          ['They~他們|had no idea~完全不知道|what they had found~自己找到了什麼', 'SVN', '他們完全不知道自己找到了什麼。', '2:what had they found,what they had find', 'They had no idea what had they found.', '夾在句子裏的問題不倒轉：they had。', 'question spadex'],
+          ['What started as a walk~起初只是散步|became~變成|a great discovery~大發現', 'SVO', '起初只是散步，結果成了大發現。', '0:It started as a walk,What starting as a walk', 'It started as a walk became a great discovery.', '前面一截用 what 包起來，才可以做主角。', 'tree star'],
+          ['There~（有）|is~有|still a lot~還有很多|to be found~等着被找到', 'SVOD', '還有很多東西等着被發現。', '3:to be find,to being found', 'There is still a lot to be find.', '等人找到：to be found。', 'spadex star']
+        ] }
+      ]
+    },
+    {
+      name: '假裝、暗中、代表什麼', shape: 'SVN', plus: 1, idea: '間諜故事離不開三件事。假裝：pretend to be、pose as。不讓人知道：in secret、without being seen。暗號：stand for、code for，都是「代表」。',
+      ex: 0,
+      cmp: [['He pretended being a doctor.', 'He pretended to be a doctor.', '假裝是：pretend to be。'], ['She left without be seen.', 'She left without being seen.', 'without 後面的動詞一定加 ing。']],
+      lessons: [
+        { name: '假裝', s: [
+          ['He~他|pretended~假裝|to be asleep~睡着了', 'SVN', '他假裝睡着了。', '2:being asleep,be asleep', 'He pretended being asleep.', '假裝怎樣：pretend to be。', 'bed man'],
+          ['She~她|posed as~假扮成|a cleaner~清潔工人', 'SVO', '她假扮成清潔工人。', '1:posed like,posed for', 'She posed like a cleaner.', '扮成某種人：pose as。', 'broom woman'],
+          ['They~他們|acted~表現得|as if they had never met~好像從沒見過面', 'SVM', '他們表現得好像從沒見過面。', '2:as if they have never meet,like they never meeting', 'They acted as if they have never meet.', '好像從沒做過：as if they had never met。', 'people cross'],
+          ['She~她|was~是|nothing like~一點也不像|her photo~她的照片', 'SVCO', '她本人一點也不像照片。', '2:not like nothing,nothing as', 'She was nothing as her photo.', '完全不像：nothing like。', 'photo question'],
+          ['Do not let on~不要透露|to anyone~給任何人|that you know~你知道了', 'VIN', '別讓任何人看出你已經知道。', '0:Do not let,Do not let out on', 'Do not let to anyone that you know.', '「說漏嘴」：let on。', 'speech cross']
+        ] },
+        { name: '暗中做', s: [
+          ['They~他們|met~見面|in secret~秘密地|every Friday~每個星期五', 'SVMM', '他們每個星期五秘密見面。', '2:in secrets,with secret', 'They met in secrets every Friday.', '暗中：in secret，不加 s。', 'moon people'],
+          ['She~她|left~離開|without being seen~沒有被人看見', 'SVM', '她離開時，沒有人看見。', '2:without be seen,without seeing', 'She left without be seen.', '「沒有被…」：without being。', 'door glasses'],
+          ['We~我們|spoke~說話|in whispers~低聲|so that no one would hear~免得有人聽見', 'SVMM', '我們低聲說話，免得有人聽見。', '3:for no one would hear,so no one that hear', 'We spoke in whispers for no one would hear.', '說目的：so that 加 would。', 'ear speech'],
+          ['He~他|slipped~偷偷塞|the key~鑰匙|into my hand~到我手裏', 'SVOA', '他偷偷把鑰匙塞到我手裏。', '1:was slipped,slipping', 'He was slipped the key into my hand.', 'slipped 是他自己做的，不用 was。', 'key hand'],
+          ['I~我|caught~撞見|him~他|reading my letters~在看我的信', 'SVON', '我撞見他在看我的信。', '3:to read my letters,read my letters', 'I caught him to read my letters.', '撞見人在做：catch 人，動詞加 ing。', 'letter man']
+        ] },
+        { name: '代表什麼', s: [
+          ['What~什麼|does~（問句）|this sign~這個記號|stand for~代表', 'OVSV', '這個記號代表什麼？', '3:stands for,standing for', 'What does this sign stands for?', '有 does 幫忙，stand 不加 s。', 'sign question'],
+          ['Cake~蛋糕|was code for~是…的暗號|money~錢', 'SVO', '「蛋糕」是錢的暗號。', '1:was code of,was coding', 'Cake was code of money.', '什麼的暗號：code for。', 'cake money'],
+          ['By "soon"~說「很快」的時候|he~他|meant~意思是|next year~明年', 'MSVO', '他說的「很快」，意思是明年。', '0:In "soon",Of "soon"', 'In "soon" he meant next year.', '「說這個字的時候」：by。', 'speech calendar'],
+          ['His smile~他的笑容|gave~（出賣）|him~他|away~出賣了', 'SVOM', '他的笑容出賣了他。', '3:out,off', 'His smile gave him out.', '露出馬腳：give … away。', 'smile man'],
+          ['There~（有）|is~有|more to this~這件事不止|than meets the eye~表面看到的', 'SVCM', '事情沒有表面那麼簡單。', '3:than meet the eye,that meets the eye', 'There is more to this than meet the eye.', '整句記：more … than meets the eye。', 'glasses question']
+        ] }
+      ]
     }
   ],
 

@@ -45,6 +45,10 @@ const collect=()=>{
   for(const id in E.ACX){pk('y'+id.slice(1));E.ACX[id].S.forEach(s=>line(s.en))}
   for(const id in E.WHX){pk('y'+id.slice(1));E.WHX[id].S.forEach(s=>{line(s.en);tap(s.v[0].replace(/…/g,' '));s.f.forEach(f=>tap(f[1]))})}
   for(const id in E.INX){pk('y'+id.slice(1));E.INX[id].S.forEach(s=>{line(s.en);tap(s.full)})}
+  // 第十五程：每站一字開花、找破綻（四句連改啱嗰句）、找回問題（答句、三個問題）一包
+  for(const id in E.BLX){pk('y'+id.slice(1));E.BLX[id].S.forEach(s=>line(s.en))}
+  for(const id in E.FLX){pk('y'+id.slice(1));E.FLX[id].S.forEach(s=>{line(s.en);s.l.forEach(y=>line(y[0]));line(s.fix[0])})}
+  for(const id in E.ASX){pk('y'+id.slice(1));E.ASX[id].S.forEach(s=>{line(s.en);s.q.forEach(q=>tap(q[0]));line(s.q[0][0]);line(s.q[0][0]+' '+s.en)})}
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句

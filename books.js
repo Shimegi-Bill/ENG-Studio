@@ -1,4 +1,4 @@
-/* ENG Studio 書架：124 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：132 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -1382,7 +1382,7 @@ It is a card. It says, "Thank you for your card."=是一張卡，寫着：「多
 There are twenty-nine names inside.=裏面有二十九個名字。`],
     q: [['阮太每天做什麼？', '寫一張多謝卡', '坐巴士', '買一張卡'], ['她多謝巴士司機什麼？', '她走得慢，司機等她', '司機送卡給她', '車費便宜了'], ['最後誰寫卡給她？', '收過卡的人', '她的兒子', '郵差']] },
 
-  { id: 'j1', lv: 2, en: 'The Letter Writer 1: The Table by the Stairs', zh: '寫信檔 一：樓梯口的桌子', c: 'ochre', em: 'quill', p: [`
+  { id: 'j1', lv: 2, sr: 'letters', ch: 1, en: 'The Letter Writer 1: The Table by the Stairs', zh: '寫信檔 一：樓梯口的桌子', c: 'ochre', em: 'quill', p: [`
 There is a small table by the stairs of the old market.=舊街市樓梯口有一張小桌子。
 On it there is a lamp, a pen and a sign: "Letters written here."=上面有一盞燈、一枝筆和一個牌子：「代寫書信」。
 Behind it sits Mr Pang. He is eighty-one.=桌子後面坐着彭先生，他八十一歲。`, `
@@ -1397,7 +1397,7 @@ A week later, Nina comes back with oranges.=一個星期後，Nina 帶了橙回�
 Mr Pang moves his chair a little to the left.=彭先生把椅子向左移了一點。`],
     q: [['彭先生做什麼工作？', '幫人寫信', '賣水果', '修理升降機'], ['他為什麼不肯寫「最好」？', '人人都這樣寫，要寫真事', '他不會寫', 'Nina 不夠錢'], ['Nina 回來想做什麼？', '跟他學寫信', '取回錢', '賣橙']] },
 
-  { id: 'j2', lv: 2, en: 'The Letter Writer 2: The Angry Letter', zh: '寫信檔 二：怒氣沖沖的信', c: 'ochre', em: 'quill', p: [`
+  { id: 'j2', lv: 2, sr: 'letters', ch: 2, en: 'The Letter Writer 2: The Angry Letter', zh: '寫信檔 二：怒氣沖沖的信', c: 'ochre', em: 'quill', p: [`
 A man runs up to the table. Water is falling from his hat.=一個男人跑到桌子前，帽子上還滴着水。
 "My landlord will not fix my roof," he shouts. "Write this: You are a thief and a pig!"=他大叫：「我的業主不肯修理屋頂！你這樣寫：你是賊，是豬！」
 Nina picks up the pen. Mr Pang puts his hand on the paper.=Nina 拿起筆。彭先生把手放在那張紙上。`, `
@@ -1412,7 +1412,7 @@ On Saturday, the man comes past with a big smile and dry shoes.=星期六，男�
 "Of course," says Mr Pang. "But we will not send it."=彭先生說：「當然可以，不過我們不會寄。」`],
     q: [['男人想要什麼？', '業主修好屋頂', '養豬', '一頂新帽子'], ['信為什麼有用？', '寫清楚事實和日期', '罵得夠狠', '寫得很長'], ['最後彭先生肯寫什麼？', '罵人的那封，但不寄', '多謝信', '求職信']] },
 
-  { id: 'j3', lv: 2, en: 'The Letter Writer 3: Two Sisters', zh: '寫信檔 三：兩姊妹', c: 'ochre', em: 'quill', p: [`
+  { id: 'j3', lv: 2, sr: 'letters', ch: 3, en: 'The Letter Writer 3: Two Sisters', zh: '寫信檔 三：兩姊妹', c: 'ochre', em: 'quill', p: [`
 Now Nina writes the short letters, and Mr Pang drinks his tea.=現在短信由 Nina 寫，彭先生喝茶。
 One morning, an old woman in a green coat sits down.=有一天早上，一個穿綠色外套的婆婆坐下。
 "I want to say sorry to my sister," she says. "We have not talked for twenty years."=她說：「我想跟我妹妹說對不起，我們二十年沒有說過話。」`, `
@@ -1426,7 +1426,7 @@ Nina looks at Mr Pang. Mr Pang looks at his tea.=Nina 望着彭先生，彭先�
 "But the noodle shop upstairs is very good. A lady in a green coat eats there every day at five."=「不過樓上麵店很好吃，有位穿綠色外套的女士每天五點在吃。」`],
     q: [['綠色外套婆婆想做什麼？', '和妹妹道歉', '買回戒指', '去醫院'], ['為什麼說她們是兩姊妹？', '說的是同一隻戒指，眼睛又一樣', '穿同一件外套', 'Nina 認識她們'], ['彭先生怎樣幫她們？', '暗示她去麵店', '把信給她看', '叫他走']] },
 
-  { id: 'j4', lv: 2, en: 'The Letter Writer 4: The Last Letter', zh: '寫信檔 四：最後一封', c: 'ochre', em: 'quill', p: [`
+  { id: 'j4', lv: 2, sr: 'letters', ch: 4, en: 'The Letter Writer 4: The Last Letter', zh: '寫信檔 四：最後一封', c: 'ochre', em: 'quill', p: [`
 The market is going to close. A new one will open across the road, with lights and lifts.=那個街市快要關閉，對面會開新的，有燈有升降機。
 "There is no place for a table by the stairs," says Mr Pang. "They have no stairs."=彭先生說：「樓梯口的桌子沒有位置放了，他們沒有樓梯。」`, `
 On the last day, nobody comes. Nina turns off the lamp.=最後一天，沒有人來。Nina 關了燈。
@@ -2220,7 +2220,7 @@ He put it on the rose. Then he put it on her.=他把水灑在玫瑰上，然後�
 She opened her eyes. "Why are you wet?" she said.=她睜開眼睛。「你為什麼濕了？」她說。`],
     q: [['Midas 許了什麼願？', '碰到的都變成金', '有很多麪包', '永遠不會死'], ['他什麼時候開始後悔？', '想吃東西的時候', '碰玫瑰的時候', '見到神的時候'], ['怎樣令女兒變回來？', '用河水灑在她身上', '再碰她一次', '給神很多金']] },
 
-  { id: 's1', lv: 2, en: 'The Radio', zh: '收音機', c: 'blue', em: 'fixradio', p: [`
+  { id: 's1', lv: 2, sr: 'bench', ch: 1, en: 'The Radio', zh: '收音機', c: 'blue', em: 'fixradio', p: [`
 Nadia lost her job at the factory in January. In February she asked the library for a table.=一月，Nadia 失去了工廠的工作。二月，她向圖書館借一張桌子。
 "What for?" asked the librarian, a quiet woman named Eleanor.=「用來做什麼？」圖書館員問。她叫 Eleanor，話不多。
 "To fix things. For free. On Saturdays."=「修東西。免費。逢星期六。」
@@ -2240,7 +2240,7 @@ She turned the radio on. A trumpet jumped out of it, loud and clear.=她打開�
 At the desk across the room, Eleanor dropped a whole pile of books.=房間另一邊的櫃枱，Eleanor 把整疊書掉到地上。`],
     q: [['收音機為什麼只會小聲說話？', '喇叭後面卡着東西', '電池快用完', '有一條線斷了'], ['字條上寫了什麼？', '給 E，等你準備好', '小心觸電', '請修好我'], ['最後 Eleanor 為什麼掉了書？', '她好像知道些什麼', '書太重', '她不喜歡音樂']] },
 
-  { id: 's2', lv: 2, en: 'Ten Past Four', zh: '四時十分', c: 'blue', em: 'fixclock', p: [`
+  { id: 's2', lv: 2, sr: 'bench', ch: 2, en: 'Ten Past Four', zh: '四時十分', c: 'blue', em: 'fixclock', p: [`
 After the radio, people talked. By March there was a queue.=收音機之後，消息傳開了。到了三月，已經有人排隊。
 Nadia fixed a toaster, two lamps and a doll that said "Mama" in a man's voice.=Nadia 修了一部多士爐、兩盞燈，和一個用男人聲音叫「媽媽」的洋娃娃。`, `
 Then Mrs Achebe brought a kitchen clock.=後來 Achebe 太太拿來一個廚房時鐘。
@@ -2260,7 +2260,7 @@ Nadia looked at the back wall. It was only a wall, with a shelf of maps.=Nadia �
 She fixed the clock. It still stops at ten past four. Mrs Achebe had asked for that.=她修好了時鐘。它仍然在四時十分停。那是 Achebe 太太要求的。`],
     q: [['時鐘每天什麼時候停？', '四時十分', '五點', '中午'], ['Brand 先生的店以前在哪裏？', '就在圖書館這個位置', '在廚房隔壁', '在另一個城市'], ['修好之後，時鐘怎樣？', '照樣在四時十分停', '永遠不會停', '不能再用']] },
 
-  { id: 's3', lv: 2, en: 'The Owl', zh: '貓頭鷹', c: 'blue', em: 'fixowl', p: [`
+  { id: 's3', lv: 2, sr: 'bench', ch: 3, en: 'The Owl', zh: '貓頭鷹', c: 'blue', em: 'fixowl', p: [`
 Now Nadia looked for owls.=從此 Nadia 到處找貓頭鷹。
 She found one under a sewing machine, and one inside the church bell rope box.=她在一部衣車底下找到一隻，在教堂放鐘繩的箱裏又找到一隻。
 A man at the bus station let her look at the ticket machine. There it was, behind the coins.=巴士站的人讓她看看售票機。硬幣後面，果然有一隻。`, `
@@ -2281,7 +2281,7 @@ Mrs Achebe finished her tea.=Achebe 太太喝完了茶。
 "You know her," she said. "She gave you this table."=「你認識她的，」她說，「這張桌子就是她給你的。」`],
     q: [['Brand 先生為什麼和女兒吵架？', '他不讓她學修東西', '她弄壞了收音機', '她想賣掉店'], ['他為什麼把字條放進修好的東西裏？', '希望女兒有一天打開', '怕忘記', '想做廣告'], ['他的女兒是誰？', 'Eleanor', 'Achebe 太太', 'Nadia']] },
 
-  { id: 's4', lv: 2, en: 'The Small Door', zh: '小門', c: 'blue', em: 'fixdoor', p: [`
+  { id: 's4', lv: 2, sr: 'bench', ch: 4, en: 'The Small Door', zh: '小門', c: 'blue', em: 'fixdoor', p: [`
 Nadia waited until the library closed.=Nadia 等到圖書館關門。
 She put the key and the two halves of the drawing on Eleanor's desk. She did not say anything.=她把鑰匙和兩半張圖放在 Eleanor 的桌上，什麼也沒有說。
 Eleanor touched the red thread. "I heard that radio," she said, "and I knew."=Eleanor 摸摸那條紅線。「我一聽到那部收音機，」她說，「就知道了。」`, `
@@ -2347,5 +2347,182 @@ Every day the old king had stood on a high rock, watching the sea.=老國王每�
 At last he saw the ship. The sail was black.=終於，他看見了那艘船。帆是黑色的。
 He did not wait for it to come closer. The sea under that rock still has his name: the Aegean.=他沒有等船靠近。岩石下的那片海，今天仍然用他的名字：愛琴海。
 Theseus had remembered every turn of the maze. It was the easy things that he lost.=迷宮裏每一個彎，Theseus 都記得。他失去的，都是容易記住的東西。`],
-    q: [['Ariadne 給了他什麼？', '一個線球', '一把劍', '一幅地圖'], ['國王看見黑帆，以為怎樣？', '兒子死了', '有敵人來', '船要沉了'], ['最後一句是說什麼？', '他勝過最難的，卻忘了簡單的承諾', '迷宮很容易走', '他記性一直很好']] }
+    q: [['Ariadne 給了他什麼？', '一個線球', '一把劍', '一幅地圖'], ['國王看見黑帆，以為怎樣？', '兒子死了', '有敵人來', '船要沉了'], ['最後一句是說什麼？', '他勝過最難的，卻忘了簡單的承諾', '迷宮很容易走', '他記性一直很好']] },
+
+  /* ───── 第十九版：第十五程「冒險」嘅書 ───── */
+  { id: 'b37', lv: 1, en: 'The Last Tomato', zh: '最後一個番茄', c: 'red', em: 'lasttomato', p: [`
+I have a very small garden. It is one pot on the balcony.=我有一個很小的花園，就是露台上的一個花盆。
+In May I planted a tomato in it.=五月，我在盆裏種了一棵番茄。
+I watered it every day. I talked to it every night.=我每天澆水，每晚跟它說話。`, `
+In August there were seven green tomatoes.=八月，結了七個青番茄。
+One turned red. The next morning it was gone.=其中一個變紅了。第二天早上，它不見了。
+Another one turned red. Gone!=另一個又變紅了。又不見了！`, `
+I sat behind the curtain with a cup of tea and waited.=我拿着一杯茶，坐在窗簾後面等。
+A thief came at six. He was fat and grey, and he had a long tail.=六點，小偷來了。牠又胖又灰，有一條長尾巴。
+He took number six in his two small hands and ate it slowly.=牠用一雙小手拿着第六個，慢慢地吃。
+He looked at me. He did not run.=牠看着我，沒有逃走。`, `
+Now there was only one tomato left.=現在只剩下一個番茄。
+I could pick it tonight, green and hard.=我可以今晚就摘，又青又硬。
+Or I could wait one more day.=也可以多等一天。`, `
+I waited. In the morning the tomato was still there, big and red.=我等了。早上，番茄仍然在，又大又紅。
+Next to it there was a nut.=旁邊放着一粒果仁。
+I cut the tomato in two and put half outside.=我把番茄切成兩半，一半放在外面。`],
+    q: [['小偷是誰？', '一隻松鼠', '鄰居的小孩', '一隻貓'], ['果仁是誰放的？', '小偷', '「我」', '風吹來的'], ['最後「我」為什麼切開番茄？', '分一半給牠', '怕番茄壞了', '想種多一棵']] },
+
+  { id: 'b38', lv: 1, en: 'Two Seats by the Window', zh: '窗邊的兩個座位', c: 'teal', em: 'twoseats', p: [`
+Mr Bell always buys two seats on the plane.=Bell 先生坐飛機，總是買兩個座位。
+He sits by the window. The seat next to him is empty.=他坐窗邊，旁邊的座位空着。
+On the empty seat he puts a yellow hat.=他在空位上放一頂黃色帽子。`, `
+"Sir, can I put this up there for you?" asks the young woman.=「先生，我替你放上去好嗎？」年輕的空姐問。
+"No, thank you," he says. "She likes to look out."=「不用了，謝謝，」他說，「她喜歡看窗外。」
+The young woman looks at the hat. Then she brings two cups of tea.=她看看帽子，然後拿來兩杯茶。`, `
+Behind him there is a boy. It is his first time on a plane.=他後面有個男孩，第一次坐飛機。
+His seat has no window. He tries not to cry.=他的座位沒有窗。他忍着不哭。
+The plane starts to move. It is very loud.=飛機開始動，聲音很大。`, `
+Mr Bell looks at the hat for a long time.=Bell 先生看着那頂帽子，看了很久。
+"Would you mind, dear?" he asks it.=「親愛的，你介意嗎？」他問帽子。
+Then he turns round. "Young man, there is a free seat here."=然後他轉過身來。「小朋友，這裏有個空位。」`, `
+The boy puts the yellow hat on his head and looks out.=男孩戴上黃色帽子，望出窗外。
+"I can see the sea! I can see a boat! It is so small!"=「我看見大海！看見一隻船！很小啊！」
+Mr Bell closes his eyes. "Tell me everything," he says.=Bell 先生閉上眼睛。「全部告訴我吧。」他說。
+"That is just what she used to do."=「她以前就是這樣的。」`],
+    q: [['黃色帽子最可能是誰的？', '他去世的太太', '他的女兒', '那個男孩'], ['男孩為什麼想哭？', '他害怕，又沒有窗', '他不見了帽子', '他肚餓'], ['「她以前就是這樣」，是怎樣？', '把看見的都說出來', '戴着帽子睡覺', '常常喝茶']] },
+
+  { id: 't1', lv: 2, sr: 'tin', ch: 1, en: 'The Wall', zh: '牆', c: 'forest', em: 'wallmap', p: [`
+Grandma's house had been empty since March. Now it had to be sold.=外婆的房子由三月起就空着。現在要賣掉它。
+Iris and her brother Cal had two weeks to paint the walls and mend the roof.=Iris 和哥哥 Cal 有兩個星期時間油牆、修屋頂。
+The kitchen was full of dust, so Cal kept the door open with a heavy old tin.=廚房全是灰塵，所以 Cal 用一個很重的舊鐵盒頂住門，讓它開着。`, `
+He knocked on the wall beside the oven. "Listen," he said. "It is hollow."=他敲敲焗爐旁邊的牆。「你聽，」他說，「裏面是空的。」
+He made a small hole, and then a bigger one.=他開了一個小洞，然後開大一點。
+There were no wires behind the wall, and no pipes. There was nothing but an old envelope.=牆後面沒有電線，也沒有水管，只有一個舊信封。`, `
+Inside it was a map, drawn by hand in blue ink.=裏面是一張地圖，用藍色墨水手畫的。
+They knew the place at once. It was the bay outside the window.=他們一看就認得，是窗外那個海灣。
+But Grandma had added four little pictures: a shell, a boot, a star and a flower.=但外婆加了四個小圖畫：一個貝殼、一隻靴、一顆星和一朵花。
+Under them she had written one line. "Four places, four numbers. Go when the sea goes out."=下面她寫了一行字：「四個地方，四個數字。退潮時去。」`, `
+"Treasure," said Cal. He was forty-one years old, and he was smiling like a boy.=「是寶藏。」Cal 說。他四十一歲了，笑得像個小男孩。
+"Grandma sold fish," said Iris. "She had no treasure."=「外婆是賣魚的，」Iris 說，「她沒有寶藏。」
+"Then why did she bury a map in a wall?"=「那她為什麼把地圖埋在牆裏？」`, `
+Iris looked out at the water. It was coming in, grey and slow.=Iris 看着外面的海水。灰色的水正慢慢漲上來。
+On the wall by the window hung this year's calendar. Grandma had bought it at Christmas, when she was already ill.=窗邊牆上掛着今年的月曆。外婆聖誕節買的，那時她已經生病了。
+Nearly every page was empty.=差不多每一頁都是空白的。
+But beside tomorrow's date, in blue ink, there was a small shell.=但在明天的日期旁邊，有一個用藍色墨水畫的小貝殼。`],
+    q: [['他們回來這間房子做什麼？', '整理好，準備賣掉', '找寶藏', '看外婆'], ['Cal 用什麼頂住廚房門？', '一個舊鐵盒', '一張地圖', '一桶油漆'], ['月曆上的貝殼有什麼意思？', '外婆早就計劃好', '明天是生日', '小孩亂畫的']] },
+
+  { id: 't2', lv: 2, sr: 'tin', ch: 2, en: 'The Tide', zh: '潮水', c: 'forest', em: 'tidepath', p: [`
+At twenty to six the next morning, the sea was a long way out.=第二天早上五時四十分，海水退得很遠。
+A line of black stones led from the beach to Shell Rock, half a mile away. Iris had never seen it before.=一排黑色石頭由沙灘通往半英里外的貝殼石。Iris 從來沒見過這條路。
+"How long do we have?" asked Cal.=「我們有多少時間？」Cal 問。
+"Fifty minutes. After that, the path goes under."=「五十分鐘。之後，路就會被水蓋住。」`, `
+The stones were wet and green. Cal fell twice and kept singing.=石頭又濕又綠。Cal 跌了兩次，還是不停唱歌。
+On the rock there was no box and no cross. There was nothing but birds.=岩石上沒有箱子，也沒有交叉記號，只有鳥。
+They looked under every stone. Forty minutes had already gone.=他們翻開每一塊石頭。四十分鐘已經過去。`, `
+Then Iris stopped looking for treasure and thought about Grandma instead.=然後 Iris 不再找寶藏，改為想想外婆。
+Grandma was short. Grandma had bad knees. Wherever she went, she looked for a place to sit.=外婆個子矮，膝蓋不好。無論去到哪裏，她都先找地方坐。
+In the middle of the rock there was one flat stone. Iris sat down on it.=岩石中央有一塊平的石頭。Iris 坐了下來。
+Between her feet, cut deep into the rock, was the number 7.=在她兩腳之間，深深刻着一個數字：7。`, `
+"Cal!" she shouted. He did not answer. He was staring at the beach.=「Cal！」她大叫。他沒有回答，只是呆呆看着沙灘。
+The first stones had disappeared.=最前面的石頭已經不見了。
+They ran. The water was round their ankles, and then it was round their knees.=他們拔腿就跑。水浸到腳踝，然後浸到膝蓋。
+"Take my hand," said Cal. "Whatever you do, do not stop."=「拉着我的手，」Cal 說，「無論怎樣都不要停。」`, `
+For a long time they lay on the sand, wet and laughing.=他們躺在沙上很久，全身濕透，不停地笑。
+"We have not done that for thirty years," said Iris.=「我們三十年沒有這樣玩過了。」Iris 說。
+"One number," said Cal. "Three to go."=「一個數字，」Cal 說，「還有三個。」
+Iris took out the map. It was wet, but the ink had not run. Grandma had used a pen for boats.=Iris 拿出地圖。地圖濕了，但墨水沒有化開。外婆用的是寫船身的筆。
+The next picture was the boot.=下一幅圖畫，是靴子。`],
+    q: [['他們有多少時間？', '五十分鐘', '五小時', '一整天'], ['Iris 怎樣找到數字？', '想起外婆總要坐下', '翻開石頭', '跟着小鳥'], ['為什麼要跑？', '潮水漲回來', '有人追', '下大雨']] },
+
+  { id: 't3', lv: 2, sr: 'tin', ch: 3, en: 'The Old Climber', zh: '老登山家', c: 'forest', em: 'oldboot', p: [`
+The boot was drawn beside the last house on the hill.=靴子畫在山上最後一間屋旁邊。
+An old man opened the door before they could knock.=他們還未敲門，一個老人就開了門。
+"You took your time," he said. "I have been waiting since March."=「你們真慢，」他說，「我由三月等到現在。」`, `
+His name was Mr Haddad. His legs were weak now, but his walls were covered in mountains.=他叫 Haddad 先生。他的腿已經沒有力，但牆上掛滿雪山的照片。
+In one photo a young woman stood on a summit in big boots, laughing at the sky.=其中一張，一個年輕女人穿着大靴站在山頂，對着天空大笑。
+"That is Grandma," said Iris slowly. "But Grandma was afraid of stairs."=「那是外婆，」Iris 慢慢地說，「但外婆連樓梯都怕。」`, `
+"She was afraid of nothing," said the old man. "Her knees were bad because of me."=「她什麼都不怕，」老人說，「她的膝蓋不好，是因為我。」
+"In 1961 I fell into a hole in the ice. She lay in the snow and held the rope for five hours."=「1961 年，我跌進一個冰洞。她伏在雪地上，拉住繩子五個小時。」
+"She never told us that."=「她從沒告訴過我們。」
+"I asked her not to. You see, I was the guide."=「是我叫她不要說的。你知道，我才是嚮導。」`, `
+He gave them an old boot, as hard as wood. Inside, in blue ink, was the number 2.=他給他們一隻舊靴，硬得像木頭。裏面用藍色墨水寫着數字 2。
+"And the star?" asked Cal. "Is it in the sky?"=「那顆星呢？」Cal 問，「在天上嗎？」
+Mr Haddad put soup on the table. "It is nearer than that," he said. "Go home and go to bed."=Haddad 先生把湯放在桌上。「比那個近，」他說，「回家睡覺吧。」`, `
+So they lay down in their old room, in two beds that were much too short, and turned off the light.=於是他們躺在以前的睡房，睡在兩張太短的牀上，關了燈。
+On the ceiling, the plastic stars of their childhood were still shining, green and weak.=天花板上，小時候貼的塑膠星星仍然發着微弱的綠光。
+"Cal," said Iris after a while. "Who put those up?"=「Cal，」過了一會兒，Iris 說，「那些是誰貼的？」
+"Grandma did. When we were small."=「外婆啊，我們小時候貼的。」
+"Look at the big ones. Only the big ones."=「你看那些大的。只看大的。」
+There were nine of them, and they made a 4.=一共九顆，排成一個 4 字。`],
+    q: [['外婆的膝蓋為什麼不好？', '以前救過 Haddad 先生', '賣魚太辛苦', '跌下樓梯'], ['她為什麼從沒說過？', 'Haddad 先生叫她不要說', '她忘記了', '沒有人相信'], ['「星」在哪裏？', '睡房的天花板', '夜空', '靴子裏']] },
+
+  { id: 't4', lv: 2, sr: 'tin', ch: 4, en: 'The Tin', zh: '鐵盒', c: 'forest', em: 'seedtin', p: [`
+Now only the flower was left. On the map it stood beside Grandma's own front door.=現在只剩下那朵花。地圖上，它就在外婆家的大門旁邊。
+But there were no flowers there, only grass. She had stopped planting when her knees got worse.=但那裏沒有花，只有草。她膝蓋變差之後，就不再種花了。
+They dug for two days. They found a spoon, a toy car and a great many stones.=他們挖了兩天，找到一隻匙羹、一架玩具車，還有很多石頭。`, `
+On Friday a young woman came to look at the house. She had a baby on her back.=星期五，一個年輕女人來看房子。她背着一個嬰兒。
+"What a pity," she said at the door. "The blue flowers have gone."=「真可惜，」她站在門口說，「藍色的花沒有了。」
+"What blue flowers?" asked Iris.=「什麼藍色的花？」Iris 問。
+"There is an old photo in the library. They grew all round the number."=「圖書館有張舊照片，花開滿門牌的四周。」`, `
+Iris pulled away the dead leaves beside the door. Under them was a small white plate with the number of the house: 9.=Iris 撥開門邊的枯葉，下面有一塊白色小牌，寫着門牌號碼：9。
+In forty years nobody had needed it. The postman knew everyone.=四十年來，沒有人需要看它。郵差認識所有人。
+"Seven, two, four, nine," said Cal. "Wonderful. But four numbers for what?"=「7、2、4、9，」Cal 說，「太好了。但四個數字用來做什麼？」
+Then he stopped. He was looking at the kitchen door.=然後他停住了。他正看着廚房門。
+For twelve days, a heavy old tin had kept it open. On its lid there was a lock.=十二天以來，一個很重的舊鐵盒一直頂着那道門。盒蓋上，有一把鎖。`, `
+It opened with a click. There was no gold. There were forty small envelopes of seeds, and a letter.=「咔」一聲，鎖開了。裏面沒有黃金，只有四十小包種子，和一封信。
+"My dears," it said. "If I had left you money, you would have shared it and gone home."=「親愛的，」信上寫道，「如果我留錢給你們，你們分完就會各自回家。」
+"This way you got wet together, you met my oldest friend, and you slept in your old beds."=「這樣，你們就一起弄濕了身，見過我最老的朋友，還睡過以前的牀。」
+"That was the treasure. The seeds are only for the garden."=「那就是寶藏。種子不過是給花園的。」`, `
+Iris read it twice. Cal went outside to look at the sky for a while.=Iris 讀了兩次。Cal 走出去，看了一會兒天空。
+The young woman was still at the gate with her baby. "So," she said, "when could we move in?"=年輕女人仍然抱着嬰兒站在閘門口。「那麼，」她說，「我們什麼時候可以搬進來？」
+Iris looked at the grass, and at the sea, which was going out again.=Iris 看着草地，又看着大海。海水又在退了。
+"I am so sorry," she said. "It is not for sale."=「真的很對不起，」她說，「這間屋不賣了。」
+Then she held out one small envelope. "But please take some blue ones."=然後她遞上一小包種子。「不過，請拿一點藍色的花回去。」`],
+    q: [['第四個數字在哪裏？', '門牌上', '花園的泥土裏', '鐵盒裏'], ['鐵盒一直在哪裏？', '頂住廚房門', '埋在草地下', '圖書館'], ['外婆說的「寶藏」是什麼？', '兄妹一起過的日子', '四十包種子', '這間房子']] },
+
+  { id: 'd37', lv: 3, en: 'Miss Unsinkable', zh: '永不沉沒的女人', c: 'navy', em: 'threeships', p: [`
+When Violet Jessop was a child in Argentina, she became very ill. The doctors said that she would soon die.=Violet Jessop 小時候住在阿根廷，生了一場大病。醫生說她很快就會死。
+She did not. It was the first time that people were wrong about her.=她沒有死。這是人們第一次看錯她。
+At twenty-one she went to work at sea. She made beds, carried tea and looked after passengers who were seasick.=二十一歲，她開始在船上工作：鋪牀、端茶、照顧暈船的乘客。`, `
+In 1911 she was on the Olympic, the largest passenger ship in the world, when a warship hit it. The Olympic had two large holes in its side, but it got home.=1911 年，她在當時世界最大的客輪奧林匹克號上，一艘軍艦撞了上來。船身穿了兩個大洞，但仍然回得到港。
+Seven months later she joined its sister ship. People said that this one could not sink.=七個月後，她轉到它的姊妹船工作。人們說，這艘船不會沉。
+It was called the Titanic.=它叫鐵達尼號。`, `
+On the night of the fourteenth of April 1912, she was almost asleep when she heard a long, tearing noise.=1912 年 4 月 14 日晚上，她快要睡着時，聽見一陣長長的撕裂聲。
+She was told to stand on deck and show frightened passengers how to stay calm.=她奉命站在甲板上，讓受驚的乘客看看怎樣保持冷靜。
+As her lifeboat went down, an officer put something in her arms. It was a baby.=她的救生艇放下去時，一個船員把一樣東西塞進她懷裏。是一個嬰兒。
+She held it against her all night, in the dark, on a sea as flat as glass.=她整夜在黑暗中緊抱着他，海面平得像玻璃。
+In the morning, on the ship that saved them, a woman ran up, took the baby and ran away, crying. She did not say a word.=早上，在救起他們的船上，一個女人跑過來，搶過嬰兒，哭着跑開，一句話也沒有說。`, `
+There was a third sister. During the First World War the Britannic was a hospital ship, and Violet was on it as a nurse.=還有第三艘姊妹船。第一次世界大戰時，不列顛號是一艘醫院船，Violet 在船上當護士。
+On a bright morning in November 1916, near Greece, there was a loud bang. In less than an hour the ship was gone.=1916 年 11 月一個晴朗的早上，在希臘附近，船上傳來一聲巨響。不到一小時，船就沉了。
+Her lifeboat was being pulled towards the turning propellers, so she jumped.=她的救生艇正被拉向轉動的螺旋槳，於是她跳了下去。
+Something hit her head, hard. Years later, a doctor looked at an X-ray and asked when she had broken her skull.=有東西重重撞到她的頭。多年之後，醫生看着 X 光片，問她什麼時候撞裂過頭骨。`, `
+She did not lose everything that day. After the Titanic, a friend had joked that before the next disaster she should find her toothbrush first.=那天她並沒有失去一切。鐵達尼號之後，朋友開玩笑說，下次遇上災難之前，記得先拿牙刷。
+So, before she left her room on the Britannic, she did.=所以，在不列顛號上，離開房間之前，她真的拿了。`, `
+You might think that she never went near a ship again. She was back at work in 1920, and she stayed at sea for another thirty years.=你可能以為她從此不再上船。1920 年，她又回到船上工作，一做又是三十年。
+When she finally stopped, she bought a small house in the English countryside, a long way from the water, and kept chickens.=最後退休時，她在英國鄉下買了一間小屋，離海很遠，養了一羣雞。
+She died in 1971, at the age of eighty-three. In the end it was her heart that stopped her, and not the sea.=1971 年，她去世了，享年八十三歲。最後令她停下來的，是她的心臟，不是大海。`],
+    q: [['她在三艘姊妹船上遇到什麼？', '一次相撞，兩次沉船', '三次沉船', '三次火災'], ['她為什麼跳下救生艇？', '船被拉向螺旋槳', '她想救嬰兒', '艇上太多人'], ['最後一句想說什麼？', '大海始終沒有打敗她', '她死在船上', '她很怕水']] },
+
+  { id: 'd38', lv: 3, en: 'The Gold Bug', zh: '金甲蟲', c: 'plum', em: 'goldbug', p: [`
+Edgar Allan Poe wrote this story in 1843. It is told here in a shorter way, and a few things have been changed.=這個故事由愛倫坡寫於 1843 年。這裏縮短了，也改動了幾個地方。
+My friend Legrand lived alone in a hut on an island near Charleston. He read a great deal and collected insects.=我的朋友 Legrand 獨自住在查爾斯頓附近一個島上的小屋裏。他看很多書，又收集昆蟲。
+One cold evening I found him beside the fire, very excited. "I have caught a bug," he said, "and I believe it is made of gold."=一個寒冷的晚上，我去找他。他坐在火邊，非常興奮。「我捉到一隻甲蟲，」他說，「我相信牠是金做的。」`, `
+He had lent it to a neighbour, so he drew it for me on an old piece of paper from his pocket.=他把甲蟲借了給鄰居，所以從口袋拿出一張舊紙，畫給我看。
+I held it near the fire to see it better. "This is not a bug," I said. "It is a skull."=我把紙拿近火爐，想看清楚。「這不是甲蟲，」我說，「是一個骷髏頭。」
+Legrand took it back, turned white and locked it in a drawer. He hardly spoke to me again that night.=Legrand 拿回那張紙，臉色發白，把它鎖進抽屜。那一晚，他幾乎沒有再跟我說話。`, `
+A month later he came to my door with a spade and a rope, and with eyes that had not slept.=一個月後，他來到我家門口，帶着鏟和繩，眼睛像很久沒有睡過。
+We walked for two hours to an enormous tree. "Climb," he said. "Go out along the seventh branch."=我們走了兩小時，來到一棵巨大的樹下。「爬上去，」他說，「沿着第七條樹枝走出去。」
+At the end of it a human skull was fixed to the wood. I nearly fell.=樹枝盡頭釘着一個人的頭骨。我差點跌下來。
+"Drop the bug through the left eye!" he shouted. I did, and he marked the spot below and measured fifty feet from the tree.=「讓甲蟲穿過左眼掉下來！」他大叫。我照做了。他在下面做了記號，再由大樹量出五十呎。`, `
+We dug until midnight, and found nothing but earth.=我們一直挖到半夜，除了泥土，什麼都沒有。
+Legrand sat down with his head in his hands. Then, slowly, he looked up. "Which eye did you use?"=Legrand 坐下來，雙手抱着頭。然後他慢慢抬起頭。「你用了哪一隻眼？」
+"The left," I said, and pointed. I was pointing at the one on my left. The skull had been facing me.=「左眼。」我說着，用手一指。我指的是在我左邊那一隻。但骷髏頭是面對着我的。
+He laughed out loud. We moved the mark a few inches, measured again and dug again.=他放聲大笑。我們把記號移開幾吋，再量一次，再挖一次。
+At two in the morning the spade hit wood. Under the lid our lamp lit up a fire of gold and jewels.=凌晨兩點，鏟子碰到木頭。蓋子下面，我們的燈照出一片金光和珠寶。`, `
+"But how did you know?" I asked, when we had carried the last bag home.=「你怎會知道的？」把最後一袋搬回家後，我問他。
+"You told me," he said. "I drew a bug, and you saw a skull. The skull was on the other side, and it was not there before you sat by the fire."=「是你告訴我的，」他說，「我畫的是甲蟲，你看見的卻是骷髏頭。它在紙的另一面，在你坐近火爐之前，根本沒有。」
+"It was drawn in secret ink, which only heat can show. So I warmed the whole page, and line after line of numbers and signs came up."=「那是用隱形墨水畫的，只有熱力才會令它出現。於是我把整張紙烘熱，一行行數字和符號就浮了出來。」`, `
+"And how did you read them?"=「那你怎樣讀得懂？」
+"I counted. In English, no letter is used as often as e. In the message, the most common sign was 8. So 8 was e."=「我數。英文裏，沒有一個字母比 e 用得更多。那段密碼裏，最常見的記號是 8。所以 8 就是 e。」
+"Then I looked for the most common word, the. I saw the same three signs again and again, and the last one was always 8."=「然後我找最常見的字：the。我看見同樣三個記號不停出現，而最後一個總是 8。」
+"Now I had t and h as well. Every letter I found gave me the next one. It is like a wall, you see. You only have to move the first stone."=「這樣我就有了 t 和 h。每找到一個字母，就帶出下一個。就像一道牆，你只需要搬開第一塊石。」
+I have often thought of that since, whenever I meet a page that I cannot read.=從此以後，每次遇到讀不懂的一頁，我都會想起這番話。`],
+    q: [['骷髏頭為什麼會出現？', '火的熱力令墨水現形', '有人偷偷畫上去', '甲蟲弄髒了紙'], ['第一次為什麼挖不到？', '「我」弄錯了左右', '有人先來過', '繩子太短'], ['他怎樣破解密碼？', '先找最常見的記號', '問海盜', '在圖書館查']] },
 ];

@@ -449,9 +449,9 @@ S A climb of thirty-five minutes|V became|O a ride of six.=本來要爬三十五
 
 M Today|S the walls beside it|V are covered|M in paintings,|- and|S visitors|V *queue*|N to see them.=今日，隔籬嘅牆畫滿咗壁畫，遊客排隊嚟睇。
 S Not everyone|V is|C happy|M about the crowds.=有咁多人，唔係個個都開心。
-- But|S an old woman|V told|O reporters|N that her bread now came home warm.=不過有位老婆婆對記者話，佢買嘅麪包，而家返到屋企仲係暖嘅。`,
+- But|S an old woman|V told|O reporters|N that her bread now came home warm.=不過有位老婆婆對記者話，佢買嘅麵包，而家返到屋企仲係暖嘅。`,
         w: [['violence', 29, ['暴力', '音樂', '美食'], 'one thing', '後面講佢變好喇，遊客先敢嚟：以前係壞事。'], ['escalator', 20, ['扶手電梯', '圖書館', '泳池'], 'A climb|a ride of six', '本來要爬，而家可以坐住上去。'], ['queue', 41, ['排隊', '逃走', '俾錢'], 'visitors|the crowds', '人好多，又想睇：要等。']],
-        q: [['以前嗰度嘅人返屋企有乜嘢困難？', '要爬好高嘅山', '冇巴士錢', '要過一條河', 2], ['扶手電梯帶嚟乜嘢改變？', '三十五分鐘變六分鐘', '房租平咗', '唔再落雨', 6], ['麪包仲係暖嘅，說明咗乜嘢？', '返屋企快咗好多', '麪包舖搬近咗', '天氣好熱', 9]] },
+        q: [['以前嗰度嘅人返屋企有乜嘢困難？', '要爬好高嘅山', '冇巴士錢', '要過一條河', 2], ['扶手電梯帶嚟乜嘢改變？', '三十五分鐘變六分鐘', '房租平咗', '唔再落雨', 6], ['麵包仲係暖嘅，說明咗乜嘢？', '返屋企快咗好多', '麵包舖搬近咗', '天氣好熱', 9]] },
       { k: 'mail', t: '噴泉投訴', from: 'Westbay City Council', sub: 'RE: The fountain outside your window', pic: 'fount moon', b: `
 - Dear Mrs Tran,=陳太太：
 - Thank you|M for your letter about the new *fountain*.=多謝你來信講新嘅噴泉。
@@ -666,7 +666,7 @@ S A better piano|V would have given|I us|O a different night.=如果嗰部鋼琴
       l: [
         { n: '每日都見到嘅神', s: [
           ['Ceres looked after the corn. We eat *cereal* in the morning.', 'Ceres 掌管農作物，我哋朝早食嘅穀物片由佢得名。', ['穀物片', '牛肉', '咖啡'], 'looked after the corn', 'Ceres → cereal：用穀物做嘅早餐。'],
-          ['Pan\'s shout filled people with fear. *Panic* spread through the village.', '牧神 Pan 一叫，人人都驚。恐慌傳遍咗條村。', ['恐慌', '歡樂', '麪包香'], 'filled people with fear', 'Pan → panic：突然而嚟嘅驚。'],
+          ['Pan\'s shout filled people with fear. *Panic* spread through the village.', '牧神 Pan 一叫，人人都驚。恐慌傳遍咗條村。', ['恐慌', '歡樂', '麵包香'], 'filled people with fear', 'Pan → panic：突然而嚟嘅驚。'],
           ['Janus has two faces: one sees the old year, one the new. So comes *January*.', 'Janus 有兩塊面，一塊睇舊年，一塊睇新年，一月就係咁樣嚟嘅。', ['一月', '七月', '生日'], 'one sees the old year, one the new', '望住舊年同新年嘅，係一年嘅邊個月？'],
           ['The Muses gave people songs, and from them we get *music*.', 'Muses 將歌帶俾人類，music 呢個字由佢哋而嚟。', ['音樂', '博物', '數學'], 'gave people songs', 'Muses → music。museum（博物館）都係。'],
           ['Thor makes the thunder. His day comes before Friday: *Thursday*.', 'Thor 掌管雷聲，佢嘅日子喺星期五之前：星期四。', ['星期四', '打雷天', '生日'], 'before Friday', 'Thor\'s day → Thursday。'],
