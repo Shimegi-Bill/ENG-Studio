@@ -43,7 +43,7 @@ RULES=[
  (r'\b\d[\d,]*\.\d+\b',lambda m:dec(m[0])),
  (r'\b\d{1,3}(?:,\d{3})+\b|\b\d+\b',lambda m:' '.join(O[int(c)] for c in m[0]) if len(m[0])>4 and ',' not in m[0] else num(int(m[0].replace(',','')))),
  (r'\bfour C\.',lambda m:'four see.'),(r'\bkm\b',lambda m:'kilometers'),(r'\bincl\.',lambda m:'including'),(r'\bexc\.',lambda m:'except'),(r'\bMon\.',lambda m:'Monday.'),
- (r'\b([Aa])pprox\b\.?',lambda m:m[1]+'pproximately'),(r'…',lambda m:','),
+ (r'\b([Aa])pprox\b\.?',lambda m:m[1]+'pproximately'),(r'…',lambda m:','),(r'×',lambda m:'by'),
 ]
 def norm(t,at=()):
     """回 (新字, 新位置)：每條規則換完，磁石位置跟住郁"""
@@ -72,7 +72,7 @@ FIX={'Ms':'mˈɪz','Ea-nasir':'ˌAə nɑsˈɪɹ',"Ea-nasir's":'ˌAə nɑsˈɪɹz
  'Chaika':'ʧˈIkə','Sagan':'sˈAɡən','Hokusai':'hˈOkʊsˌI','Osei':'ˌOsˈA',
  'Semmelweis':'sˈɛməlvˌIs','Barbier':'bɑɹbjˈA','Boateng':'bwˈɑtɛŋ','Ellory':'ˈɛləɹi',
  'Ito':'ˈitO','Kikunae':'kˌikunˈɑA','Ikeda':'ikˈAdə','taikun':'tˈIkun','Nansen':'nˈɑnsən','Fridtjof':'fɹˈɪtjɔf','Chagall':'ʃəɡˈɑl','Wakayama':'wˌɑkəjˈɑmə','Dagen':'dˈɑɡən','assis':'ɑsˈi','Ivo':'ˈivO','wimmen':'wˈɪmɪn','Fell':'fˈɛl',
- 'Shizo':'ʃˈizO','Kanakuri':'kˌɑnəkˈuɹi','Vincenzo':'vɪnʧˈɛnzO','Peruggia':'pəɹˈuʤə','Ise':'ˈisA','Vigdís':'vˈɪɡdis','Finnbogadóttir':'fˈɪnbOɡəˌdɔtɪɹ','Olsen':'ˈOlsən','Westbay':'wˈɛstbA','Tarn':'tˈɑɹn','Haddad':'hədˈæd','Aston':'ˈæstən','Edie':'ˈidi','Libary':'lˈIbəɹi','Achebe':'əʧˈAbA','Antheil':'ˈæntˌIl','Magie':'məɡˈi','Brandes':'bɹˈændəs','Medellín':'mˌɛdəjˈin','Lamarr':'ləmˈɑɹ','Aegean':'iʤˈiən',"Magie's":'məɡˈiz',"Achebe's":'əʧˈAbAz','Eleanor':'ˈɛlənˌɔɹ',"Eleanor's":'ˈɛlənˌɔɹz','Pujol':'puʒˈɔl','Junko':'ʤˈunkO','Tabei':'təbˈA','Legrand':'ləɡɹˈænd','Vavilov':'vˈævəlˌɔf',"Xi'an":'ʃˌiˈɑn'}
+ 'Shizo':'ʃˈizO','Kanakuri':'kˌɑnəkˈuɹi','Vincenzo':'vɪnʧˈɛnzO','Peruggia':'pəɹˈuʤə','Ise':'ˈisA','Vigdís':'vˈɪɡdis','Finnbogadóttir':'fˈɪnbOɡəˌdɔtɪɹ','Olsen':'ˈOlsən','Westbay':'wˈɛstbA','Tarn':'tˈɑɹn','Haddad':'hədˈæd','Aston':'ˈæstən','Edie':'ˈidi','Libary':'lˈIbəɹi','Achebe':'əʧˈAbA','Antheil':'ˈæntˌIl','Magie':'məɡˈi','Brandes':'bɹˈændəs','Medellín':'mˌɛdəjˈin','Lamarr':'ləmˈɑɹ','Aegean':'iʤˈiən',"Magie's":'məɡˈiz',"Achebe's":'əʧˈAbAz','Eleanor':'ˈɛlənˌɔɹ',"Eleanor's":'ˈɛlənˌɔɹz','Pujol':'puʒˈɔl','Junko':'ʤˈunkO','Tabei':'təbˈA','Legrand':'ləɡɹˈænd','Vavilov':'vˈævəlˌɔf',"Xi'an":'ʃˌiˈɑn','Fauja':'fˈWʤə','Singh':'sˈɪŋ','Wojtek':'vˈYtɛk','Weizenbaum':'wˈIzᵊnbˌWm','Kongo':'kˈɑŋɡO','Gumi':'ɡˈumi','Petrov':'pˈɛtɹɔf','Stanislav':'stˈænɪslˌɑv','Tolstoy':'tˈOlstY','Galyn':'ɡˈælɪn','Susman':'sˈʌsmən','Kowalska':'kOvˈɑlskə','Duarte':'dwˈɑɹtA','Margery':'mˈɑɹʤəɹi','ELIZA':'ɪlˈIzə','Noor':'nˈʊɹ','Greenwave':'ɡɹˈinwAv','Northgate':'nˈɔɹθɡAt'}
 # 口語黐埋一齊讀嘅字
 RED={'bi':'bˈi','da':'dˈɑ','dontcha':'dˈOnʧə','aww':'ˈɔ','brr':'bˈɜɹ','shh':'ʃˈʃ','ugh':'ˈʌɡ','hmm':'hˈʌm','okaaay':'ˌOkˈA','bidakupadotigolabubidaku':'bidˈɑkupɑdˈOtiɡOlˈɑbubidˈɑku','oll':'ˈɔl','korrect':'kəɹˈɛkt'}
 # 同形字：(邊啲句, 邊個字, 音標)
@@ -80,7 +80,7 @@ HOM=[
  (r'^(The more you read|By the time you read this|["“]?I never read polls|Others follow what you read|who argue that|Those who argue|I read (one|at|my)|When you read)','read','ɹˈid'),
  (r'\b(used to (be|wash)$|^used to$)','used','jˈust'),
  (r'\bgot used to|get used to','used','jˈust'),(r'10,000 used to|ten thousand used to','used','jˈust'),
- (r'\bam used to','used','jˈust'),(r'^Polish your','polish','pˈɑlɪʃ'),(r'^Sow ','sow','sˈO'),(r'^Shred the letter','read','ɹˈid'),(r'^Bow once','bow','bˈW'),(r'sixty years, and read it','read','ɹˈɛd'),(r'present or past','present','pɹˈɛzᵊnt'),(r'^present$','present','pɹˈɛzᵊnt'),(r'^excuse$','excuse','ɪkskjˈus'),(r'^refund$','refund','ɹˈifˌʌnd'),
+ (r'\bam used to','used','jˈust'),(r'^Polish your','polish','pˈɑlɪʃ'),(r'^used to do$','used','jˈust'),(r'^Sow ','sow','sˈO'),(r'^Shred the letter','read','ɹˈid'),(r'^Bow once','bow','bˈW'),(r'sixty years, and read it','read','ɹˈɛd'),(r'present or past','present','pɹˈɛzᵊnt'),(r'^present$','present','pɹˈɛzᵊnt'),(r'^excuse$','excuse','ɪkskjˈus'),(r'^refund$','refund','ɹˈifˌʌnd'),
  (r'^Having read them','read','ɹˈɛd'),
  (r'seen it all their lives','lives','lˈIvz'),
 ]

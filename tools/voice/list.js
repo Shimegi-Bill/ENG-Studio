@@ -49,6 +49,10 @@ const collect=()=>{
   for(const id in E.BLX){pk('y'+id.slice(1));E.BLX[id].S.forEach(s=>line(s.en))}
   for(const id in E.FLX){pk('y'+id.slice(1));E.FLX[id].S.forEach(s=>{line(s.en);s.l.forEach(y=>line(y[0]));line(s.fix[0])})}
   for(const id in E.ASX){pk('y'+id.slice(1));E.ASX[id].S.forEach(s=>{line(s.en);s.q.forEach(q=>tap(q[0]));line(s.q[0][0]);line(s.q[0][0]+' '+s.en)})}
+  // 第十六程：每站強弱尺（成句、三級字）、二合一（兩句短、合埋一句、三個選項）、重音（成句、嗰個字）一包
+  for(const id in E.SCX){pk('y'+id.slice(1));E.SCX[id].S.forEach(s=>{line(s.en);s.m.forEach(y=>tap(y[0]))})}
+  for(const id in E.JNX){pk('y'+id.slice(1));E.JNX[id].S.forEach(s=>{line(s.a[0]);line(s.b[0]);line(s.a[0]+' '+s.b[0]);line(s.en);s.o.forEach(y=>tap(y[0].replace(/\*/g,'')))})}
+  for(const id in E.HVX){pk('y'+id.slice(1));E.HVX[id].S.forEach(s=>{line(s.en);add(s.say)})}
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句

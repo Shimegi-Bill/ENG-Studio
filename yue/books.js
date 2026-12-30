@@ -1,4 +1,4 @@
-/* ENG Studio 書架：132 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：140 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -2525,4 +2525,177 @@ At two in the morning the spade hit wood. Under the lid our lamp lit up a fire o
 "Now I had t and h as well. Every letter I found gave me the next one. It is like a wall, you see. You only have to move the first stone."=「咁樣我就有咗 t 同 h。每搵到一個字母，就帶出下一個。就好似一道牆，你只需要搬開第一塊石。」
 I have often thought of that since, whenever I meet a page that I cannot read.=從此以後，每次遇到讀唔明嘅一頁，我都會諗起呢番話。`],
     q: [['骷髏頭點解會出現？', '火嘅熱力令墨水現形', '有人偷偷畫上去', '甲蟲整污糟咗紙'], ['第一次點解掘唔到？', '「我」搞錯咗左右', '有人先嚟過', '繩子太短'], ['佢點樣破解密碼？', '先搵最常見嘅記號', '問海盜', '喺圖書館查']] },
+
+  /* ───── 第二十版：第十六程「大人的世界」嘅書 ───── */
+  { id: 'b39', lv: 1, en: 'Please', zh: '請', c: 'ochre', em: 'pleasebox', p: [`
+Grandma has a small round machine in her kitchen. It can talk.=婆婆嘅廚房入面，有一部圓圓嘅細機器，佢識講嘢。
+"Please tell me the weather," she says every morning.=佢每日朝早都話：「請話俾我知今日嘅天氣。」
+"It is sunny," says the machine. "Thank you, dear," says Grandma.=「今日天晴。」部機話。「多謝你，親愛嘅。」婆婆話。`, `
+Her grandson Ben laughs. "It is only a machine! You do not have to say please."=佢嘅孫兒 Ben 笑咗。「佢只係一部機！唔使講請㗎。」
+"I know," says Grandma. She says good night to it, too.=「我知。」婆婆話。佢仲會同佢講晚安。`, `
+One cold night in January, Grandma falls in the kitchen.=一月一個凍嘅夜晚，婆婆喺廚房跌低咗。
+Her leg hurts. Her phone is in the bedroom. The house is dark.=佢隻腳好痛，電話喺瞓房，屋企好黑。
+"Please," she says in a very small voice. "Please call Ben."=「請……」佢用好細聲話，「請打俾 Ben。」`, `
+"Calling Ben," says the machine.=「打緊俾 Ben。」部機話。
+Ben comes in his pyjamas and one shoe. Then the ambulance comes.=Ben 着住睡衣同得一隻鞋就趕嚟，跟住救護車都嚟咗。
+"Good night," says Grandma to the machine as they carry her out. "And thank you."=佢哋抬婆婆出去嗰陣，佢同部機講：「晚安，多謝你。」`, `
+In spring she is home again, with a new stick and a new red coat.=春天，佢又返到屋企喇，有新嘅拐杖同新嘅紅色大衣。
+"Grandma," says Ben softly, "you know it does not understand thank you."=「婆婆，」Ben 細聲話，「你知佢唔明乜嘢係多謝㗎。」
+"Of course not. It is a machine," she says.=「梗係唔明啦，佢係部機。」佢話。
+She pours his tea. "But I am not."=佢幫佢斟茶。「但我唔係。」`],
+    q: [['Ben 初初點解笑？', '婆婆對機器講「請」', '部機講錯天氣', '婆婆跌低咗'], ['婆婆點樣求救？', '叫機器打俾 Ben', '自己行去攞電話', '大聲叫鄰居'], ['最後一句係乜嘢意思？', '人就應該有禮貌', '機器比人好', '佢想要新機器']] },
+
+  { id: 'b40', lv: 1, en: 'Nine Thousand Kilometres', zh: '九千公里', c: 'blue', em: 'gymbike', p: [`
+Every evening at seven, a man comes to our gym. His name is Sami.=每日夜晚七點，有個男人嚟我哋嘅健身室。佢叫 Sami。
+He does not lift anything. He sits on the last bike and rides for two hours.=佢乜都唔舉，淨係坐喺最後嗰部單車度，踩兩個鐘。
+There is a map on his phone. A small blue dot moves across it.=佢電話度有張地圖，一個細藍點喺上面郁。`, `
+"Where are you going?" I ask him one day.=「你要去邊度？」有一日我問佢。
+"Home," he says. "It is nine thousand kilometres."=「返屋企，」佢話，「有九千公里。」
+There is a war in his country. No planes fly there. So he rides.=佢嘅國家打緊仗，冇飛機飛去，所以佢踩單車去。`, `
+"Where are you tonight?" people begin to ask.=大家開始問佢：「今晚你去到邊度？」
+"In the mountains. It is snowing," he says, and we all look at the rain outside.=「喺山入面，落緊雪。」佢話。我哋全部都望住出面啲雨。
+Somebody brings him soup. Somebody puts a small flag on the bike.=有人帶湯俾佢，有人喺單車上插咗一枝細旗。`, `
+In March he is ill for two weeks. The bike is not empty.=三月，佢病咗兩個星期。嗰部單車冇丟空。
+I ride for an hour. Then the teacher rides. Then the old lady from the pool.=我踩一個鐘，跟住個老師踩，跟住係泳池嗰位老太太。
+When he comes back, the blue dot is six hundred kilometres nearer.=佢返嚟嗰陣，藍點近咗六百公里。`, `
+On the last night the gym is full, and nobody is training.=最後一晚，健身室入面擠滿人，冇人做緊運動。
+"Ten metres," says Sami. "Five. There is the blue door. There is the lemon tree."=「仲有十米，」Sami 話，「五米。嗰度係藍色嘅門，嗰棵係檸檬樹。」
+He stops. He takes his phone and calls a number.=佢停低，攞起電話，打咗一個號碼。
+"Mother," he says, "I am outside."=「媽媽，」佢話，「我喺門口。」`],
+    q: [['Sami 點解踩單車？', '返唔到屋企，就咁「返屋企」', '想參加比賽', '醫生叫佢減肥'], ['佢病時，藍點點解仲會郁？', '其他人替佢踩', '電話壞咗', '佢喺屋企踩'], ['最後佢真係喺屋企門口嗎？', '唔係，佢仲喺健身室', '係，佢搭飛機返去咗', '係，佢踩咗九千公里']] },
+
+  { id: 'w1', lv: 2, sr: 'nine', ch: 1, en: 'Division Nine', zh: '第九部', c: 'wine', em: 'ninefloor', p: [`
+The letter said: "Welcome to the Harlow Group. You will join Division Nine."=信上寫住：「歡迎加入 Harlow 集團。你會加入第九部。」
+On her first day, Lin asked the woman at the front desk what Division Nine did.=返工第一日，Lin 問接待處嘅女士，第九部係做乜㗎。
+The woman looked in a thick book. "Ninth floor," she said. "It does not say anything else."=嗰位女士揭咗揭一本厚厚嘅書。「九樓，」佢話，「上面冇寫其他嘢。」`, `
+Nine people worked there, behind nine old desks. It was the quietest office Lin had ever seen.=嗰度有九個人，坐喺九張舊書桌後面。Lin 從來未見過咁靜嘅辦公室。
+"You report to me," said Mr Pell, a thin man in a grey suit. "The work is simple, but it must be done properly."=「你向我匯報。」Pell 先生話。佢好瘦，着住灰色西裝。「工作好簡單，但一定要做得好。」
+He gave her a chair, a lamp and a rubber stamp.=佢俾咗佢一張櫈、一盞燈同一個膠印。`, `
+Every morning at ten, a young man brought a pile of papers from Division Four.=每日朝早十點，一個後生仔會由第四部送嚟一疊文件。
+Everyone took one, looked at the bottom of the page, stamped it and put it in a tray.=每人攞一張，睇吓頁底，冚個印，再放入個盤度。
+At four the young man came back and carried the tray down to Division Six.=四點，後生仔再嚟，將個盤送去第六部。`, `
+"What are they about?" Lin asked on Wednesday.=「呢啲文件係講乜㗎？」星期三，Lin 問。
+Eight people stopped stamping. "We are not paid to read them," said the woman beside her, quite kindly.=八個人都停咗手。「我哋份人工唔包睇內容。」隔籬嘅女士講，語氣好親切。
+So on Thursday, when nobody was looking, Lin read one.=於是星期四，趁冇人見到，Lin 睇咗一張。`, `
+It was yellow and soft, like an old banknote. There were hundreds of stamps on it, one on top of another.=嗰張紙又黃又軟，好似一張舊鈔票。上面有幾百個印，一個疊住一個。
+At the top there was a date. It was thirty years ago.=最上面有個日期，係三十年前。
+Under the date there was only one line: "Do we still need Division Nine? Please advise."=日期下面得一行字：「我哋仲需要第九部嗎？請回覆。」`],
+    q: [['第九部嘅人每日做乜嘢？', '喺文件上面冚印', '寫報告', '聽電話'], ['點解冇人知文件嘅內容？', '冇人會去睇', '文件係外文', '文件鎖咗起嚟'], ['Lin 睇嘅嗰張紙寫咗乜嘢？', '問仲要唔需要第九部', '叫佢離職', '第九部要搬走']] },
+
+  { id: 'w2', lv: 2, sr: 'nine', ch: 2, en: 'The Circle', zh: '一個圈', c: 'wine', em: 'paperring', p: [`
+Lin put a tiny red dot in the corner of the yellow page and stamped it.=Lin 喺嗰張黃紙嘅角落點咗一個細紅點，跟住冚上印。
+At four o'clock it went down to Division Six. Lin went down too, with an empty cup, as if she were looking for coffee.=四點，張紙送咗去第六部。Lin 都跟住落去，攞住隻空杯，好似搵緊咖啡。
+Division Six stamped it and sent it to Division Two.=第六部冚咗印，送去第二部。`, `
+Division Two kept it for three days and sent it to headquarters.=第二部放咗三日，送去總部。
+Headquarters stamped it "Important" and sent it to Division Four.=總部冚上「重要」，送去第四部。
+On the eleventh day, at ten in the morning, the young man brought it back to the ninth floor. The red dot was still there.=第十一日朝早十點，後生仔將佢送返九樓。粒紅點仲喺度。`, `
+Lin sat and did the sum on the back of an envelope.=Lin 坐低，喺信封背面計咗一計。
+Thirty years, eleven days for each circle. The question had been round the building almost a thousand times.=三十年，每圈十一日。呢個問題，已經喺大樓入面轉咗接近一千圈。
+Everybody had passed it on. Nobody had answered it, because nobody thought it was their job.=人人都將佢傳落去，冇人答，因為冇人覺得係自己份工。`, `
+She waited until the others had gone home, and then she put the page on Mr Pell's desk.=佢等其他人都收咗工，先將嗰張紙放喺 Pell 先生嘅枱上。
+He did not pick it up. "I know," he said. "I read it on my fourth day. That was twenty-six years ago."=佢冇攞起嚟。「我知，」佢話，「我返工第四日就睇過喇，嗰陣係二十六年前。」
+"And you said nothing?"=「你一直冇講？」
+"Nine people work here, Lin. Nine families. If somebody answers that question, we all go home."=「呢度有九個人，Lin，九個家庭。只要有人答呢個問題，我哋全部都要走人。」`, `
+Lin looked at the nine desks, and at the photos and plants on them.=Lin 望住嗰九張書桌，望住枱上嗰啲一樣嘅植物。
+Then the telephone rang. It had not rung since she started.=呢個時候電話響咗。自佢返工以嚟，佢從來未響過。
+Mr Pell listened for a long time and put it down very carefully.=Pell 先生聽咗好耐，好小心咁放低電話。
+"There is a new chief executive," he said. "She is visiting every division. She will be here at nine tomorrow."=「嚟咗位新嘅行政總裁，」佢話，「佢會巡視每個部門。明早九點，佢會嚟呢度。」`],
+    q: [['Lin 點解點一個紅點？', '想跟住張紙去睇吓', '想整污糟佢', '老細叫佢做'], ['點解三十年都冇人答？', '人人都以為唔係自己嘅事', '冇人睇得明', '紙唔見咗'], ['Pell 先生點解唔講？', '驚九個人失去工作', '佢唔識字', '佢唔記得咗']] },
+
+  { id: 'w3', lv: 2, sr: 'nine', ch: 3, en: 'The Visit', zh: '巡視', c: 'wine', em: 'chairpile', p: [`
+Nobody went home that night. Mr Pell called the others back, one by one, and told them everything.=嗰一晚冇人返屋企。Pell 先生逐個將其他人叫返嚟，將所有嘢都話晒俾佢哋知。
+"So what do we actually do?" asked the youngest. Nobody could think of an answer.=「咁我哋其實係做乜㗎？」最後生嗰個問。冇人諗到答案。
+Then Lin looked at the pile of papers on the table. "We could read them," she said.=呢個時候，Lin 望住枱上嗰疊文件。「我哋可以睇吓內容。」佢話。`, `
+They took off their jackets and began.=佢哋除咗件褸，開始睇。
+"Division Two is buying two hundred chairs," said someone.=「第二部啱啱要買二百張櫈。」有人話。
+"That's funny," said someone else. "Division Six is throwing away two hundred chairs."=「真有趣，」另一個人話，「第六部啱啱要掉咗二百張櫈。」
+There was a short silence. Then everybody started to talk at once.=大家靜咗一陣，跟住全部人同時開聲。`, `
+They found an empty building in Leeds. The company had been paying rent for it since 1998.=佢哋發現列斯有一座吉咗嘅大樓，公司由 1998 年起一直幫佢交租。
+They found two teams who were writing the same report, one floor apart.=佢哋發現有兩個小組寫緊同一份報告，只係隔一層樓。
+By five in the morning the list was four pages long. The woman beside Lin had flushed cheeks and ink on her nose.=到咗朝早五點，清單已經有四頁長。Lin 隔籬嘅女士塊面紅晒，個鼻有墨水。`, `
+At nine the lift opened. The new chief executive was small, with a large bag and very sharp eyes.=九點，電梯門打開。新行政總裁生得好細粒，攞住大袋，眼神好銳利。
+"I have seen eight divisions," she said. "They all gave me coffee and a speech. What do you do here?"=「我睇過八個部門喇，」佢話，「個個都俾我咖啡同一篇演講。你哋呢度係做乜㗎？」
+Mr Pell opened his mouth, and shut it. He looked at Lin. Then he stood up straight.=Pell 先生張開口，又合埋。佢望咗望 Lin，跟住企直個身。
+"We read," he said. "Nobody else does."=「我哋睇文件，」佢話，「其他人都冇睇。」`, `
+She read all four pages standing up. It took twenty minutes. Once, she laughed.=佢企喺度將四頁全部睇完，用咗二十分鐘。中途笑咗一次。
+Then she took the yellow page from the top of the pile. "And what is this?"=跟住，佢由嗰疊文件上攞起嗰張黃紙。「咁呢個係乜？」
+Nobody breathed. She read the line, and then the date, and then all the stamps.=冇人敢抖氣。佢睇咗嗰行字，再睇日期，再睇晒所有印。
+She wrote something on it, too small for them to see, and folded it. "You will have my answer in eleven days," she said.=佢喺上面寫咗啲嘢，字細到佢哋睇唔到，跟住將張紙摺好。「十一日後，你哋會收到我嘅答覆。」佢話。`],
+    q: [['佢哋成晚做咗乜嘢？', '將文件讀一遍', '搬走櫈', '寫辭職信'], ['第二部同第六部有乜嘢問題？', '一個買櫈，一個掉櫈', '兩個都冇櫈', '兩個都寫緊報告'], ['Pell 先生話「其他人都冇睇」，係講乜嘢？', '冇人睇文件內容', '冇人望佢', '冇人睇書']] },
+
+  { id: 'w4', lv: 2, sr: 'nine', ch: 4, en: 'The Answer', zh: '答案', c: 'wine', em: 'yespage', p: [`
+On the eleventh day nobody could work. They watered the plants twice.=第十一日，冇人可以專心工作。佢哋幫啲植物淋咗兩次水。
+At nine there was nothing. At ten the young man from Division Four came in with the usual pile.=九點，乜都冇。十點，第四部嘅後生仔好似平日一樣，攞住一疊文件入嚟。
+"She sent it the normal way," said Mr Pell, and he almost smiled. "It has been round the building one more time."=「佢用平時嘅方法寄嚟，」Pell 先生話，差啲笑咗出嚟，「張紙又喺大樓入面轉多咗一圈。」`, `
+It was the third page from the top. His hands were shaking, so he gave it to Lin.=張紙喺上面數落嚟第三張。佢雙手震緊，於是將佢交俾 Lin。
+Under the old question there was one new word, in blue ink.=舊問題下面，多咗一個字，用藍色墨水寫嘅。
+"Yes," Lin read out.=「係。」Lin 讀出嚟。`, `
+There was a second line below it, much smaller.=下面仲有第二行，字細得多。
+"From Monday, Division Nine will report to me. Please go on reading. And please, somebody, open the windows."=「由星期一起，第九部直接向我匯報。請繼續望落去。仲有，唔該邊位開吓窗。」
+Somebody laughed, and then somebody cried, and the youngest opened all six windows at once.=有人笑咗，跟住有人喊咗，最後生嗰個一口氣開咗六隻窗。
+Thirty years of dust flew out over the city.=三十年嘅灰塵，飛到城市上空。`, `
+Mr Pell retired in the spring. They gave him a watch, a cake and two hundred chairs, but only the first two were real.=Pell 先生喺春天退休。佢哋送咗一隻錶、一個蛋糕同二百張櫈俾佢，不過淨係頭兩樣係真嘅。
+"I should have answered it myself," he told Lin at the door. "Twenty-six years ago I had a pen, too."=「我當時就應該自己答，」佢喺門口對 Lin 話，「二十六年前，我手上都有枝筆。」`, `
+Lin was appointed head of Division Nine. She was the youngest in the company.=Lin 俾人委任做第九部主管，係全公司最後生嘅一位。
+On her first morning the young man brought a pile from Division Four, and she took the page on top.=上任第一個朝早，後生仔由第四部送嚟一疊文件，佢攞起最上面嗰張。
+It was very old. It said, "Who is responsible for the clock in the hall? It has stopped."=嗰張紙非常舊，上面寫住：「大堂個鐘由邊個負責？佢停咗。」
+Lin looked at the rubber stamp on her desk. Then she put it in a drawer, picked up a pen, and wrote: "I am."=Lin 望住枱上嘅膠印，將佢放入櫃桶，攞起筆，寫低：「我負責。」`],
+    q: [['新行政總裁嘅答案係乜嘢？', '需要第九部', '關閉第九部', '下星期再講'], ['Pell 先生後悔乜嘢？', '冇自己答', '冇攞走啲櫈', '太早退休'], ['Lin 最後點解收埋個膠印？', '佢要自己答問題', '個膠印壞咗', '佢唔想做嘢']] },
+
+  { id: 'd39', lv: 3, en: 'The Three Questions', zh: '三個問題', c: 'green', em: 'spadecrown', p: [`
+Leo Tolstoy wrote this story in 1903. It is told here in a shorter way.=呢個故事係托爾斯泰 1903 年寫嘅，呢度縮短咗嚟講。
+Once there was a king who believed he would never fail if he always knew three things.=以前有個國王，佢相信只要知三件事，就永遠唔會失敗。
+What is the right time to begin? Who are the right people to listen to? And what is the most important thing to do?=幾時開始先啱？應該聽邊個講？仲有，最重要嘅事係乜嘢？
+He promised a great reward for the answers. Scholars came from every city, and no two of them agreed.=佢懸賞重金徵求答案。學者由各個城市趕嚟，但冇兩個人嘅意見一樣。`, `
+In a wood nearby lived an old man who was known to be wise. He received only simple people.=附近嘅樹林入面，住咗一位以智慧出名嘅老人家。佢只肯見普通人。
+So the king put on plain clothes, left his guards behind, and went in on foot.=於是國王換咗樸素嘅衫，留低護衛，自己行入去。
+The old man was digging the ground in front of his hut. He was thin, and he breathed heavily.=老人家喺細屋前面掘緊地。佢好瘦，喘住大氣。
+The king asked his three questions. The old man listened, spat on his hands and went on digging.=國王問咗三個問題。老人家聽咗，向手心吐咗啖口水，繼續掘。
+"You are tired," said the king. "Give me the spade."=「你攰咗，」國王話，「將把鏟俾我。」`, `
+He dug for two hours, and asked again. There was no reply. The sun began to go down behind the trees.=佢掘咗兩個鐘，再問一次。冇答。太陽開始落到啲樹後面。
+"I came to you for an answer," said the king at last. "If you have none, tell me, and I will go home."=「我嚟係為咗答案，」國王終於話，「如果你冇，就話俾我知，我會返屋企。」
+"Somebody is running," said the old man. "Let us see who it is."=「有人跑緊過嚟，」老人家話，「睇吓係邊個。」
+A man with a beard came out of the wood, with his hands pressed to his stomach. Blood ran between his fingers, and he fell at the king's feet.=一個留鬚嘅男人由樹林入面跑出嚟，雙手撳住肚，啲血由手指罅流出嚟。佢冧喺國王腳前面。`, `
+The king washed the wound and tied it with his own handkerchief. He changed the cloth again and again until the blood stopped.=國王幫佢洗傷口，用自己嘅手帕包紮。佢換咗一次又一次布，直到止到血。
+He brought fresh water, and carried the man inside. Then he sat down by the door and fell asleep.=佢打咗清水，抱嗰個人入屋，跟住坐喺門口瞓着咗。
+In the morning the stranger was looking at him with shining eyes. "Forgive me," he said.=朝早，嗰個陌生人用發光嘅眼望住佢。「原諒我。」佢話。
+"I do not know you. I have nothing to forgive," said the king.=「我唔識你，冇乜嘢要原諒。」國王講。`, `
+"You do not know me, but I know you. You took my brother's land, and I swore to kill you.=「你唔識我，但我識你。你搶咗我兄弟嘅地，我發誓要殺你。
+I waited on the path all day, but you did not come back. So I left my hiding place, and your guards saw me.=我成日喺條路度等你，但你冇返嚟。於是我離開匿埋嘅地方，你嘅護衛見到咗我。
+I came to take your life, and you have saved mine."=我係嚟攞你條命嘅，你就救咗我條命。」
+The king was glad to make peace with an enemy so easily. He gave the land back, and sent for his own doctor.=國王好開心咁容易就同敵人和好。佢還返啲地，又派自己嘅醫生嚟。`, `
+Before he left, he asked his questions for the last time. The old man was on his knees, planting seeds in the ground they had dug.=離開之前，佢最後一次問嗰三個問題。老人家跪喺尋日掘好嘅地度播種。
+"But you have been answered," said the old man. "If you had not dug for me yesterday, that man would have caught you on the path.=「你已經得到答案喇，」老人家話，「如果尋日你冇幫我掘地，嗰個人就會喺路上捉到你。
+So the right time was when you were digging. I was the right person, and helping me was the right thing.=所以，啱嘅時候就係你掘地嗰陣，啱嘅人就係我，啱嘅事就係幫我。
+Later, the right time was when you were washing his wound. He was the right person, and you did what he needed.=之後，啱嘅時候就係你幫佢洗傷口嗰陣，啱嘅人就係佢，你做咗佢需要嘅事。
+Remember, then: there is only one time that matters, and it is now. The most important person is the one you are with. And the most important thing is to do that person good."=所以要記住：得一個時刻係重要嘅，就係而家。最重要嘅人，就係你身邊嘅人。最重要嘅事，就係對嗰個人好。」`],
+    q: [['國王點解避過一劫？', '佢留低幫老人家掘地', '護衛跟住佢', '佢換咗衫'], ['受傷嘅人本來想做乜嘢？', '殺死國王', '偷鏟子', '搵老人家睇病'], ['老人家話最重要嘅時刻係幾時？', '而家', '將來', '後生嗰陣']] },
+
+  { id: 'd40', lv: 3, en: 'The Night the Computer Was Wrong', zh: '電腦出錯嘅嗰一晚', c: 'navy', em: 'redalarm', p: [`
+It was just after midnight on 26 September 1983, in a secret building south of Moscow.=1983 年 9 月 26 日啱啱過午夜，莫斯科以南一座祕密建築入面。
+Stanislav Petrov had not expected to be there. Another officer was ill, and he had agreed to take the night.=Stanislav Petrov 本來唔使喺嗰度。另一位軍官病咗，佢應承代佢返夜更。
+His job was to watch a computer. The computer watched the sky.=佢份工係望住一部電腦，而部電腦就望住個天。
+If America ever fired a missile, satellites would see it, and he would be the first to know.=如果美國發射導彈，衛星會見到，而佢會係第一個知嘅人。`, `
+Those were dangerous months. Three weeks earlier, a Soviet fighter had shot down a passenger plane, and 269 people had died.=嗰幾個月非常危險。三個星期前，一架蘇聯戰機擊落咗一架客機，269 人死亡。
+Both sides had thousands of nuclear weapons, and both sides were afraid.=雙方都有幾千件核武器，雙方都好驚。
+Suddenly a siren screamed. On the big screen, in red letters, was one word: LAUNCH.=突然警報大響。大屏幕上面，用紅字寫住一個字：「發射」。
+The computer said that a missile was on its way. It said that it was very sure.=電腦話有一枚導彈飛緊嚟，仲話佢非常肯定。`, `
+For some seconds nobody in the room moved. Then they all turned round and looked at Petrov.=有幾秒鐘，間房冇人郁。跟住，所有人都轉過身嚟望住 Petrov。
+The rules were simple. He had to pick up the phone and tell his commanders that an attack had begun.=規矩好簡單：佢要攞起電話，話俾上級知攻擊已經開始。
+They would tell the leaders of the country, and the leaders would have only minutes to decide.=佢哋會話俾國家領導人知，而領導人得幾分鐘決定。
+Then the siren screamed again. A second missile. A third. A fourth. A fifth.=呢個時候警報再響。第二枚導彈。第三枚。第四枚。第五枚。`, `
+Petrov had helped to write the instructions for this system. Perhaps that was why he did not believe it.=呢個系統嘅指引，Petrov 有份寫。可能正因為咁，佢唔信佢。
+Five missiles, he thought. Who starts a war with only five? If America attacked, it would send hundreds at once.=佢諗：五枚導彈。邊個會淨係用五枚嚟開戰？如果美國進攻，會一次過發射幾百枚。
+The radar on the ground, which could see only what was close, showed nothing yet.=地面嘅雷達淨係睇得見近處嘅嘢，佢暫時乜都冇顯示。
+And the system was new. It had been put into service in a hurry, and he knew it was not perfect.=而且系統好新，係趕住啟用嘅，佢知佢並唔完美。`, `
+He had no proof. He had a feeling, some logic, and a phone in his hand.=佢冇證據，得一種感覺、少少邏輯，同手上嘅電話。
+"It is a false alarm," he told his commanders. He tried to sound calm. He was only half sure.=「呢個係誤報。」佢同上級講。佢盡量扮鎮定，其實得一半把握。
+Then there was nothing to do but wait. If he was wrong, the first missile would land in a few minutes.=之後，除咗等，冇事可以做。如果佢錯咗，幾分鐘後第一枚導彈就會落下。
+The minutes passed, and nothing happened. He was still alive. So was everyone else.=時間一分一分過去，乜事都冇發生。佢仲在生，所有人都係。`, `
+Later they found the reason. Sunlight had touched the tops of some high clouds at a rare angle, and the satellites had taken it for fire.=後來佢哋搵到原因：陽光以罕見嘅角度照喺高雲頂，衛星當咗佢係火光。
+Petrov was not given a medal. He was told off, because he had not filled in his notebook that night.=Petrov 冇攞到獎章。佢反而俾人鬧，因為嗰一晚佢冇填寫工作日誌。
+The story stayed secret for years. When it finally came out, people called him the man who saved the world.=呢件事保密咗好多年。最後公開時，啲人叫佢做「拯救世界嘅人」。
+He did not like the name. He lived quietly in a small flat, and died in 2017.=佢唔鍾意呢個稱號。佢喺一個細單位入面平平靜靜咁生活，2017 年過身。
+A machine can tell you what it sees. Somebody still has to ask whether it makes sense.=機器可以話你知佢見到乜嘢，但都要有人問一句：咁合唔合理？`],
+    q: [['Petrov 點解覺得係誤報？', '真正進攻唔會得五枚', '佢瞓着咗', '美國打嚟解釋'], ['衛星見到嘅其實係乜嘢？', '照喺雲頂嘅陽光', '一架客機', '真係導彈'], ['最後一句想講乜？', '機器嘅答案都要有人判斷', '機器永遠唔會錯', '人唔應該用電腦']] }
 ];

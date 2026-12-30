@@ -2660,6 +2660,175 @@ window.ENG_DATA = {
           ['There~（有）|is~有|more to this~呢件事唔止|than meets the eye~表面見到嘅', 'SVCM', '件事冇表面咁簡單。', '3:than meet the eye,that meets the eye', 'There is more to this than meet the eye.', '成句記：more … than meets the eye。', 'glasses question']
         ] }
       ]
+    },
+    /* 第十六程「大人的世界」 */
+    {
+      name: '邊個管邊個、邊個升職', shape: 'SVO', plus: 1, idea: '喺大公司，先要知邊個管邊個：向佢匯報係 report to，負責一件事係 be in charge of。跟住睇人事變動：升職 be promoted to，退落嚟 step down，接手 take over from。',
+      ex: 0,
+      cmp: [['I report with Ms Chan.', 'I report to Ms Chan.', '向上司匯報：report to。'], ['She was promoted as manager.', 'She was promoted to manager.', '升到邊個職位：promoted to。']],
+      lessons: [
+        { name: '邊個管邊個', s: [
+          ['Everyone~人人|in Sales~喺銷售部|reports to~向…匯報|Mr Marsh~Marsh 先生', 'SDVO', '銷售部人人都向 Marsh 先生匯報。', '2:reports with,is reporting for', 'Everyone in Sales reports with Mr Marsh.', '向邊個匯報，用 to。', 'people boss'],
+          ['Who~邊個|is~係|in charge of~負責|this project~呢個項目', 'SVCO', '呢個項目由邊個負責？', '2:in charge for,on charge of', 'Who is in charge for this project?', '負責：in charge of，三個字一齊記。', 'question list'],
+          ['Ivy~Ivy|is responsible for~負責|the money~錢', 'SVO', 'Ivy 負責管錢。', '1:is responsible of,has responsible for', 'Ivy is responsible of the money.', '負責乜嘢：responsible for。', 'woman money'],
+          ['The team~嗰個小組|works under~喺…之下工作|a new manager~新經理', 'SVO', '嗰個小組由新經理帶領。', '1:works below,works down', 'The team works below a new manager.', '喺邊個手下工作：under。', 'people boss'],
+          ['My boss~我上司|has~有|a boss~上司|too~都', 'SVOM', '我嘅上司都有上司。', '3:either,to', 'My boss has a boss either.', '「都有」用 too，「都冇」先用 either。', 'boss arrow']
+        ] },
+        { name: '由乜嘢組成', s: [
+          ['The group~集團|consists of~由…組成|five companies~五間公司', 'SVO', '集團由五間公司組成。', '1:is consisted of,consists', 'The group is consisted of five companies.', 'consist of 唔使 be。', 'building list'],
+          ['This shop~呢間舖頭|belongs to~屬於|a large chain~一個大集團', 'SVO', '呢間舖頭屬於一個大連鎖集團。', '1:is belong to,belongs with', 'This shop is belong to a large chain.', 'belong 係動詞，前面唔加 is。', 'shop building'],
+          ['Half of the staff~一半員工|work~工作|from home~喺屋企', 'SVA', '一半員工喺屋企工作。', '1:works,working', 'Half of the staff works from home.', '一半嘅人係好多人：work。', 'home people'],
+          ['The board~董事會|is made up of~由…組成|twelve members~十二位成員', 'SVO', '董事會由十二位成員組成。', '1:is made up from,makes up of', 'The board is made up from twelve members.', '由邊個組成：made up of。', 'people table'],
+          ['Our branch~我哋分店|is~係|the smallest~最細嘅|of all~所有之中', 'SVCM', '所有分店之中，我哋最細。', '2:the most small,smallest one', 'Our branch is the most small of all.', '短嘅形容詞加 -est：smallest。', 'shop scale']
+        ] },
+        { name: '升職、換人', s: [
+          ['She~佢|was promoted to~升職做|head of Finance~財務部主管', 'SVC', '佢升職做財務部主管。', '1:was promoted as,promoted to', 'She was promoted as head of Finance.', '升到邊個職位：promoted to。', 'woman arrow'],
+          ['He~佢|stepped down~退落嚟|as chairman~主席一職|last week~上星期', 'SVCM', '佢上星期辭去主席一職。', '1:stepped off,stepped under', 'He stepped off as chairman last week.', '由高位退落嚟：step down。', 'man stairs'],
+          ['Rosa~Rosa|will take over from~將接替|him~佢|in June~六月', 'SVOM', 'Rosa 六月會接替佢。', '1:will take over,will take on from', 'Rosa will take over him in June.', '由邊個手上接過嚟：take over from。', 'woman calendar'],
+          ['They~佢哋|appointed~委任|a new deputy~新副手|on Monday~星期一', 'SVOM', '佢哋星期一委任咗新副手。', '1:appointed to,were appointed', 'They appointed to a new deputy on Monday.', '委任邊個：appoint 後面直接講人。', 'hand man'],
+          ['Nobody~冇人|has replaced~接替|Mr Bell~Bell 先生|yet~仲', 'SVOM', '仲未有人接替 Bell 先生。', '3:already,still', 'Nobody has replaced Mr Bell already.', '「仲未」：yet 放最後。', 'question chair']
+        ] }
+      ]
+    },
+    {
+      name: '幾組幾次、點樣動', shape: 'VOM', plus: 1, idea: '做運動嘅說明，由動詞開始：Lift、Bend、Hold。跟住講做幾多次（three sets of ten），最後講姿勢：保持點樣用 with your back straight，唔好點樣用 without bending。',
+      ex: 0,
+      cmp: [['Do three set of ten.', 'Do three sets of ten.', '多過一組：sets。'], ['Lift it without to bend your back.', 'Lift it without bending your back.', 'without 後面嘅動詞加 ing。']],
+      lessons: [
+        { name: '幾組幾次', s: [
+          ['Do~做|three sets of ten~三組、每組十次', 'VO', '做三組，每組十次。', '1:three set of ten,ten of three sets', 'Do three set of ten.', '先講幾組，of 後面講每組幾次。', 'dumbx list'],
+          ['Rest~休息|for a minute~一分鐘|between sets~每組之間', 'VMM', '每組之間休息一分鐘。', '2:between of sets,in the between', 'Rest for a minute between of sets.', 'between 後面直接講嘢。', 'clock dumbx'],
+          ['Repeat~重複|on the other side~喺另一邊', 'VA', '換另一邊再做。', '1:in another side,at other side', 'Repeat in another side.', '得兩邊，另一邊就係 the other side。', 'redo arrow'],
+          ['Try~嘗試|to do~做|one more~多一次|each week~每星期', 'VNOM', '每星期嘗試多做一次。', '2:one another,more one', 'Try to do more one each week.', '「多一次」：one more，數目放前面。', 'arrow calendar'],
+          ['Work your way~一步一步去到|up to~直到|fifty~五十下', 'VAO', '慢慢增加到五十下。', '1:up for,on to', 'Work your way up for fifty.', '由少到多：work your way up to。', 'stairs arrow']
+        ] },
+        { name: '姿勢點樣', s: [
+          ['Stand~企|with your feet apart~雙腳分開', 'VM', '雙腳分開企。', '1:with your feet part,with apart feet', 'Stand with your feet part.', '樣放喺嘢後面：feet apart。', 'man arrow'],
+          ['Lift~舉起|the bar~橫桿|without bending~唔好彎|your back~你嘅背', 'VOMO', '舉起條桿，背脊唔好彎。', '2:without bend,without to bend', 'Lift the bar without bend your back.', 'without 加 ing。', 'dumbx cross'],
+          ['Breathe out~呼氣|as you push up~向上推嗰陣', 'VM', '向上推嗰陣呼氣。', '1:as you are push up,like you push up', 'Breathe out like you push up.', '「一邊…一邊」：as。', 'wave arrow'],
+          ['Keep~保持|your arms~雙臂|straight~伸直|at all times~全程', 'VOCM', '全程保持雙臂伸直。', '2:straightly,to straight', 'Keep your arms straightly at all times.', '保持點樣，用形容詞：straight。', 'hand clock'],
+          ['Lower~放低|your body~身體|until your chest~直到心口|touches~掂到|the floor~地面', 'VOSVO', '身體放低，直到心口掂到地面。', '3:will touch,touch', 'Lower your body until your chest will touch the floor.', 'until 後面用現在式。', 'arrow man']
+        ] },
+        { name: '越嚟越有力', s: [
+          ['It~佢|gets easier~變得容易|every week~每星期', 'SVM', '每星期都會容易啲。', '1:gets more easy,gets easily', 'It gets more easy every week.', 'easy 變 easier，唔使 more。', 'calendar smile'],
+          ['By the end of~到…完咗|the month,~呢個月|I~我|could run~跑得到|a mile~一英里', 'MMSVO', '到咗月底，我跑得到一英里。', '0:At the end,Until the end of', 'Until the end of the month, I could run a mile.', '到嗰陣已經做到：by the end of。', 'calendar run'],
+          ['She~佢|is~係|twice as strong~強壯一倍|as last year~比舊年', 'SVCM', '佢強壯過舊年一倍。', '2:two times strong,twice strong', 'She is twice strong as last year.', '一倍：twice as … as。', 'dumbx woman'],
+          ['Little by little,~一啲一啲|the pain~痛|went away~消失咗', 'MSV', '痛楚一啲一啲咁消失咗。', '0:Little and little;,Little for little;', 'Little and little, the pain went away.', '慢慢咁：little by little。', 'plus smile'],
+          ['The more~越多|you train,~你訓練|the better~越好|you sleep~你瞓', 'MSMS', '練得越多，瞓得越好。', '2:better,the best', 'The more you train, better you sleep.', '越…越…：兩邊都要有 the。', 'dumbx bed']
+        ] }
+      ]
+    },
+    {
+      name: '鍾意、合拍、分開', shape: 'SVO', plus: 1, idea: '感情嘅動詞，後面嗰個細字唔可以換：愛上 fall for，夾得埋 get along with，分手 break up with。講兩個人嘅關係，就用 each other 同 have … in common。',
+      ex: 0,
+      cmp: [['I broke up to him.', 'I broke up with him.', '同邊個分手：with。'], ['We have many things common.', 'We have a lot in common.', '有好多相同：in common。']],
+      lessons: [
+        { name: '有感覺咗', s: [
+          ['He~佢|fell for~愛上咗|the girl next door~隔籬嘅女仔', 'SVO', '佢愛上咗隔籬嘅女仔。', '1:fell to,fell down', 'He fell to the girl next door.', '愛上一個人：fall for。', 'man rosa'],
+          ['I~我|have feelings~有感覺|for someone~對某個人|at work~喺工作嘅地方', 'SVMA', '我對公司入面一個人有好感。', '2:to someone,with someone', 'I have feelings to someone at work.', '對邊個有感覺：feelings for。', 'heartx building'],
+          ['She~佢|is~係|really into~好鍾意|him~佢', 'SVCO', '佢真係好鍾意佢。', '2:really in,real into', 'She is really in him.', '口語：好鍾意，be into。', 'woman heartx'],
+          ['It~（呢件事）|was~係|love~愛|at first sight~第一眼', 'SVCM', '嗰個係一見鍾情。', '3:in first sight,at first see', 'It was love in first sight.', '一見鍾情：at first sight。', 'eye heartx'],
+          ["We~我哋|can't stop~停唔到|thinking about~諗住|each other~對方", 'SVOO', '我哋不停諗住對方。', '2:to think about,think about', "We can't stop to think about each other.", "停唔到做：can't stop 加 ing。", 'people heartx']
+        ] },
+        { name: '夾得埋', s: [
+          ['We~我哋|get along~夾得埋|with each other~同對方|very well~非常好', 'SVMM', '我哋相處得好好。', '3:very good,much good', 'We get along with each other very good.', '講點樣相處，用 well。', 'people smile'],
+          ['They~佢哋|have~有|a lot~好多|in common~相同', 'SVOC', '佢哋有好多相同嘅地方。', '3:in commons,for common', 'They have a lot in commons.', '有相同嘅地方：have … in common。', 'people bridge'],
+          ['We~我哋|hit it off~一拍即合|right away~即刻', 'SVM', '我哋一見面就好投契。', '1:hit off it,hit it up', 'We hit off it right away.', '一見就投契：hit it off，次序唔變。', 'spark hand'],
+          ['What~乜嘢|do~（問）|you two~你哋兩個|do for fun~做嚟開心', 'OVSV', '你哋兩個平時有乜嘢娛樂？', '3:do for funny,make for fun', 'What do you two do for funny?', '為咗開心：for fun。', 'question ball'],
+          ['He~佢|makes~令|me~我|laugh~笑', 'SVOC', '佢會氹我笑。', '3:to laugh,laughing', 'He makes me to laugh.', '令人做：make 人 加動詞原形。', 'smile mic']
+        ] },
+        { name: '分開之後', s: [
+          ['She~佢|broke up with~同…分手|him~佢|by text~用短訊', 'SVOM', '佢用短訊跟佢分手。', '1:broke up to,broke down with', 'She broke up to him by text.', '同邊個分手：break up with。', 'phone sad'],
+          ['We~我哋|simply grew apart~只係慢慢疏遠', 'SV', '我哋只係慢慢疏遠咗。', '1:simply grew part,simply grew away of', 'We simply grew part.', '一啲一啲咁分開：grow apart。', 'people arrow'],
+          ['He~佢|is still not over~仲未放低|her~佢', 'SVO', '佢仍然放唔低佢。', '1:is still not after,does still not over', 'He is still not after her.', '放低一個人：be over someone。', 'sad heartx'],
+          ["It~（呢件事）|is~係|nobody's fault~唔係邊個嘅錯", 'SVC', '呢件事唔係邊個嘅錯。', '2:nobody fault,no one fault', 'It is nobody fault.', "邊個嘅，要加 's：nobody's。", 'hand cross'],
+          ['They~佢哋|have stayed~保持|friends~朋友|ever since~從此', 'SVCM', '佢哋從此一直係朋友。', '3:since ever,ever from', 'They have stayed friends since ever.', '「由嗰陣起一直」：ever since。', 'people hand']
+        ] }
+      ]
+    },
+    {
+      name: '下指令、可唔可以', shape: 'VAO', plus: 1, idea: '同 AI 講嘢，就好似寫一張清楚嘅便條。第一句講佢要扮邊個（Act as），第二句講做乜嘢，第三句講限制（no more than）。睇佢嘅能力就睇 can、be capable of 同 be unable to。',
+      ex: 0,
+      cmp: [['Act like as a teacher.', 'Act as a teacher.', '扮演：act as，唔使 like。'], ['It is capable to write songs.', 'It is capable of writing songs.', 'capable 後面係 of 加 ing。']],
+      lessons: [
+        { name: '下指令', s: [
+          ['Act~扮演|as a job interviewer~做面試官', 'VC', '請扮演面試官。', '1:as job interviewer,like as a job interviewer', 'Act as job interviewer.', '一個人，前面要有 a。', 'speech letter'],
+          ['Explain~解釋|this contract~呢份合約|as if I were ten~當我得十歲', 'VOM', '解釋呢份合約，當我得十歲。', '2:like I am a ten,as if I were ten year', 'Explain this contract as if I were ten year.', '當我係…：as if I were ten。', 'question kid'],
+          ['Write~寫|it~佢|in no more than~唔超過|fifty words~五十個字', 'VOMO', '用唔超過五十個字寫出嚟。', '2:in not more that,in no much than', 'Write it in not more that fifty words.', '「唔超過」：no more than。', 'pen scale'],
+          ['Give~俾|me~我|three ideas,~三個主意|not ten~唔係十個', 'VIOM', '俾我三個主意，唔好十個。', '3:no ten,not a ten', 'Give me three ideas, no ten.', '「唔係十個」：not ten。', 'bulb list'],
+          ['Rewrite~改寫|this email~呢封電郵|in a friendlier tone~用友善少少嘅語氣', 'VOM', '用友善少少嘅語氣改寫呢封電郵。', '2:in a more friend tone,with friendly more tone', 'Rewrite this email in a more friend tone.', 'friendly 嘅比較級係 friendlier。', 'mail smile']
+        ] },
+        { name: '可以同唔可以', s: [
+          ['This tool~呢個工具|is capable of~有能力|writing songs~寫歌', 'SVO', '呢個工具識得寫歌。', '1:is capable to,is capable for', 'This tool is capable to writing songs.', '有能力做：capable of 加 ing。', 'record brain'],
+          ['It~佢|is unable to~唔可以|see~見到|your screen~你嘅屏幕', 'SVVO', '佢睇唔到你嘅屏幕。', '1:is unable of,unables to', 'It is unable of see your screen.', '唔可以做：unable to 加動詞。', 'eye cross'],
+          ['It~佢|was trained~受過訓練|to answer~答|politely~有禮貌咁', 'SVNM', '佢受過訓練，會有禮貌咁答。', '3:polite,with politely', 'It was trained to answer polite.', '點樣答，用 -ly：politely。', 'brain speech'],
+          ['It~佢|tends to~往往會|make things up~作故事', 'SVV', '佢往往會自己編造。', '1:tends,is tend to', 'It is tend to make things up.', '往往會：tend to，前面唔加 is。', 'pen question'],
+          ['No machine~冇機器|can do~做得到|all of this~全部呢啲|for you~替你', 'SVOM', '冇機器可以幫你做晒呢啲嘢。', '1:can not do,can to do', 'No machine can not do all of this for you.', '前面已經有 no，後面唔再加 not。', 'record cross']
+        ] },
+        { name: '自己查清楚', s: [
+          ['Double-check~再核對|the names~名字|before you send it~寄出之前', 'VOM', '寄出之前，再核對一次名字。', '2:before you will send it,before send it', 'Double-check the names before you will send it.', 'before 後面講將來，用現在式。', 'check mail'],
+          ['Ask~問|where~邊度|the numbers~數字|came from~嚟自', 'VOSV', '要問清楚數字由邊度嚟。', '3:came,did come from', 'Ask where the numbers did come from.', '句子中間嘅問題，唔使 did。', 'question graph'],
+          ['Do not rely on~唔好靠|a single source~單一來源', 'VO', '唔好只靠一個來源。', '0:Do not rely,Do not rely of', 'Do not rely of a single source.', '靠：rely on。', 'news cross'],
+          ['The answer~答案|may sound~可能聽落|right~正確|and still be wrong~但都係錯', 'SVCC', '個答案可能聽落啱，但都係錯嘅。', '2:rightly,to be right', 'The answer may sound rightly and still be wrong.', 'sound 後面用形容詞：right。', 'ear cross'],
+          ['Whether it is true~係咪真嘅|is~係|up to you~由你|to find out~查明', 'SVCN', '係真定假，要由你去查明。', '2:on you,up for you', 'Whether it is true is on you to find out.', '由你負責：up to you。', 'lens question']
+        ] }
+      ]
+    },
+    {
+      name: '相信、守規矩、代表', shape: 'SVO', plus: 1, idea: '相信一件事係真嘅，用 believe in。去人哋嘅寺廟同教堂，啲牌會寫得好客氣：Please refrain from（請唔好）。講一樣嘢有乜嘢意義，用 a symbol of 同 in memory of。',
+      ex: 0,
+      cmp: [['She believes to angels.', 'She believes in angels.', '相信有天使：believe in。'], ['Please refrain to talk.', 'Please refrain from talking.', 'refrain from 加 ing：請唔好。']],
+      lessons: [
+        { name: '相信', s: [
+          ['My aunt~我姨母|believes in~相信有|angels~天使', 'SVO', '我姨母相信有天使。', '1:believes to,believes on', 'My aunt believes to angels.', '相信某樣嘢存在：believe in。', 'woman spark'],
+          ['They~佢哋|have~有|great faith~好大信心|in their doctor~對佢哋嘅醫生', 'SVOM', '佢哋非常信自己嘅醫生。', '3:to their doctor,for their doctor', 'They have great faith to their doctor.', '對邊個有信心：faith in。', 'plus hand'],
+          ['The mountain~嗰座山|is considered~俾人當係|holy~神聖', 'SVC', '嗰座山俾人當係神聖。', '1:is considering,considers', 'The mountain is considering holy.', '「俾人覺得」：is considered。', 'mountain spark'],
+          ['Many people~好多人|pray~祈禱|five times a day~一日五次', 'SVM', '好多人一日祈禱五次。', '2:five time a day,five times in day', 'Many people pray five time a day.', '多過一次：times。', 'clock people'],
+          ['He~佢|does not follow~唔信|any religion~任何宗教', 'SVO', '佢冇宗教信仰。', '2:no religion,some religion', 'He does not follow no religion.', '前面有 not，後面用 any。', 'man question']
+        ] },
+        { name: '請守規矩', s: [
+          ['Please refrain from~請唔好|taking photos~影相|inside~喺入面', 'VOA', '喺入面請唔好影相。', '1:take photos,to take photos', 'Please refrain from take photos inside.', 'refrain from 後面加 ing。', 'cam cross'],
+          ['Visitors~訪客|are asked~請|to remain silent~保持安靜', 'SVN', '請訪客保持安靜。', '2:to remain silently,remain silent', 'Visitors are asked to remain silently.', '保持點樣，用形容詞：silent。', 'people ear'],
+          ['Shoes~鞋|must be left~一定要放喺|at the entrance~入口', 'SVA', '鞋一定要放喺入口。', '1:must left,must be leave', 'Shoes must left at the entrance.', '對鞋係「俾人放」：must be left。', 'shoe door'],
+          ['Cover~冚住|your shoulders~你嘅肩膀|out of respect~出於尊重', 'VOM', '為表尊重，請冚住肩膀。', '2:for respect of,out from respect', 'Cover your shoulders out from respect.', '出於尊重：out of respect。', 'shirt hand'],
+          ['You~你|are welcome to~歡迎|join us~加入我哋|for tea~飲茶', 'SVVM', '歡迎同我哋一齊飲茶。', '1:are welcomed to,are welcome for', 'You are welcomed to join us for tea.', '歡迎你做：welcome to，冇 d。', 'cup people']
+        ] },
+        { name: '代表乜嘢', s: [
+          ['The white bird~白雀|is a symbol of~象徵|peace~和平', 'SVO', '白雀象徵和平。', '1:is symbol of,is a symbol to', 'The white bird is symbol of peace.', '一個象徵：前面要有 a。', 'bird leaf'],
+          ['The candle~蠟燭|was lit~點起|in memory of~紀念|her brother~佢哥哥', 'SVMO', '點呢枝蠟燭，係為咗紀念佢哥哥。', '2:in memory for,on memory of', 'The candle was lit in memory for her brother.', '紀念邊個：in memory of。', 'candle photo'],
+          ['Red~紅色|stands for~代表|good luck~好運|in this culture~喺呢個文化', 'SVOA', '喺呢個文化入面，紅色代表好運。', '1:stands at,is stand for', 'Red stands at good luck in this culture.', '代表：stand for。', 'pack smile'],
+          ['The festival~節日|marks~標誌|the end of winter~冬天完咗', 'SVO', '呢個節日標誌住冬天完結。', '1:marks for,is mark', 'The festival marks for the end of winter.', '標誌住：mark 後面直接講。', 'calendar snow'],
+          ['The story~故事|has been passed down~傳落嚟|for centuries~幾百年', 'SVM', '呢個故事傳咗幾百年。', '1:has passed down,has been pass down', 'The story has been pass down for centuries.', '個故事係「俾人傳」：has been passed down。', 'oldbook people']
+        ] }
+      ]
+    },
+    {
+      name: '開戰、停火、重建', shape: 'SVM', plus: 1, idea: '戰爭新聞有三段：點樣開始（war broke out）、點樣停（agreed to a ceasefire）、之後點樣（rebuild、be reunited with）。先睇動詞，就知故事去到邊一段。',
+      ex: 0,
+      cmp: [['War was broken out in 1914.', 'War broke out in 1914.', '戰爭自己爆發：唔使 was。'], ['The two sides are in peace now.', 'The two sides are at peace now.', '處於和平：at peace。']],
+      lessons: [
+        { name: '點樣開始', s: [
+          ['War~戰爭|broke out~爆發|in the summer~喺夏天', 'SVM', '戰爭喺夏天爆發。', '1:was broken out,broke up', 'War was broken out in the summer.', '戰爭自己爆發：broke out。', 'news fire'],
+          ['The two countries~兩國|went to war~開戰|over a river~為咗一條河', 'SVM', '兩國為咗一條河開戰。', '1:went to the wars,go war', 'The two countries went to the wars over a river.', '開戰：go to war，唔加 the。', 'map wave'],
+          ['Thousands~幾千人|were forced to~被逼|flee~逃走|their homes~佢哋嘅屋企', 'SVVO', '幾千人被逼逃離家園。', '1:forced to,were force to', 'Thousands forced to flee their homes.', '「被逼」：were forced to。', 'home people'],
+          ['They~佢哋|fought for~為…而戰|their freedom~佢哋嘅自由', 'SVO', '佢哋為自由而戰。', '1:fought to,fighted for', 'They fought to their freedom.', '為咗乜嘢而戰：fight for。', 'flag hand'],
+          ['The army~軍隊|took control of~控制咗|the bridge~嗰座橋', 'SVO', '軍隊控制咗嗰座橋。', '1:took control,took control on', 'The army took control on the bridge.', '控制咗乜嘢：take control of。', 'bridge flag']
+        ] },
+        { name: '點樣停火', s: [
+          ['Both sides~雙方|agreed to~同意|a ceasefire~停火', 'SVO', '雙方同意停火。', '1:agreed,agreed for', 'Both sides agreed for a ceasefire.', '同意一件事：agree to。', 'hand letter'],
+          ['The soldiers~士兵|laid down~放低|their arms~武器', 'SVO', '士兵放低咗武器。', '1:lay down of,lied down', 'The soldiers lied down their arms.', '放低嘢，過去式係 laid。', 'flag check'],
+          ['The war~戰爭|came to an end~完咗|at last~終於', 'SVM', '戰爭終於完咗。', '1:came to end,came at an end', 'The war came to end at last.', '完咗：come to an end，要有 an。', 'clock leaf'],
+          ['The two sides~雙方|have been~一直|at peace~和平|ever since~從此', 'SVCM', '雙方從此一直和平共處。', '2:in peace,on peace', 'The two sides have been in peace ever since.', '兩國處於和平：at peace。', 'leaf hand'],
+          ['Peace~和平|did not come~冇嚟|until 1953~直到 1953 年', 'SVM', '直到 1953 年，和平先嚟到。', '1:did not came,came not', 'Peace did not came until 1953.', 'did not 後面用原形：come。', 'calendar leaf']
+        ] },
+        { name: '之後點樣', s: [
+          ['Millions~幾百萬人|lost~失去|their lives~性命', 'SVO', '幾百萬人失去性命。', '2:their life,the live', 'Millions lost their life.', '好多人，好多條命：lives。', 'candle people'],
+          ['She~佢|was reunited with~重逢|her brother~佢嘅細佬|after 60 years~六十年後', 'SVOM', '六十年後，佢同細佬重逢。', '1:reunited to,was reunited to', 'She was reunited to her brother after 60 years.', '同邊個重逢：reunited with。', 'people heartx'],
+          ['They~佢哋|rebuilt~重建|the city~城市|brick by brick~一磚一磚', 'SVOM', '佢哋一磚一瓦重建個城市。', '3:brick and brick,bricks by bricks', 'They rebuilt the city bricks by bricks.', '一塊一塊：brick by brick。', 'building hand'],
+          ['Every year,~每年|people~啲人|pay tribute to~向…致敬|the dead~死者', 'MSVO', '每年，啲人都會悼念死者。', '2:pay tribute for,give tribute', 'Every year, people pay tribute for the dead.', '向邊個致敬：pay tribute to。', 'candle calendar'],
+          ['We~我哋|must never let~絕對唔可以俾|this~呢件事|happen again~再發生', 'SVOV', '我哋絕對唔可以俾呢件事再發生。', '3:to happen again,happened again', 'We must never let this to happen again.', '俾佢發生：let 後面用原形。', 'cross fire']
+        ] }
+      ]
     }
   ],
 
