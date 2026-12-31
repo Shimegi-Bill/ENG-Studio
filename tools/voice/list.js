@@ -53,6 +53,11 @@ const collect=()=>{
   for(const id in E.SCX){pk('y'+id.slice(1));E.SCX[id].S.forEach(s=>{line(s.en);s.m.forEach(y=>tap(y[0]))})}
   for(const id in E.JNX){pk('y'+id.slice(1));E.JNX[id].S.forEach(s=>{line(s.a[0]);line(s.b[0]);line(s.a[0]+' '+s.b[0]);line(s.en);s.o.forEach(y=>tap(y[0].replace(/\*/g,'')))})}
   for(const id in E.HVX){pk('y'+id.slice(1));E.HVX[id].S.forEach(s=>{line(s.en);add(s.say)})}
+  // 第十七程：每站標點（有標點、冇標點兩句）、有多少（成句）、話中有話（甲句、乙句、真心話，兩個人兩把聲）、解釋頁例子一包
+  for(const id in E.PUX){pk('y'+id.slice(1));E.PUX[id].S.forEach(s=>{line(s.en);line(s.b)})}
+  for(const id in E.AMX){pk('y'+id.slice(1));E.AMX[id].S.forEach(s=>line(s.en))}
+  for(const id in E.HNX){pk('y'+id.slice(1));const v=E.HNX[id].vo2;E.HNX[id].S.forEach(s=>{vo(s.a[0],v[0]);vo(s.b[0],v[1]);vo(s.real,v[1])})}
+  E.EG21.K.forEach((g,i)=>{pk('y'+(97+i));add(g[0].replace(/\*/g,''));add(g[1]);const u=E.EG21.U[i],v=E.HNX['U'+(97+i)].vo2;vo(u[0],v[0]);vo(u[1],v[1]);vo(u[2],v[1])})
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句

@@ -1,4 +1,4 @@
-/* ENG Studio 書架：140 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：148 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -2697,5 +2697,173 @@ Petrov was not given a medal. He was told off, because he had not filled in his 
 The story stayed secret for years. When it finally came out, people called him the man who saved the world.=這件事保密了很多年。最後公開時，人們稱他為「拯救世界的人」。
 He did not like the name. He lived quietly in a small flat, and died in 2017.=他不喜歡這個稱號。他在一個小單位裏平靜地生活，2017 年去世。
 A machine can tell you what it sees. Somebody still has to ask whether it makes sense.=機器可以告訴你它看見什麼，但仍然要有人問一句：這合理嗎？`],
-    q: [['Petrov 為什麼覺得是誤報？', '真正進攻不會只有五枚', '他睡着了', '美國打來解釋'], ['衛星看見的其實是什麼？', '照在雲頂的陽光', '一架客機', '真的導彈'], ['最後一句想說什麼？', '機器的答案也要有人判斷', '機器永遠不會錯', '人不應該用電腦']] }
+    q: [['Petrov 為什麼覺得是誤報？', '真正進攻不會只有五枚', '他睡着了', '美國打來解釋'], ['衛星看見的其實是什麼？', '照在雲頂的陽光', '一架客機', '真的導彈'], ['最後一句想說什麼？', '機器的答案也要有人判斷', '機器永遠不會錯', '人不應該用電腦']] },
+
+  /* ───── 第二十一版：第十七程「幕後的世界」嘅書 ───── */
+  { id: 'b41', lv: 1, en: 'Number 214', zh: '二一四號', c: 'green', em: 'cowtag', p: [`
+There were three hundred cows on the farm. They had numbers, not names.=農場有三百隻牛。牠們有編號，沒有名字。
+Mia was seven. On Saturdays she helped her father.=Mia 七歲。星期六她會幫爸爸做事。
+One cow always stood at the back. Her number was 214.=有一隻牛總是站在最後面，她的編號是 214。`, `
+"What is her name?" asked Mia.=「她叫什麼名字？」Mia 問。
+"Two-one-four," said her father. "She is old. She gives very little milk."=「二一四。」爸爸說，「她老了，奶很少。」
+"That is not a name," said Mia. "She looks like a Susan."=「那不是名字。」Mia 說，「她看起來像 Susan。」`, `
+So every Saturday Mia stood on a box and said good morning to Susan.=於是每個星期六，Mia 站在箱子上，跟 Susan 說早安。
+She told her about school, and about a girl who was not kind.=她跟她說學校的事，還有一個對她不好的女孩。
+Susan listened. Cows are good at that.=Susan 靜靜地聽。牛最會聽人說話。`, `
+In spring a man came with a truck. He had a list of old cows.=春天，有個男人開貨車來，手上有一張老牛的名單。
+Her father read the numbers out loud. "Two-one-two. Two-one-three."=爸爸把號碼讀出來：「二一二。二一三。」
+Then he stopped. He looked at the list for a long time.=然後他停下來，看着那張名單很久。`, `
+"Is there a problem?" asked the man.=「有問題嗎？」那個男人問。
+"Yes," said her father. "This one is a mistake. That is Susan."=「有。」爸爸說，「這一隻弄錯了。她是 Susan。」
+The truck went away. Mia's father stood beside the old cow.=貨車開走了。Mia 的爸爸站在老牛旁邊。
+"Good morning, Susan," he said. It was the first time.=「早安，Susan。」他說。這是第一次。`],
+    q: [['農場的牛本來有什麼？', '只有編號', '有名字', '什麼也沒有'], ['Mia 每星期六做什麼？', '跟 Susan 說話', '替 Susan 洗澡', '騎牛'], ['爸爸為什麼說名單弄錯了？', '有了名字，他捨不得', '號碼印錯了', 'Susan 是別人的牛']] },
+
+  { id: 'b42', lv: 1, en: 'One Line', zh: '一句對白', c: 'red', em: 'yellowtaxi', p: [`
+Leo wanted to be an actor. For ten years he was a waiter.=Leo 想做演員。十年來，他一直做侍應。
+One day the phone rang. "We have a part for you," said a woman.=有一天，電話響了。「我們有個角色給你。」一個女人說。
+"It is one line. You say: Your taxi is here."=「只有一句對白。你說：你的的士到了。」`, `
+Leo said it in the shower. He said it to his cat.=Leo 洗澡時說，也跟他的貓說。
+"Your taxi is here." "Your taxi is here."=「你的的士到了。」「你的的士到了。」
+He said it to a man at the bus stop. The man looked for the taxi.=他對巴士站的一個男人說。那個男人四處找的士。`, `
+On the big day there were sixty people in the room, and a famous actress.=大日子那天，房間裏有六十人，還有一位著名女演員。
+She was sitting on a suitcase. Her film husband was dead. She was leaving home.=她坐在行李箱上。戲中她丈夫死了，她要離開家。
+"Quiet!" said the director. "And... action!"=「安靜！」導演說，「好……開始！」`, `
+Leo opened the door. His mouth was dry. He looked at her sad face.=Leo 打開門。他的嘴很乾。他望着她傷心的臉。
+"Your taxi," he said. Then nothing came. The room was very quiet.=「你的的士。」他說。然後什麼也說不出來。房間靜極了。
+"Your taxi... can wait," said Leo.=「你的的士……可以等。」Leo 說。`, `
+The actress looked up. Slowly she began to cry. Real tears.=女演員抬起頭，慢慢哭了起來，是真的眼淚。
+"Cut!" said the director. Leo closed his eyes. "I am so sorry," he said.=「停！」導演說。Leo 閉上眼睛。「真對不起。」他說。
+"Sorry?" said the director. "That is the best line in the film."=「對不起？」導演說，「那是整套戲最好的一句。」`],
+    q: [['Leo 的對白本來是什麼？', '你的的士到了', '你的的士可以等', '安靜，開始'], ['巴士站那個男人為什麼找的士？', '以為 Leo 說真的', '他趕時間', '他也是演員'], ['導演覺得他說錯了那一句怎樣？', '比原來更好', '要重拍', '要換人']] },
+
+  { id: 'f1', lv: 2, sr: 'hat', ch: 1, en: 'Three Seconds', zh: '三秒鐘', c: 'blue', em: 'bluehat', p: [`
+Nina repaired old films. Her job was to clean them, one picture at a time.=Nina 修復舊電影。她的工作是把畫面一格一格弄乾淨。
+Most of them were not good films. This one was called Harbour Street, and nobody remembered it.=大部分都不是好電影。這一套叫《Harbour Street》，沒有人記得它。
+It was a wet Tuesday in November. She was thinking about lunch.=那是十一月一個下雨的星期二，她正在想午飯吃什麼。`, `
+In the film, two men were shouting at each other outside a fish market.=戲裏，兩個男人在魚市場外面互相大罵。
+Behind them, people walked past with bags and baskets. They were extras, paid by the day.=他們身後，有人拿着袋和籃子走過。那些是臨時演員，按日計工資。
+A woman in a blue hat stopped, looked at the fish and laughed.=一個戴藍帽的女人停下來，看看那些魚，笑了。`, `
+Nina's hand stopped moving.=Nina 的手停住了。
+She went back and played it again. Three seconds. The hat, the fish, the laugh.=她倒回去再播一次。三秒鐘。帽子、魚、笑容。
+She had seen that face every day of her life, in a silver frame beside her bed.=那張臉，她一生每天都看見，就在牀邊的銀色相架裏。`, `
+Her mother had died when Nina was two. There were four photographs, and in all of them she was serious.=Nina 兩歲時，媽媽去世了。她只留下四張照片，每一張都很嚴肅。
+"She never liked cameras," her father always said.=「她從來不喜歡鏡頭。」爸爸總是這樣說。
+Nobody had ever told Nina that her mother had been in a film. Nobody had told her that she laughed like that.=從來沒有人告訴 Nina，媽媽拍過戲。也沒有人告訴她，媽媽是這樣笑的。`, `
+She called her father. He was quiet for so long that she thought the line was dead.=她打電話給爸爸。他沉默了很久，她還以為斷了線。
+"What colour was the hat?" he asked at last.=「帽子是什麼顏色？」他終於問。
+"Blue," said Nina.=「藍色。」Nina 說。
+"Then it is not her," he said, too quickly. "She never had a blue hat." And he put down the phone.=「那就不是她。」他答得太快，「她從來沒有藍色的帽。」然後掛了電話。`],
+    q: [['Nina 在舊電影裏見到什麼？', '媽媽的臉', '爸爸在賣魚', '自己小時候'], ['媽媽留下的照片是怎樣的？', '每一張都很嚴肅', '每一張都在笑', '全部戴着藍帽'], ['爸爸最後一句話，哪裏奇怪？', '答得太快，好像在隱瞞', '他不記得媽媽', '他沒有看過電影']] },
+
+  { id: 'f2', lv: 2, sr: 'hat', ch: 2, en: 'The Man in Every Crowd', zh: '每羣人裏都有他', c: 'blue', em: 'crowdman', p: [`
+Films have lists of names at the end. Extras are never on them.=電影最後有一張長長的名單，臨時演員從來不在上面。
+Nina wrote to the film company. It had closed thirty years ago.=Nina 寫信給電影公司。它三十年前已經結束了。
+So she watched other old films from the same studio, looking for a blue hat.=於是她看同一間片場的其他舊電影，尋找一頂藍帽。`, `
+She did not find the hat. But she began to notice a man.=她沒有找到那頂帽，卻開始留意到一個男人。
+He was a soldier in one film and a priest in the next. He was a dead body in a river.=他在一套戲裏是士兵，下一套是神父，還做過河裏的屍體。
+He had large ears and a kind face, and he was in every crowd.=他耳朵很大，樣子和善，每一羣人裏都有他。`, `
+"That is Walter," said an old cameraman, when she showed him a picture.=她把照片給一位老攝影師看。「那是 Walter。」他說。
+"Fifty-one years in films, and he never said a word. He lives above the bakery in Tanner Street."=「拍了五十一年戲，一句對白也沒有。他住在 Tanner 街的麪包店樓上。」`, `
+Walter was ninety-one. His ears were even larger now.=Walter 九十一歲了，耳朵比以前更大。
+He made tea and did not ask her why she had come. He was used to waiting.=他泡了茶，沒有問她為什麼來。他習慣了等待。
+"Everybody looks at the stars," he said. "I looked at the others. Somebody had to write them down."=「人人都看主角，」他說，「我看其他人。總要有人把他們記下來。」`, `
+He opened a cupboard. Inside were forty-four notebooks, all the same shade of green.=他打開一個櫃。裏面有四十四本筆記簿，全部是同一種綠色。
+"Every film, every day, every extra," said Walter. "Name, clothes, and what we had for lunch."=「每套戲、每一天、每個臨時演員，」Walter 說，「名字、衣服，還有我們午飯吃了什麼。」
+Nina could hardly speak. "Harbour Street," she said. "A blue hat."=Nina 幾乎說不出話來。「《Harbour Street》，」她說，「一頂藍帽。」`],
+    q: [['為什麼很難找到臨時演員的名字？', '片尾名單不會寫他們', '他們全都改了名', '名單燒掉了'], ['Nina 怎樣認出 Walter？', '每套戲的人羣裏都有他', '他是著名主角', '他寫信給她'], ['Walter 的筆記簿記了什麼？', '每個臨時演員的資料', '主角的祕密', '麪包的做法']] },
+
+  { id: 'f3', lv: 2, sr: 'hat', ch: 3, en: 'Notebook Nineteen', zh: '第十九本', c: 'blue', em: 'greennotes', p: [`
+Walter did not need his glasses. His finger went down the page and stopped.=Walter 不用戴眼鏡。他的手指沿着頁面向下移，停住了。
+"Harbour Street. Day six. Rain. Fish market. Cheese sandwiches."=「《Harbour Street》。第六天。下雨。魚市場。芝士三明治。」
+Then he read: "Woman with basket. Blue hat, from the costume box. Clara Dunn. First day."=然後他讀道：「提籃子的女人。藍帽，由戲服箱借來。Clara Dunn。第一天。」`, `
+Clara was her mother's name.=Clara 就是她媽媽的名字。
+"The hat was not hers," said Nina slowly. "So my father told the truth."=「帽子不是她的，」Nina 慢慢地說，「那麼爸爸沒有說謊。」
+"Fathers often do," said Walter. "But never all of it."=「爸爸多數都說真話，」Walter 說，「但從來不會全部說完。」`, `
+Below the name there was one more line, in smaller writing.=名字下面還有一行，字寫得更小。
+"Laughed at the wrong time. Director angry, then not angry. Gave her a line for Friday."=「在不該笑的時候笑了。導演很生氣，後來又不氣。給她一句對白，星期五拍。」
+"A line?" said Nina. "She had a line?"=「一句對白？」Nina 說，「她有對白？」`, `
+"She had a scene," said Walter. "Forty seconds. I stood behind her with a barrel of fish."=「她有一場戲，」Walter 說，「四十秒。我捧着一桶魚，站在她後面。」
+"It was good. Everybody stopped eating. But the film was too long, and they cut it out."=「演得很好，人人都停下來不吃了。但戲太長，他們把它剪走了。」
+He closed the notebook. "She never came back after that. I always wondered why."=他合上筆記簿。「之後她再也沒有來。我一直想知道為什麼。」`, `
+Nina counted on her fingers. The film was made in March. Her own birthday was in October.=Nina 屈指一算。那套戲在三月拍，她的生日在十月。
+"I think," she said, "that I am the reason."=「我想，」她說，「原因就是我。」
+Walter looked at her for a moment. Then he wrote something in notebook forty-four.=Walter 看了她一會，然後在第四十四本筆記簿上寫了些東西。
+"What did you write?" she asked. "Clara's daughter," he said. "Same laugh."=「你寫了什麼？」她問。「Clara 的女兒，」他說，「一樣的笑聲。」`],
+    q: [['藍帽由哪裏來？', '戲服箱借來的', '爸爸買的', 'Walter 送的'], ['媽媽那場戲怎樣了？', '拍得好，但被剪走', '拍壞了', '從來沒有拍'], ['媽媽為什麼沒有再去片場？', '懷了 Nina', '導演罵她', '她不喜歡吃三明治']] },
+
+  { id: 'f4', lv: 2, sr: 'hat', ch: 4, en: 'Forty Seconds', zh: '四十秒', c: 'blue', em: 'filmcan', p: [`
+What was cut from a film was usually burned. Nina knew that better than anyone.=剪走的片段，通常都會燒掉。Nina 比任何人都清楚。
+Still, she went down to the cellar of the archive, where the unwanted boxes were.=但她還是走到資料館的地窖，那裏放着沒有人要的箱子。
+It took her nine evenings. On the ninth, she found a rusty can with two words on it: "Harbour. Bits."=她找了九個晚上。第九晚，她找到一個生鏽的鐵罐，上面有兩個字：「Harbour，碎片」。`, `
+She did not watch it alone. She invited Walter, and she invited her father.=她沒有自己一個人看。她請了 Walter，也請了爸爸。
+Her father came in his best coat. He sat down in the dark and held his hat on his knees.=爸爸穿上最好的大衣來。他在黑暗中坐下，把帽子放在膝上。
+"I asked her to stop," he said. "I was afraid she would become famous and leave. She never said that she was sorry. I should have told you."=「是我叫她不要再拍的，」他說，「我怕她出了名就會離開。她從沒說過可惜。我早就應該告訴你。」`, `
+The light came on. There was the market, and the rain, and a much younger Walter with a barrel.=光亮了起來。那個市場，那場雨，還有一個年輕得多、捧着木桶的 Walter。
+And there was Clara in the blue hat, holding a fish by the tail.=還有戴着藍帽的 Clara，拿着魚尾巴，把魚提起。
+Nina had four photographs of her mother. She had never once heard her voice.=Nina 有四張媽媽的照片，卻從來沒有聽過她的聲音。`, `
+"You can keep your money," said Clara, to a man in a big coat. "I am not for sale, and today neither is the fish."=「錢你留着吧，」Clara 對一個穿大衣的男人說，「我不賣，今天這條魚也不賣。」
+Her voice was low and a little rough, and there was a laugh hiding in it.=她的聲音低低的，有點沙啞，裏面藏着笑意。
+Then she looked past the man, straight into the camera, as if she could see who was there.=然後她望過那個男人，直直看着鏡頭，好像看得見誰在那裏。`, `
+Forty seconds. The screen went white.=四十秒。銀幕變成一片白。
+Nobody moved. Her father was crying without any noise.=沒有人動。爸爸在流淚，一點聲音也沒有。
+"Again?" asked Walter.=「再看一次？」Walter 問。
+"Again," said Nina. And in the dark, at the wrong time, she laughed.=「再看一次。」Nina 說。在黑暗中，在不該笑的時候，她笑了。`],
+    q: [['爸爸隱瞞了什麼？', '是他叫媽媽不要再拍戲', '他自己也是演員', '媽媽還在世'], ['Nina 第一次得到什麼？', '聽到媽媽的聲音', '見到媽媽的照片', '一頂藍帽'], ['最後一句為什麼動人？', '她跟媽媽一樣，在不該笑時笑了', '她覺得戲很好笑', '她不愛媽媽']] },
+
+  { id: 'd41', lv: 3, en: 'The Monkey\'s Paw', zh: '猴掌', c: 'plum', em: 'driedpaw', p: [`
+W. W. Jacobs wrote this story in 1902. It is told here in a shorter way.=這個故事由 W. W. Jacobs 寫於 1902 年，這裏縮短了來說。
+Outside, the night was cold and wet. Inside, a fire burned, and an old man was playing chess with his son, Herbert.=外面的夜又冷又濕。屋裏生了火，一個老人正在和兒子 Herbert 下棋。
+Mr White played badly that evening. His wife sat by the fire and smiled at them both.=那晚 White 先生下得很差。太太坐在火旁，對着他們微笑。
+Then there was a knock. It was an old friend, a soldier who had spent twenty-one years in India.=然後有人敲門。是一位老朋友，在印度當了二十一年兵。`, `
+After his third glass, the soldier took something small and dry out of his pocket. It was the paw of a monkey.=喝到第三杯，士兵由口袋拿出一件又小又乾的東西，是一隻猴子的掌。
+"A holy man put a spell on it," he said. "He wanted to show that people who try to change their fate only bring themselves sorrow."=「有位聖人對它施了咒，」他說，「他想讓人明白，想改變命運的人，只會為自己帶來悲傷。」
+"Three men may each have three wishes from it."=「可以有三個人，每人向它許三個願。」
+"Did the first man get his wishes?" asked Herbert. "He did," said the soldier. "I do not know what the first two were. The third was for death."=「第一個人的願望實現了嗎？」Herbert 問。「實現了，」士兵說，「頭兩個我不知道是什麼，第三個是求死。」`, `
+He threw the paw into the fire. Mr White pulled it out.=他把猴掌丟進火裏。White 先生把它拉了出來。
+"What shall I ask for?" he said, when the guest had gone. "I have everything I want."=「我該求什麼好？」客人走後他說，「我想要的都有了。」
+"Two hundred pounds," said Herbert, laughing. "Then the house would be paid for."=「二百鎊。」Herbert 笑着說，「那房子的錢就還清了。」
+The old man held it up. "I wish for two hundred pounds." Then he cried out and dropped it. "It moved," he said. "It twisted in my hand like a snake."=老人把它舉起來：「我想要二百鎊。」然後他大叫一聲，把它掉在地上。「它動了，」他說，「像蛇那樣在我手裏扭動。」`, `
+In the morning the sun shone, and they laughed at themselves. Herbert went off to his work at the factory.=早上陽光很好，他們都笑自己傻。Herbert 上工廠去了。
+In the afternoon a man in a black suit stood at the gate. Three times he walked away. The fourth time, he came in.=下午，一個穿黑色西裝的男人站在閘前。他三次走開，第四次才進來。
+"I come from the factory," he said, and he looked at the floor. "Your son was caught in the machinery."=「我是工廠派來的，」他望着地板說，「你們的兒子給捲進了機器裏。」
+"The company says it is not to blame. But it would like to give you some money." Mr White stood up. His lips were dry. "How much?"=「公司說責任不在他們，但想給你們一點錢。」White 先生站起來，嘴脣乾了：「多少？」
+"Two hundred pounds."=「二百鎊。」`, `
+They buried him two miles away and came back to a silent house. A week passed.=他們把他葬在兩英里外，回到靜悄悄的家。一星期過去了。
+Then one night the old woman sat up in bed. "The paw!" she cried. "We have only used one wish. Get it, quickly. Wish our boy alive again!"=有一晚，老太太在牀上坐起來。「猴掌！」她大叫，「我們只用了一個願。快去拿，叫我們的孩子活過來！」
+"He has been dead ten days," said her husband, "and I only knew him by his clothes." But she would not listen, and he raised his hand and wished.=「他死了十天，」丈夫說，「我只能憑衣服認出他。」但她不肯聽，他就舉起手，許了願。
+Nothing happened. The candle burned down. They lay in the dark and listened to the clock.=什麼也沒有發生。蠟燭燒完了。他們躺在黑暗中，聽着時鐘。
+Then there came a knock at the front door, so quiet that he hoped he had not heard it. Then another. Then a loud one, all through the house.=然後，前門響起敲門聲，輕得他希望自己聽錯了。又一聲。接着一聲大的，整間屋都聽得見。`, `
+"It is Herbert!" she screamed. "I forgot it was two miles. Let me go! I am coming, my boy!"=「是 Herbert！」她尖叫，「我忘了那裏有兩英里。放開我！我來了，孩子！」
+"For God's sake, do not let it in," said the old man, and he got down on his hands and knees to look for the paw.=「看在上帝份上，不要讓它進來。」老人說。他跪在地上，用手摸着找那隻猴掌。
+He heard her pull a chair to the door. He heard the bolt move slowly back. And at that moment he found the paw, and he breathed his third and last wish.=他聽見她把椅子拉到門前，聽見門閂慢慢拉開。就在那一刻，他找到猴掌，輕輕說出第三個，也是最後一個願望。
+The knocking stopped. A cold wind ran up the stairs, and his wife gave a long, sad cry.=敲門聲停了。一陣冷風沿樓梯吹上來，太太發出一聲又長又傷心的哭聲。
+He ran down to her side, and then out to the gate. The street lamp was shining on a quiet and empty road.=他跑下去，到了她身邊，再跑到閘外。街燈照着一條寂靜無人的路。`],
+    q: [['二百鎊由哪裏來？', '兒子死在工廠，公司賠的錢', '士兵送的', '老人下棋贏的'], ['老人為什麼不想開門？', '他怕看見兒子變成怎樣', '他以為是賊', '外面下大雨'], ['第三個願望多數是什麼？', '叫門外的東西回去', '要更多錢', '想兒子進來']] },
+
+  { id: 'd42', lv: 3, en: 'The Ship That Sailed for Twenty Minutes', zh: '只航行了二十分鐘的船', c: 'navy', em: 'vasaship', p: [`
+On 10 August 1628, half of Stockholm came down to the water to see the king's new ship.=1628 年 8 月 10 日，半個斯德哥爾摩的人都來到水邊，看國王的新船。
+She was called Vasa. She was painted red and gold and covered with hundreds of carved lions, angels and kings.=她叫 Vasa，漆上紅色和金色，滿身都是木雕，有幾百隻獅子、天使和國王。
+She carried sixty-four guns. She was meant to frighten the enemy, and she frightened everybody.=船上有六十四門炮。她本來要嚇怕敵人，結果人人都給她嚇怕。
+The wind was light. Women and children were on board as guests, for the first part of the journey.=風很小。女人和孩子也在船上做客，坐第一段路。`, `
+A few people on the shore were not smiling. They knew something.=岸上有幾個人沒有笑。他們知道一件事。
+Before she sailed, there had been a test. Thirty men ran from one side of the deck to the other, and back again.=開船之前，做過一次測試。三十個人由甲板一邊跑到另一邊，再跑回來。
+A ship should move a little and then stand straight. Vasa rolled further every time.=船應該晃一晃，然後站直。Vasa 卻一次比一次晃得厲害。
+After the third run an admiral stopped the test. If they went on, he was afraid she would turn over right there, beside the palace.=跑到第三次，一位海軍上將叫停了測試。他怕再跑下去，船就會在王宮旁邊翻轉。`, `
+"I wish the king were at home," the admiral is said to have remarked.=據說那位上將說過一句：「要是國王在國內就好了。」
+But the king was away at war, and his letters all said the same thing: hurry.=但國王在外打仗，每封信都說同一件事：快點。
+So nobody wrote to tell him that his beautiful ship was too heavy at the top. Everyone waited for somebody else to say it.=於是沒有人寫信告訴他，他美麗的船頭重腳輕。人人都在等別人開口。`, `
+Now she let down four of her ten sails and fired her guns to say goodbye. The crowd cheered.=這時，十張帆放下了四張，炮聲響起，向大家道別。羣眾歡呼。
+A small wind came. She leaned over, and slowly came back. People laughed with relief.=一陣小風吹來，她傾側了，又慢慢站直。大家鬆一口氣，笑了。
+Then a stronger one came. On land, it would have dried a shirt.=接着來了一陣強一點的風。在岸上，那只夠吹乾一件襯衫。
+She leaned over again. The lower gun doors were open, and the sea walked in.=她又傾側。下層的炮門是開着的，海水就這樣走了進來。`, `
+She had sailed about thirteen hundred metres. It had taken twenty minutes.=她航行了大約一千三百米，用了二十分鐘。
+She went straight to the bottom with her flags still flying. Around thirty people died, within sight of their own homes.=她直沉海底，旗幟還在飄揚。大約三十人死去，離自己的家不過一眼之遙。
+There was an inquiry. The captain said the guns were tied. The builders said they had followed the king's plan.=事後有調查。船長說大炮綁好了。造船的人說，他們照足國王批准的圖則做。
+"Then whose fault is it?" asked one of the judges. "Only God knows," was the answer. Nobody was ever punished.=「那麼是誰的錯？」一位審判官問。「只有上帝知道。」對方回答。從來沒有人受罰。`, `
+For 333 years she lay in the cold, dark water, and slowly the city forgot her.=她在又冷又黑的水裏躺了 333 年，城市慢慢把她忘記了。
+In 1956 a man in a small boat found a piece of black wood, and in 1961 she came up into the light, almost whole.=1956 年，一個坐小船的人找到一塊黑色的木頭。1961 年，她重見天日，幾乎完整無缺。
+Today she stands in her own museum in Stockholm. The lions are still smiling.=今天，她站在斯德哥爾摩自己的博物館裏。那些獅子還在笑。
+Millions of people have come to look at her. Most ships are remembered for where they went. Vasa is remembered for what nobody said.=幾百萬人來看過她。大部分船，因為去過的地方而被記住。Vasa 被記住，是因為那句沒有人說出口的話。`],
+    q: [['出發之前，有人已經知道什麼？', '船不穩，會翻', '有敵人來', '國王不喜歡它'], ['為什麼沒有人告訴國王？', '人人都等別人開口', '信寄失了', '國王不識字'], ['「The sea walked in」是什麼意思？', '海水由炮門湧進來', '有人由海裏走上船', '船駛進海裏']] }
 ];

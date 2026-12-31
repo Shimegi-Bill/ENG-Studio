@@ -2829,6 +2829,175 @@ window.ENG_DATA = {
           ['We~我們|must never let~絕不可讓|this~這件事|happen again~再發生', 'SVOV', '我們絕不可讓這件事再發生。', '3:to happen again,happened again', 'We must never let this to happen again.', '讓它發生：let 後面用原形。', 'cross fire']
         ] }
       ]
+    },
+    /* 第十七程「幕後的世界」 */
+    {
+      name: '改編自、背景在、誰演誰', shape: 'SVO', plus: 1, idea: '說一套戲，先說它由什麼來（is based on）、在哪裏發生（is set in）、講誰（is about），再說誰演誰：plays the queen，後面直接說角色，不用加 as。',
+      ex: 0,
+      cmp: [['The film is based of a true story.', 'The film is based on a true story.', '由什麼改編：based on。'], ['She plays as the queen.', 'She plays the queen.', '演哪個角色：play 後面直接說。']],
+      lessons: [
+        { name: '一套戲講什麼', s: [
+          ['The film~這套戲|is based on~改編自|a true story~真人真事', 'SVO', '這套戲改編自真人真事。', '1:is based of,bases on', 'The film is based of a true story.', '由什麼改編：based on。', 'film book'],
+          ['The story~故事|is set in~背景在|a small village~一條小村', 'SVA', '故事發生在一條小村。', '1:sets in,is set at', 'The story sets in a small village.', '背景在哪裏：is set in，要有 is。', 'book home'],
+          ['The first scene~第一場|takes place~發生|at night~在晚上', 'SVM', '第一場戲在晚上發生。', '1:is taken place,takes places', 'The first scene is taken place at night.', '事情自己發生：takes place，不加 is。', 'film moon'],
+          ['It~它|tells the story of~講述…的故事|two sisters~兩姊妹', 'SVO', '它講述兩姊妹的故事。', '1:says the story of,tells story of', 'It says the story of two sisters.', '講故事用 tell，不用 say。', 'book people'],
+          ['The film~這套戲|is about~講的是|a dog~一隻狗|who can drive~會開車的', 'SVOD', '這套戲講一隻會開車的狗。', '3:who can drives,which can drives', 'The film is about a dog who can drives.', 'can 後面用原形：drive。', 'dog car']
+        ] },
+        { name: '誰演誰、誰執導', s: [
+          ['She~她|plays~飾演|the queen~女王|in this film~在這套戲裏', 'SVOA', '她在這套戲裏飾演女王。', '1:plays as,acts for', 'She plays as the queen in this film.', '演哪個角色：play 後面直接說。', 'woman crown'],
+          ['He~他|stars as~主演|a tired detective~一個疲倦的偵探', 'SVO', '他主演一個疲倦的偵探。', '1:is starred,stars for', 'He is starred a tired detective.', '主演哪個角色：star as。', 'star man'],
+          ['The film~這套戲|was directed by~由…執導|her son~她兒子', 'SVO', '這套戲由她兒子執導。', '1:was directed from,directed by', 'The film was directed from her son.', '由誰執導：directed by。', 'film boss'],
+          ['The part of the king~國王這個角色|went to~落在|an unknown actor~一個沒有名氣的演員', 'SVO', '國王這個角色，給了一個沒有名氣的演員。', '1:gone to,went for', 'The part of the king gone to an unknown actor.', '角色給了誰：went to。', 'crown man'],
+          ['Nobody~沒有人|knew~知道|that the tears were real~眼淚是真的', 'SVN', '沒有人知道眼淚是真的。', '2:that the tears was real,that the tear are real', 'Nobody knew that the tears was real.', '眼淚不止一滴：tears were。', 'sad question']
+        ] },
+        { name: '在片場', s: [
+          ['We~我們|are shooting~正在拍|the last scene~最後一場|today~今天', 'SVOM', '我們今天拍最後一場。', '1:are shoot,shooting', 'We are shoot the last scene today.', '正在拍：are shooting。', 'film calendar'],
+          ['Everyone~人人|must be~必須|ready~準備好|by six~六點前', 'SVCM', '六點前，人人都要準備好。', '3:until six,till six', 'Everyone must be ready until six.', '最遲六點：by。until 是一直到六點。', 'clock people'],
+          ['They~他們|had to shoot~要拍|it~它|twelve times~十二次', 'SVOM', '他們要拍十二次。', '1:had to shot,must to shoot', 'They had to shot it twelve times.', 'had to 後面用原形：shoot。', 'film sad'],
+          ['Turn off~關掉|your phones~你們的電話|on set~在片場', 'VOA', '在片場請關掉電話。', '0:Close,Turn out', 'Close your phones on set.', '關電器用 turn off，不用 close。', 'phone cross'],
+          ['The film~這套戲|comes out~上映|in May~五月', 'SVM', '這套戲五月上映。', '1:is come out,comes up', 'The film is come out in May.', '上映：come out，前面不加 is。', 'film calendar']
+        ] }
+      ]
+    },
+    {
+      name: '主修、交功課、合不合格', shape: 'SVO', plus: 1, idea: '讀書的動詞，很多都拖着一個小字：主修 major in、報讀 sign up for、交功課 hand in、退學 drop out of、畢業 graduate from。小字掉了，意思就變了。',
+      ex: 0,
+      cmp: [['She is majoring biology.', 'She is majoring in biology.', '主修什麼：major in。'], ['Hand your essays by Friday.', 'Hand in your essays by Friday.', '交功課：hand in，in 不可以少。']],
+      lessons: [
+        { name: '選科', s: [
+          ['She~她|is majoring in~主修|biology~生物', 'SVO', '她主修生物。', '1:is majoring,majors at', 'She is majoring biology.', '主修什麼：major in。', 'woman flask'],
+          ['I~我|signed up for~報讀了|a night class~夜間課程', 'SVO', '我報讀了夜間課程。', '1:signed up,signed for up', 'I signed up a night class.', '報讀什麼：sign up for。', 'pen moon'],
+          ['He~他|dropped out of~中途退出|university~大學|last year~去年', 'SVOM', '他去年中途退學。', '1:dropped out,dropped off', 'He dropped out university last year.', '由哪裏退出：drop out of。', 'door man'],
+          ['This course~這門課|is open to~開放給|beginners~初學者', 'SVO', '這門課歡迎初學者。', '1:is opened to,opens', 'This course is opened to beginners.', 'open 這裏是形容詞，不加 ed。', 'book door'],
+          ['You~你|do not need~不需要|any experience~任何經驗', 'SVO', '你不需要任何經驗。', '1:are not need,do not needs', 'You are not need any experience.', 'need 是動詞，說「不」用 do not。', 'smile check']
+        ] },
+        { name: '交功課', s: [
+          ['Hand in~交|your essays~你們的論文|by Friday~星期五前', 'VOM', '星期五前交論文。', '0:Hand,Hand on', 'Hand your essays by Friday.', '交功課：hand in，in 不可以少。', 'letter calendar'],
+          ['The essay~論文|is~是|due~到期|at midnight~午夜', 'SVCM', '論文午夜截止。', '2:dead,dued', 'The essay is dead at midnight.', '到期要交：due。dead 是死了。', 'clock letter'],
+          ['I~我|asked for~要求|more time~多一點時間', 'SVO', '我要求多一點時間。', '1:asked,asked about', 'I asked more time.', '開口要東西：ask for。', 'clock hand'],
+          ['She~她|is working on~正在寫|her final paper~她的期末論文', 'SVO', '她正在寫期末論文。', '1:is working,is working in', 'She is working her final paper.', '正在做哪一份：work on。', 'woman pen'],
+          ['Put~加上|quotation marks~引號|around her words~在她的話前後', 'VOA', '在她的原話前後加上引號。', '2:around of her words,round with her words', 'Put quotation marks around of her words.', '在前後圍住：around，不加 of。', 'pen speech']
+        ] },
+        { name: '合不合格', s: [
+          ['Only half of the class~全班只有一半|passed~合格|the exam~考試', 'SVO', '全班只有一半人合格。', '1:past,was passed', 'Only half of the class past the exam.', '合格是動詞 passed。past 是過去。', 'pen check'],
+          ['He~他|failed~不合格|the driving test~駕駛考試|twice~兩次', 'SVOM', '他考車兩次都不合格。', '1:was failed,failed in', 'He was failed the driving test twice.', '自己考不到：failed，不加 was。', 'car cross'],
+          ['She~她|did well in~考得好|physics~物理', 'SVO', '她物理考得很好。', '1:did good in,made well in', 'She did good in physics.', '做得怎樣，用 well。', 'woman star'],
+          ['Attendance~出席率|counts for~佔|20% of the mark~總分的兩成', 'SVO', '出席率佔總分兩成。', '1:counts,is counted', 'Attendance counts 20% of the mark.', '佔多少分：count for。', 'people graph'],
+          ['She~她|graduated from~畢業於|university~大學|at 96~九十六歲時', 'SVOM', '她九十六歲大學畢業。', '1:graduated,graduated in', 'She graduated university at 96.', '由哪裏畢業：graduate from。', 'cap star']
+        ] }
+      ]
+    },
+    {
+      name: '做實驗、比一比、有反應', shape: 'SVO', plus: 1, idea: '實驗分三步：做（carry out a test）、看反應（react to、have an effect on）、比一比（compared with）。看到 were given、were exposed to，就知道是誰被人試。',
+      ex: 0,
+      cmp: [['Compare with group A, group B slept longer.', 'Compared with group A, group B slept longer.', '拿來跟人比：Compared with。'], ['The liquid changed blue.', 'The liquid turned blue.', '變了顏色：turn，後面直接說顏色。']],
+      lessons: [
+        { name: '測試和比較', s: [
+          ['We~我們|carried out~進行了|a simple test~一個簡單測試', 'SVO', '我們做了一個簡單測試。', '1:carried on,carried off', 'We carried on a simple test.', '進行測試：carry out。carry on 是繼續。', 'flask check'],
+          ['The team~研究隊|tested~試驗|the drug~那種藥|on forty people~在四十人身上', 'SVOA', '研究隊在四十人身上試驗那種藥。', '3:to forty people,at forty people', 'The team tested the drug to forty people.', '在誰身上試：test … on。', 'people plus'],
+          ['Half of the group~一半人|was given~獲發|sugar pills~糖丸', 'SVO', '一半人拿到的是糖丸。', '1:gave,given', 'Half of the group gave sugar pills.', '是別人給他們：was given。', 'people egg'],
+          ['Neither group~兩組都不|knew~知道|which was which~哪個是哪個', 'SVN', '兩組人都不知道哪個是哪個。', '2:what was which,which was that', 'Neither group knew what was which.', '分不出哪個是哪個：which was which。', 'people question'],
+          ['Do not touch~不要碰|the glass~玻璃|with your hands~用手', 'VOM', '不要用手碰玻璃。', '2:by your hands,in your hands', 'Do not touch the glass by your hands.', '用什麼去做：with。', 'hand cross']
+        ] },
+        { name: '有沒有反應', s: [
+          ['The skin~皮膚|reacts to~對…有反應|the cream~藥膏', 'SVO', '皮膚對藥膏有反應。', '1:reacts,reacts for', 'The skin reacts the cream.', '對什麼有反應：react to。', 'hand plus'],
+          ['The plants~植物|were exposed to~受到照射|light~光|for ten hours~十小時', 'SVOM', '植物受光照射十小時。', '1:were exposed with,were exposed by', 'The plants were exposed with light for ten hours.', '暴露在什麼之下：exposed to。', 'sun leaf'],
+          ['The liquid~液體|turned~變成|blue~藍色', 'SVC', '液體變成藍色。', '1:changed,was turned', 'The liquid changed blue.', '變了顏色：turn，後面直接說顏色。', 'flask drop'],
+          ['The drug~那種藥|had no effect on~沒有效果|the mice~老鼠', 'SVO', '那種藥對老鼠沒有效。', '1:had no affect on,had not effect on', 'The drug had no affect on the mice.', '名詞是 effect。affect 是動詞。', 'plus cross'],
+          ['Nothing~什麼都沒有|happened~發生|at first~起初', 'SVM', '起初什麼也沒有發生。', '1:was happened,did happened', 'Nothing was happened at first.', '事情自己發生：happened，不加 was。', 'clock question']
+        ] },
+        { name: '得出結果', s: [
+          ['Compared with group A,~跟 A 組比|group B~B 組|slept~睡|longer~更久', 'MSVM', '跟 A 組比，B 組睡得更久。', '0:Compare with group A;,Comparing group A;', 'Compare with group A, group B slept longer.', '拿來跟人比：Compared with。', 'bed graph'],
+          ['The results~結果|were~是|the same~一樣|both times~兩次', 'SVCM', '兩次的結果都一樣。', '2:same,the sames', 'The results were same both times.', '一樣：the same，the 不可以少。', 'scale check'],
+          ['This~這|does not prove~不能證明|that coffee is bad~咖啡有害', 'SVN', '這不能證明咖啡有害。', '1:is not prove,not proves', 'This is not prove that coffee is bad.', 'prove 是動詞，說「不」用 does not。', 'cup question'],
+          ['More tests~更多測試|are needed~需要|before we can be sure~我們才能肯定', 'SVM', '要做更多測試，才能肯定。', '1:need,are need', 'More tests need before we can be sure.', '測試是被需要的：are needed。', 'flask list'],
+          ['The cause of the disease~病因|is still~仍然是|unknown~未知的', 'SVC', '病因仍然不明。', '2:unknowing,not knew', 'The cause of the disease is still unknowing.', '沒有人知道：unknown。', 'lens question']
+        ] }
+      ]
+    },
+    {
+      name: '切開、裝好、運走', shape: 'SVM', plus: 1, idea: '說一件東西怎樣造，多數用「被人怎樣」：is cut into（切成）、is packed in（裝在）、is shipped（運走）。先後次序看 before closing、once sealed、until。',
+      ex: 0,
+      cmp: [['The paper cuts into squares.', 'The paper is cut into squares.', '紙不會自己切：is cut。'], ['Check the label before close the box.', 'Check the label before closing the box.', 'before 後面的動詞加 ing。']],
+      lessons: [
+        { name: '變成什麼', s: [
+          ['The paper~紙|is cut into~切成|squares~正方形', 'SVO', '紙會切成正方形。', '1:cuts into,is cut to', 'The paper cuts into squares.', '紙不會自己切：is cut。', 'letter box'],
+          ['The beans~豆|are ground into~磨成|powder~粉', 'SVO', '豆會磨成粉。', '1:are grinded into,grind into', 'The beans are grinded into powder.', 'grind 的過去分詞是 ground。', 'bowl gearbox'],
+          ['Old bottles~舊瓶|are made into~造成|new ones~新瓶', 'SVO', '舊瓶會造成新瓶。', '1:are made from,made into', 'Old bottles are made from new ones.', '變成什麼：made into。from 是由什麼造。', 'jarx arrow'],
+          ['The milk~牛奶|is heated to~加熱到|72 degrees~72 度', 'SVO', '牛奶會加熱到 72 度。', '1:is heated in,heats to', 'The milk is heated in 72 degrees.', '到多少度：to。', 'cup fire'],
+          ['Each part~每件零件|is checked~檢查|by hand~用人手', 'SVM', '每件零件都用人手檢查。', '2:by hands,with hand', 'Each part is checked by hands.', '用人手做：by hand，不加 s。', 'hand lens']
+        ] },
+        { name: '之前和之後', s: [
+          ['Check~檢查|the label~標籤|before closing the box~關上箱子前', 'VOM', '關上箱子前，先檢查標籤。', '2:before close the box,before to close the box', 'Check the label before close the box.', 'before 後面的動詞加 ing。', 'box check'],
+          ['Once sealed,~一封好|the boxes~箱子|cannot be opened~就不可以打開', 'MSV', '箱子一封好，就不可以再打開。', '0:Once seal;,Once sealing;', 'Once seal, the boxes cannot be opened.', '箱子被人封好：sealed。', 'box key'],
+          ['Leave~放着|the paint~油漆|to dry~乾|overnight~一整晚', 'VOVM', '把油漆放一晚，等它乾。', '2:for dry,to dried', 'Leave the paint for dry overnight.', '放着等它乾：leave … to dry。', 'paint moon'],
+          ['The line~生產線|will not start~不會開動|until the door is shut~直到門關上', 'SVM', '門未關好，生產線不會開動。', '2:until the door will be shut,until the door shutting', 'The line will not start until the door will be shut.', 'until 後面說將來，也用現在式。', 'door gearbox'],
+          ['They~它們|are packed in~裝成|boxes of twelve~十二個一盒', 'SVO', '它們每十二個裝一盒。', '1:pack in,are packed by', 'They pack in boxes of twelve.', '是人把它們裝好：are packed。', 'box egg']
+        ] },
+        { name: '多快、出錯', s: [
+          ['The machine~機器|makes~製造|600 bags~600 個袋|an hour~每小時', 'SVOM', '機器每小時造 600 個袋。', '3:the hour,in one hours', 'The machine makes 600 bags the hour.', '每小時：an hour。', 'gearbox clock'],
+          ['The line~生產線|runs~運作|at full speed~全速', 'SVM', '生產線全速運作。', '2:in full speed,with fully speed', 'The line runs in full speed.', '用什麼速度：at。', 'gearbox arrow'],
+          ['One in fifty~五十個有一個|has~有|a fault~毛病', 'SVO', '五十個之中，有一個有毛病。', '1:have,having', 'One in fifty have a fault.', '主角是 one：has。', 'box cross'],
+          ['The line~生產線|came to a stop~停了下來|at noon~正午', 'SVM', '生產線正午停了下來。', '1:came to stop,come to a stop', 'The line came to stop at noon.', '停下來：come to a stop，要有 a。', 'clock hand'],
+          ['The order~訂單|was shipped~寄出|three days late~遲了三天', 'SVM', '那張訂單遲了三天才寄出。', '1:was ship,shipping', 'The order was ship three days late.', '被人寄出：was shipped。', 'boat calendar']
+        ] }
+      ]
+    },
+    {
+      name: '養什麼、種什麼、靠什麼', shape: 'SVO', plus: 1, idea: '農場的動詞分得很清楚：種植物是 grow，養動物是 raise，靠什麼過活是 live off。土地有什麼是 rich in，失去多少是 lose … to 某樣東西。',
+      ex: 0,
+      cmp: [['They rise pigs and chickens.', 'They raise pigs and chickens.', '養動物：raise。rise 是自己升起。'], ['My uncle grows up rice.', 'My uncle grows rice.', '種東西：grow。grow up 是長大。']],
+      lessons: [
+        { name: '種和養', s: [
+          ['My uncle~我舅父|grows~種|rice~米|by the river~在河邊', 'SVOA', '我舅父在河邊種米。', '1:grows up,grow', 'My uncle grows up rice by the river.', '種東西：grow。grow up 是長大。', 'leaf wave'],
+          ['They~他們|raise~養|pigs and chickens~豬和雞', 'SVO', '他們養豬和雞。', '1:rise,raising', 'They rise pigs and chickens.', '養動物：raise。rise 是自己升起。', 'egg home'],
+          ['The cows~乳牛|are fed~餵|twice a day~一天兩次', 'SVM', '乳牛一天餵兩次。', '1:are feed,feed', 'The cows are feed twice a day.', 'feed 的過去分詞是 fed。', 'bowl clock'],
+          ['The apples~蘋果|are~是|ready to pick~可以採摘|now~現在', 'SVCM', '蘋果現在可以摘了。', '2:ready for pick,ready to picking', 'The apples are ready for pick now.', '可以做什麼：ready to 加原形。', 'tree hand'],
+          ['The family~這家人|lives off~靠…維生|the land~土地', 'SVO', '這家人靠土地維生。', '1:lives of,lives by off', 'The family lives of the land.', '靠什麼過活：live off，兩個 f。', 'people leaf']
+        ] },
+        { name: '天氣和土地', s: [
+          ['The soil~泥土|is rich in~含豐富|iron~鐵', 'SVO', '泥土含有豐富的鐵。', '1:is rich of,is rich with', 'The soil is rich of iron.', '含有很多什麼：rich in。', 'leaf plus'],
+          ['A storm~一場風暴|destroyed~毀了|the whole crop~整批農作物', 'SVO', '一場風暴毀了整批農作物。', '1:was destroyed,destroy', 'A storm was destroyed the whole crop.', '是風暴去毀東西：destroyed。', 'rain cross'],
+          ['We~我們|lost~失去|half our sheep~一半的羊|to the cold~因為寒冷', 'SVOM', '寒冷奪去我們一半的羊。', '3:by the cold,for the cold', 'We lost half our sheep by the cold.', '被什麼奪去：lose … to。', 'snow sad'],
+          ['The river~那條河|provides~供應|three farms~三個農場|with water~水', 'SVOM', '那條河供水給三個農場。', '3:for water,by water', 'The river provides three farms for water.', '供應誰什麼：provide … with。', 'wave drop'],
+          ['It~天|has not rained~沒有下雨|for two months~兩個月', 'SVM', '兩個月沒有下雨了。', '2:since two months,for two month', 'It has not rained since two months.', '一段時間用 for，由哪天起用 since。', 'sun calendar']
+        ] },
+        { name: '收成和買賣', s: [
+          ['Eggs~雞蛋|are sold by~按…賣|the dozen~一打', 'SVM', '雞蛋按一打一打賣。', '1:are sold in,sold by', 'Eggs are sold in the dozen.', '以什麼為單位賣：by the dozen。', 'egg money'],
+          ['Keep~放|them~它們|out of the sun~不要曬到太陽', 'VOA', '不要讓它們曬到太陽。', '2:outside of sun,off from sun', 'Keep them outside of sun.', '避開什麼：keep … out of。', 'sun cross'],
+          ['We~我們|had~有|a good harvest~好收成|this year~今年', 'SVOM', '我們今年收成很好。', '2:good harvest,a good harvesting', 'We had good harvest this year.', '一次收成：a good harvest。', 'box smile'],
+          ['Nothing~沒有東西|goes to waste~浪費|on this farm~在這個農場', 'SVA', '這個農場什麼也不浪費。', '1:goes to wasted,is going waste', 'Nothing goes to wasted on this farm.', '浪費掉：go to waste。', 'box check'],
+          ['Buying local food~買本地食物|helps~幫助|small farms~小農場', 'SVO', '買本地食物，可以幫到小農場。', '0:Buy local food,Buys local food', 'Buy local food helps small farms.', '一件事做主角：動詞加 ing。', 'bag heart']
+        ] }
+      ]
+    },
+    {
+      name: '支持、反對、通過', shape: 'SVO', plus: 1, idea: '讀政治新聞，先分兩邊：支持是 in favour of、vote for；反對是 opposed to、vote against、object to。然後看法案去到哪裏：was passed、was put off、came into force。',
+      ex: 0,
+      cmp: [['She voted to against the tax.', 'She voted against the tax.', '投反對票：vote against。'], ['Nobody objected the change.', 'Nobody objected to the change.', '反對什麼：object to。']],
+      lessons: [
+        { name: '支持還是反對', s: [
+          ['I~我|am in favour of~贊成|the new law~新法例', 'SVO', '我贊成新法例。', '1:am favour of,am in favour', 'I am favour of the new law.', '贊成：in favour of，四個字一起記。', 'law check'],
+          ['Many people~很多人|are opposed to~反對|the plan~那個計劃', 'SVO', '很多人反對那個計劃。', '1:oppose to,are opposed', 'Many people oppose to the plan.', 'be opposed to 要有 to；oppose 就不用。', 'people cross'],
+          ['She~她|voted against~投票反對|the tax~那項稅', 'SVO', '她投票反對那項稅。', '1:voted to against,voted', 'She voted to against the tax.', '投反對票：vote against。', 'vote cross'],
+          ['Nobody~沒有人|objected to~反對|the change~那個改動', 'SVO', '沒有人反對那個改動。', '1:objected,objected against', 'Nobody objected the change.', '反對什麼：object to。', 'hand check'],
+          ['The students~學生|are calling for~要求|a new vote~重新投票', 'SVO', '學生要求重新投票。', '1:are calling to,are calling', 'The students are calling to a new vote.', '公開要求：call for。', 'mega vote']
+        ] },
+        { name: '法案去到哪裏', s: [
+          ['The bill~法案|was passed~獲得通過|by one vote~以一票之差', 'SVM', '法案以一票之差通過。', '1:was past,has passing', 'The bill was past by one vote.', '通過是 passed。past 是過去。', 'law vote'],
+          ['The law~法例|comes into force~生效|next month~下個月', 'SVM', '法例下個月生效。', '1:comes in force,comes to force', 'The law comes in force next month.', '生效：come into force。', 'law calendar'],
+          ['They~他們|have put off~押後了|the vote~表決|again~再次', 'SVOM', '他們又把表決押後了。', '1:have put out,have put of', 'They have put out the vote again.', '押後：put off。put out 是弄熄。', 'vote clock'],
+          ['The president~總統|refused to sign~拒絕簽署|it~它', 'SVO', '總統拒絕簽署。', '1:refused signing,refused sign', 'The president refused signing it.', '拒絕做：refuse to 加原形。', 'pen cross'],
+          ['The debate~辯論|went on~持續|for nine hours~九小時', 'SVM', '辯論持續了九小時。', '2:during nine hours,since nine hours', 'The debate went on during nine hours.', '多久：for。during 後面是一件事。', 'speech clock']
+        ] },
+        { name: '人民做得到什麼', s: [
+          ['Voters~選民|have a say in~有發言權|the plan~那個計劃', 'SVO', '選民對計劃有發言權。', '1:have say in,have a say to', 'Voters have say in the plan.', '有發言權：have a say in，要有 a。', 'speech people'],
+          ['You~你|have the right to~有權|know~知道', 'SVV', '你有權知道。', '1:have right to,have the right of', 'You have right to know.', '有權做什麼：have the right to。', 'law lens'],
+          ['The minister~部長|was asked~被要求|to explain~解釋|the cost~費用', 'SVVO', '部長被要求解釋費用。', '1:was ask,asked', 'The minister was ask to explain the cost.', '被人問：was asked。', 'boss money'],
+          ['She~她|was elected~當選|with 52% of the vote~以 52% 的票', 'SVM', '她以 52% 得票當選。', '1:was election,elected', 'She was election with 52% of the vote.', '被選出：was elected。', 'vote star'],
+          ['One letter~一封信|can change~可以改變|a law~一條法例', 'SVO', '一封信可以改變一條法例。', '1:can to change,can changes', 'One letter can to change a law.', 'can 後面直接用原形，不加 to。', 'letter law']
+        ] }
+      ]
     }
   ],
 
