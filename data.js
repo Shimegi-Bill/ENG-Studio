@@ -2998,6 +2998,175 @@ window.ENG_DATA = {
           ['One letter~一封信|can change~可以改變|a law~一條法例', 'SVO', '一封信可以改變一條法例。', '1:can to change,can changes', 'One letter can to change a law.', 'can 後面直接用原形，不加 to。', 'letter law']
         ] }
       ]
+    },
+    /* 第十八程「文法的祕密」 */
+    {
+      name: '一直到那時、以前常常、本來要', shape: 'SVM', plus: 1, idea: '站在以前，再看三個方向：一直做到那時（had been waiting）、那時常常做（would sing）、那時打算做（was going to call）。最後一種，多數沒有做成。',
+      ex: 0,
+      cmp: [['I waited for an hour when she came.', 'I had been waiting for an hour when she came.', '她來之前一直在等：had been waiting。'], ['He goes to call you, but he forgot.', 'He was going to call you, but he forgot.', '本來打算做：was going to。']],
+      lessons: [
+        { name: '一直做到那時', s: [
+          ['I~我|had been waiting~一直在等|for an hour~一小時|when she came~她來的時候', 'SVMM', '她來的時候，我已經等了一小時。', '1:was waited,have waiting', 'I was waited for an hour when she came.', '一直等到那時：had been 加 ing。', 'clock woman'],
+          ['They~他們|had been living~一直住|there~在那裏|since 1980~由1980年起', 'SVAM', '他們由1980年起一直住在那裏。', '1:had been live,were lived', 'They had been live there since 1980.', 'had been 後面加 ing：living。', 'home calendar'],
+          ['She~她|was~（是）|tired~累|because she had been crying~因為一直在哭', 'SVCM', '她很累，因為她一直在哭。', '3:because she had been cried,because she has crying', 'She was tired because she had been cried.', '一直在哭：had been crying。', 'woman sad'],
+          ['How long~多久|had~（有）|he~他|been driving~一直開車', 'MVSV', '那時他已經開車多久？', '3:being driven,been drive', 'How long had he been drive?', 'been 後面加 ing：driving。', 'car clock'],
+          ['The dog~那隻狗|had been sitting~一直坐|by the door~在門邊|all day~整天', 'SVAM', '那隻狗整天坐在門邊。', '1:had been sat on,has sitting', 'The dog has sitting by the door all day.', '那整天一直坐：had been sitting。', 'dog chair']
+        ] },
+        { name: '以前常常這樣', s: [
+          ['My grandfather~我爺爺|would sing~會唱歌|every night~每晚', 'SVM', '爺爺以前每晚都會唱歌。', '1:would sang,will sing', 'My grandfather would sang every night.', 'would 後面用原形：sing。', 'man mic'],
+          ['In summer,~夏天|we~我們|would sleep~會睡|on the roof~在屋頂', 'MSVA', '以前夏天，我們會睡在屋頂。', '2:would slept,are sleep', 'In summer, we would slept on the roof.', 'would 後面用原形：sleep。', 'sun bed'],
+          ['This~這裏|used to be~以前是|a cinema~一間戲院', 'SVO', '這裏以前是戲院。', '1:would be,is used to', 'This is used to a cinema.', '以前是什麼：used to be。', 'film building'],
+          ['She~她|would never~從來不會|say~說|sorry~對不起', 'SMVO', '她以前從來不說對不起。', '2:says,said', 'She would never said sorry.', 'would never 後面用原形：say。', 'woman cross'],
+          ['People~大家|used to set~以前會校|their clocks~自己的鐘|by the sun~跟太陽', 'SVOM', '以前大家跟太陽來校準時鐘。', '1:used to setting,are used to set', 'People used to setting their clocks by the sun.', '以前會做：used to 加原形。', 'sun clock']
+        ] },
+        { name: '那時打算怎樣', s: [
+          ['I~我|was going to~本來要|call~打電話給|you~你', 'SVVO', '我本來要打電話給你。', '1:am going,was go to', 'I was go to call you.', '本來打算：was going to。', 'phone clock'],
+          ['We~我們|were about to~正要|leave~離開|when it rained~就下雨了', 'SVVM', '我們正要離開，就下雨了。', '1:were about,are about for', 'We were about leave when it rained.', '正要做：were about to。', 'door rain'],
+          ['He~他|said~說|he would be~他會|back~回來', 'SVNC', '他說他會回來。', '2:he will being,he would is', 'He said he would is back.', '那時說將來：would be。', 'man door'],
+          ['She~她|would later~後來會|become~成為|a judge~法官', 'SMVO', '她後來成為法官。', '2:became,becoming', 'She would later became a judge.', 'would later 後面用原形：become。', 'woman crown'],
+          ['The train~那班火車|was supposed to~本來應該|arrive~到達|at nine~九點', 'SVVM', '那班火車本來應該九點到。', '1:supposed to,was suppose', 'The train was suppose arrive at nine.', '本來應該：was supposed to。', 'train clock']
+        ] }
+      ]
+    },
+    {
+      name: '有幾個還是幾乎沒有、另一個、那些的', shape: 'SVO', plus: 1, idea: '小字決定有多少、是哪一個。few 是幾乎沒有，a few 是有幾個；another 是多一個，the other 是剩下那一個；that of 代替前面說過的名詞。',
+      ex: 0,
+      cmp: [['He has few friends, so he is happy.', 'He has a few friends, so he is happy.', 'a few 是有幾個；few 是幾乎沒有。'], ['The streets are wider than in London.', 'The streets are wider than those in London.', '街跟街比：those 代替 streets。']],
+      lessons: [
+        { name: '有幾個，還是幾乎沒有', s: [
+          ['Few people~很少人|knew~知道|his real name~他的真名', 'SVO', '很少人知道他的真名。', '0:A little people,Less people', 'Less people knew his real name.', '人數得出：few people。', 'people question'],
+          ['There are~有|a few~幾個|clues~線索|on the table~桌上', 'SCOA', '桌上有幾個線索。', '1:a little,much', 'There are a little clues on the table.', '線索數得出：a few。', 'lens table'],
+          ['We~我們|have~有|little time~很少時間|left~剩下', 'SVOD', '我們剩下的時間很少。', '2:few time,a few time', 'We have few time left.', '時間數不出：little。', 'clock sad'],
+          ['Would you like~你要不要|a little~一點|more tea~多些茶', 'SCO', '你要不要多喝一點茶？', '1:a few,few', 'Would you like a few more tea?', '茶數不出：a little。', 'cup question'],
+          ['Hardly anyone~差不多沒有人|saw~看見|the thief~那個小偷', 'SVO', '差不多沒有人看見小偷。', '0:Hardly no one,Hard anyone', 'Hardly no one saw the thief.', 'hardly 已經是「沒有」，後面用 anyone。', 'eye man']
+        ] },
+        { name: '多一個，還是剩下那個', s: [
+          ['One glove~一隻手套|was~是|here;~這裏|the other~另一隻|was gone~不見了', 'SVASC', '一隻手套在這裏，另一隻不見了。', '3:another,other', 'One glove was here; another was gone.', '兩隻之中剩下那隻：the other。', 'hand cross'],
+          ['Can I have~可以給我|another cup~多一杯|of tea~茶', 'SOD', '可以多給我一杯茶嗎？', '1:other cup,the other cups', 'Can I have other cup of tea?', '多一個：another。', 'cup plate'],
+          ['Two men~兩個男人|stayed;~留下|the others~其他人|ran~跑了', 'SVSV', '兩個男人留下，其他人跑了。', '2:another,the other', 'Two men stayed; another ran.', '剩下全部人：the others。', 'people run'],
+          ['They~他們|looked at~望着|each other~對方|and laughed~笑了', 'SVOV', '他們望着對方，笑了起來。', '2:each others,themself', 'They looked at each others and laughed.', '互相：each other，不加 s。', 'people smile'],
+          ['Neither of them~他們兩個都沒有|has~有|a key~鑰匙', 'SVO', '他們兩個都沒有鑰匙。', "0:Neither them,Both of them don't", 'Neither them has a key.', '兩個都沒有：neither of。', 'key cross']
+        ] },
+        { name: '代替前面說過的', s: [
+          ['The voice~那把聲音|was~是|that of~是…的|a child~小孩', 'SVCO', '那是小孩的聲音。', '2:this of,those of', 'The voice was this of a child.', '代替 the voice：that of。', 'sound kid'],
+          ['His shoes~他的鞋|match~吻合|those of~…的|the thief~小偷', 'SVCO', '他的鞋跟小偷的吻合。', '2:that of,these of', 'His shoes match that of the thief.', 'shoes 有兩隻，用 those of。', 'shoe man'],
+          ['If so,~如果是|who~誰|has~有|the second key~第二條鑰匙', 'MSVO', '如果是這樣，誰有第二條鑰匙？', '0:If yes so;,If such;', 'If yes so, who has the second key?', '如果是這樣：if so。', 'key question'],
+          ['He~他|asked~叫|me~我|to sign,~簽名|and I did so~我就簽了', 'SVIVN', '他叫我簽名，我就簽了。', '4:and I did such,and I so did', 'He asked me to sign, and I did such.', '照做了：did so。', 'pen hand'],
+          ['I~我|lost~丟了|my umbrella,~我的傘|so I bought one~所以買了一把', 'SVON', '我丟了傘，所以買了一把。', '3:so I bought it,so I bought ones', 'I lost my umbrella, so I bought it.', '隨便一把：one。it 是原本那把。', 'umbrella bag']
+        ] }
+      ]
+    },
+    {
+      name: '介詞搬到前面、當中有多少、縮短了', shape: 'SDV', plus: 1, idea: '長介紹有三招：介詞可以搬到 which、whom 前面（the box in which），可以先說當中有多少（most of which），也可以縮短（a vase bought in 1960 = which was bought）。',
+      ex: 0,
+      cmp: [['The chair in that he sat was sold.', 'The chair in which he sat was sold.', '介詞後面用 which，不可以用 that。'], ['She has three sons, all of them are actors.', 'She has three sons, all of whom are actors.', '逗號接下去，用 whom。']],
+      lessons: [
+        { name: '介詞搬到前面', s: [
+          ['The box~那個盒子|in which it was kept~裝着它的|is~是|lost~不見了', 'SDVC', '裝它的那個盒子不見了。', '1:in that it was kept,which it was kept', 'The box in that it was kept is lost.', '介詞後面用 which。', 'box cross'],
+          ['The man~那個男人|to whom she sold it~她賣給他的|has died~死了', 'SDV', '買下它的那個男人已經死了。', '1:to who she sold it,whom she sold it', 'The man to who she sold it has died.', '介詞後面用 whom。', 'man price'],
+          ['This~這|is~是|the pen~那枝筆|with which he signed~他用來簽名的', 'SVOD', '這就是他用來簽名的筆。', '3:with that he signed,by which he signed', 'This is the pen with that he signed.', '用它來簽：with which。', 'pen sign'],
+          ['I~我|like~喜歡|the way~那種方式|in which she speaks~她說話的', 'SVOD', '我喜歡她說話的方式。', '3:how she speaks,which she speaks', 'I like the way how she speaks.', 'the way 後面不用 how。', 'woman sound'],
+          ['There are~有|days~日子|on which nobody buys~沒有人買的', 'VSD', '有些日子，一個人也不買。', '2:in which nobody buys,which nobody buys', 'There are days in which nobody buys.', '日子用 on：on which。', 'calendar sad']
+        ] },
+        { name: '當中有多少', s: [
+          ['He~他|owned~有|forty clocks,~四十個鐘|none of which worked~沒有一個會走', 'SVOD', '他有四十個鐘，沒有一個會走。', '3:none of them worked,none which worked', 'He owned forty clocks, none of them worked.', '逗號接下去：none of which。', 'clock cross'],
+          ['She~她|has~有|two sons,~兩個兒子|both of whom paint~兩個都畫畫', 'SVOD', '她有兩個兒子，兩個都畫畫。', '3:both of them paint,both whom paint', 'She has two sons, both of them paint.', '說人用 whom：both of whom。', 'people paint'],
+          ['They~他們|sold~賣了|ten chairs,~十張椅子|one of which was broken~有一張是壞的', 'SVOD', '他們賣了十張椅子，有一張是壞的。', '3:one of which were broken,one of them was broken', 'They sold ten chairs, one of which were broken.', '一張：one of which was。', 'chair price'],
+          ['The room~房間|was~是|full of people,~擠滿人|most of whom were rich~大部分很有錢', 'SVCD', '房間擠滿了人，大部分很有錢。', '3:most of who were rich,most whom were rich', 'The room was full of people, most of who were rich.', 'of 後面用 whom。', 'people money'],
+          ['We~我們|saw~看了|six houses,~六間屋|the last of which was perfect~最後一間最好', 'SVOD', '我們看了六間屋，最後一間最好。', '3:the last which was perfect,the last of them was perfect', 'We saw six houses, the last which was perfect.', '六間當中最後一間：the last of which。', 'home star']
+        ] },
+        { name: '縮短了的介紹', s: [
+          ['A vase~一個花瓶|bought for $3~用三元買的|sold for~賣了|a million~一百萬', 'SDVO', '三元買的花瓶，賣了一百萬。', '1:buying for $3,was bought for $3', 'A vase was bought for $3 sold for a million.', '是「被買的」那個：bought，不加 was。', 'rosa money'],
+          ['The woman~那個女人|sitting by the door~坐在門邊的|is~是|an artist~藝術家', 'SDVO', '坐在門邊那個女人是藝術家。', '1:sits by the door,is sitting by the door', 'The woman sits by the door is an artist.', '她正坐着：sitting。', 'woman paint'],
+          ['Anyone~任何人|wishing to buy~想買的|must raise~一定要舉起|a hand~手', 'SDVO', '想買的人，一定要舉手。', '1:wishes to buy,wished to buying', 'Anyone wishes to buy must raise a hand.', '想買的那些：wishing。', 'hand price'],
+          ['The last thing~最後一件|to be sold~要賣的|was~是|a wooden duck~一隻木鴨', 'SDVO', '最後賣的，是一隻木鴨。', '1:to sold,selling', 'The last thing to sold was a wooden duck.', '要被賣：to be sold。', 'box bird'],
+          ['Nobody~沒有人|wanted~想要|the painting~那幅畫|hanging upside down~倒轉掛着的', 'SVOD', '沒有人想要倒掛着的那幅畫。', '3:hangs upside down,hung it upside down', 'Nobody wanted the painting hangs upside down.', '它正掛着：hanging。', 'paint cross']
+        ] }
+      ]
+    },
+    {
+      name: '一邊…一邊、手在抖、記得做', shape: 'MSV', plus: 1, idea: '句子頭尾有個 ing，就是背景：同時在做什麼、因為什麼。to 和 ing 也有分工：remember to 是記得去做，remember doing 是記得做過。',
+      ex: 0,
+      cmp: [['Not know what to do, she sat down.', 'Not knowing what to do, she sat down.', '背景用 ing：Not knowing。'], ['Remember locking the door tonight.', 'Remember to lock the door tonight.', '還未做：to lock。']],
+      lessons: [
+        { name: '-ing 放在前面', s: [
+          ['Lying in bed,~躺在牀上|she~她|heard~聽到|a small voice~一個微弱的聲音', 'MSVO', '她躺在牀上，聽到一個微弱的聲音。', '0:Lie in bed;,Lay in bed;', 'Lay in bed, she heard a small voice.', '同時在做：Lying。', 'bed sound'],
+          ['Not knowing what to do,~不知道怎樣做|he~他|went back~回去|to sleep~睡覺', 'MSVM', '他不知道怎樣做，就回去睡了。', "0:Not know what to do;,Don't knowing what to do;", 'Not know what to do, he went back to sleep.', '不知道，所以：Not knowing。', 'question bed'],
+          ['Being a light sleeper,~因為容易醒|I~我|heard~聽到|everything~一切', 'MSVO', '我很容易醒，所以什麼都聽到。', '0:Be a light sleeper;,Am a light sleeper;', 'Am a light sleeper, I heard everything.', '因為是：Being。', 'ear moon'],
+          ['Woken by the phone,~被電話吵醒|he~他|sat up~坐了起來|at once~立刻', 'MSVM', '他被電話吵醒，立刻坐了起來。', '0:Waking by the phone;,Woke by the phone;', 'Waking by the phone, he sat up at once.', '被吵醒：Woken。', 'phone bed'],
+          ['She~她|fell asleep~睡着了|holding~拿着|the book~那本書', 'SVVO', '她拿着書睡着了。', '2:held,hold', 'She fell asleep held the book.', '同時拿着：holding。', 'bed book']
+        ] },
+        { name: '人在這裏，手在抖', s: [
+          ['He~他|stood~站着|there,~在那裏|his hands shaking~雙手在抖', 'SVAM', '他站在那裏，雙手在抖。', '3:his hands shook,his hands were shaking', 'He stood there, his hands were shaking.', '只是背景，不用 were。', 'man hand'],
+          ['She~她|slept~睡覺|with the light on~開着燈', 'SVM', '她開着燈睡覺。', '2:with the light is on,with open the light', 'She slept with open the light.', 'with 加東西，再加狀態：the light on。', 'bed bulb'],
+          ['He~他|woke up,~醒來|his heart beating fast~心跳得很快', 'SVM', '他醒來，心跳得很快。', '2:his heart beat fast,his heart was beating fast', 'He woke up, his heart was beating fast.', '做背景，只用 beating。', 'heart bed'],
+          ["Don't speak~不要說話|with your mouth full~口裏有東西的時候", 'VM', '口裏有東西，不要說話。', '1:with your mouth is full,with full your mouth', "Don't speak with your mouth is full.", 'with 後面沒有 is：with your mouth full。', 'plate cross'],
+          ['The film over,~電影完了|everyone~大家|went~回|home~家', 'MSVA', '電影完了，大家就回家。', '0:The film was over;,The film is over;', 'The film was over, everyone went home.', '做背景，不用 was。', 'film home']
+        ] },
+        { name: '記得做，還是記得做過', s: [
+          ['Please remember~請記得|to lock~去鎖|the door~門', 'VVO', '請記得鎖門。', '1:locking,lock', 'Please remember locking the door.', '還未做：to lock。', 'key door'],
+          ['I~我|remember locking~記得鎖過|the door~門|last night~昨晚', 'SVOM', '我記得昨晚鎖了門。', '1:remember to lock,remember lock', 'I remember to lock the door last night.', '做過了：locking。', 'key moon'],
+          ['He~他|stopped~停下|to look at~去看|the stars~星星', 'SVVO', '他停下來看星星。', '2:looking at,look at', 'He stopped look at the stars.', '停下來，為了看：to look。', 'star man'],
+          ['He~他|stopped looking at~不再看|the stars~星星', 'SVO', '他不再看星星了。', '1:stopped to look at,stopped look at', 'He stopped to look at the stars.', '不再做：stop 加 ing。', 'star cross'],
+          ['Try~試試|drinking~喝|warm milk~熱牛奶', 'VVO', '試試喝熱牛奶。', '1:drink,to drunk', 'Try drink warm milk.', '試試這個方法：try 加 ing。', 'cup zzz']
+        ] }
+      ]
+    },
+    {
+      name: '那時如果、現在就；沒有 if 的如果', shape: 'MSV', plus: 1, idea: '跟事實相反，動詞就退一步：說以前用 had done，說現在用 would。兩邊可以不同時間：那時如果讀多點書，現在就不用這麼辛苦。had、were 也可以放到句頭，代替 if。',
+      ex: 0,
+      cmp: [['If I saved money then, I would be rich now.', 'If I had saved money then, I would be rich now.', '以前沒有做：had saved。'], ['If I knew, I would have come.', 'Had I known, I would have come.', '那時不知道：Had I known。']],
+      lessons: [
+        { name: '那時如果，現在就', s: [
+          ['If I had studied,~如果那時讀書|I~我|would be~會是|a doctor now~現在的醫生', 'MSVO', '如果那時有讀書，我現在就是醫生。', '2:would been,will be', 'If I had studied, I will be a doctor now.', '結果在現在：would be。', 'book flask'],
+          ['If she had not left,~如果她沒有走|we~我們|would be~會|happy now~現在快樂', 'MSVC', '如果她沒有走，我們現在會很快樂。', '0:If she did not left;,If she has not left;', 'If she has not left, we would be happy now.', '以前的事：had not left。', 'sad heart'],
+          ['If he were braver,~如果他勇敢一點|he~他|would have said~早就說了|no~不', 'MSVO', '如果他勇敢一點，當時就會說不。', '2:would said,will have said', 'If he were braver, he would said no.', '結果在以前：would have said。', 'man cross'],
+          ['I~我|would not be~不會|here~在這裏|if you had not called~如果你沒有打電話', 'SVAM', '你沒有打電話來，我就不會在這裏。', '3:if you did not called,if you have not called', 'I would not be here if you have not called.', '以前的事：had not called。', 'phone door'],
+          ['If we had turned left,~如果那時左轉|we~我們|would be~會|there by now~已經到了', 'MSVA', '如果那時左轉，我們現在已經到了。', '2:would been,had be', 'If we had turned left, we would been there by now.', '結果在現在：would be。', 'map car']
+        ] },
+        { name: '沒有 if 的如果', s: [
+          ['Had I known,~早知道|I~我|would have come~就會來', 'MSV', '早知道的話，我就會來。', '0:I had known;,Have I known;', 'I had known, I would have come.', 'had 放句頭，就是如果。', 'bulb door'],
+          ['Were I you,~如果我是你|I~我|would take~會接受|the job~那份工作', 'MSVO', '如果我是你，我會接受那份工作。', '0:Was I you;,I were you;', 'Was I you, I would take the job.', 'were 放句頭，就是如果。', 'question bag'],
+          ['But for the rain,~要不是下雨|we~我們|would have won~就贏了', 'MSV', '要不是下雨，我們就贏了。', '0:But the rain;,Except the rain;', 'But the rain, we would have won.', '要不是：but for。', 'rain star'],
+          ['If it were not for him,~要不是他|I~我|would give up~會放棄', 'MSV', '要不是他，我就會放棄。', '0:If it is not him;,If not for he;', 'If it is not him, I would give up.', '要不是有他：If it were not for。', 'man heart'],
+          ['If she were to ask,~萬一她問起|what~什麼|would you say~你會說', 'MOV', '萬一她問起，你會怎樣說？', '0:If she was ask;,If she were asks;', 'If she was ask, what would you say?', '萬一：were to 加原形。', 'woman question']
+        ] },
+        { name: '早知道、不必', s: [
+          ['I~我|wish~但願|I had kept it~我留着它', 'SVN', '早知道就留着它。', '2:I have kept it,I keep it', 'I wish I have kept it.', '後悔以前：wish 加 had。', 'box sad'],
+          ['You~你|need not have bought~其實不必買|a ticket~票', 'SVO', '你其實不用買票。', '1:must not have bought,need not bought', 'You need not bought a ticket.', '買了才知不必：need not have bought。', 'ticket cross'],
+          ['She~她|could have been~本來可以是|a star~明星', 'SVO', '她本來可以做明星。', '1:could been,can have been', 'She could been a star.', '有機會，但沒有：could have been。', 'star woman'],
+          ["I'd rather~我寧願|you had told me~你告訴了我|the truth~真相", 'SNO', '我寧願你當時說真話。', '1:you have told me,you tell me', "I'd rather you have told me the truth.", '說以前：rather 加 had told。', 'sound heart'],
+          ['If only~只要|I~我|had listened~有聽|to my mother~媽媽的話', 'MSVO', '早知道就聽媽媽的話。', '2:have listened,listen', 'If only I have listened to my mother.', '後悔以前：had listened。', 'ear woman']
+        ] }
+      ]
+    },
+    {
+      name: '倒轉說、真的有、雖然很努力', shape: 'MVS', plus: 1, idea: '想令一句話更有力，有三招：把 never、not once、so 搬到句頭，再把動詞拉到主角前面；加 do、did 說「真的」；把形容詞放到 as 前面，說「雖然」。',
+      ex: 0,
+      cmp: [['Not once he looked down.', 'Not once did he look down.', '句頭有 not once，動詞要先走。'], ['I am believe you.', 'I do believe you.', '想說「真的」，加 do。']],
+      lessons: [
+        { name: '句子倒轉，更有力', s: [
+          ['Not once~一次也沒有|did~（有）|he~他|look down~向下望', 'MVSV', '他一次也沒有向下望。', '3:looked down,looks down', 'Not once did he looked down.', '有 did，後面用原形：look。', 'man eye'],
+          ['Hardly~剛剛|had~（已經）|the lights~燈|gone out~熄了|when she screamed~她就尖叫', 'MVSVM', '燈才剛熄，她就尖叫起來。', '4:than she screamed,that she screamed', 'Hardly had the lights gone out than she screamed.', 'hardly 的搭檔是 when。', 'bulb woman'],
+          ['So fast~那麼快|were~是|his hands~他的手|that nobody saw~沒有人看到', 'CVSN', '他的手快得沒有人看得到。', '1:was,did', 'So fast was his hands that nobody saw.', '手有兩隻：were。', 'hand eye'],
+          ['Only when he bowed~直到他鞠躬|did~（才）|we~我們|breathe again~再呼吸', 'MVSV', '直到他鞠躬，我們才敢呼吸。', '3:breathed again,breathing again', 'Only when he bowed did we breathed again.', '有 did，用原形：breathe。', 'man people'],
+          ['Never before~以前從未|had~（有）|an elephant~一隻大象|disappeared~消失', 'MVSV', '以前從未有大象消失過。', '1:did,has been', 'Never before did an elephant disappeared.', '以前從未試過：had。', 'dog question']
+        ] },
+        { name: 'do 說「真的」', s: [
+          ['I~我|do believe~真的相信|you~你', 'SVO', '我真的相信你。', '1:do believing,am believe', 'I am believe you.', '想說真的：do 加原形。', 'heart hand'],
+          ['He~他|did lock~真的有鎖|the box;~那個盒子|I saw it~我看見的', 'SVON', '他真的鎖了盒子，我看見的。', '1:did locked,was lock', 'He did locked the box; I saw it.', 'did 後面用原形：lock。', 'key eye'],
+          ['She~她|does look~真的看起來|like a queen~像女王', 'SVC', '她真的很像女王。', '1:does looks,do look', 'She does looks like a queen.', 'does 後面用原形：look。', 'crown woman'],
+          ['Do sit down~請坐吧|and have some tea~喝點茶', 'VV', '請坐吧，喝點茶。', '0:Do sitting down,Does sit down', 'Does sit down and have some tea.', 'Do 放句頭，是熱情請人。', 'chair cup'],
+          ['It~它|does hurt~真的會痛|but only a little~不過只是一點點', 'SVM', '真的會痛，不過只是一點點。', '1:does hurts,is hurt', 'It does hurts but only a little.', 'does 後面用原形：hurt。', 'hand sad']
+        ] },
+        { name: '雖然，但換個次序', s: [
+          ['Hard as he tried,~雖然他很努力|he~他|could not open~打不開|it~它', 'MSVO', '他很努力，還是打不開。', '0:Hard although he tried;,As hard he tried;', 'Hard although he tried, he could not open it.', '雖然很努力：Hard as he tried。', 'key hand'],
+          ['Strange as it sounds,~雖然聽來奇怪|it~它|is~是|true~真的', 'MSVC', '聽來很奇怪，但是真的。', '0:Strange it sounds;,Strangely as it is sound;', 'Strange it sounds, it is true.', '形容詞加 as，就是雖然。', 'ear question'],
+          ['Much as I love you,~雖然我很愛你|I~我|cannot stay~不可以留下', 'MSV', '我很愛你，但不能留下。', '0:Much I love you;,As much love you;', 'Much I love you, I cannot stay.', '雖然很：Much as。', 'heart door'],
+          ['Try as she might,~無論她怎樣試|she~她|could not forget~忘不了|his face~他的臉', 'MSVO', '無論怎樣試，她都忘不了他的臉。', '0:Try she might;,Tried as she might;', 'Try she might, she could not forget his face.', '無論怎樣試：Try as she might。', 'heart man'],
+          ['Simple as it looks,~雖然看來簡單|this trick~這個魔術|took~花了|ten years~十年', 'MSVO', '看來很簡單，這個魔術練了十年。', '0:Simple it looks;,Simply as it looks;', 'Simply as it looks, this trick took ten years.', '看起來怎樣用形容詞：simple。', 'hand clock']
+        ] }
+      ]
     }
   ],
 

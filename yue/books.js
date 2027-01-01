@@ -1,4 +1,4 @@
-/* ENG Studio 書架：148 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：156 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -2865,5 +2865,167 @@ For 333 years she lay in the cold, dark water, and slowly the city forgot her.=�
 In 1956 a man in a small boat found a piece of black wood, and in 1961 she came up into the light, almost whole.=1956 年，一個坐小船嘅人搵到一塊黑色嘅木頭。1961 年，佢重見天日，差唔多冇爛。
 Today she stands in her own museum in Stockholm. The lions are still smiling.=今日，佢企喺斯德哥爾摩自己嘅博物館入面。啲獅子仲笑緊。
 Millions of people have come to look at her. Most ships are remembered for where they went. Vasa is remembered for what nobody said.=幾百萬人嚟睇過佢。大部分船，因為去過嘅地方而俾人記住。Vasa 俾人記住，係因為嗰句冇人講出口嘅話。`],
-    q: [['出發之前，有人已經知道乜嘢？', '隻船唔穩，會反', '有敵人嚟緊', '國王唔鍾意佢'], ['點解冇人話俾國王知？', '個個都等人哋開口', '封信寄失咗', '國王唔識字'], ['「The sea walked in」係乜嘢意思？', '海水由炮門湧入嚟', '有人由個海行上船', '隻船駛咗入海']] }
+    q: [['出發之前，有人已經知道乜嘢？', '隻船唔穩，會反', '有敵人嚟緊', '國王唔鍾意佢'], ['點解冇人話俾國王知？', '個個都等人哋開口', '封信寄失咗', '國王唔識字'], ['「The sea walked in」係乜嘢意思？', '海水由炮門湧入嚟', '有人由個海行上船', '隻船駛咗入海']] },
+
+  /* ───── 第二十二版：第十八程「文法的祕密」嘅書 ───── */
+  { id: 'b43', lv: 1, en: 'Who Ate the Biscuits?', zh: '邊個食咗曲奇？', c: 'ochre', em: 'footbisc', p: [`
+Every morning there were fewer biscuits in the tin.=每日朝早，罐入面嘅曲奇都少咗啲。
+On Monday there had been twelve. By Thursday there were only a few.=星期一有十二塊。到咗星期四，淨返幾塊。
+Grandpa put on his old hat. "I will find the thief," he said.=爺爺戴返頂舊帽。「我會搵出賊仔。」佢話。`, `
+He had three suspects: the boy, the dog and the boy's father.=佢有三個疑犯：男仔、狗，仲有男仔嘅爸爸。
+"I was asleep," said the boy. "So was I," said his father.=「我瞓緊覺。」個男仔話。「我都係。」爸爸話。
+The dog said little. He looked at the floor.=隻狗冇出聲，淨係望住地下。`, `
+That night Grandpa put flour on the kitchen floor.=嗰日夜晚，爺爺喺廚房地下撒咗麵粉。
+"Nobody can cross it without leaving footprints," he told the boy.=「行過嘅人，一定會留低腳印。」佢同個男仔講。
+Then he went to bed, feeling very clever.=跟住佢上牀瞓覺，覺得自己好醒目。`, `
+In the morning there were footprints. They were big, with no shoes.=朝早，地下有腳印。啲腳印好大，冇着鞋。
+They were not those of the boy. They were not those of the dog.=唔係個男仔嘅，都唔係隻狗嘅。
+They went to the tin, and then back along the hall.=啲腳印去到曲奇罐，再沿住條走廊返去。`, `
+The boy followed them to the last door. It was Grandpa's room.=個男仔跟住啲腳印，行到最後一道門。嗰個係爺爺嘅房。
+Grandpa looked at his feet. They were white.=爺爺睇吓自己對腳。對腳係白色嘅。
+"I was asleep!" he said. "I know," said the boy. "You were walking, too."=「我瞓緊覺㗎！」佢話。「我知。」個男仔話，「你仲行緊路添。」
+There was a biscuit in his hat.=佢頂帽入面有一塊曲奇。`],
+    q: [['爺爺點樣捉賊仔？', '喺地下撒麵粉', '成晚唔瞓', '問鄰居'], ['腳印去咗邊度？', '爺爺嘅房', '花園', '男仔嘅房'], ['賊仔係邊個？', '爺爺，佢瞓着嗰陣行路', '狗', '爸爸']] },
+
+  { id: 'b44', lv: 1, en: 'Two Bidders', zh: '兩個買家', c: 'plum', em: 'paddle41', p: [`
+Lot 41 was a small painting of a yellow kitchen.=第 41 號拍賣品，係一幅細細嘅畫，畫住一個黃色嘅廚房。
+Few people looked at it. Mr Moss looked at nothing else.=好少人睇佢。Moss 先生眼中就得佢。
+It was his kitchen. His wife had painted it, and they had sold it in a hard year.=嗰個係佢嘅廚房。太太畫咗佢，有一年佢哋太窮，將佢賣咗。`, `
+"Who will give me twenty?" He raised his hand.=「邊個出二十蚊？」佢舉起手。
+"Thirty, on the telephone." Somebody else wanted it.=「電話嗰邊三十蚊。」仲有第二個人想要。
+He raised his hand again. He had two hundred pounds in his coat, and no more.=佢再舉手。佢件褸入面有二百鎊，多一個仙都冇。`, `
+"One hundred." "One fifty, on the telephone." "Two hundred!" said Mr Moss.=「一百。」「電話一百五十。」「二百！」Moss 先生話。
+The room was quiet. He closed his eyes.=房好靜。佢閉上眼。
+"Two hundred and ten, on the telephone. Sold."=「電話二百一十。成交。」`, `
+He sat there for a while, his hat on his knees.=佢坐喺嗰度好一會，頂帽放喺膝頭哥度。
+If he had walked instead of taking the bus, he would have had ten pounds more.=如果佢行路嚟，冇搭巴士，就會多十鎊。
+Then he put on his coat and went home.=跟住佢着返件褸，返屋企。`, `
+On Sunday his daughter came. She was carrying something flat.=星期天，個女嚟咗。佢攞住件扁扁哋嘅嘢。
+"Happy birthday, Dad. I nearly lost it. Some idiot kept bidding against me."=「爸爸，生日快樂。我差啲買唔到，有個傻佬不停同我爭。」
+Mr Moss hung it in the kitchen. "He must have loved it very much," he said.=Moss 先生將佢掛喺廚房。「嗰個人一定非常鍾意佢。」佢話。`],
+    q: [['嗰幅畫係邊個畫嘅？', 'Moss 先生嘅太太', '佢嘅女', '一位名家'], ['佢點解買唔到？', '少咗十鎊', '遲到', '瞓着咗'], ['電話嗰邊係邊個？', '佢嘅女', '一間博物館', '佢嘅太太']] },
+
+  { id: 'y1', lv: 2, en: 'The Clock on the Hill', zh: '山上嘅鐘', c: 'teal', em: 'slowclock', sr: 'clock', ch: 1, p: [`
+The town of Tolland had one big clock, and it was wrong.=Tolland 鎮有一個大鐘，而佢係錯嘅。
+It stood in a white tower on the hill, and it was seven minutes slow.=佢喺山上面一座白色嘅塔入面，慢咗七分鐘。
+It had been seven minutes slow for more than forty years.=佢已經慢咗四十多年。`, `
+Ines Duarte repaired clocks. She was twenty-six, and she could not stand a clock that lied.=Ines Duarte 係修鐘嘅。佢二十六歲，最頂唔順講大話嘅鐘。
+The new mayor had written to her. "Please make it right," said the letter. "I hate being late."=新鎮長寫信俾佢。「請將佢校準。」封信話，「我最憎遲到。」
+So on a Monday morning Ines climbed the hill with her bag of tools.=於是一個星期一朝早，Ines 帶住工具袋行上山。`, `
+She had expected rust, or a broken wheel. She found neither.=佢以為會見到生鏽，或者壞咗嘅齒輪。兩樣都冇。
+The machine was clean. Somebody had been looking after it, and with love.=機器好乾淨。一直有人照顧佢，而且好用心。
+There was even a cushion on the chair.=張櫈上面仲有個坐墊。`, `
+At noon she moved the hands forward seven minutes. The bell rang, and down in the street people looked up.=中午，佢將枝針撥快七分鐘。鐘聲一響，街上啲人都擔高頭望。
+Nobody clapped. One or two of them shook their heads.=冇人拍手。有一兩個人擰頭。`, `
+The next morning she looked out of her hotel window, a cup of coffee in her hand.=第二日朝早，佢攞住一杯咖啡，望出酒店隻窗。
+Her watch said eight o'clock. The clock on the hill said seven minutes to eight.=佢嘅手錶係八點。山上嘅鐘，係七點五十三分。
+Clocks do not go back by themselves.=鐘唔會自己行返去。`],
+    q: [['鎮長點解要修鐘？', '憎遲到', '鐘太嘈', '座塔就快冧'], ['機器嘅情況點樣？', '一直有人照顧', '生咗鏽', '啲轆壞咗'], ['第二日朝早發生乜嘢事？', '鐘又慢咗七分鐘', '鐘停咗', '鐘唔見咗']] },
+
+  { id: 'y2', lv: 2, en: 'Somebody Has a Key', zh: '有人有鎖匙', c: 'teal', em: 'towerkey', sr: 'clock', ch: 2, p: [`
+Ines set the clock right again on Tuesday. On Wednesday it was slow again.=星期二，Ines 再校準咗個鐘。星期三，佢又慢咗。
+On Thursday she began to ask questions.=星期四，佢開始周圍問人。
+"Who else has a key to the tower?" The woman in the bakery went on cutting bread.=「塔嘅鎖匙，仲有邊個有？」麵包舖嘅女人繼續切麵包。`, `
+"My mother used to open the shop by that clock," she said. "So do I. You are the only one who minds."=「我媽媽以前就係睇嗰個鐘開舖。」佢話，「我都係。得你一個人介意。」
+"But it is wrong," said Ines.=「但佢係錯嘅。」Ines 講。
+"It is ours," said the woman. "Would you like a bun?"=「佢係我哋嘅。」個女人話，「要唔要個麵包仔？」`, `
+That night Ines did not go back to the hotel. She sat in the tower in the dark, a blanket round her shoulders.=嗰晚 Ines 冇返酒店。佢披住毯子，坐喺黑暗嘅塔入面。
+She was going to stay awake. She was going to catch him, whoever he was.=佢打算唔瞓。佢打算捉住嗰個人，無論佢係邊個。
+By two o'clock she was fast asleep.=到兩點，佢已經瞓得好熟。`, `
+She woke to the sound of feet on the stairs. They were slow, and they stopped on every step.=佢俾樓梯嘅腳步聲嘈醒。腳步好慢，每一級都停一停。
+A small light came up, and behind it an old man in a good coat, breathing hard, his hands shaking.=少少燈光升上嚟，後面係一個着住件企理大褸嘅老人家，唞晒大氣，雙手震緊。`, `
+He did not look surprised. He looked at the chair in which she was sitting.=佢冇嚇親。佢望住佢坐緊嗰張櫈。
+"That's my cushion," he said.=「嗰個係我嘅坐墊。」佢話。
+Then he looked up at the clock, and then at her. "You're early."=跟住佢擔高頭睇吓個鐘，再睇吓佢。「你早到咗喎。」`],
+    q: [['麵包舖嘅女人覺得嗰個鐘點樣？', '錯都冇關係，係我哋嘅', '應該拆咗', '太大聲'], ['Ines 點解留喺塔入面？', '想捉住嗰個人', '冇錢住酒店', '驚落雨'], ['嚟嘅係咩人？', '一個老人家', '鎮長', '麵包舖嘅女人']] },
+
+  { id: 'y3', lv: 2, en: 'The Last Boat', zh: '尾班船', c: 'teal', em: 'lastboat', sr: 'clock', ch: 3, p: [`
+His name was Abel Crane. He was eighty-eight, and he had looked after the clock for most of his life.=佢叫 Abel Crane，八十八歲，大半世人都照顧緊呢個鐘。
+"Sit," he said. "I have climbed a hundred and twelve steps. I am going to tell it slowly."=「坐啦。」佢話，「我爬咗一百一十二級樓梯。我會慢慢講。」`, `
+"In those days there was no bridge. The last boat left at nine, by this clock.=「嗰陣仲未有橋。尾班船九點開，就睇呢個鐘。
+One night in 1983 I was up here with the window open. The bell rang nine, and the boat moved off.=1983 年一個夜晚，我喺呢度，隻窗開住。個鐘敲咗九下，隻船開咗。
+Then I saw a girl running. She had on a blue coat, and she was shouting."=跟住我見到一個女仔跑緊。佢着住件藍色大褸，一邊跑一邊大嗌。」`, `
+"She was half a minute late. No more than that.=「佢遲咗半分鐘，就得半分鐘。
+Her mother was in the hospital on the other side. They had sent for her that evening.=佢媽媽喺對岸嘅醫院。嗰日傍晚，醫院叫佢快啲去。
+Had I been slower with the bell, she would have been on that boat."=如果我敲鐘慢啲，佢就上得到嗰班船。」`, `
+The old man looked at his hands.=老人家望住自己對手。
+"She sat on the pier all night, her feet over the water. I could see her from here.=「佢成晚坐喺碼頭上，雙腳吊喺水面上。我喺呢度睇到佢。
+I never learned her name. I never learned if she got there in time."=我一直唔知佢嘅名字，都唔知佢最後趕唔趕得切。」`, `
+"The next day I made the clock slow. Seven minutes, for anyone who was running.=「第二日，我將個鐘校慢咗。七分鐘，留俾所有跑緊嘅人。
+The boat went by the clock, so nobody was late any more.=隻船跟住個鐘開，所以再冇人遲到。
+Few people noticed. Those who did brought me cakes."=好少人發現。發現咗嘅人，就送蛋糕俾我。」`],
+    q: [['嗰個女仔點解要趕船？', '媽媽喺對岸嘅醫院', '佢要返工', '佢同朋友嗌交'], ['佢遲咗幾耐？', '半分鐘', '七分鐘', '一個鐘'], ['Abel 點解將鐘校慢？', '俾趕路嘅人趕得上船', '佢鍾意瞓覺', '鐘壞咗']] },
+
+  { id: 'y4', lv: 2, en: 'Seven Past Nine', zh: '九點零七分', c: 'teal', em: 'bluecoat', sr: 'clock', ch: 4, p: [`
+"Well?" said the mayor on Friday. "Is it right at last?"=「點呀？」星期五，鎮長話，「終於準咗未？」
+Her office was very tidy. There were three clocks on the wall, all of which agreed.=佢嘅辦公室非常整齊。牆上有三個鐘，三個都一樣準。
+"It is not broken," said Ines. "It never was." And she told her why.=「佢冇壞。」Ines 話，「從來冇壞過。」跟住佢將原因話俾咗鎮長。`, `
+She told her about the boat, and the bell, and the girl on the pier.=佢話咗嗰班船、嗰下鐘聲，仲有碼頭上嘅女仔。
+The mayor did not say a word. She had turned to the window.=鎮長一句說話都冇講。佢已經轉過身，望住窗外。
+"It was green," she said at last. "The coat. It only looked blue at night."=「係綠色嘅。」佢終於話，「嗰件大褸。不過夜晚睇落似藍色。」`, `
+"A fishing boat took me across at six in the morning," she said. "I was not in time.=「朝早六點，有條漁船載我過去。」佢話，「我趕唔切。
+I have hated being late ever since. I did not know that anyone had seen me.=由嗰陣起，我就最憎遲到。我唔知有人見到過我。
+All these years I have been looking at that clock, and being angry with it."=咁多年嚟，我一直望住嗰個鐘，一直嬲佢。」`, `
+That evening she climbed the hundred and twelve steps, carrying a cake.=嗰日傍晚，佢攞住一個蛋糕，爬上嗰一百一十二級樓梯。
+Ines did not go up with them. Some things are not repaired with tools.=Ines 冇跟上去。有啲嘢，唔係用工具整得返嘅。`, `
+There is a small sign under the clock now. It says: "Seven minutes slow. Please run anyway."=而家鐘下面有一塊細牌，寫住：「慢七分鐘。不過都係請你跑快啲。」
+On Sunday Ines took the evening boat home. The bell rang nine. Her watch said seven past.=星期天，Ines 搭傍晚嘅船返屋企。鐘敲咗九下。佢嘅手錶係九點零七分。
+Just then a boy came running down the hill, his bag open, his shoes in his hand.=就喺嗰陣，一個男仔由山上跑落嚟，個袋冇閂，對鞋攞喺手度。
+Not once had she been so glad to see a clock that was wrong.=佢從來未試過，見到一個唔準嘅鐘會咁樣開心。
+He caught it.=佢趕上咗。`],
+    q: [['嗰個女仔原來係邊個？', '鎮長', 'Ines 嘅媽媽', '麵包舖嘅女人'], ['佢嗰年趕唔趕得切見媽媽？', '趕唔切', '趕得同', '故事冇講'], ['最後嗰個鐘點樣咗？', '繼續慢七分鐘', '校準咗', '拆咗']] },
+
+  { id: 'd43', lv: 3, en: 'The Lady, or the Tiger?', zh: '美女定係老虎', c: 'wine', em: 'twodoors', p: [`
+Frank Stockton wrote this story in 1882. It is told here in a shorter way.=呢個故事由 Frank Stockton 寫喺 1882 年，呢度縮短咗嚟講。
+Long ago there was a king who had a strange idea of what was fair.=好耐之前，有位國王對公平有個好奇怪嘅諗法。
+When a man was accused of a crime, he was not taken to a judge. He was taken to a great arena, with the whole city watching.=有人被控告犯罪，唔會帶去見法官，而係帶到一個大競技場，全城嘅人都睇住。
+In the wall there were two doors, side by side, and exactly the same.=牆上有兩道門，並排，一模一樣。`, `
+Behind one of them was a tiger, the hungriest that could be found.=其中一道門後面係老虎，係搵得到嘅最餓嘅一隻。
+Behind the other was a lady, chosen to suit him. If he opened her door, he was married to her at once, with music and flowers.=另一道後面係一位美女，專門挑嚟配佢。如果佢打開嘅係佢嗰道門，就即刻同佢結婚，有音樂，有鮮花。
+It did not matter if he already had a wife.=佢有冇太太，都冇關係。
+The man could open either door. Nobody could say it was not fair: he chose for himself.=嗰個人可以打開任何一道門。冇人可以話唔公平：係佢自己揀嘅。`, `
+The king had a daughter whom he loved more than anything. She was as proud as he was, and her heart was as hot.=國王有個女，佢錫佢錫過一切。個女同佢一樣咁驕傲，一樣咁容易激動。
+She loved a young man who worked at the court. He was brave and handsome, and he had no money at all.=佢愛上咗宮入面一個後生仔。佢勇敢英俊，但一個仙都冇。
+For many months they were happy. Then the king found out.=佢哋快樂咗好多個月。後來國王發現咗。
+The young man was sent to the arena.=個後生仔俾人送去競技場。`, `
+The day came. The seats were full. The king sat in his place, his daughter beside him.=嗰日到咗，啲位坐滿晒人。國王坐喺佢嘅位置，個女喺佢隔籬。
+Had she been less her father's child, she would have stayed at home.=如果佢冇咁似爸爸，佢就會留喺屋企。
+But there was something she had to know, and she had found it out. With gold, and with patience, she had learned which door hid the tiger.=但有件事佢一定要知，而佢已經查咗出嚟。佢用黃金，都用耐性，查到老虎喺邊道門後面。
+She had also learned who the lady was. It was one of the prettiest girls at the court, and the princess hated her.=佢都查到嗰位美女係邊個。嗰個係宮入面最靚嘅女仔之一，公主恨佢。
+More than once she had seen that girl look at the young man. Once or twice, she thought, he had looked back.=佢唔止一次見到嗰個女仔望住後生仔。有一兩次，佢覺得佢都有望返佢。`, `
+The young man walked out and bowed to the king. But he was not looking at the king.=個後生仔行出嚟，向國王鞠躬。但佢望嘅唔係國王。
+He saw the princess, her face white, and he understood at once that she knew.=佢見到公主塊面青晒，即刻明白：公主知道答案。
+His eyes asked her: "Which?" It was as clear as if he had shouted it.=佢用眼神問佢：「邊一道？」清楚到好似大聲嗌咗出嚟咁。
+Her hand was resting on the wall in front of her. She moved it a little, quickly, to the right.=佢隻手放喺前面嘅矮牆上面。佢好快咁，隻手向右輕輕一郁。
+No one but he saw it. He turned, walked straight to the door on the right, and opened it.=除咗佢，冇人見到。佢擰轉身，直接行到右邊嗰道門，將佢打開。`, `
+Now, which came out: the lady, or the tiger?=咁，走出嚟嘅係美女，定係老虎？
+Think of her nights. How often had she woken with a cry, seeing the tiger's teeth!=諗吓公主嗰啲夜晚。佢幾多次嗌住醒返，眼前係老虎嘅牙！
+But how much more often had she seen the other door: his glad face, the flowers, the two of them walking away together!=但佢更加常見到另一道門：佢開心嘅樣，嗰啲鮮花，兩個人一齊行遠！
+Would it not be better for him to die at once, and wait for her in another world? And yet, that terrible tiger, that blood!=由得佢即刻死咗，喺另一個世界等佢，唔係仲好咩？不過，嗰隻得人驚嘅老虎，嗰啲血！
+She had known he would ask her. She had decided what she would answer, and without waiting a moment she had moved her hand to the right.=佢一早知佢會問。佢一早決定點樣答，所以諗都唔使諗，隻手向右一郁。
+I cannot tell you what she chose. So I leave it with you.=我講唔出佢揀咗乜嘢。所以，留返俾你嚟諗。`],
+    q: [['國王嘅方法點解「公平」？', '由犯人自己揀門', '由法官決定', '大家投票'], ['公主點樣知老虎喺邊度？', '用錢同耐性查到', '國王話俾佢知', '佢聽到聲'], ['故事最後講後生仔點樣咗？', '冇講，由讀者自己諗', '俾老虎食咗', '同嗰個女仔結婚']] },
+
+  { id: 'd44', lv: 3, en: 'The Man from Porlock', zh: '由波洛克嚟嘅人', c: 'navy', em: 'quillmoon', p: [`
+One autumn, more than two hundred years ago, a young poet was staying at a lonely farm in the west of England.=二百多年前一個秋天，一位後生詩人住喺英格蘭西部一間偏僻嘅農舍。
+His name was Samuel Taylor Coleridge, and he was not feeling well. He had taken some medicine, in which there was opium.=佢叫 Samuel Taylor Coleridge，身體唔係好舒服。佢食咗少少藥，入面有鴉片。
+He sat down in a chair with a book about far-off countries. He had just reached a line about a palace built by Kubla Khan when he fell asleep.=佢坐喺椅上，睇一本講好遠嘅國家嘅書。啱啱見到忽必烈汗建造宮殿嗰一行，佢就瞓着咗。`, `
+He slept for about three hours. And in his sleep, he said later, he wrote a poem.=佢瞓咗大約三個鐘。後來佢話，佢喺夢入面寫咗首詩。
+He did not work at it. The pictures rose up in front of him like things, and the words came with them.=佢唔使用力。啲畫面好似真嘢咁喺眼前升起，啲字句都跟住嚟。
+There were two or three hundred lines, and every one of them was ready.=有二三百行，每一行都係現成嘅。`, `
+Waking, he remembered it all. He took his pen, ink and paper, and began to write it down as fast as he could.=醒返嗰陣，佢全部記得。佢攞咗筆、墨水同紙，用最快嘅速度寫低。
+It began: "In Xanadu did Kubla Khan a stately pleasure-dome decree."=開頭係：「忽必烈汗喺上都，下令建一座宏偉嘅逍遙宮。」
+Line after line, it was all there. And then somebody knocked on the door.=一行接一行，全部都喺度。就喺嗰陣，有人敲門。`, `
+It was a man from Porlock, the next village. He had come on business.=係一個由隔籬村波洛克嚟嘅人，嚟傾生意。
+What business? We do not know. Coleridge never said. He said only that the man kept him for more than an hour.=乜嘢生意？我哋唔知。Coleridge 從來冇講，淨係話嗰個人留住佢一個幾鐘頭。
+When he was finally alone, he ran back to his room and picked up his pen.=終於淨返佢一個人，佢跑返入房，攞起枝筆。`, `
+The poem had gone. He still had eight or ten lines, and a weak feeling of something large.=首詩已經冇咗。佢仲記得八至十行，仲有一種模糊嘅感覺，好似有過啲好大嘅嘢咁。
+"All the rest had passed away," he wrote, like pictures on a river into which a stone has been thrown.=佢寫道，「其餘嘅都消失咗」，好似河面上嘅倒影，俾人掟咗塊石頭落去。
+He tried for years to finish it. Not one more line came.=佢試咗好多年，想寫完佢。一行都冇再嚟過。`, `
+For a long time he told few people. It was Lord Byron, another poet, who heard it and said that it must be printed.=有好長一段時間，佢好少同人講。係另一位詩人拜倫聽到之後，話一定要印佢出嚟。
+It came out in 1816, and it has only fifty-four lines. Few poems in English are better known.=首詩喺 1816 年出版，得五十四行。英文詩之中，冇幾多首比佢更加有名。
+And the man from Porlock? Some people think that he was never there. The dream had simply stopped, and Coleridge needed someone to blame.=咁，波洛克嚟嘅人呢？有人覺得佢根本冇嚟過。個夢自己斷咗，Coleridge 只係需要怪一個人。
+Writers still use his name today, whenever the phone rings at the wrong moment.=直到今日，每當電話喺錯嗰陣響起，作家仲會提起佢嘅名字。
+Had nobody knocked, we might have had three hundred lines. But would we have loved them so much?=如果冇人敲門，我哋可能會有三百行。但我哋仲會唔會咁鍾意佢？`],
+    q: [['嗰首詩係點樣嚟嘅？', '夢入面出現', '抄自一本書', '朋友寫嘅'], ['敲門嘅人令佢點？', '唔記得咗大部分嘅詩', '寫得更好', '離開農舍'], ['有人懷疑乜嘢？', '敲門嘅人可能唔存在', '詩係拜倫寫嘅', '佢冇瞓着']] }
 ];

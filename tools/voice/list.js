@@ -58,6 +58,11 @@ const collect=()=>{
   for(const id in E.AMX){pk('y'+id.slice(1));E.AMX[id].S.forEach(s=>line(s.en))}
   for(const id in E.HNX){pk('y'+id.slice(1));const v=E.HNX[id].vo2;E.HNX[id].S.forEach(s=>{vo(s.a[0],v[0]);vo(s.b[0],v[1]);vo(s.real,v[1])})}
   E.EG21.K.forEach((g,i)=>{pk('y'+(97+i));add(g[0].replace(/\*/g,''));add(g[1]);const u=E.EG21.U[i],v=E.HNX['U'+(97+i)].vo2;vo(u[0],v[0]);vo(u[1],v[1]);vo(u[2],v[1])})
+  // 第十八程：時間軸（成句）、一字多工（成句＋換句話說）、翻牌（三句都讀）、解釋頁例子一包
+  for(const id in E.TLX){pk('y'+id.slice(1));E.TLX[id].S.forEach(s=>line(s.en))}
+  for(const id in E.JBX){pk('y'+id.slice(1));E.JBX[id].S.forEach(s=>{line(s.en);line(s.re)})}
+  for(const id in E.FPX){pk('y'+id.slice(1));E.FPX[id].S.forEach(s=>s.all.forEach(x=>line(x)))}
+  E.EG22.V.forEach((g,i)=>{pk('y'+(103+i));add(g[0].replace(/\*/g,''));add(E.EG22.B[i][0].replace(/\*/g,''));add(E.EG22.B[i][3]);const y=E.EG22.Y[i];y[2].forEach(o=>add(y[0].replace('_',o)))})
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句

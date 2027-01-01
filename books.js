@@ -1,4 +1,4 @@
-/* ENG Studio 書架：148 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：156 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -2865,5 +2865,167 @@ For 333 years she lay in the cold, dark water, and slowly the city forgot her.=�
 In 1956 a man in a small boat found a piece of black wood, and in 1961 she came up into the light, almost whole.=1956 年，一個坐小船的人找到一塊黑色的木頭。1961 年，她重見天日，幾乎完整無缺。
 Today she stands in her own museum in Stockholm. The lions are still smiling.=今天，她站在斯德哥爾摩自己的博物館裏。那些獅子還在笑。
 Millions of people have come to look at her. Most ships are remembered for where they went. Vasa is remembered for what nobody said.=幾百萬人來看過她。大部分船，因為去過的地方而被記住。Vasa 被記住，是因為那句沒有人說出口的話。`],
-    q: [['出發之前，有人已經知道什麼？', '船不穩，會翻', '有敵人來', '國王不喜歡它'], ['為什麼沒有人告訴國王？', '人人都等別人開口', '信寄失了', '國王不識字'], ['「The sea walked in」是什麼意思？', '海水由炮門湧進來', '有人由海裏走上船', '船駛進海裏']] }
+    q: [['出發之前，有人已經知道什麼？', '船不穩，會翻', '有敵人來', '國王不喜歡它'], ['為什麼沒有人告訴國王？', '人人都等別人開口', '信寄失了', '國王不識字'], ['「The sea walked in」是什麼意思？', '海水由炮門湧進來', '有人由海裏走上船', '船駛進海裏']] },
+
+  /* ───── 第二十二版：第十八程「文法的祕密」嘅書 ───── */
+  { id: 'b43', lv: 1, en: 'Who Ate the Biscuits?', zh: '誰吃了餅乾？', c: 'ochre', em: 'footbisc', p: [`
+Every morning there were fewer biscuits in the tin.=每天早上，罐裏的餅乾都少了一些。
+On Monday there had been twelve. By Thursday there were only a few.=星期一有十二塊。到了星期四，只剩幾塊。
+Grandpa put on his old hat. "I will find the thief," he said.=爺爺戴上舊帽子。「我會找出小偷。」他說。`, `
+He had three suspects: the boy, the dog and the boy's father.=他有三個疑犯：男孩、狗，還有男孩的爸爸。
+"I was asleep," said the boy. "So was I," said his father.=「我在睡覺。」男孩說。「我也是。」爸爸說。
+The dog said little. He looked at the floor.=狗沒有說什麼，只是望着地板。`, `
+That night Grandpa put flour on the kitchen floor.=那天晚上，爺爺在廚房地上撒了麵粉。
+"Nobody can cross it without leaving footprints," he told the boy.=「走過的人，一定會留下腳印。」他告訴男孩。
+Then he went to bed, feeling very clever.=然後他上牀睡覺，覺得自己很聰明。`, `
+In the morning there were footprints. They were big, with no shoes.=早上，地上有腳印。腳印很大，沒有穿鞋。
+They were not those of the boy. They were not those of the dog.=不是男孩的，也不是狗的。
+They went to the tin, and then back along the hall.=腳印走到餅乾罐，再沿着走廊回去。`, `
+The boy followed them to the last door. It was Grandpa's room.=男孩跟着腳印，走到最後一道門。那是爺爺的房間。
+Grandpa looked at his feet. They were white.=爺爺看看自己的腳。腳是白色的。
+"I was asleep!" he said. "I know," said the boy. "You were walking, too."=「我在睡覺啊！」他說。「我知道。」男孩說，「你也在走路。」
+There was a biscuit in his hat.=他的帽子裏有一塊餅乾。`],
+    q: [['爺爺怎樣捉小偷？', '在地上撒麵粉', '整晚不睡', '問鄰居'], ['腳印去了哪裏？', '爺爺的房間', '花園', '男孩的房間'], ['小偷是誰？', '爺爺，他睡着時走路', '狗', '爸爸']] },
+
+  { id: 'b44', lv: 1, en: 'Two Bidders', zh: '兩個買家', c: 'plum', em: 'paddle41', p: [`
+Lot 41 was a small painting of a yellow kitchen.=第 41 號拍賣品，是一幅小小的畫，畫着一個黃色的廚房。
+Few people looked at it. Mr Moss looked at nothing else.=很少人看它。Moss 先生的眼裏就只有它。
+It was his kitchen. His wife had painted it, and they had sold it in a hard year.=那是他的廚房。太太畫了它，有一年他們太窮，把它賣掉了。`, `
+"Who will give me twenty?" He raised his hand.=「誰出二十元？」他舉起手。
+"Thirty, on the telephone." Somebody else wanted it.=「電話那邊三十元。」還有別人想要。
+He raised his hand again. He had two hundred pounds in his coat, and no more.=他再舉手。他外套裏有二百鎊，一分也不多。`, `
+"One hundred." "One fifty, on the telephone." "Two hundred!" said Mr Moss.=「一百。」「電話一百五十。」「二百！」Moss 先生說。
+The room was quiet. He closed his eyes.=房間很靜。他閉上眼睛。
+"Two hundred and ten, on the telephone. Sold."=「電話二百一十。成交。」`, `
+He sat there for a while, his hat on his knees.=他坐在那裏好一會，帽子放在膝上。
+If he had walked instead of taking the bus, he would have had ten pounds more.=如果他走路來，不搭巴士，就會多十鎊。
+Then he put on his coat and went home.=然後他穿上外套，回家了。`, `
+On Sunday his daughter came. She was carrying something flat.=星期天，女兒來了。她拿着一件扁平的東西。
+"Happy birthday, Dad. I nearly lost it. Some idiot kept bidding against me."=「爸爸，生日快樂。我差點買不到，有個傻瓜不停跟我搶。」
+Mr Moss hung it in the kitchen. "He must have loved it very much," he said.=Moss 先生把它掛在廚房。「那個人一定非常喜歡它。」他說。`],
+    q: [['那幅畫是誰畫的？', 'Moss 先生的太太', '他的女兒', '一位名家'], ['他為什麼買不到？', '少了十鎊', '遲到', '睡着了'], ['電話那邊是誰？', '他的女兒', '一間博物館', '他的太太']] },
+
+  { id: 'y1', lv: 2, en: 'The Clock on the Hill', zh: '山上的鐘', c: 'teal', em: 'slowclock', sr: 'clock', ch: 1, p: [`
+The town of Tolland had one big clock, and it was wrong.=Tolland 鎮有一個大鐘，而它是錯的。
+It stood in a white tower on the hill, and it was seven minutes slow.=它在山上一座白色的塔裏，慢了七分鐘。
+It had been seven minutes slow for more than forty years.=它已經慢了四十多年。`, `
+Ines Duarte repaired clocks. She was twenty-six, and she could not stand a clock that lied.=Ines Duarte 是修鐘的。她二十六歲，最受不了說謊的鐘。
+The new mayor had written to her. "Please make it right," said the letter. "I hate being late."=新鎮長寫信給她。「請把它校準。」信上說，「我最討厭遲到。」
+So on a Monday morning Ines climbed the hill with her bag of tools.=於是一個星期一早上，Ines 帶着工具袋走上山。`, `
+She had expected rust, or a broken wheel. She found neither.=她以為會看到生鏽，或者壞了的齒輪。兩樣都沒有。
+The machine was clean. Somebody had been looking after it, and with love.=機器很乾淨。有人一直在照顧它，而且很用心。
+There was even a cushion on the chair.=椅子上甚至有個坐墊。`, `
+At noon she moved the hands forward seven minutes. The bell rang, and down in the street people looked up.=中午，她把針撥快七分鐘。鐘聲響起，街上的人都抬頭看。
+Nobody clapped. One or two of them shook their heads.=沒有人拍手。有一兩個人搖搖頭。`, `
+The next morning she looked out of her hotel window, a cup of coffee in her hand.=第二天早上，她拿着一杯咖啡，望出酒店的窗。
+Her watch said eight o'clock. The clock on the hill said seven minutes to eight.=她的手錶是八點。山上的鐘，是七點五十三分。
+Clocks do not go back by themselves.=鐘不會自己走回去。`],
+    q: [['鎮長為什麼要修鐘？', '討厭遲到', '鐘太吵', '塔快要倒'], ['機器的情況怎樣？', '有人一直在照顧', '生了鏽', '輪子壞了'], ['第二天早上發生什麼事？', '鐘又慢了七分鐘', '鐘停了', '鐘不見了']] },
+
+  { id: 'y2', lv: 2, en: 'Somebody Has a Key', zh: '有人有鑰匙', c: 'teal', em: 'towerkey', sr: 'clock', ch: 2, p: [`
+Ines set the clock right again on Tuesday. On Wednesday it was slow again.=星期二，Ines 再校準了鐘。星期三，它又慢了。
+On Thursday she began to ask questions.=星期四，她開始到處問人。
+"Who else has a key to the tower?" The woman in the bakery went on cutting bread.=「塔的鑰匙，還有誰有？」麵包店的女人繼續切麵包。`, `
+"My mother used to open the shop by that clock," she said. "So do I. You are the only one who minds."=「我媽媽以前就看那個鐘開店。」她說，「我也是。只有你一個人介意。」
+"But it is wrong," said Ines.=「但它是錯的。」Ines 說。
+"It is ours," said the woman. "Would you like a bun?"=「它是我們的。」女人說，「要不要一個小麵包？」`, `
+That night Ines did not go back to the hotel. She sat in the tower in the dark, a blanket round her shoulders.=那晚 Ines 沒有回酒店。她披着毯子，坐在黑暗的塔裏。
+She was going to stay awake. She was going to catch him, whoever he was.=她打算不睡。她打算捉住他，不管他是誰。
+By two o'clock she was fast asleep.=到兩點，她已經睡得很熟。`, `
+She woke to the sound of feet on the stairs. They were slow, and they stopped on every step.=她被樓梯上的腳步聲弄醒。腳步很慢，每一級都停一停。
+A small light came up, and behind it an old man in a good coat, breathing hard, his hands shaking.=一點燈光升上來，後面是一個穿着整齊大衣的老人，氣喘吁吁，雙手在抖。`, `
+He did not look surprised. He looked at the chair in which she was sitting.=他沒有吃驚。他望着她坐着的那張椅子。
+"That's my cushion," he said.=「那是我的坐墊。」他說。
+Then he looked up at the clock, and then at her. "You're early."=然後他抬頭看看鐘，再看看她。「你早到了。」`],
+    q: [['麵包店的女人覺得那個鐘怎樣？', '錯也沒關係，是我們的', '應該拆掉', '太大聲'], ['Ines 為什麼留在塔裏？', '想捉住那個人', '沒有錢住酒店', '怕下雨'], ['來的是什麼人？', '一個老人', '鎮長', '麵包店的女人']] },
+
+  { id: 'y3', lv: 2, en: 'The Last Boat', zh: '尾班船', c: 'teal', em: 'lastboat', sr: 'clock', ch: 3, p: [`
+His name was Abel Crane. He was eighty-eight, and he had looked after the clock for most of his life.=他叫 Abel Crane，八十八歲，大半生都在照顧這個鐘。
+"Sit," he said. "I have climbed a hundred and twelve steps. I am going to tell it slowly."=「坐吧。」他說，「我爬了一百一十二級樓梯。我會慢慢說。」`, `
+"In those days there was no bridge. The last boat left at nine, by this clock.=「那時候還沒有橋。尾班船九點開，就看這個鐘。
+One night in 1983 I was up here with the window open. The bell rang nine, and the boat moved off.=1983 年一個晚上，我在這裏，窗開着。鐘敲了九下，船開了。
+Then I saw a girl running. She had on a blue coat, and she was shouting."=然後我看到一個女孩在跑。她穿着藍色大衣，一邊跑一邊喊。」`, `
+"She was half a minute late. No more than that.=「她遲了半分鐘，就只有半分鐘。
+Her mother was in the hospital on the other side. They had sent for her that evening.=她媽媽在對岸的醫院。那天傍晚，醫院叫她快點來。
+Had I been slower with the bell, she would have been on that boat."=如果我敲鐘慢一點，她就上得到那班船。」`, `
+The old man looked at his hands.=老人看着自己的手。
+"She sat on the pier all night, her feet over the water. I could see her from here.=「她整晚坐在碼頭上，雙腳懸在水面。我在這裏看得見她。
+I never learned her name. I never learned if she got there in time."=我一直不知道她的名字，也不知道她最後趕不趕得及。」`, `
+"The next day I made the clock slow. Seven minutes, for anyone who was running.=「第二天，我把鐘校慢了。七分鐘，留給所有在跑的人。
+The boat went by the clock, so nobody was late any more.=船跟着鐘開，所以再沒有人遲到。
+Few people noticed. Those who did brought me cakes."=很少人發現。發現了的人，就送蛋糕給我。」`],
+    q: [['那個女孩為什麼要趕船？', '媽媽在對岸的醫院', '她要上班', '她跟朋友吵架'], ['她遲了多久？', '半分鐘', '七分鐘', '一小時'], ['Abel 為什麼把鐘校慢？', '讓趕路的人趕得上船', '他喜歡睡覺', '鐘壞了']] },
+
+  { id: 'y4', lv: 2, en: 'Seven Past Nine', zh: '九點零七分', c: 'teal', em: 'bluecoat', sr: 'clock', ch: 4, p: [`
+"Well?" said the mayor on Friday. "Is it right at last?"=「怎樣？」星期五，鎮長說，「終於準了嗎？」
+Her office was very tidy. There were three clocks on the wall, all of which agreed.=她的辦公室非常整齊。牆上有三個鐘，三個都一樣準。
+"It is not broken," said Ines. "It never was." And she told her why.=「它沒有壞。」Ines 說，「從來沒有壞過。」然後她把原因告訴了鎮長。`, `
+She told her about the boat, and the bell, and the girl on the pier.=她說了那班船、那鐘聲，還有碼頭上的女孩。
+The mayor did not say a word. She had turned to the window.=鎮長一句話也沒有說。她已經轉過身，望着窗外。
+"It was green," she said at last. "The coat. It only looked blue at night."=「是綠色的。」她終於說，「那件大衣。只是晚上看來像藍色。」`, `
+"A fishing boat took me across at six in the morning," she said. "I was not in time.=「早上六點，有條漁船載我過去。」她說，「我趕不及。
+I have hated being late ever since. I did not know that anyone had seen me.=由那時起，我就最討厭遲到。我不知道有人看見過我。
+All these years I have been looking at that clock, and being angry with it."=這麼多年來，我一直看着那個鐘，一直生它的氣。」`, `
+That evening she climbed the hundred and twelve steps, carrying a cake.=那天傍晚，她拿着一個蛋糕，爬上那一百一十二級樓梯。
+Ines did not go up with them. Some things are not repaired with tools.=Ines 沒有跟上去。有些東西，不是用工具修理的。`, `
+There is a small sign under the clock now. It says: "Seven minutes slow. Please run anyway."=現在鐘下面有一塊小牌，寫着：「慢七分鐘。還是請你快跑。」
+On Sunday Ines took the evening boat home. The bell rang nine. Her watch said seven past.=星期天，Ines 坐傍晚的船回家。鐘敲了九下。她的手錶是九點零七分。
+Just then a boy came running down the hill, his bag open, his shoes in his hand.=就在那時，一個男孩從山上跑下來，袋子打開着，鞋拿在手裏。
+Not once had she been so glad to see a clock that was wrong.=她從未試過，看到一個不準的鐘會這樣高興。
+He caught it.=他趕上了。`],
+    q: [['那個女孩原來是誰？', '鎮長', 'Ines 的媽媽', '麵包店的女人'], ['她當年趕得及見媽媽嗎？', '趕不及', '趕得及', '故事沒有說'], ['最後那個鐘怎樣了？', '繼續慢七分鐘', '校準了', '拆掉了']] },
+
+  { id: 'd43', lv: 3, en: 'The Lady, or the Tiger?', zh: '美女還是老虎', c: 'wine', em: 'twodoors', p: [`
+Frank Stockton wrote this story in 1882. It is told here in a shorter way.=這個故事由 Frank Stockton 寫於 1882 年，這裏縮短了來說。
+Long ago there was a king who had a strange idea of what was fair.=很久以前，有位國王對公平有個奇怪的想法。
+When a man was accused of a crime, he was not taken to a judge. He was taken to a great arena, with the whole city watching.=有人被控告犯罪，不會帶去見法官，而是帶到一個大競技場，全城的人都在看。
+In the wall there were two doors, side by side, and exactly the same.=牆上有兩道門，並排着，一模一樣。`, `
+Behind one of them was a tiger, the hungriest that could be found.=其中一道門後面是老虎，是找得到的最餓的一隻。
+Behind the other was a lady, chosen to suit him. If he opened her door, he was married to her at once, with music and flowers.=另一道後面是一位美女，專門挑來配他。如果他打開的是她那道門，就立刻跟她結婚，有音樂，有鮮花。
+It did not matter if he already had a wife.=他有沒有太太，都沒有關係。
+The man could open either door. Nobody could say it was not fair: he chose for himself.=那個人可以打開任何一道門。沒有人能說不公平：是他自己選的。`, `
+The king had a daughter whom he loved more than anything. She was as proud as he was, and her heart was as hot.=國王有個女兒，他愛她勝過一切。她跟他一樣驕傲，一樣容易激動。
+She loved a young man who worked at the court. He was brave and handsome, and he had no money at all.=她愛上了宮裏一個年輕人。他勇敢英俊，卻一點錢也沒有。
+For many months they were happy. Then the king found out.=他們快樂了很多個月。後來國王發現了。
+The young man was sent to the arena.=年輕人被送去競技場。`, `
+The day came. The seats were full. The king sat in his place, his daughter beside him.=那天到了，座位坐滿了人。國王坐在他的位置，女兒在他身旁。
+Had she been less her father's child, she would have stayed at home.=如果她不是那麼像父親，她就會留在家裏。
+But there was something she had to know, and she had found it out. With gold, and with patience, she had learned which door hid the tiger.=但有件事她一定要知道，而她已經查出來了。她用黃金，也用耐性，查到老虎在哪道門後面。
+She had also learned who the lady was. It was one of the prettiest girls at the court, and the princess hated her.=她也查到那位美女是誰。那是宮裏最漂亮的女孩之一，公主恨她。
+More than once she had seen that girl look at the young man. Once or twice, she thought, he had looked back.=她不止一次看見那女孩望着年輕人。有一兩次，她覺得他也望了回去。`, `
+The young man walked out and bowed to the king. But he was not looking at the king.=年輕人走出來，向國王鞠躬。但他望的不是國王。
+He saw the princess, her face white, and he understood at once that she knew.=他看見公主臉色發白，立刻明白：她知道答案。
+His eyes asked her: "Which?" It was as clear as if he had shouted it.=他用眼神問她：「哪一道？」清楚得就像大聲喊出來。
+Her hand was resting on the wall in front of her. She moved it a little, quickly, to the right.=她的手放在前面的矮牆上。她飛快地，把手向右輕輕一動。
+No one but he saw it. He turned, walked straight to the door on the right, and opened it.=除了他，沒有人看到。他轉身，直接走到右邊那道門，把它打開。`, `
+Now, which came out: the lady, or the tiger?=那麼，走出來的是美女，還是老虎？
+Think of her nights. How often had she woken with a cry, seeing the tiger's teeth!=想想她那些夜晚。她多少次驚叫着醒來，眼前是老虎的牙齒！
+But how much more often had she seen the other door: his glad face, the flowers, the two of them walking away together!=但她更常看見另一道門：他高興的臉，那些鮮花，兩個人一起走遠！
+Would it not be better for him to die at once, and wait for her in another world? And yet, that terrible tiger, that blood!=讓他立刻死去，在另一個世界等她，不是更好嗎？可是，那可怕的老虎，那些血！
+She had known he would ask her. She had decided what she would answer, and without waiting a moment she had moved her hand to the right.=她早知道他會問。她早已決定怎樣答，所以毫不猶豫，把手向右一動。
+I cannot tell you what she chose. So I leave it with you.=我說不出她選了什麼。所以，留給你來想。`],
+    q: [['國王的方法為什麼「公平」？', '由犯人自己選門', '由法官決定', '大家投票'], ['公主怎樣知道老虎在哪裏？', '用錢和耐性查到', '國王告訴她', '她聽到聲音'], ['故事最後說年輕人怎樣了？', '沒有說，由讀者自己想', '被老虎吃掉', '跟那女孩結婚']] },
+
+  { id: 'd44', lv: 3, en: 'The Man from Porlock', zh: '從波洛克來的人', c: 'navy', em: 'quillmoon', p: [`
+One autumn, more than two hundred years ago, a young poet was staying at a lonely farm in the west of England.=二百多年前一個秋天，一位年輕詩人住在英格蘭西部一間偏僻的農舍。
+His name was Samuel Taylor Coleridge, and he was not feeling well. He had taken some medicine, in which there was opium.=他叫 Samuel Taylor Coleridge，身體不太舒服。他吃了一點藥，裏面有鴉片。
+He sat down in a chair with a book about far-off countries. He had just reached a line about a palace built by Kubla Khan when he fell asleep.=他坐在椅上，看一本說遠方國家的書。剛看到忽必烈汗建造宮殿那一行，他就睡着了。`, `
+He slept for about three hours. And in his sleep, he said later, he wrote a poem.=他睡了大約三小時。後來他說，他在睡夢中寫了一首詩。
+He did not work at it. The pictures rose up in front of him like things, and the words came with them.=他不用費力。畫面像真的東西一樣在眼前升起，字句也跟着來了。
+There were two or three hundred lines, and every one of them was ready.=有二三百行，每一行都是現成的。`, `
+Waking, he remembered it all. He took his pen, ink and paper, and began to write it down as fast as he could.=醒來時，他全部記得。他拿了筆、墨水和紙，用最快的速度寫下來。
+It began: "In Xanadu did Kubla Khan a stately pleasure-dome decree."=開頭是：「忽必烈汗在上都，下令建一座宏偉的逍遙宮。」
+Line after line, it was all there. And then somebody knocked on the door.=一行接一行，全都在。就在那時，有人敲門。`, `
+It was a man from Porlock, the next village. He had come on business.=是個從鄰村波洛克來的人，來談生意。
+What business? We do not know. Coleridge never said. He said only that the man kept him for more than an hour.=什麼生意？我們不知道。Coleridge 從來沒有說，只說那個人留住他一個多小時。
+When he was finally alone, he ran back to his room and picked up his pen.=終於剩下他一個人，他跑回房間，拿起筆。`, `
+The poem had gone. He still had eight or ten lines, and a weak feeling of something large.=詩已經不見了。他還記得八至十行，還有一種模糊的感覺，好像有過很大的東西。
+"All the rest had passed away," he wrote, like pictures on a river into which a stone has been thrown.=他寫道，「其餘的都消失了」，好像河面上的倒影，被人扔進了一塊石頭。
+He tried for years to finish it. Not one more line came.=他試了很多年，想把它寫完。一行也沒有再來。`, `
+For a long time he told few people. It was Lord Byron, another poet, who heard it and said that it must be printed.=很長一段時間，他很少跟人說。是另一位詩人拜倫聽到之後，說一定要把它印出來。
+It came out in 1816, and it has only fifty-four lines. Few poems in English are better known.=它在 1816 年出版，只有五十四行。英文詩之中，沒有多少首比它更有名。
+And the man from Porlock? Some people think that he was never there. The dream had simply stopped, and Coleridge needed someone to blame.=那麼，波洛克來的人呢？有人認為他根本沒有來過。夢自己斷了，Coleridge 只是需要怪一個人。
+Writers still use his name today, whenever the phone rings at the wrong moment.=直到今天，每當電話在錯的時候響起，作家仍然會提起他的名字。
+Had nobody knocked, we might have had three hundred lines. But would we have loved them so much?=如果沒有人敲門，我們也許會有三百行。但我們還會這樣愛它嗎？`],
+    q: [['那首詩是怎樣來的？', '睡夢中出現', '抄自一本書', '朋友寫的'], ['敲門的人令他怎樣？', '忘了大部分的詩', '寫得更好', '離開農舍'], ['有人懷疑什麼？', '敲門的人可能不存在', '詩是拜倫寫的', '他沒有睡着']] }
 ];

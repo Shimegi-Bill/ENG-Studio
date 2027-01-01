@@ -116,7 +116,7 @@ S A broken machine|V taught|O Hollywood|O that lesson.=呢一課，係一部壞�
         q: [['點解要多拍一百天？', '機器鯊魚成日壞', '天氣太差', '主角遲到', 4], ['導演點樣拍一條冇到場嘅鯊魚？', '拍魚鰭、桶同水面', '搵條真鯊魚', '將佢畫出嚟', 8], ['作者想講乜嘢？', '睇唔到嘅先最得人驚', '機器越貴越好', '唔好喺海上拍戲', 12]] }
     ],
     wd: [
-      { n: '拍戲嘅人同嘢', w: ['actress|S|女演員|The actress cried real tears.|嗰位女演員流咗真眼淚。', 'producer|S|監製；製作人|The producer pays for everything.|所有嘢都係監製俾錢。', 'celebrity|S|名人|A celebrity sat next to me on the bus.|有位名人喺巴士上坐喺我隔籬。', 'script|O|劇本|Nobody has read the whole script.|冇人讀完整個劇本。', 'studio|A|片場；錄音室|They built a street inside the studio.|佢哋喺片場入面搭咗一條街。', 'documentary|O|紀錄片|We watched a documentary about bread.|我哋睇咗一套講麪包嘅紀錄片。', 'drama|O|戲劇；戲劇性嘅事|I like a quiet family drama.|我鍾意平淡嘅家庭劇。', 'makeup|O|化妝|The makeup took four hours.|化妝用咗四個鐘。'] },
+      { n: '拍戲嘅人同嘢', w: ['actress|S|女演員|The actress cried real tears.|嗰位女演員流咗真眼淚。', 'producer|S|監製；製作人|The producer pays for everything.|所有嘢都係監製俾錢。', 'celebrity|S|名人|A celebrity sat next to me on the bus.|有位名人喺巴士上坐喺我隔籬。', 'script|O|劇本|Nobody has read the whole script.|冇人讀完整個劇本。', 'studio|A|片場；錄音室|They built a street inside the studio.|佢哋喺片場入面搭咗一條街。', 'documentary|O|紀錄片|We watched a documentary about bread.|我哋睇咗一套講麵包嘅紀錄片。', 'drama|O|戲劇；戲劇性嘅事|I like a quiet family drama.|我鍾意平淡嘅家庭劇。', 'makeup|O|化妝|The makeup took four hours.|化妝用咗四個鐘。'] },
       { n: '留言入面嘅字', w: ['crazy|C|瘋狂嘅|Nine hours in a car for a sandwich? You are crazy.|為一份三明治坐九個鐘車？你癲咗。', 'awesome|C|太勁嘅|Thank you. That was awesome.|多謝，太正喇。', 'dumb|C|蠢嘅|There are no dumb questions.|冇蠢問題。', 'scary|C|嚇人嘅|The scary part is the price.|嚇人嘅係價錢。', 'horrible|C|好弊嘅|The coffee on set is horrible.|片場嘅咖啡難飲極喇。', 'insane|C|離譜嘅；癲嘅|The queue outside was insane.|出面嗰條隊長得離譜。', 'gross|C|核突嘅；總共嘅|A hair in my soup? Gross.|碗湯有條頭髮？好核突。', 'decent|C|過得去嘅；正派嘅|It is a decent film, but not a great one.|嗰套戲過得去，但算唔上好好。'] },
       { n: '美國咁樣串', w: ['favorite|C|最鍾意嘅（英：favourite）|My favorite actor is a dog.|我最鍾意嘅演員係一隻狗。', 'theater|A|戲院（英：theatre）|We first met outside a theater.|我哋喺一間戲院出面認識。', 'defense|O|防守；國防（英：defence）|He works in defense.|佢做國防工作。', 'organization|S|機構（英：organisation）|It is a small organization with a big name.|嗰個係個名好大嘅細機構。', 'behavior|S|行為（英：behaviour）|Her behavior on set was perfect.|佢喺片場嘅表現完美。', 'labor|O|勞動；勞工（英：labour）|It took a year of hard labor.|用咗一年苦工。', 'honor|O|榮幸；榮譽（英：honour）|It was an honor to be there.|可以喺場係我嘅榮幸。', 'neighborhood|A|社區；附近一帶（英：neighbourhood）|I grew up in this neighborhood.|我喺呢帶長大。'] },
       { n: '講一套戲', w: ['broadcast|V|播出；廣播|They will broadcast it live.|佢哋會現場直播。', 'debut|O|首次亮相|She made her debut at seventy.|佢七十歲先首次登台。', 'horror|O|恐怖；驚恐|I never watch horror alone.|我從來唔一個人睇恐怖片。', 'fantasy|O|幻想；奇幻|A dragon is in every fantasy.|每套奇幻片都有一條龍。', 'romance|O|愛情故事；浪漫|It is a romance with no kiss.|嗰個係冇吻嘅愛情片。', 'dialogue|O|對白|The dialogue sounds real.|對白聽起嚟好真實。', 'dramatic|C|戲劇性嘅；巨大嘅|He left the room in a dramatic way.|佢好戲劇化咁離開咗間房。', 'outstanding|C|出色嘅；未俾清錢嘅|The acting is outstanding.|演技非常出色。'] }
@@ -499,8 +499,8 @@ S Knight|V went|A to law.=Knight 告上法庭。
 S She|V brought|O years of drawings,|- and|S the workers who had helped her|V told|O their story.=佢帶嚟多年嘅圖紙，幫過佢嘅工人都嚟作證。
 S She|V won.|S The patent|V was|C hers|M in 1871.=佢贏咗，1871 年專利歸佢。
 
-M Today,|S the bag from your baker|V stands|A on the table|M *by itself*.=今日，麪包舖俾你嘅袋，自己就喺枱上面企得好好。
-S It|V can hold|O your bread|- because|S she|V kept|O her drawings.=佢裝到你啲麪包，因為佢留住咗嗰啲圖紙。`,
+M Today,|S the bag from your baker|V stands|A on the table|M *by itself*.=今日，麵包舖俾你嘅袋，自己就喺枱上面企得好好。
+S It|V can hold|O your bread|- because|S she|V kept|O her drawings.=佢裝到你啲麵包，因為佢留住咗嗰啲圖紙。`,
         w: [['glue', 35, ['黏合', '撕開', '染色'], 'cut, fold and', '剪、摺，最後一步係乜嘢？黏起嚟。'], ['patent', 5, ['專利', '病人', '耐性'], 'in his own name|copied', '抄咗人哋嘅機器，再話係自己發明：想攞專利。'], ['by itself', 7, ['唔使人扶', '喺隔籬', '好孤單'], 'stands on the table', '以前嘅袋企唔起身，而家自己企得到。']],
         q: [['以前嘅紙袋有乜嘢問題？', '企唔起身', '太貴', '太重', 0], ['Annan 做咗乜嘢？', '抄佢部機去申請專利', '幫佢整機', '幫佢作證', 4], ['佢點解會贏？', '有圖紙，有工人作證', '佢認識法官', '佢自己認錯', 6]] },
       { k: 'feat', t: '過關：令世界變細嘅箱', from: 'HOW THINGS MOVE', head: 'The Box That Shrank the World', sub: 'It has no engine and no beauty. It is probably on your street.', by: 'Karim Boateng', pic: 'boxship', pull: 'Do not move the things. Move the box.', b: `
@@ -560,7 +560,7 @@ S Your shirt, your phone and your rice cooker|V have probably crossed|O the sea|
   /* ═════ 第 101 站 農場 ═════ */
   S(101, {
     st: { n: '農場', can: '睇得明食物標籤、農場來信同動物新聞；知道一隻蛋、一杯奶由邊度嚟', st: [105], art: 's101',
-      more: ['一撇，由一個農夫變成幾個農夫', '一打、半打、幾十隻', '佢話「冇麪包喇」，其實想你做乜'] },
+      more: ['一撇，由一個農夫變成幾個農夫', '一打、半打、幾十隻', '佢話「冇麵包喇」，其實想你做乜'] },
     tr: { n: '動物變動作', idea: '動物嘅名字可以變成動作。諗一諗嗰隻動物平日點樣：隻狼食得好急、鸚鵡只會照住講、鴨仔將頭一低。人做同一件事，就用佢個名。',
       ex: ['He *wolfed* down the pie in ten seconds.', '狼食嘢又快又急：狼吞虎嚥。', 'in ten seconds'],
       l: [
@@ -680,16 +680,16 @@ S They|V had|O one more *advantage*.|S The emu|V stands|A on Australia's coat of
       ['We*\'*ll feed the pigs.', '我哋會去餵豬。', ['我哋會餵', '好啦，你去餵', '我哋啲豬食飽咗'], 'Well, feed the pigs.', '好啦，去餵豬啦。', 'we\'ll 係 we will。冇一撇，well 係「好啦」。'],
       ['Slow*:* children crossing.', '慢駛：有細路過馬路。', ['叫司機開慢啲', '細路行得慢', '細路開慢車'], 'Slow children crossing.', '行得慢嘅細路過緊馬路。', '冒號將 slow 分開：係對司機講嘅。'],
       ['No dogs*,* please.', '唔該唔好帶狗。', ['叫你唔好帶狗嚟', '冇狗討人鍾意', '俾我一隻狗吖'], 'No dogs please.', '冇一隻狗討人鍾意。', '有逗號，please 係「請」；冇，佢就變成動詞「討好」。']] },
-    am: { t: '雞蛋有幾隻', u: 'egg', tip: ['一打係十二', '買蛋、買麪包，英文愛用「打」：a dozen 係十二，half a dozen 係六。後面有 s 又冇數字，dozens of，就係幾十、好多。'], s: [
+    am: { t: '雞蛋有幾隻', u: 'egg', tip: ['一打係十二', '買蛋、買麵包，英文愛用「打」：a dozen 係十二，half a dozen 係六。後面有 s 又冇數字，dozens of，就係幾十、好多。'], s: [
       ['She sold *a dozen* eggs.', '佢賣咗一打蛋。', ['g24:2', 'g24:12', 'g24:22'], 1, 'a dozen 係十二。'],
       ['*A couple of* eggs were broken.', '有兩隻蛋打爛咗。', ['g12:2', 'g12:6', 'g12:11'], 0, 'a couple 係兩個左右。唔一定係夫婦。'],
       ['I need *half a dozen* for the cake.', '整蛋糕要半打。', ['g12:3', 'g12:6', 'g12:12'], 1, '十二嘅一半：六隻。'],
       ['*Not a single* egg was blue.', '冇一隻蛋係藍色。', ['g12:0', 'g12:1', 'g12:12'], 0, 'single 係一個，但前面有 not：連一個都冇。'],
       ['*Every other* egg was brown.', '每隔一隻，就有一隻係啡色。', ['g12:1', 'e12:6', 'g12:12'], 1, 'every other 係隔一個：啡、白、啡、白。'],
       ['There were *dozens of* eggs under the hay.', '乾草下面有幾十隻蛋。', ['g40:3', 'g40:12', 'g40:36'], 2, 'dozens 有 s：好幾打，幾十隻。']] },
-    im: { t: '其實想你幫手', tip: ['講一件事，想你做一件事', '人唔好意思開口，就講一件事實出嚟：「冇麪包喇。」「我隻杯吉咗。」問自己：我可以做乜，搞掂呢件事？嗰樣就係佢想你做嘅。'], s: [
+    im: { t: '其實想你幫手', tip: ['講一件事，想你做一件事', '人唔好意思開口，就講一件事實出嚟：「冇麵包喇。」「我隻杯吉咗。」問自己：我可以做乜，搞掂呢件事？嗰樣就係佢想你做嘅。'], s: [
       [['I am making tea.', '我沖緊茶。'], ['My cup is empty.', '我隻杯吉咗。'], ['我都想要杯', '我唔飲茶', '隻杯洗好喇'], 'Please make me some too.', '你沖緊茶，佢話隻杯吉咗：想你順手斟杯俾佢。'],
-      [['I am going to the village.', '我去村度一轉。'], ['We have no bread.', '我哋冇麪包喇。'], ['買麪包返嚟', '我唔餓', '村度冇麪包'], 'Please buy some bread.', '你要出門，佢提起麪包：叫你買。'],
+      [['I am going to the village.', '我去村度一轉。'], ['We have no bread.', '我哋冇麵包喇。'], ['買麵包返嚟', '我唔餓', '村度冇麵包'], 'Please buy some bread.', '你要出門，佢提起麵包：叫你買。'],
       [['What a lovely morning!', '朝早天氣真好！'], ['The cows are waiting to be milked.', '啲牛仲等緊擠奶。'], ['快啲嚟幫手', '啲牛都鍾意好天', '今日唔使擠奶'], 'Come and help me.', '你欣賞緊天氣，佢提你仲有嘢做。'],
       [['I am free on Saturday.', '我星期六得閒。'], ['My roof is leaking.', '我個屋頂漏水。'], ['星期六嚟幫我整', '星期六會落雨', '我星期六唔得閒'], 'Can you come and fix it?', '你話得閒，佢話有麻煩：想你嚟幫手。'],
       [['This box is not heavy.', '呢個箱唔重。'], ['There are three more in the truck.', '架車上面仲有三個。'], ['其餘嗰啲都想你搬', '嗰三個好輕', '箱唔見咗'], 'Please carry those too.', '你話唔重，佢就話你知仲有：想你一齊搬。'],
