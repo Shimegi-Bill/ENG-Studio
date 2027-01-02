@@ -63,6 +63,11 @@ const collect=()=>{
   for(const id in E.JBX){pk('y'+id.slice(1));E.JBX[id].S.forEach(s=>{line(s.en);line(s.re)})}
   for(const id in E.FPX){pk('y'+id.slice(1));E.FPX[id].S.forEach(s=>s.all.forEach(x=>line(x)))}
   E.EG22.V.forEach((g,i)=>{pk('y'+(103+i));add(g[0].replace(/\*/g,''));add(E.EG22.B[i][0].replace(/\*/g,''));add(E.EG22.B[i][3]);const y=E.EG22.Y[i];y[2].forEach(o=>add(y[0].replace('_',o)))})
+  // 第十九程：走錯路（成句）、誰的聲音（成句）、越加越長（頭一句＋每步加完嘅成句）、解釋頁例子一包
+  for(const id in E.GPX){pk('y'+id.slice(1));E.GPX[id].S.forEach(s=>line(s.en))}
+  for(const id in E.VSX){pk('y'+id.slice(1));E.VSX[id].S.forEach(s=>line(s.en))}
+  for(const id in E.GRX){pk('y'+id.slice(1));line(E.GRX[id].en0);E.GRX[id].S.forEach(s=>line(s.en))}
+  E.EG23.R.forEach((g,i)=>{pk('y'+(109+i));g.forEach(x=>line(x))})
   for(const b of E.BOOKS){pk('k-'+b.id);add(b.en);b.P.flat().forEach(l=>line(l.en))}
   pk('c');add('I am ready.');
   // 句型開頭頁：錯句變啱句，讀啱嗰句

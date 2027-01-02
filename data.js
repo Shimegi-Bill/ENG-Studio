@@ -3167,6 +3167,175 @@ window.ENG_DATA = {
           ['Simple as it looks,~雖然看來簡單|this trick~這個魔術|took~花了|ten years~十年', 'MSVO', '看來很簡單，這個魔術練了十年。', '0:Simple it looks;,Simply as it looks;', 'Simply as it looks, this trick took ten years.', '看起來怎樣用形容詞：simple。', 'hand clock']
         ] }
       ]
+    },
+    /* 第十九程「作家的工具」 */
+    {
+      name: '據說、好像、聲稱', shape: 'SVVO', plus: 1, idea: '作者不肯定，就不會說死。is said to have 是大家這樣說；seems to have 是看來這樣；claims to have 是他自己這樣說。後面的 have 加過去分詞，說的是更早的事。',
+      ex: 0,
+      cmp: [['He is said to see a monster in 1933.', 'He is said to have seen a monster in 1933.', '1933 年已經過去：to have seen。'], ['It seems that the boat to have gone.', 'The boat seems to have gone.', '船做主角：seems to have gone。']],
+      lessons: [
+        { name: '大家這樣說', s: [
+          ['The monster~那隻怪獸|is said to~據說|live~住|in the lake~在湖裏', 'SVVA', '據說那隻怪獸住在湖裏。', '1:is saying to,says to', 'The monster is saying to live in the lake.', '別人說它：is said to。', 'fish wave'],
+          ['Two men~兩個男人|are said to have seen~據說見過|it~它|last year~去年', 'SVOM', '據說去年有兩個男人見過它。', '1:are said to seen,said to have see', 'Two men are said to seen it last year.', '去年的事：to have seen。', 'man eye'],
+          ['The tunnel~那條隧道|is believed to be~相信是|four hundred years old~四百年', 'SVC', '大家相信那條隧道有四百年歷史。', '1:believes to be,is believing to be', 'The tunnel believes to be four hundred years old.', '隧道不會相信；是人相信它：is believed to be。', 'torii calendar'],
+          ['He~他|was thought to have drowned~被認為已經淹死|in the storm~在風暴中', 'SVA', '大家以為他在風暴中淹死了。', '1:thought to have drown,was thinking to drown', 'He was thinking to drown in the storm.', '別人以為他：was thought to have drowned。', 'man wave'],
+          ['The photo~那張照片|is now known to be~現在知道是|a fake~假的', 'SVO', '現在大家知道那張照片是假的。', '1:now knows to be,is now knowing', 'The photo now knows to be a fake.', '是人知道：is now known to be。', 'photo cross']
+        ] },
+        { name: '看來好像', s: [
+          ['The fish~那條魚|seems to~好像|have gone~走了', 'SVV', '那條魚好像走了。', '2:has gone,went', 'The fish seems to has gone.', 'to 後面用原形：have gone。', 'fish question'],
+          ['Someone~有人|appears to have moved~似乎移動過|my boat~我的船', 'SVO', '似乎有人移動過我的船。', '1:appears to moved,appear have moved', 'Someone appears to moved my boat.', '移動過，是更早的事：to have moved。', 'boat question'],
+          ['There seems to be~好像有|something~一樣東西|under the ice~在冰下面', 'SCA', '冰下面好像有樣東西。', '0:It seems to have,There seems have', 'There seems have something under the ice.', '好像有：There seems to be。', 'eye snow'],
+          ['The noise~那個聲音|turned out to be~原來是|a duck~一隻鴨', 'SVO', '那個聲音原來是一隻鴨。', '1:turned out be,was turned to be', 'The noise turned out be a duck.', '最後才知道：turned out to be。', 'bird sound'],
+          ['They~他們|happened to be~剛好在|on the beach~沙灘上', 'SVA', '他們剛好在沙灘上。', '1:were happened to be,happened being', 'They were happened to be on the beach.', '剛好：happened to be，前面不用 were。', 'people wave']
+        ] },
+        { name: '他自己這樣說', s: [
+          ['She~她|claims to have touched~聲稱摸過|the monster~那隻怪獸', 'SVO', '她聲稱摸過那隻怪獸。', '1:claims have touch,claims that touched', 'She claims have touch the monster.', '以前摸過：claims to have touched。', 'woman hand'],
+          ['He~他|pretended not to have heard~假裝沒有聽見|us~我們', 'SVO', '他假裝沒有聽見我們。', '1:pretended to not heard,pretended not hear', 'He pretended not hear us.', '假裝沒有聽見：not to have heard。', 'man ear'],
+          ['They~他們|denied~否認|ever having lied~曾經說謊|about it~關於它', 'SVOA', '他們否認曾經為它說謊。', '2:ever to have lie,ever have lied', 'They denied ever to have lie about it.', 'denied 後面用 -ing：having lied。', 'people cross'],
+          ['He~他|admitted~承認|making~造了|the monster~那隻怪獸|from a toy~用一件玩具', 'SVVOA', '他承認用一件玩具造出那隻怪獸。', '2:to make,make', 'He admitted to make the monster from a toy.', 'admitted 後面用 -ing：making。', 'man wrench'],
+          ['No one~沒有人|is known to have caught~已知捉到過|one~一隻', 'SVO', '據我們所知，沒有人捉到過一隻。', '1:knows to have catch,is known to caught', 'No one is known to caught one.', '從來沒有：is known to have caught。', 'hand cross']
+        ] }
+      ]
+    },
+    {
+      name: '要求他做、彷彿是、不管怎樣', shape: 'SVNVO', plus: 1, idea: '有些動詞不用看時間，也不加 -s：說要求（insist that he leave）、說彷彿（as if he were）、說不管怎樣（come what may）、說祝願（Long live…）。看見沒有 -s 的動詞，不是印錯，是「想要這樣」。',
+      ex: 0,
+      cmp: [['The Queen insisted that he sits down.', 'The Queen insisted that he sit down.', '要求他做：用原形 sit，不加 -s。'], ['He walks as if he is the king.', 'He walks as if he were the king.', '他不是國王，只是好像：as if he were。']],
+      lessons: [
+        { name: '要求別人做', s: [
+          ['The guard~守衛|insisted~堅持|that he leave~要他離開', 'SVN', '守衛堅持要他離開。', '2:that he leaves,that he leaving', 'The guard insisted that he leaves.', '要求他做：用原形 leave。', 'man door'],
+          ['I~我|suggest~建議|that she wait~她等一等|outside~在外面', 'SVNA', '我建議她在外面等。', '2:that she waits,her waiting to', 'I suggest that she waits outside.', '建議她做：用原形 wait。', 'woman clock'],
+          ['It~（它）|is vital~極之重要|that the door be locked~門要鎖好', 'SCN', '門一定要鎖好，這極之重要。', '2:that the door is lock,that the door locks', 'It is vital that the door is lock.', '一定要這樣：be locked。', 'door key'],
+          ['They~他們|asked~要求|that he not speak~他不要說話', 'SVN', '他們要求他不要說話。', '2:that he not speaks,that he not to speak', 'They asked that he not speaks.', '不要做：not 加原形 speak。', 'man sound'],
+          ['The law~法律|demands~要求|that every visitor sign~每個訪客簽名|here~在這裏', 'SVNA', '法律要求每個訪客在這裏簽名。', '2:that every visitor signs,every visitor signing', 'The law demands that every visitor signs here.', '要求：用原形 sign。', 'law pen']
+        ] },
+        { name: '彷彿是', s: [
+          ['He~他|sat~坐|on the chair~在椅子上|as if he were the king~彷彿他是國王', 'SVAN', '他坐在椅子上，彷彿自己是國王。', '3:as if he be the king,like if he is the king', 'He sat on the chair as if he be the king.', '其實不是：as if he were。', 'man crown'],
+          ['She~她|talks~說話|as though she knew~好像她認識|the Queen~女王', 'SVNO', '她說得好像認識女王一樣。', '2:as though she know,as though knows', 'She talks as though she know the Queen.', '其實不認識：as though she knew。', 'woman speech'],
+          ['The cook~廚師|looked~看來|as if he had seen~好像見過|a ghost~一隻鬼', 'SVNO', '廚師的樣子，好像見過鬼。', '2:as if he has saw,as if he see', 'The cook looked as if he see a ghost.', '好像更早見過：as if he had seen。', 'man eye'],
+          ['They~他們|treated~對待|the boy~那男孩|as if he were invisible~當他透明', 'SVON', '他們當那男孩透明。', '3:as if he is invisible him,as he were invisible', 'They treated the boy as he were invisible.', '好像：as if，兩個字都要。', 'boat baby'],
+          ["It's not as if~又不是|we~我們|have~有|a spare palace~一座後備皇宮", 'NSVO', '我們又不是有一座後備皇宮。', "0:It's not if,It not as", "It's not if we have a spare palace.", "又不是：It's not as if。", 'building crown']
+        ] },
+        { name: '不管怎樣，願你', s: [
+          ['Come what may,~不管發生什麼|the guards~守衛|stand still~站着不動', 'NSV', '不管發生什麼，守衛都站着不動。', '0:Comes what may;,Come what might be;', 'Comes what may, the guards stand still.', '固定說法：Come what may。', 'man rain'],
+          ['Be it a king or a cook,~不論是國王還是廚師|everyone~人人|must queue~都要排隊', 'NSV', '不論國王還是廚師，人人都要排隊。', '0:Is it a king or a cook;,It be a king or a cook;', 'Is it a king or a cook, everyone must queue.', '不論是……還是：Be it … or。', 'crown plate'],
+          ['Long live~萬歲|the King~國王', 'VO', '國王萬歲！', '0:Long lives,Live longer', 'Long lives the King!', '祝願用原形：Long live。', 'crown banner'],
+          ['If~如果|you~你|must go,~一定要走|so be it~就這樣吧', 'NSVN', '如果你一定要走，那就這樣吧。', '3:so is it,be it so that', 'If you must go, so is it.', '只好這樣：so be it。', 'door hand'],
+          ['May~願|your tea~你的茶|never be~永不|cold~涼', 'NSVC', '願你的茶永遠不涼。', '2:never is,never being', 'May your tea never is cold.', '祝願：May 加原形 be。', 'cup heart']
+        ] }
+      ]
+    },
+    {
+      name: '省掉主角、天氣許可的話', shape: 'MSV', plus: 1, idea: '前面那一截沒有主角，主角就是後面那個：While climbing 是誰在爬？看逗號後面。有些短語連主角都不用，本身就是一個條件：weather permitting、judging by、given that。',
+      ex: 0,
+      cmp: [['While climbing, the door closed.', 'While climbing, she heard the door close.', '門不會爬樓梯；爬的是 she。'], ['If it possible, come early.', 'If possible, come early.', '省掉 it is 兩個字：If possible。']],
+      lessons: [
+        { name: '主角在後面', s: [
+          ['While climbing the stairs,~爬樓梯的時候|she~她|counted~數|every step~每一級', 'MSVO', '她一邊爬樓梯，一邊數每一級。', '0:While climbed the stairs;,While she climbing the stairs;', 'While climbed the stairs, she counted every step.', '主角是 she，前面省掉：While climbing。', 'woman stairs'],
+          ['When asked,~被問到的時候|he~他|pointed~指着|at the sea~海', 'MSVA', '別人問他，他就指着海。', '0:When asking;,When he asked him;', 'When asking, he pointed at the sea.', '他被人問：When asked。', 'man wave'],
+          ['Once lit,~一點着|the lamp~那盞燈|burns~會燒|all night~整晚', 'MSVM', '那盞燈一點着，就會亮整晚。', '0:Once light it;,Once lighting;', 'Once light it, the lamp burns all night.', '燈被點着：Once lit。', 'light moon'],
+          ['Though tired,~雖然累|the keeper~燈塔員|stayed~保持|awake~醒着', 'NSVC', '燈塔員雖然累，也沒有睡。', '0:Though tiring;,Although he tired;', 'Although he tired, the keeper stayed awake.', '省掉 he was：Though tired。', 'man light'],
+          ['Before leaving,~離開之前|check~檢查|the oil~油', 'MVO', '離開之前，檢查一下油。', '0:Before leave;,Before to leave;', 'Before leave, check the oil.', 'before 後面加 ing：leaving。', 'door check']
+        ] },
+        { name: '兩三個字的條件', s: [
+          ['If possible,~可以的話|land~靠岸|before dark~天黑之前', 'NVM', '可以的話，天黑前靠岸。', '0:If it possible;,If be possible;', 'If it possible, land before dark.', '省掉 it is：If possible。', 'boat moon'],
+          ['If lost,~如果迷路|follow~跟着|the light~那道光', 'NVO', '如果迷了路，就跟着光走。', '0:If lose;,If you lost it is;', 'If lose, follow the light.', '省掉 you are：If lost。', 'light question'],
+          ['When in doubt,~有疑問的時候|ring~敲|the bell~那個鐘', 'MVO', '有疑問，就敲鐘。', '0:When doubt;,When in doubts are;', 'When doubt, ring the bell.', '固定說法：When in doubt。', 'bell question'],
+          ['Keep~保持|the glass~玻璃|clean~乾淨|where necessary~有需要的地方', 'VOCA', '有需要的地方，把玻璃抹乾淨。', '3:where necessarily,where is necessary it', 'Keep the glass clean where necessarily.', '省掉 it is：where necessary。', 'window spark'],
+          ['Unless told~除非有人告訴你|otherwise,~別的安排|stay~留在|inside~裏面', 'NDVA', '除非另有通知，否則留在室內。', '0:Unless tell,Unless telling', 'Unless tell otherwise, stay inside.', '你被人告訴：Unless told。', 'home umbrella']
+        ] },
+        { name: '不用主角的開頭', s: [
+          ['Weather permitting,~天氣許可的話|the boat~船|leaves~開出|at six~六點', 'NSVM', '天氣許可的話，船六點開出。', '0:Weather permits;,Weather is permitting;', 'Weather permits, the boat leaves at six.', '條件短語：Weather permitting。', 'sun boat'],
+          ['Judging by the sky,~看天色|it~（天）|will rain~會下雨', 'NSV', '看天色，快要下雨了。', '0:Judge by the sky;,Judged by the sky;', 'Judge by the sky, it will rain.', '根據什麼來猜：Judging by。', 'cloud rain'],
+          ['All things considered,~整體來說|it~這|was~是|a good year~不錯的一年', 'NSVO', '整體來說，今年不錯。', '0:All things considering;,All thing considers;', 'All things considering, it was a good year.', '全部都想過：All things considered。', 'calendar smile'],
+          ['Given the storm,~考慮到那場風暴|they~他們|did~做得|well~很好', 'NSVD', '以那場風暴來說，他們已經做得很好。', '0:Giving the storm;,Give the storm;', 'Giving the storm, they did well.', '考慮到：Given。', 'wave check'],
+          ['That said,~話雖如此|I~我|miss~想念|the sea~那片海', 'NSVO', '話雖如此，我還是想念大海。', '0:That saying;,Said that is;', 'That saying, I miss the sea.', '轉個方向說：That said。', 'heart wave']
+        ] }
+      ]
+    },
+    {
+      name: '否定的是哪一部分', shape: 'SVO', plus: 1, idea: "not 放在哪裏，就否定哪一部分。Not everyone 是「不是人人」，不是「沒有人」。I don't think he knows 的 not 走到了前面，真正的意思是「我想他不知道」。can't … too 是怎樣做都不夠。",
+      ex: 0,
+      cmp: [['Everyone did not see the gorilla. Half did.', 'Not everyone saw the gorilla. Half did.', '一半人見到：Not everyone。'], ["I think he doesn't is right.", "I don't think he is right.", "英文喜歡把 not 放前面：I don't think。"]],
+      lessons: [
+        { name: '不是全部', s: [
+          ['Not everyone~不是人人|saw~看見|the gorilla~那隻大猩猩', 'SVO', '不是人人都看見那隻大猩猩。', '0:Everyone not,No everyone', 'No everyone saw the gorilla.', '不是全部：Not everyone。', 'eye people'],
+          ['Not all~不是所有|memories~記憶|are true~都是真的', 'NSC', '不是所有記憶都是真的。', '0:No all,Not every', 'Not every memories are true.', '後面有 -s：Not all。', 'brain cross'],
+          ['The test~那個測試|does not always~不是每次都|work~有效', 'SMV', '那個測試不是每次都有效。', '1:always not does,not always does', 'The test not always does work.', '不是每次：does not always。', 'check question'],
+          ['None of us~我們沒有一個|noticed~留意到|the mistake~那個錯', 'SVO', '我們沒有一個人留意到那個錯。', '0:Not any of us,No of us', 'No of us noticed the mistake.', '一個都沒有：None of us。', 'people cross'],
+          ['Neither answer~兩個答案都不|is~（是）|completely wrong~完全錯', 'SVC', '兩個答案都不是完全錯。', '0:Both not answer,Either not answer', 'Either not answer is completely wrong.', '兩個都不：Neither answer。', 'versus check']
+        ] },
+        { name: 'not 走到前面', s: [
+          ["I don't think~我不認為|he~他|knows~知道|the answer~答案", 'NSVO', '我想他不知道答案。', '0:I think not,I not think', 'I not think he knows the answer.', "not 走到前面：I don't think。", 'man question'],
+          ["She doesn't believe~她不相信|that~（那）|dogs~狗|can lie~會說謊", 'NDSV', '她不相信狗會說謊。', "0:She believes not,She isn't believe", "She isn't believe that dogs can lie.", "不相信：doesn't believe。", 'dog speech'],
+          ["He didn't come~他不是來|because he was sad,~因為傷心|but because he was hungry~而是因為肚餓", 'SNN', '他來不是因為傷心，而是因為肚餓。', '2:and because he was hungry,but he was hungry because', "He didn't come because he was sad, and because he was hungry.", '不是這樣，而是那樣：not … but。', 'man bowl'],
+          ["I'm afraid~恐怕|not~不行", 'NO', '恐怕不行。', "1:no,doesn't", "I'm afraid no.", "恐怕不行：I'm afraid not。", 'hand cross'],
+          ["It isn't that~不是說|I~我|don't like~不喜歡|you~你", 'NSVO', '我不是不喜歡你。', "0:It that isn't,Isn't it that", "It that isn't I don't like you.", "不是說：It isn't that。", 'heart question']
+        ] },
+        { name: '怎樣都不夠、一點也不', s: [
+          ["You can't be~你怎樣都不會|too careful~太小心|with your memory~對自己的記憶", 'SCA', '對自己的記憶，怎樣小心也不夠。', '1:so careful,enough careful', "You can't be enough careful with your memory.", "多小心都不夠：can't be too careful。", 'brain law'],
+          ['The horse~那匹馬|was anything but~絕不是|stupid~笨', 'SVC', '那匹馬一點也不笨。', '1:was nothing but,was everything but', 'The horse was nothing but stupid.', '絕不是：anything but。', 'brain spark'],
+          ['He~他|saw~看見|nothing but~只有|the ball~那個球', 'SVDO', '他只看見那個球。', '2:anything but,nothing that', 'He saw nothing that the ball.', '只有：nothing but。', 'ball eye'],
+          ['The answer~答案|is far from~遠遠不是|simple~簡單', 'SVC', '答案一點也不簡單。', '1:is far for,is long from', 'The answer is far for simple.', '離簡單很遠：far from。', 'map question'],
+          ['We~我們|no longer~不再|trust~相信|our eyes~自己的眼睛', 'SMVO', '我們不再相信自己的眼睛。', '1:not longer,no long', 'We not longer trust our eyes.', '以前會，現在不會：no longer。', 'eye lens']
+        ] }
+      ]
+    },
+    {
+      name: 'a、the，還是什麼都不放', shape: 'SVAO', plus: 1, idea: '同一個名詞，前面換一個小字，意思就不同。go to school 是去上學，go to the school 是去那間學校的地方；the deaf 是所有聾人；a Mr Lee 是一位我不認識的李先生；the very word 是正正那個字。',
+      ex: 0,
+      cmp: [['She went to the hospital by the car.', 'She went to the hospital by car.', 'by 加交通工具，什麼都不放：by car。'], ['A Mr Lee I told you about is here.', 'The Mr Lee I told you about is here.', '說過的那一位：the。']],
+      lessons: [
+        { name: '不放小字：去做那件事', s: [
+          ['The children~孩子們|go to school~上學|by bus~坐巴士', 'SVA', '孩子們坐巴士上學。', '2:by the bus,with bus', 'The children go to school by the bus.', '用什麼交通：by bus，不放 the。', 'bus bag'],
+          ['He~他|was sent to~被送去|prison~監獄（坐牢）|for stealing~因為偷東西', 'SVOA', '他因為偷東西而坐牢。', '2:the prison,a prison', 'He was sent to the prison for stealing.', '去坐牢，不是去參觀：prison。', 'cuffs door'],
+          ['His wife~他太太|went to~去|the prison~那間監獄|to visit him~探他', 'SVON', '他太太去那間監獄探他。', '2:prison,prisons', 'His wife went to prison to visit him.', '她不是坐牢，是去那個地方：the prison。', 'woman building'],
+          ['Language~語言|is learned~是學來的|at home~在家裏', 'SVA', '語言是在家裏學會的。', '0:The language,A language', 'The language is learned at home.', '說所有語言，不放小字：Language。', 'speech home'],
+          ['We~我們|talked~談|face to face~面對面|for an hour~一小時', 'SVDM', '我們面對面談了一小時。', '2:a face to a face,the face to face', 'We talked a face to a face for an hour.', '固定一對，不放小字：face to face。', 'people speech']
+        ] },
+        { name: 'the：說的是一整類', s: [
+          ['The school~那間學校|is~是|for the deaf~給聾人的', 'SVA', '那間學校是給聾人讀的。', '2:for deaf,for the deafs', 'The school is for the deafs.', 'the 加形容詞，說那一類人：the deaf。', 'building ear'],
+          ['The tiger~老虎（這種動物）|is~是|a quiet hunter~安靜的獵人', 'SVO', '老虎是一種安靜的獵人。', '0:Tiger,The tigers', 'Tiger is a quiet hunter.', '用一隻代表整類：The tiger。', 'cat eye'],
+          ['The printing press~印刷機|changed~改變了|the world~世界', 'SVO', '印刷機改變了世界。', '0:Printing press,A printing presses', 'Printing press changed the world.', '說一種發明：The printing press。', 'printer globe'],
+          ['The young~年輕人|teach~教|the old~老人家|new words~新字', 'SVOO', '年輕人教老人家新字。', '0:The youngs,A young', 'The youngs teach the old new words.', '年輕人：the young，不加 -s。', 'people speech'],
+          ['He~他|is paid~領工資|by the word~按字數', 'SVA', '他的工資按字數計算。', '2:by word,by a words', 'He is paid by a words.', '按什麼計算：by the word。', 'pen money']
+        ] },
+        { name: 'a：一位、一件，the very：正正是', s: [
+          ['A Mr Lee~一位李先生|called~打過電話|this morning~今天早上', 'SVM', '今天早上有一位李先生打過電話來。', '0:The Mr Lees,An Mr Lee', 'An Mr Lee called this morning.', '你不認識的一位：a Mr Lee。', 'phone man'],
+          ['That~那|is~是|the very word~正正那個字|I needed~我需要的', 'SVON', '那正正就是我需要的字。', '2:very word,a very word', 'That is a very word I needed.', '正正是那個：the very。', 'arrow book'],
+          ['She~她|has~有|a knowledge~一種認識|of four languages~四種語言的', 'SVOA', '她懂四種語言。', '2:the knowledges,knowledges', 'She has the knowledges of four languages.', '後面有 of，可以說 a knowledge。', 'brain globe'],
+          ['The painting~那幅畫|is~是|a Picasso~一幅畢加索', 'SVO', '那幅畫是畢加索的作品。', '2:Picasso,the Picassos', 'The painting is Picasso.', '他的一幅作品：a Picasso。', 'frame star'],
+          ['Every word~每個字|has~有|a history~一段歷史|of its own~自己的', 'SVOA', '每個字都有自己的歷史。', '3:of it own,of its', 'Every word has a history of it own.', '自己的：of its own，要用 its。', 'oldbook clock']
+        ] }
+      ]
+    },
+    {
+      name: '腦裏的話、替句子佔位的 it', shape: 'SVNN', plus: 1, idea: '小說很少寫「他想」。作者直接把人物腦裏的話寫出來，時間仍然用過去式：She would buy caps for the boys. 長的部分又喜歡放到後面，前面用 it 佔住位置：It struck her that…、She found it hard to…',
+      ex: 0,
+      cmp: [['She found hard to sleep.', 'She found it hard to sleep.', '用 it 先佔住位置：found it hard to。'], ['He said he would call tomorrow. He never did.', 'He said he would call the next day. He never did.', '搬進故事：tomorrow 變 the next day。']],
+      lessons: [
+        { name: '說話搬進故事', s: [
+          ['He said~他說|he~他|would leave~會離開|the next day~第二天', 'NSVM', '他說他第二天會離開。', '3:tomorrow day,the next tomorrow', 'He said he would leave the next tomorrow.', '故事裏的「明天」：the next day。', 'man calendar'],
+          ['She said~她說|she~她|had seen~見過|him~他|the night before~前一晚', 'NSVOM', '她說前一晚見過他。', '4:the last night before,yesterday before', 'She said she had seen him yesterday before.', '故事裏的「昨晚」：the night before。', 'woman moon'],
+          ['He asked~他問|if they~他們是否|had met~見過面|before~以前', 'NSVM', '他問他們以前有沒有見過面。', '1:that they,do they', 'He asked do they had met before.', '問是不是：asked if。', 'man question'],
+          ['The boy told me~男孩告訴我|his mother~他媽媽|was waiting~正在等|there~在那裏', 'NSVA', '男孩告訴我，他媽媽正在那裏等。', '2:is wait,waits there', 'The boy told me his mother is wait there.', '說話搬進故事：is 變 was。', 'woman clock'],
+          ['That night~那天晚上|they~他們|promised~答應|to write~寫信', 'MSVV', '那天晚上，他們答應寫信。', '0:Tonight then,That tonight', 'That tonight they promised to write.', '故事裏的「今晚」：that night。', 'letter moon']
+        ] },
+        { name: 'it 先佔位置', s: [
+          ['It~（它）|never occurred to~從來沒有想到|her~她|to ask~去問', 'SVON', '她從來沒有想過要問。', '1:never occurred,was never occurred to', 'It never occurred her to ask.', '念頭走到她那裏：occurred to her。', 'woman question'],
+          ['She~她|found it hard~覺得很難|to say~說|goodbye~再見', 'SVVO', '她覺得很難開口說再見。', '1:found hard,found it hardly', 'She found hard to say goodbye.', 'it 佔住位置：found it hard to。', 'woman hand'],
+          ['He~他|made it clear~說得很清楚|that he would not come~他不會來', 'SVN', '他說得很清楚，他不會來。', '1:made clear it,did it clear', 'He did it clear that he would not come.', 'it 佔位：made it clear that。', 'man cross'],
+          ['We~我們|took it for granted~當成理所當然|that she was happy~她很快樂', 'SVN', '我們一直以為她當然很快樂。', '1:took for granted it,take it granted', 'We took for granted it that she was happy.', '當成一定是：took it for granted。', 'people smile'],
+          ['It~（它）|struck~突然想到|him~他|that the house was empty~屋裏沒有人', 'SVON', '他突然想到，屋裏沒有人。', '1:was struck,stroke', 'It was struck him that the house was empty.', '念頭突然打中他：It struck him。', 'home spark']
+        ] },
+        { name: '直接寫腦裏的話', s: [
+          ['She~她|would buy~會買|a hat~一頂帽|for the baby~給寶寶', 'SVOA', '（心想）她要給寶寶買一頂帽。', '1:would bought,will bought', 'She would bought a hat for the baby.', '腦裏的計劃：would 加原形。', 'hat baby'],
+          ['How~怎麼|could he~他竟然可以|have forgotten~忘記了', 'DSV', '（心想）他怎麼竟然忘記了？', '2:has forgotten,have forget', 'How could he have forget?', '責怪以前的事：could have forgotten。', 'man question'],
+          ['Of course~當然|he~他|had locked~鎖了|the door~門', 'DSVO', '（心想）他當然鎖了門。', '2:has lock,had lock', 'Of course he had lock the door.', '之前鎖好了：had locked。', 'door key'],
+          ['Tomorrow~明天|she~她|would be~就會|free~自由', 'MSVC', '（心想）到了明天，她就自由了。', '2:would being,is would', 'Tomorrow she would being free.', 'Tomorrow 跟 would 一起，是她腦裏的話。', 'calendar sun'],
+          ['What~多麼|a small parcel~小的一包|it~它|was~是', 'NOSV', '那一包真小啊！', '1:small a parcel,small parcel', 'What small a parcel it was!', '感嘆：What a 加名詞。', 'gift eye']
+        ] }
+      ]
     }
   ],
 

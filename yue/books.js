@@ -1,4 +1,4 @@
-/* ENG Studio 書架：156 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
+/* ENG Studio 書架：164 本讀物。《石頭湯》係民間故事，《兩份禮物》（歐·亨利 1905）同《項鏈》（莫泊桑 1884）係公有領域故事，都係用自己文字重寫，第一頁有講出處；其餘原創。多睇、睇得順，先至識得多。
    一本：{ id, lv 程度 1–3, en 書名, zh 中文名, c 布面顏色, em 燙金圖, ch 第幾回（連載先有）, sr 邊套連載（第二套開始要寫）, p: [每頁一段字，一行一句 英文=中文], q: [[問題, 啱, 錯, 錯]×3] }
    入面每個英文字都要喺 dict.js 查到（tools/check.js 會檢查）。
    ⚠ 進度用 id 儲存：唔好改 id */
@@ -3027,5 +3027,187 @@ It came out in 1816, and it has only fifty-four lines. Few poems in English are 
 And the man from Porlock? Some people think that he was never there. The dream had simply stopped, and Coleridge needed someone to blame.=咁，波洛克嚟嘅人呢？有人覺得佢根本冇嚟過。個夢自己斷咗，Coleridge 只係需要怪一個人。
 Writers still use his name today, whenever the phone rings at the wrong moment.=直到今日，每當電話喺錯嗰陣響起，作家仲會提起佢嘅名字。
 Had nobody knocked, we might have had three hundred lines. But would we have loved them so much?=如果冇人敲門，我哋可能會有三百行。但我哋仲會唔會咁鍾意佢？`],
-    q: [['嗰首詩係點樣嚟嘅？', '夢入面出現', '抄自一本書', '朋友寫嘅'], ['敲門嘅人令佢點？', '唔記得咗大部分嘅詩', '寫得更好', '離開農舍'], ['有人懷疑乜嘢？', '敲門嘅人可能唔存在', '詩係拜倫寫嘅', '佢冇瞓着']] }
+    q: [['嗰首詩係點樣嚟嘅？', '夢入面出現', '抄自一本書', '朋友寫嘅'], ['敲門嘅人令佢點？', '唔記得咗大部分嘅詩', '寫得更好', '離開農舍'], ['有人懷疑乜嘢？', '敲門嘅人可能唔存在', '詩係拜倫寫嘅', '佢冇瞓着']] },
+
+  /* ───── 第二十三版：第十九程「作家的工具」嘅書 ───── */
+  { id: 'b51', lv: 1, en: 'The Thing in the Pond', zh: '池塘入面嘅嘢', c: 'forest', em: 'pondhat', p: [`
+Something is said to live in the pond behind the school.=聽講學校後面嘅池塘入面住咗一樣嘢。
+It is said to have eaten a shoe, two sandwiches and Mr Bell's hat.=聽講佢食咗一隻鞋、兩份三文治，仲有 Bell 先生頂帽。
+Nobody has seen it. Everybody has heard it.=冇人見過佢，但人人都聽過佢啲聲。`, `
+Lottie was nine, and she did not believe in monsters.=Lottie 九歲，佢唔信有怪獸。
+"Somebody has to look," she said. So one warm night she sat behind a tree with a torch.=「總要有人去睇一睇。」佢話。於是一個暖嘅夜晚，佢攞住支電筒坐喺棵樹後面。
+While waiting, she ate her own sandwich. It seemed safer.=等嗰陣，佢食咗自己份三文治。咁樣好似安全啲。`, `
+At ten o'clock the water moved.=十點，啲水郁咗。
+Something large and white came up, and blew like a horse.=一樣又大又白嘅嘢冒出嚟，好似隻馬咁噴氣。
+It was wearing a hat.=佢戴住頂帽。`, `
+Lottie turned on the torch. "Mr Bell?"=Lottie 開咗電筒。「Bell 先生？」
+"Oh dear," said the monster. "I only started to learn in April. I did not want anyone to laugh."=「弊喇。」怪獸話，「我四月先開始學游水，唔想俾人笑。」
+He was sixty-one, and he could nearly swim.=佢六十一歲，差唔多識游水喇。`, `
+Lottie thought about it all the way home.=Lottie 一路諗住呢件事返屋企。
+In the morning there was a new sign by the pond.=第二日朝早，池塘隔籬多咗塊牌。
+It said: "DANGER. Real monster. Please stay away after nine."=上面寫住：「危險。真係有怪獸。九點之後請勿行近。」
+Under it, in smaller letters: "He is getting better."=下面仲有一行細字：「佢有進步喇。」`],
+    q: [['Lottie 點解去池塘？', '想睇吓係乜嘢', '想學游水', '搵鞋'], ['嗰隻怪獸其實係邊個？', 'Bell 先生', '一匹馬', '老師'], ['佢點解要寫塊牌？', '俾佢靜靜地練習', '嚇同學', '驚人跌落水']] },
+
+  { id: 'b52', lv: 1, en: 'The Best Chair in the Palace', zh: '皇宮入面最好嘅櫈', c: 'red', em: 'twochairs', p: [`
+There are two chairs in the Red Room. One is gold, and it is four hundred years old.=紅廳入面有兩張櫈。一張係金色嘅，有四百年歷史。
+The other is brown, and it is Otto's.=另一張係棕色嘅，係 Otto 嘅。
+The rules are clear. They demand that nobody sit on the gold one.=規矩好清楚：邊個都唔可以坐嗰張金櫈。`, `
+For thirty years Otto has looked after it. He has stopped children, dogs and one prime minister.=Otto 看守咗佢三十年。佢攔過細路、狗，仲有一位首相。
+He has never sat on it himself.=佢自己從來冇坐過。
+Not once. Not even at night.=一次都冇，連夜晚都冇。`, `
+On his last day the Queen came in alone, with her shoes in her hand.=佢最後一日返工，女王一個人行入嚟，手入面攞住對鞋。
+"Is it comfortable, your chair?" she asked.=「你張櫈舒唔舒服？」佢問。
+"It is only a chair, madam," said Otto.=「只係一張櫈，女王陛下。」Otto 講。`, `
+"Mine is terrible," said the Queen. "It is like sitting on a fish. May I?"=「我嗰張弊到極。」女王話，「好似坐喺條魚上面咁。可唔可以俾我坐吓？」
+She sat down on the brown chair, and she closed her eyes as if she were at home.=佢坐喺棕色櫈度，閂埋眼，好似喺自己屋企咁。
+In two minutes she was asleep.=兩分鐘後，佢瞓着咗。`, `
+Otto did not know what to do, so he did his job.=Otto 唔知點做好，就做佢份工。
+He stood in front of her for an hour, and he let nobody in.=佢喺佢面前企咗一個鐘，唔俾任何人入嚟。
+There are two ropes in the Red Room now.=而家紅廳入面有兩條圍繩。
+The sign on the brown chair says: "Please do not sit here. The Queen did."=棕色櫈塊牌寫住：「請勿坐低。女王坐過。」`],
+    q: [['Otto 有冇坐過嗰張金櫈？', '從來冇', '每日夜晚', '得一次'], ['女王覺得張金櫈點？', '好唔舒服', '好靚', '太矮'], ['點解張棕色櫈都圍起嚟？', '女王喺度瞓過', '佢壞咗', '佢係金造嘅']] },
+
+  { id: 'z1', lv: 2, en: 'Winter Bread', zh: '冬天嘅麵包', c: 'navy', em: 'manuslamp', sr: 'winter', ch: 1, p: [`
+Petra Lind translated books. She had done sixty of them, and she had never been late.=Petra Lind 係譯書嘅。佢譯過六十本，從來冇遲交過。
+Number sixty-one was a small, old novel called "Winter Bread".=第六十一本係一部又薄又舊嘅小說，叫《冬天嘅麵包》。
+It was written in Velish. Not many people could read it. Petra could, because of her grandmother.=佢用 Velish 文寫成。識睇嘅人唔多，Petra 識，因為佢阿嫲。`, `
+It was a quiet story. A fisherman goes out one autumn and does not come back.=故事好平靜。一個漁夫喺秋天出海，冇返嚟。
+Every night his wife puts a plate on the table for him, and every morning she gives his bread to the birds.=每日夜晚，太太都喺張枱度幫佢擺一隻碟；每日朝早，佢將佢份麵包餵俾啲雀仔。
+While translating it, Petra had cried twice, and she was not a woman who cried.=翻譯嗰陣，Petra 喊咗兩次，而佢唔係個成日喊嘅人。`, `
+Now she was on the last page. Snow is falling. The wife is cutting the bread. The dog lifts its head.=而家到咗最後一頁。落緊雪，太太切緊麵包，隻狗擔高頭。
+And then the last line, only three words long: "Man opened door."=跟住係最後一行，得三個字：「Man opened door.」`, `
+Petra wrote: "The man opened the door."=Petra 寫低：「嗰個男人打開咗道門。」
+She stopped. She took out one word, and looked at it again. "A man opened the door."=佢停低，刪咗一個字，再睇一次。「一個男人打開咗道門。」
+Her tea went cold.=佢杯茶凍咗。`, `
+The man: then it was her husband. He was alive, and the winter was over.=「嗰個男人」，就係佢老公。佢仲生存，冬天過咗喇。
+A man: then it was a stranger, with his hat in his hands and something terrible to say.=「一個男人」，就係個陌生人，手入面攞住頂帽，帶嚟好弊嘅消息。
+There was no "a" in Velish. There was no "the", either. Nobody reading it had ever had to choose.=Velish 文冇 a，都冇 the。睇原文嘅人，從來唔使揀。
+English would make her choose. She had until Friday.=英文就偏偏要佢揀。佢淨係有時間去到星期五。`],
+    q: [['Petra 點解睇得明 Velish 文？', '因為佢阿嫲', '佢去過嗰度旅行', '佢自學嘅'], ['最後一行難喺邊度？', '唔知係 a 定係 the', '有個字睇唔清', '太長咗'], ['如果係 a man，結局係乜嘢意思？', '嚟嘅係陌生人，帶嚟壞消息', '老公返嚟咗', '隻狗開咗門']] },
+
+  { id: 'z2', lv: 2, en: 'Everyone Is Sure', zh: '人人都好肯定', c: 'navy', em: 'threephones', sr: 'winter', ch: 2, p: [`
+The writer, Ilse Marr, was said to have died in 2001. So Petra asked the living.=聽講作者 Ilse Marr 喺 2001 年過身咗。於是 Petra 去問仲生存嘅人。
+First she rang a professor. "It is a man," he said. "It must be. It is a serious book."=佢先打電話俾一位教授。「係一個男人。」佢話，「一定係。呢個係一本嚴肅嘅書。」
+He insisted that she write it down while he waited.=佢堅持要佢即刻寫低，佢喺電話嗰邊等緊。`, `
+Then she rang the publisher. "The man, of course," said Mr Hale. "People have bought a ticket. They want him home."=跟住佢打俾出版社。「梗係嗰個男人。」Hale 先生話，「讀者買咗飛，想佢返屋企。」
+"It is a novel," said Petra, "not a train."=「呢個係小說，」Petra 話，「唔係火車。」
+"Friday," said Mr Hale.=「星期五。」Hale 先生話。`, `
+She asked her neighbour, who had not read the book. He was sure as well.=佢又問鄰居，佢冇睇過嗰本書，但一樣咁肯定。
+She asked her sister. "Does he have snow on his boots?" said her sister. "Then it's him."=佢問細妹。「佢對靴有冇雪？」細妹話，「有，就係佢。」
+Everybody has snow on their boots, thought Petra. That is how snow works.=Petra 心諗：人人對靴都有雪。雪就係咁㗎。`, `
+On Wednesday she could not sleep. She turned on the lamp and read the first page again.=星期三佢瞓唔着。佢開咗燈，再睇一次第一頁。
+There was a name in small letters that she had not noticed before. "For Dagny, who was also there."=嗰度有個印到好細嘅名，佢以前冇留意：「俾 Dagny，佢當時都喺度。」
+Also there? It was a novel. How could anyone have been there?=都喺度？呢個係小說。點會有人喺度㗎？`, `
+She looked at a map. She looked at the clock. It was ten past four.=佢睇吓地圖，又睇吓鐘。四點十分。
+The village in the book was real. There was a boat at seven.=書入面嗰條村係真㗎。七點有一班船。
+If Dagny had been a child then, she would be very old now. Or she would be nobody at all.=如果 Dagny 當時係個細路，而家就好老喇。又或者，已經唔喺度。
+Petra put the book in her bag, and a loaf of bread, and went to find out.=Petra 將本書同一條麵包放入袋，出門去搵答案。`],
+    q: [['教授同出版社點睇？', '啱啱相反，又都好肯定', '一樣', '都話唔知'], ['佢喺第一頁發現乜嘢？', '一個名字同「都喺度」', '一張地圖', '最後一行嘅答案'], ['佢星期四打算做乜嘢？', '搭船去嗰條村', '交稿', '去搵教授']] },
+
+  { id: 'z3', lv: 2, en: 'Dagny', zh: 'Dagny', c: 'navy', em: 'extraplate', sr: 'winter', ch: 3, p: [`
+The village had one street, a church and a great many birds.=嗰條村得一條街、一間教堂，仲有好多雀仔。
+When asked about Dagny, the boy at the harbour pointed without speaking. Blue door, last house.=問起 Dagny，碼頭個男仔冇出聲，淨係用手指一指。最後一間屋，藍色嘅門。
+Petra knocked. What was she going to say? It sounded mad, even to her.=Petra 敲門。佢要講乜嘢好？連佢自己都覺得好癲。`, `
+The woman who opened it was ninety-one and not much taller than the handle.=開門嘅女人九十一歲，高唔過個門柄幾多。
+"You have come about the last line," she said.=「你係為咗最後一行嚟㗎。」佢話。
+"How did you know?"=「你點知？」
+"Nobody comes about the first one. Take off your boots."=「從來冇人為第一行嚟。除咗對靴啦。」`, `
+Ilse was her sister. It was their father who went out in the boat, and their mother who cut the bread.=Ilse 係佢家姐。搭船出海嘅係佢哋爸爸，切麵包嘅係佢哋媽媽。
+"I was six," said Dagny. "Ilse was eleven. We were both at the table when the door opened."=「我六歲，」Dagny 話，「Ilse 十一歲。道門打開嗰陣，我哋都坐喺枱邊。」
+Petra could hardly breathe. "And who was it?"=Petra 差啲唔記得咗抖氣。「嗰個係邊個？」`, `
+The old woman put a bowl of soup in front of her, and then a spoon.=個婆婆將一碗湯擺喺佢面前，再放低一隻匙羹。
+"Ilse saw one thing," she said, "and I saw another. We never agreed, not in sixty years.=「Ilse 見到嘅係一回事，」佢話，「我見到嘅係另一回事。六十年嚟，我哋從來冇同意過。
+He had been gone for five months. He had a beard. He was so thin, and he did not know our names."=佢走咗五個月。佢留咗鬚，瘦到好犀利，都唔記得我哋個名。」`, `
+It was very quiet. Outside, the birds were waiting for something.=屋入面好靜。出面，啲雀仔等緊啲乜嘢。
+"So he came back," said Petra.=「咁，佢返嚟咗。」Petra 講。
+"A man came back," said Dagny. "Eat your soup."=「一個男人返嚟咗。」Dagny 話，「飲湯啦。」
+On the table there were three plates.=張枱有三隻碟。`],
+    q: [['Dagny 係邊個？', '作者個細妹', '漁夫嘅太太', '出版社嘅人'], ['兩姊妹點解意見唔同？', '爸爸返嚟嗰陣好似變咗另一個人', '一個冇見到', '書寫錯咗'], ['「A man came back」係乜嘢意思？', '佢返嚟咗，但好似個陌生人', '嚟嘅係郵差', '冇人返嚟']] },
+
+  { id: 'z4', lv: 2, en: 'The Last Line', zh: '最後一行', c: 'navy', em: 'birdbread', sr: 'winter', ch: 4, p: [`
+On the boat home Petra opened her notebook, and the wind turned the pages for her.=返程隻船度，Petra 打開本筆記簿，啲風幫佢揭頁。
+The man. A man. Neither of them was wrong, and neither was right.=嗰個男人。一個男人。兩個都唔算錯，兩個都唔啱。
+Ilse had known exactly what she was doing. She had written a door that opened both ways.=Ilse 完全知道自己做緊乜嘢。佢寫咗一道可以開去兩邊嘅門。`, `
+Could English do that? It was a language that wanted to know everything. Which one? How many? When?=英文做唔做到？呢種語言乜嘢都想知：邊一個？幾多個？幾時？
+She wrote nine lines, and crossed out nine.=佢寫咗九行，又刪咗九行。
+"Somebody opened the door." No. Somebody was nobody.=「有人打開咗道門。」唔得。「有人」就等於冇人。`, `
+It was nearly dark when she saw the lights of the town. People were standing on the pier, looking for a face.=見到城入面啲燈光嗰陣，個天差唔多黑喇。碼頭度企滿人，個個都搵緊一塊面。
+She thought of the mother. She had put out a plate for five months. Who had she put it out for, in the end?=佢諗起嗰位媽媽。佢擺咗五個月碟。到最後，嗰隻碟係為邊個擺㗎？
+And then Petra knew.=跟住 Petra 就知喇。`, `
+She sent the book on Friday, at one minute to midnight.=星期五，差一分鐘到半夜，佢交咗份稿。
+Mr Hale rang on Monday. He had found it hard to speak, he said. He had gone home early, to have dinner with his father.=星期一，Hale 先生打電話嚟。佢話佢差啲講唔到嘢，嗰日早早返屋企，同爸爸食晚飯。
+He did not ask her to change a word.=佢冇叫佢改一隻字。`, `
+In spring a small parcel came from the village. There was a loaf of bread in it, and a card.=春天，條村寄咗個細包裹嚟。入面有一條麵包，仲有一張卡。
+"My granddaughter read me your last line," it said. "Ilse would have laughed. I had to sit down.=「孫女將你最後嗰行讀俾我聽。」張卡寫住，「Ilse 聽到一定會笑。我要坐低先得。
+You are both right."=你哋兩個都對。」
+Petra cut the bread. Then she opened the window, and she gave the first piece to the birds.=Petra 切開條麵包，跟住打開窗，將第一片俾咗啲雀仔。
+The line was this: "The door opened, and a man came home."=嗰行係咁嘅：「道門打開咗，一個男人返到屋企。」`],
+    q: [['佢點解唔寫「Somebody」？', '等於乜嘢都冇講', '太長', '出版社唔鍾意'], ['佢最後點樣寫？', 'a man，但用 came home', 'the man', '刪咗最後一行'], ['「You are both right」講嘅係邊兩個？', 'Petra 同 Ilse', '教授同出版社', '媽媽同爸爸']] },
+
+  { id: 'd51', lv: 3, en: 'The Canterville Ghost', zh: '坎特維爾嘅鬼', c: 'plum', em: 'ghostoil', p: [`
+Oscar Wilde wrote this story in 1887. It is told here in a shorter way.=呢個故事係 Oscar Wilde 1887 年寫嘅，呢度縮短咗嚟講。
+When Mr Otis, an American, bought Canterville Chase, everyone told him he was being foolish.=美國人 Otis 先生買下坎特維爾莊園嗰陣，人人都話佢傻。
+The house was said to have a ghost. It had been seen for three hundred years, and it had frightened one old lady so badly that she never recovered.=聽講嗰間屋有鬼。三百年嚟不斷有人見過，仲將一位婆婆嚇到一直都冇好返。
+"I will take the ghost with the furniture," said Mr Otis. "If there were such a thing, we would have one in a museum at home."=「隻鬼就連傢俬一齊計俾我啦。」Otis 先生話，「如果真係有鬼，我哋國家一早就擺咗隻喺博物館喇。」`, `
+The family arrived on a lovely evening in July: Mr and Mrs Otis, their son Washington, Virginia, who was fifteen, and the terrible twins.=七月一個靚靚嘅傍晚，一家人到咗：Otis 夫婦、仔 Washington、十五歲嘅 Virginia，仲有嗰對好恐怖嘅孖仔。
+On the library floor Mrs Otis noticed a dark red mark. "Something has been spilled there," she said.=喺書房地下，Otis 太太留意到一撻暗紅色嘅漬。「有嘢倒瀉咗。」佢話。
+"It is blood," whispered the old housekeeper. "Sir Simon killed his wife on that spot in 1575. It can never be cleaned."=「嗰個係血。」老管家細細聲話，「1575 年，Simon 爵士就喺嗰度殺咗佢太太。永遠都洗唔甩㗎。」
+"Nonsense," said Washington, and he cleaned it in a minute with a stick of something from his pocket.=「亂講。」Washington 一邊講，一邊由個袋攞咗枝清潔膏出嚟，一分鐘就抹走咗。
+In the morning the mark was back. They cleaned it again. The next day it was back again, and on Friday it was green.=第二日朝早，啲漬又出現。佢哋再抹。隔日又出現，到咗星期五，變成咗綠色。`, `
+That night Mr Otis was woken by a noise like metal. In the hall stood an old man with burning eyes and heavy chains on his hands and feet.=嗰日夜晚，Otis 先生俾啲金屬聲嘈醒。走廊企住個老人家，對眼好似火咁，手腳都鎖住好重嘅鐵鏈。
+"My dear sir," said Mr Otis, "I must ask that you oil those chains. I have brought you a small bottle." He put it on the table and went back to bed.=「親愛嘅先生，」Otis 先生話，「請你幫呢啲鐵鏈落啲油。我帶咗一細樽俾你。」佢將樽油擺喺張枱度，返去瞓覺。
+For a moment the ghost did not move. Never, in three hundred years, had he been so insulted.=隻鬼一時郁都唔郁。三百年嚟，佢從來未受過咁嘅侮辱。
+He ran away down the hall, and a large pillow flew past his head. The twins were awake.=佢沿住條走廊走佬，一個大枕頭喺佢個頭隔籬飛過。對孖仔未瞓。`, `
+He tried everything. He tried his most terrible laugh, and Mrs Otis offered him medicine for his stomach.=佢乜嘢都試過。佢發出最得人驚嘅笑聲，Otis 太太就俾佢胃藥。
+He tried wearing armour, and it fell on him. He met another ghost in the dark, and screamed, and hid under his blanket; it was a broom and a sheet, and the twins had made it.=佢試吓着盔甲，結果副盔甲冧落佢度。佢喺黑暗入面撞到另一隻鬼，尖叫住匿入張氈；原來嗰隻係掃把同牀單，係對孖仔整嘅。
+By autumn he was tired and ill. He oiled his chains. He took off his boots and walked close to the wall.=到咗秋天，佢又攰又病。佢幫啲鐵鏈落咗油，除咗對靴，貼住幅牆行。
+He even gave up the blood in the library. If they did not want it, they did not deserve it.=佢連書房啲血跡都放棄埋。佢哋唔想要，咁就係佢哋唔配。`, `
+One afternoon Virginia found him sitting alone by a window, his head in his hands. He looked so sad that she forgot to be afraid.=一日下晝，Virginia 見到佢自己一個坐喺窗邊，對手抱住個頭。佢睇落咁傷心，佢連驚都唔記得咗。
+"You have been very wicked," she said. "You killed your wife, and you took all the red from my paints."=「你做過好壞嘅事，」佢話，「你殺咗太太，仲攞晒我啲顏料入面嘅紅色。」
+"Well, what was I to do?" said the ghost. "It is very hard to get real blood nowadays. And her brothers let me die of hunger, here, in chains."=「咁我可以點啫？」鬼話，「而家好難搵到真係血。而且佢啲兄弟將我鎖喺呢度，等我活活餓死。」
+"Poor ghost! Are you hungry? I have a sandwich."=「陰功隻鬼！你餓唔餓？我有一份三文治。」
+"No, thank you. I never eat now. But I have not slept for three hundred years, and I am so tired."=「唔使咗，多謝。我而家唔食嘢。但我三百年冇瞓過，我好攰。」`, `
+Far away, he told her, there was a little garden where the grass grew deep and a bird sang all night. There one could lie in the soft earth, and have no yesterday and no tomorrow, and be at peace.=佢話佢知，好遠嘅地方有個細花園，啲草生到好高，有雀仔成晚唱歌。人可以瞓喺軟熟嘅泥土入面，冇尋日，都冇聽日，得到安寧。
+"You mean the garden of death," said Virginia.=「你講嘅係死亡嘅花園。」Virginia 講。
+"You can open the door for me, if you will cry for me. I have no tears left."=「如果你肯為我流淚，就可以幫我開道門。我已經冇眼淚喇。」
+She was very pale, but she took his hand, and the wall opened, and they were gone.=佢塊面好白，但都係捉住佢隻手。幅牆打開咗，佢哋唔見咗。`, `
+They looked for her until midnight. Then, as the clock struck twelve, a door opened at the top of the stairs, and there she stood with a small box in her hand.=大家一直搵佢搵到半夜。個鐘敲十二下嗰陣，樓梯頂有道門開咗，佢企喺嗰度，手入面攞住個細盒。
+"I have been with the ghost," she said. "He is dead now. He was very sorry for what he had done."=「我頭先同隻鬼喺一齊。」佢話，「佢已經死咗。佢對自己做過嘅事非常之後悔。」
+She took them to a little room with no window. A skeleton lay there, chained to the wall, its fingers reaching for a plate that was just too far away.=佢帶佢哋去一間冇窗嘅細房。一副骨瞓喺嗰度，鎖喺幅牆度，啲手指伸向一隻爭少少先攞到嘅碟。
+Outside, an old tree that had been dead for years was covered in white flowers.=出面，一棵死咗好多年嘅老樹開滿白花。`, `
+Four nights later they buried him, with lamps and white flowers, and a bird began to sing.=四天後嘅夜晚，佢哋攞住燈，帶住白花，安葬咗佢。一隻雀仔開始唱歌。
+Years went by, and Virginia married. Her husband once asked what had happened behind the wall.=好多年後，Virginia 結咗婚。老公有一次問佢，喺牆後面發生過乜嘢事。
+"Please do not ask me," she said. "I cannot tell you. But I owe him a great deal.=「請唔好問，」佢話，「我唔可以話你知。但我欠佢好多。
+He made me see what life is, and what death means, and why love is stronger than both."=佢令我明白乜嘢係生命，死亡係乜嘢意思，仲有點解愛比兩者都強大。」
+Not everyone can say that they have been taught so much by a ghost.=唔係每個人都可以講，自己由一隻鬼度學到咁多嘢。`],
+    q: [['啲血跡點解會變綠色？', '隻鬼用咗 Virginia 啲顏料，紅色用晒', '太陽曬嘅', '孖仔搽嘅'], ['Otis 先生見到隻鬼之後做咗乜嘢？', '俾佢一樽油', '逃走', '報警'], ['隻鬼最想要乜嘢？', '靜靜咁死', '趕走啲人', '搵返太太']] },
+
+  { id: 'd52', lv: 3, en: 'Three Men on a Rock', zh: '岩石上嘅三個人', c: 'blue', em: 'threecoats', p: [`
+Here is the story as it is usually told.=個故事通常係咁講嘅。
+One winter night in 1900, the light on a small Scottish island went out. A boat was sent.=1900 年一個冬夜，蘇格蘭一個細島上面嘅燈塔熄咗。有人派咗隻船去睇。
+Inside the lighthouse there was a meal on the table, and nobody had finished it. One chair was lying on its side.=燈塔入面，張枱有餐未食完嘅飯。有張櫈冧咗喺地下。
+In the log book, one of the keepers had written that strong men were crying. All three of them had disappeared.=燈塔日誌上，有個燈塔員寫住：強壯嘅男人都喺度喊。三個人全部唔見咗。`, `
+It is a wonderful story. Much of it is not true.=呢個係個精彩嘅故事。入面有好多唔係真㗎。
+The light did go out, and the three men really did disappear. They were James Ducat, Thomas Marshall and Donald McArthur, and they were never found.=盞燈真係熄咗，三個人都真係唔見咗。佢哋係 James Ducat、Thomas Marshall 同 Donald McArthur，從來冇人搵到佢哋。
+But the meal and the chair come from a poem written in 1912 by a man who was not there.=但嗰餐飯同嗰張櫈，出自 1912 年嘅一首詩，寫詩嗰個人根本唔喺度。
+And the men who cried in the log book seem to have been added later still, by somebody who wanted a better ending.=至於日誌入面喊嗰啲男人，好似係再遲啲，由一個想要更好結局嘅人加上去嘅。`, `
+So what do we know? We know what Joseph Moore saw, because he was asked.=咁我哋知道啲乜嘢？我哋知 Joseph Moore 見到乜嘢，因為有人問過佢。
+He landed on 26 December. The ship had blown its whistle and sent up a light, and no one had answered.=佢喺 12 月 26 日上岸。隻船響過笛，又放咗信號，都冇人應。
+The gate was closed. The door was closed. The beds had not been made, and the clock had stopped.=閘門閂住，大門閂住，張牀冇執，個鐘停咗。
+The kitchen was very clean. Somebody had washed up after dinner. The lamp had been cleaned and filled, ready for a night that nobody was there to see.=廚房非常之乾淨，有人食完飯洗咗碗。盞燈已經抹好、加滿油，準備好迎接一個冇人見到嘅夜晚。`, `
+Then they went down to the west side of the island, and there the story was written in the rock.=跟住佢哋行去個島嘅西邊，真正嘅故事就寫喺啲石度。
+A box had been kept in a hole thirty-three metres above the sea. It was broken, and the things in it had been thrown about.=離海面三十三米高嘅一個石窿入面擺住一個箱。個箱爛咗，入面啲嘢跌到周圍都係。
+Iron rails were bent. A stone that weighed more than a ton had been moved.=鐵欄杆彎咗。一嚿重過一噸嘅大石移咗位。
+On top of the cliff, at sixty metres, the grass itself had been torn away.=喺六十米高嘅懸崖頂，連草地都俾人撕走咗咁。
+No man does that. Only the sea does.=冇人做得到呢啲事，得個大海可以。`, `
+There was one more thing. Two of the men had gone out in their heavy coats. The third coat was still hanging in its place.=仲有一件事。其中兩個人着咗厚褸出去，第三件褸仲掛喺原來嘅地方。
+The man who wrote the report thought that two of them had gone down to save the box, and that an extra large wave had come up and taken them.=寫報告嘅人覺得，有兩個人下去想保住嗰個箱，跟住一個特別大嘅浪湧上嚟，捲走咗佢哋。
+And the third? Perhaps he saw the wave coming, and ran out to warn them. Perhaps he ran out to help.=第三個呢？可能佢見到大浪嚟，跑出去警告佢哋。可能佢係跑出去幫手。
+It was raining hard, and he had not stopped to put on his coat.=嗰陣落緊大雨，佢冇停低着褸。`, `
+Nobody can be sure. That is the honest ending, and it is not a very satisfying one.=冇人可以肯定。呢個係誠實嘅結局，但唔係好過癮。
+So people went on adding things: a chair, a meal, a few tears, and once, a sea monster.=所以啲人不斷加嘢：一張櫈、一餐飯、幾滴眼淚，有一次仲加埋海怪。
+It isn't that the true story is smaller. You only have to look at it a little longer.=唔係話真嘅故事細啲，只係你要睇耐啲。
+There is a clean kitchen, and a lamp that was ready, and one coat on a wall.=有一個乾淨嘅廚房、一盞準備好嘅燈，仲有牆度嘅一件褸。`],
+    q: [['冧咗張櫈同未食完嗰餐飯，由邊度嚟？', '後來嘅一首詩', 'Moore 嘅報告', '日誌'], ['乜嘢證明啲浪真係好大？', '重過一噸嘅石頭移咗位', '廚房好乾淨', '鐘停咗'], ['第三個人點解冇着褸？', '多數係急住跑出去', '天氣好暖', '件褸爛咗']] }
 ];
